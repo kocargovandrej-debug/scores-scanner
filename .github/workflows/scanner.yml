@@ -18,14 +18,13 @@ jobs:
       - name: Scan + push
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
-
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python github_scanner.py
       - name: Commit state
         run: |
           git config user.name "scanner-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add state.json pace_base.json || true
+          git add state.json pace_base.json volleyball_sets.json || true
           git diff --cached --quiet || git commit -m "state update $(date -u +%Y-%m-%dT%H:%M)"
           git pull --rebase origin main || true
           git push || true
