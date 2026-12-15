@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797360400
+  "last": 1797364982
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -5874,20 +5874,835 @@
      ]
     }
    }
+  },
+  "ts_zp5rzkt6ngknr82": {
+   "sport": "basketball",
+   "league": "Еврокубок",
+   "teams": "Куоре Наполи - Шленск Вроцлав",
+   "first_seen": "2026-12-15T20:03:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-15T20:03:02Z",
+     "score": "40:31",
+     "sets": [
+      "23:16",
+      "17:15"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_zp5rzkt6ngknr82",
+    "match_date": "2026-12-15T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "377624",
+      "slug": "cuore-napoli-basket",
+      "name": "Куоре Наполи",
+      "short_name": "Наполи",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6bb/044/9da127779e746a4a0b3689284f7becfb0e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "745225",
+      "slug": "wks-slask-ii-wroclaw",
+      "name": "Шленск Вроцлав",
+      "short_name": "Шленск",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/199/cbd/4c02b556ea4744f605b2bed5e1073f44db.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "40:31",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "23:16"
+     },
+     {
+      "type": "2",
+      "value": "17:15"
+     },
+     {
+      "type": "FT",
+      "value": "40:31"
+     }
+    ],
+    "slug": "15-12-2026-napoli-basket-wks-slask-ii-wroclaw",
+    "sport_slug": "basketball",
+    "league_slug": "international-eurocup",
+    "unique_tournament_name": "Еврокубок",
+    "unique_tournament": {
+     "name": "Еврокубок",
+     "short_name": "Еврокубок",
+     "slug": "international-eurocup",
+     "logo": "https://static.scores24.live/upload/tournament/origin/6ae/d38/e11d7cf90a6eab51ba6f93a3acc6b23568.png",
+     "isActual": true,
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "77746148": {
+   "sport": "tennis",
+   "league": "UTR PTT Nashville Men 03",
+   "teams": "Лука Бутера - Эзекиль Кларк",
+   "first_seen": "2026-12-15T20:03:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-15T20:03:02Z",
+     "score": "0:1",
+     "sets": [
+      "4:6",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77746148",
+    "match_date": "2026-12-15T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "1218091",
+      "slug": "butera-luka",
+      "name": "Лука Бутера",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "iso": "USA"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "211426",
+      "slug": "clark-ezekiel",
+      "name": "Эзекиль Кларк",
+      "short_name": "Кларк",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/84a/b4c/ae26bb78baa9567ac83975d2db330efab7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "4:6"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "15-12-2026-butera-luka-clark-ezekiel",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-nashville-men-03-",
+    "unique_tournament_name": "UTR PTT Nashville Men 03",
+    "unique_tournament": {
+     "name": "UTR PTT Nashville Men 03",
+     "short_name": "",
+     "slug": "utr-ptt-nashville-men-03-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_zp5rzybdvx3zq82": {
+   "sport": "ice-hockey",
+   "league": "Альпийская хоккейная лига",
+   "teams": "Кортина - Бронкос",
+   "first_seen": "2026-12-15T20:03:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-15T20:03:02Z",
+     "score": "0:0",
+     "sets": [
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_zp5rzybdvx3zq82",
+    "match_date": "2026-12-15T19:30:00.000000Z",
+    "teams": [
+     {
+      "id": "24952",
+      "slug": "sg-cortina-1",
+      "name": "Кортина",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/cd6/e59/1810039dd98051c39d6265220248bff71f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "56123",
+      "slug": "wsv-broncos",
+      "name": "Бронкос",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/115/10b/a86ae1088ff13d8304a51d99fb4a3ee027.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "0:0"
+     }
+    ],
+    "slug": "15-12-2026-sg-cortina-wsv-broncos",
+    "sport_slug": "ice-hockey",
+    "league_slug": "international-alps-hockey-league",
+    "unique_tournament_name": "Альпийская хоккейная лига",
+    "unique_tournament": {
+     "name": "Альпийская хоккейная лига",
+     "short_name": "Альпийская хоккейная лига",
+     "slug": "international-alps-hockey-league",
+     "logo": "https://static.scores24.live/upload/tournament/origin/66a/f3b/8efee265eb3af8a8cacf8f2b427f1f9bbb.png",
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y39mpptegoxkmoj": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Мэйрк Дласк - Жакуб Мач",
+   "first_seen": "2026-12-15T20:03:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-15T20:03:02Z",
+     "score": "2:0",
+     "sets": [
+      "12:10",
+      "11:5",
+      "1:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mpptegoxkmoj",
+    "match_date": "2026-12-15T19:50:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_1l4rj0tdvjwq7vx",
+      "slug": "marek-dlask-5",
+      "name": "Мэйрк Дласк",
+      "short_name": "М.Дласк",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_x7lm7wt24kpq2wd",
+      "slug": "mach-jakub",
+      "name": "Жакуб Мач",
+      "short_name": "Мач",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:10"
+     },
+     {
+      "type": "2",
+      "value": "11:5"
+     },
+     {
+      "type": "3",
+      "value": "1:6"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "15-12-2026-marek-dlask-jakub-mach",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_23xmv1tp5vlkmg8": {
+   "sport": "basketball",
+   "league": "Урвалсдейлд, Женщины",
+   "teams": "УМФ Ньярдвик (Ж) - Валюр (Ж)",
+   "first_seen": "2026-12-15T20:03:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-15T20:03:02Z",
+     "score": "35:41",
+     "sets": [
+      "15:23",
+      "20:18"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_23xmv1tp5vlkmg8",
+    "match_date": "2026-12-15T19:15:00.000000Z",
+    "teams": [
+     {
+      "id": "289221",
+      "slug": "umf-njardvik",
+      "name": "УМФ Ньярдвик (Ж)",
+      "short_name": "Ньярдвик (Ж)",
+      "country": {
+       "slug": "iceland",
+       "name": "Исландия",
+       "name_gen_ru": "Исландии",
+       "iso": "ISL",
+       "logo": "https://static.scores24.live/upload/country/origin/66f/2d6/762219d9fc915e2077ea0a59a0fd6099d5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/068/d92/b2dbde49a44f51ba2c7e6eece35b8491be.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ts_8yomovtk497q0j6",
+      "slug": "valur-women-59",
+      "name": "Валюр (Ж)",
+      "short_name": "Valur Women",
+      "country": {
+       "slug": "iceland",
+       "name": "Исландия",
+       "name_gen_ru": "Исландии",
+       "iso": "ISL",
+       "logo": "https://static.scores24.live/upload/country/origin/66f/2d6/762219d9fc915e2077ea0a59a0fd6099d5.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/5e1bb0c8b6a3d91590a4333c1538ddad.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "35:41",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "15:23"
+     },
+     {
+      "type": "2",
+      "value": "20:18"
+     },
+     {
+      "type": "FT",
+      "value": "35:41"
+     }
+    ],
+    "slug": "15-12-2026-umf-njardvik-w-valur-women",
+    "sport_slug": "basketball",
+    "league_slug": "iceland-urvalsdeild-women",
+    "unique_tournament_name": "Урвалсдейлд, Женщины",
+    "unique_tournament": {
+     "name": "Урвалсдейлд, Женщины",
+     "short_name": "Урвалсдеилд (Ж)",
+     "slug": "iceland-urvalsdeild-women",
+     "logo": "https://static.scores24.live/upload/tournament/origin/6f2/256/a1f7923c078a03fb5e3c3a14274f7a0ca4.png",
+     "country": {
+      "slug": "iceland",
+      "name": "Исландия",
+      "iso": "ISL"
+     }
+    },
+    "country": {
+     "slug": "iceland",
+     "name": "Исландия",
+     "iso": "ISL"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 6
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 3
+      }
+     ]
+    }
+   }
+  },
+  "ts_ednm9kt2n8o6ryo": {
+   "sport": "basketball",
+   "league": "Урвалсдейлд, Женщины",
+   "teams": "Гриндовик (Ж) - Арманн (Ж)",
+   "first_seen": "2026-12-15T20:03:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-15T20:03:02Z",
+     "score": "41:34",
+     "sets": [
+      "11:18",
+      "30:16"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm9kt2n8o6ryo",
+    "match_date": "2026-12-15T19:15:00.000000Z",
+    "teams": [
+     {
+      "id": "289219",
+      "slug": "umf-grindavik-1",
+      "name": "Гриндовик (Ж)",
+      "country": {
+       "slug": "iceland",
+       "name": "Исландия",
+       "name_gen_ru": "Исландии",
+       "iso": "ISL",
+       "logo": "https://static.scores24.live/upload/country/origin/66f/2d6/762219d9fc915e2077ea0a59a0fd6099d5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/440/ce8/9cd6e4da0b4787e96fdd79a3af0aa7eb23.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ts_8yomovt744jq0j6",
+      "slug": "armann-women",
+      "name": "Арманн (Ж)",
+      "short_name": "Armann(w)",
+      "country": {
+       "slug": "iceland",
+       "name": "Исландия",
+       "name_gen_ru": "Исландии",
+       "iso": "ISL",
+       "logo": "https://static.scores24.live/upload/country/origin/66f/2d6/762219d9fc915e2077ea0a59a0fd6099d5.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/b9a82042a3e04f2b924560dc65f17a10.jpg",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "41:34",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:18"
+     },
+     {
+      "type": "2",
+      "value": "30:16"
+     },
+     {
+      "type": "FT",
+      "value": "41:34"
+     }
+    ],
+    "slug": "15-12-2026-grindavik-w-armann-women",
+    "sport_slug": "basketball",
+    "league_slug": "iceland-urvalsdeild-women",
+    "unique_tournament_name": "Урвалсдейлд, Женщины",
+    "unique_tournament": {
+     "name": "Урвалсдейлд, Женщины",
+     "short_name": "Урвалсдеилд (Ж)",
+     "slug": "iceland-urvalsdeild-women",
+     "logo": "https://static.scores24.live/upload/tournament/origin/6f2/256/a1f7923c078a03fb5e3c3a14274f7a0ca4.png",
+     "country": {
+      "slug": "iceland",
+      "name": "Исландия",
+      "iso": "ISL"
+     }
+    },
+    "country": {
+     "slug": "iceland",
+     "name": "Исландия",
+     "iso": "ISL"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 5
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 3,
+       "teamB": 0
+      }
+     ]
+    }
+   }
+  },
+  "ts_dj2ry7tew0pyr1z": {
+   "sport": "basketball",
+   "league": "Националь 1",
+   "teams": "Малхаус Пфастат - Шарлевиль-Мезьер",
+   "first_seen": "2026-12-15T20:03:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-15T20:03:02Z",
+     "score": "44:29",
+     "sets": [
+      "21:14",
+      "23:15",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dj2ry7tew0pyr1z",
+    "match_date": "2026-12-15T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "640512",
+      "slug": "mulhouse-pfastatt",
+      "name": "Малхаус Пфастат",
+      "short_name": "",
+      "country": {
+       "slug": "france",
+       "name": "Франция",
+       "name_gen_ru": "Франции",
+       "iso": "FRA",
+       "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/8f5/aaf/175cea823764a0e8e392e57d41f1a8bdad.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "81911",
+      "slug": "charleville-mezieres",
+      "name": "Шарлевиль-Мезьер",
+      "country": {
+       "slug": "france",
+       "name": "Франция",
+       "name_gen_ru": "Франции",
+       "iso": "FRA",
+       "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/250/269/dbf783bd18131833b8d0a50d7e7268be37.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "44:29",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "21:14"
+     },
+     {
+      "type": "2",
+      "value": "23:15"
+     },
+     {
+      "type": "3",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "44:29"
+     }
+    ],
+    "slug": "15-12-2026-mulhouse-charleville-mezieres",
+    "sport_slug": "basketball",
+    "league_slug": "france-nationale-1--44",
+    "unique_tournament_name": "Националь 1",
+    "unique_tournament": {
+     "name": "Националь 1",
+     "short_name": "France FNB1",
+     "slug": "france-nationale-1--44",
+     "logo": "https://static.scores24.live/static/bk/froala/335/57f/5ad22df649bc473c4272c43ffd7dde50ef.webp",
+     "isActual": false,
+     "country": {
+      "slug": "france",
+      "name": "Франция",
+      "name_gen_ru": "Франции",
+      "iso": "FRA",
+      "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+     }
+    },
+    "country": {
+     "slug": "france",
+     "name": "Франция",
+     "name_gen_ru": "Франции",
+     "iso": "FRA",
+     "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 14,
+       "teamB": 14
+      }
+     ],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {},
  "prev_odd": {},
  "stats": {
   "alive": 0,
-  "dead": 67,
+  "dead": 76,
   "other": 0,
   "fulfilled": 0,
   "late": 9,
-  "ghost": 1,
+  "ghost": 3,
   "verify_ok": 0,
   "verify_fail": 0,
-  "cycles": 6,
+  "cycles": 7,
   "broken": 0,
   "tennis_dead": 0
  }
