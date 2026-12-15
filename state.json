@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797364982
+  "last": 1797369025
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -6689,20 +6689,938 @@
      "set1": []
     }
    }
+  },
+  "77840986": {
+   "sport": "tennis",
+   "league": "Челленджер Ла-Пас 2",
+   "teams": "Маттео Ковато - Серхио Луис Хернандес Рамирес",
+   "first_seen": "2026-12-15T21:10:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-15T21:10:25Z",
+     "score": "0:1",
+     "sets": [
+      "3:6",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77840986",
+    "match_date": "2026-12-15T20:20:00.000000Z",
+    "teams": [
+     {
+      "id": "1036507",
+      "slug": "covato-matteo",
+      "name": "Маттео Ковато",
+      "short_name": "Ковато",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ac3/b64/ea1091ad87f19fee477d53fa377b541e82.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "169882",
+      "slug": "hernandez-ramirez-sergio-luis",
+      "name": "Серхио Луис Хернандес Рамирес",
+      "short_name": "Хернандес Рамирес",
+      "country": {
+       "slug": "colombia",
+       "name": "Колумбия",
+       "name_gen_ru": "Колумбии",
+       "iso": "COL",
+       "logo": "https://static.scores24.live/upload/country/origin/b37/b55/31c45af6a89dde1ae534b8ef6cbfb26505.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/534/da0/dbf55a7c75f7a9b039b386067fac1c3764.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "3:6"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "15-12-2026-covato-matteo-hernandez-ramirez-sergio-luis",
+    "sport_slug": "tennis",
+    "league_slug": "atp-challenger-la-paz-2-bolivia-men-singles",
+    "unique_tournament_name": "Челленджер Ла-Пас 2",
+    "unique_tournament": {
+     "name": "Челленджер Ла-Пас 2",
+     "short_name": "Челленджер Ла-Пас 2",
+     "slug": "atp-challenger-la-paz-2-bolivia-men-singles",
+     "sport_slug": "tennis",
+     "surface": "red_clay",
+     "isActual": false,
+     "country": {
+      "slug": "challenger_singles",
+      "name": "Челленджер",
+      "iso": "T_CHLS"
+     }
+    },
+    "country": {
+     "slug": "challenger_singles",
+     "name": "Челленджер",
+     "iso": "T_CHLS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_965mk0t0d86nq1g": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Далимил Мачандер - Дэвид Хечко",
+   "first_seen": "2026-12-15T21:10:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-15T21:10:25Z",
+     "score": "1:0",
+     "sets": [
+      "15:13",
+      "10:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mk0t0d86nq1g",
+    "match_date": "2026-12-15T21:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_vjxm88tz8l1m6od",
+      "slug": "machander-dalimil",
+      "name": "Далимил Мачандер",
+      "short_name": "Мачандер",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_23xmvet3d2o6qg8",
+      "slug": "heczko-david",
+      "name": "Дэвид Хечко",
+      "short_name": "Heczko, David",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "15:13"
+     },
+     {
+      "type": "2",
+      "value": "10:7"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "15-12-2026-dalimil-machander-david-heczko",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y39mp4t0lyg1moj": {
+   "sport": "basketball",
+   "league": "ЛПБ",
+   "teams": "УД Оливейренсе - Келуш",
+   "first_seen": "2026-12-15T21:10:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-15T21:10:25Z",
+     "score": "56:38",
+     "sets": [
+      "22:21",
+      "34:17"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mp4t0lyg1moj",
+    "match_date": "2026-12-15T20:15:00.000000Z",
+    "teams": [
+     {
+      "id": "177452",
+      "slug": "ud-oliveirense",
+      "name": "УД Оливейренсе",
+      "short_name": "Оливейренсе",
+      "country": {
+       "slug": "portugal",
+       "name": "Португалия",
+       "name_gen_ru": "Португалии",
+       "iso": "PRT",
+       "logo": "https://static.scores24.live/upload/country/origin/add/e51/d9905872c723fc8eb7e49462bc833eefab.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/1ea/80d/0c35dd92bfb000d15b5c9d2ab024406d8a.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "752411",
+      "slug": "ca-queluz",
+      "name": "Келуш",
+      "country": {
+       "slug": "portugal",
+       "name": "Португалия",
+       "name_gen_ru": "Португалии",
+       "iso": "PRT",
+       "logo": "https://static.scores24.live/upload/country/origin/add/e51/d9905872c723fc8eb7e49462bc833eefab.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b4d/470/04bd874f36d7bca908a77863741d211225.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "56:38",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "22:21"
+     },
+     {
+      "type": "2",
+      "value": "34:17"
+     },
+     {
+      "type": "FT",
+      "value": "56:38"
+     }
+    ],
+    "slug": "10-10-2026-ud-oliveirense-ca-queluz",
+    "sport_slug": "basketball",
+    "league_slug": "portugal-lpb",
+    "unique_tournament_name": "ЛПБ",
+    "unique_tournament": {
+     "name": "ЛПБ",
+     "short_name": "ЛПБ",
+     "slug": "portugal-lpb",
+     "logo": "https://static.scores24.live/upload/tournament/origin/3d9/5e3/ba79f4dff24f8ae8b1fc0184a9f53d9cbc.png",
+     "country": {
+      "slug": "portugal",
+      "name": "Португалия",
+      "name_gen_ru": "Португалии",
+      "iso": "PRT",
+      "logo": "https://static.scores24.live/upload/country/origin/add/e51/d9905872c723fc8eb7e49462bc833eefab.png"
+     }
+    },
+    "country": {
+     "slug": "portugal",
+     "name": "Португалия",
+     "name_gen_ru": "Португалии",
+     "iso": "PRT",
+     "logo": "https://static.scores24.live/upload/country/origin/add/e51/d9905872c723fc8eb7e49462bc833eefab.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 13,
+       "teamB": 12
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "ts_l7oqd0t9wjx4m51": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Evald Gebek - Роман Гуляк",
+   "first_seen": "2026-12-15T21:10:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-15T21:10:25Z",
+     "score": "2:0",
+     "sets": [
+      "11:7",
+      "11:7",
+      "4:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l7oqd0t9wjx4m51",
+    "match_date": "2026-12-15T21:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_965mk0t7ew19q1g",
+      "slug": "evald-gebek",
+      "name": "Evald Gebek",
+      "short_name": "E.Gebek",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l5erg0tovxjdq8k",
+      "slug": "guliak-roman",
+      "name": "Роман Гуляк",
+      "short_name": "Guliak, Roman",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     },
+     {
+      "type": "3",
+      "value": "4:0"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "15-12-2026-evald-gebek-roman-guliak",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_n54qlgtwg44nrvy": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Ондржей Шваха - Радим Урбанец",
+   "first_seen": "2026-12-15T21:10:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-15T21:10:25Z",
+     "score": "0:2",
+     "sets": [
+      "5:11",
+      "9:11",
+      "7:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54qlgtwg44nrvy",
+    "match_date": "2026-12-15T21:00:00.000000Z",
+    "teams": [
+     {
+      "id": "925775",
+      "slug": "ondrej-svacha",
+      "name": "Ондржей Шваха",
+      "short_name": "Шваха",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_318q6xte97eqo9j",
+      "slug": "urbaniec-radim",
+      "name": "Радим Урбанец",
+      "short_name": "Урбанец",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "5:11"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "7:5"
+     },
+     {
+      "type": "FT",
+      "value": "0:2"
+     }
+    ],
+    "slug": "15-12-2026-ondrej-svacha-urbaniec-radim",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "77746098": {
+   "sport": "tennis",
+   "league": "UTR PTT Nashville Women 02",
+   "teams": "Еллисон Реинолдсон - Эрин Пирс",
+   "first_seen": "2026-12-15T21:10:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-15T21:10:25Z",
+     "score": "0:1",
+     "sets": [
+      "2:6",
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77746098",
+    "match_date": "2026-12-15T20:15:00.000000Z",
+    "teams": [
+     {
+      "id": "944607",
+      "slug": "ellison-reynoldson",
+      "name": "Еллисон Реинолдсон",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "930131",
+      "slug": "erin-pearce",
+      "name": "Эрин Пирс",
+      "short_name": "Пирс",
+      "country": {
+       "slug": "england",
+       "name": "Великобритания",
+       "name_gen_ru": "Великобритании",
+       "iso": "GBR",
+       "logo": "https://static.scores24.live/upload/country/origin/6b5/17b/7b8dd37dab1edf459b7a31c8df0bd4cb7f.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:6"
+     },
+     {
+      "type": "2",
+      "value": "0:1"
+     }
+    ],
+    "slug": "15-12-2026-reynoldson-ellison-pearce-erin",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-nashville-women-02-",
+    "unique_tournament_name": "UTR PTT Nashville Women 02",
+    "unique_tournament": {
+     "name": "UTR PTT Nashville Women 02",
+     "short_name": "",
+     "slug": "utr-ptt-nashville-women-02-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "30"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_vjxm88t7d7vgm6o": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Збынек Выскоцил - Мэйрк Дласк",
+   "first_seen": "2026-12-15T21:10:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-15T21:10:25Z",
+     "score": "2:2",
+     "sets": [
+      "8:11",
+      "11:8",
+      "11:5",
+      "6:11",
+      "5:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm88t7d7vgm6o",
+    "match_date": "2026-12-15T20:50:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_x7lm7wtd3k7q2wd",
+      "slug": "zbynek-vyskocil-3",
+      "name": "Збынек Выскоцил",
+      "short_name": "Выскоцил",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_1l4rj0tdvjwq7vx",
+      "slug": "marek-dlask-5",
+      "name": "Мэйрк Дласк",
+      "short_name": "М.Дласк",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     },
+     {
+      "type": "3",
+      "value": "11:5"
+     },
+     {
+      "type": "4",
+      "value": "6:11"
+     },
+     {
+      "type": "5",
+      "value": "5:4"
+     },
+     {
+      "type": "FT",
+      "value": "2:2"
+     }
+    ],
+    "slug": "15-12-2026-zbynek-vyskocil-marek-dlask",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "77840988": {
+   "sport": "tennis",
+   "league": "Челленджер Ла-Пас 2",
+   "teams": "Брэндон Перес - Мануэль Муйлерон Сальво",
+   "first_seen": "2026-12-15T21:10:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-15T21:10:25Z",
+     "score": "1:0",
+     "sets": [
+      "6:2",
+      "2:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77840988",
+    "match_date": "2026-12-15T20:10:00.000000Z",
+    "teams": [
+     {
+      "id": "376372",
+      "slug": "brandon-perez",
+      "name": "Брэндон Перес",
+      "short_name": "Перез",
+      "country": {
+       "slug": "venezuela",
+       "name": "Венесуэла",
+       "name_gen_ru": "Венесуэлы",
+       "iso": "VEN",
+       "logo": "https://static.scores24.live/upload/country/origin/d40/413/6f01e9f693b60a8fb905cd57997eafdf07.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/30e/2d1/6b1100bd32e4b936cdeba650544b74af2b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "604296",
+      "slug": "mouilleron-salvo-manuel-1",
+      "name": "Мануэль Муйлерон Сальво",
+      "short_name": "Муйлерон Сальво",
+      "country": {
+       "slug": "argentina",
+       "name": "Аргентина",
+       "name_gen_ru": "Аргентины",
+       "iso": "ARG",
+       "logo": "https://static.scores24.live/upload/country/origin/4ac/ae2/17ea234edc2be2ce84e9d0caf2ce542968.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a1c/c3f/518a3ce8af1a3b1bdf6b3b6d874c883bce.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:2"
+     },
+     {
+      "type": "2",
+      "value": "2:1"
+     }
+    ],
+    "slug": "15-12-2026-perez-brandon-mouilleron-salvo-manuel",
+    "sport_slug": "tennis",
+    "league_slug": "atp-challenger-la-paz-2-bolivia-men-singles",
+    "unique_tournament_name": "Челленджер Ла-Пас 2",
+    "unique_tournament": {
+     "name": "Челленджер Ла-Пас 2",
+     "short_name": "Челленджер Ла-Пас 2",
+     "slug": "atp-challenger-la-paz-2-bolivia-men-singles",
+     "sport_slug": "tennis",
+     "surface": "red_clay",
+     "isActual": false,
+     "country": {
+      "slug": "challenger_singles",
+      "name": "Челленджер",
+      "iso": "T_CHLS"
+     }
+    },
+    "country": {
+     "slug": "challenger_singles",
+     "name": "Челленджер",
+     "iso": "T_CHLS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "15",
+     "away_score": "15"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {},
  "prev_odd": {},
  "stats": {
   "alive": 0,
-  "dead": 76,
+  "dead": 84,
   "other": 0,
   "fulfilled": 0,
   "late": 9,
-  "ghost": 3,
+  "ghost": 4,
   "verify_ok": 0,
   "verify_fail": 0,
-  "cycles": 7,
+  "cycles": 8,
   "broken": 0,
   "tennis_dead": 0
  }
