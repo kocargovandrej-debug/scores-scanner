@@ -24,7 +24,9 @@ jobs:
         run: |
           git config user.name "scanner-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add state.json pace_base.json volleyball_sets.json || true
+          for f in state.json pace_base.json volleyball_sets.json; do
+            [ -f "$f" ] && git add "$f"
+          done
           git diff --cached --quiet || git commit -m "state update $(date -u +%Y-%m-%dT%H:%M)"
           git pull --rebase origin main || true
-          git push || true
+          git push
