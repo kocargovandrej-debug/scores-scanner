@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797369025
+  "last": 1797373395
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -7607,20 +7607,784 @@
      "set1": []
     }
    }
+  },
+  "ba_13600005": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Иван Фашчевскии - Микола Слозка",
+   "first_seen": "2026-12-15T22:23:15Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-15T22:23:15Z",
+     "score": "0:1",
+     "sets": [
+      "7:11",
+      "9:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13600005",
+    "match_date": "2026-12-15T22:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_328888",
+      "slug": "ivan-fashchevskyi",
+      "name": "Иван Фашчевскии",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_655687",
+      "slug": "mykola-slozka",
+      "name": "Микола Слозка",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "9:8"
+     }
+    ],
+    "slug": "15-12-2026-ivan-fashchevskyi-mykola-slozka-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_965mk0t0d923q1g": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Рене Коваль - Давид Сарганек",
+   "first_seen": "2026-12-15T22:23:15Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-15T22:23:15Z",
+     "score": "0:2",
+     "sets": [
+      "8:11",
+      "9:11",
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mk0t0d923q1g",
+    "match_date": "2026-12-15T22:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_l5erg0t1g88q8k0",
+      "slug": "kowal-rene",
+      "name": "Рене Коваль",
+      "short_name": "Коваль",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_318q6xtelg0qo9j",
+      "slug": "sarganek-david",
+      "name": "Давид Сарганек",
+      "short_name": "Сарганек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "0:2"
+     }
+    ],
+    "slug": "15-12-2026-rene-kowal-david-sarganek-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13605747": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Петер Мали - Якуб Немечек Старший",
+   "first_seen": "2026-12-15T22:23:15Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-15T22:23:15Z",
+     "score": "1:2",
+     "sets": [
+      "11:9",
+      "4:11",
+      "9:11",
+      "4:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13605747",
+    "match_date": "2026-12-15T22:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1105785",
+      "slug": "petr-maly",
+      "name": "Петер Мали",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_819397",
+      "slug": "jakub-nemecek-snr-1",
+      "name": "Якуб Немечек Старший",
+      "short_name": "Немечек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "4:11"
+     },
+     {
+      "type": "3",
+      "value": "9:11"
+     },
+     {
+      "type": "4",
+      "value": "4:4"
+     }
+    ],
+    "slug": "15-12-2026-petr-maly-jakub-nemecek-snr",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13599762": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Грегор Голо - Ihor Sukovatyi",
+   "first_seen": "2026-12-15T22:23:15Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-15T22:23:15Z",
+     "score": "1:2",
+     "sets": [
+      "8:11",
+      "11:9",
+      "10:12",
+      "6:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13599762",
+    "match_date": "2026-12-15T22:00:00.000000Z",
+    "teams": [
+     {
+      "id": "905967",
+      "slug": "gregor-gallo",
+      "name": "Грегор Голо",
+      "country": {
+       "slug": "slovakia",
+       "name": "Словакия",
+       "name_gen_ru": "Словакии",
+       "iso": "SVK",
+       "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1251056",
+      "slug": "ihor-sukovatyi",
+      "name": "Ihor Sukovatyi",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "11:9"
+     },
+     {
+      "type": "3",
+      "value": "10:12"
+     },
+     {
+      "type": "4",
+      "value": "6:6"
+     }
+    ],
+    "slug": "15-12-2026-gregory-kuzmenko-ihor-sukovatyi",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "gs_5_2656825": {
+   "sport": "tennis",
+   "league": "ITF Новая Зеландия W50 Тауранга",
+   "teams": "Юки Наито - Елисе Це",
+   "first_seen": "2026-12-15T22:23:15Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-15T22:23:15Z",
+     "score": "1:0",
+     "sets": [
+      "6:3",
+      "2:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "gs_5_2656825",
+    "match_date": "2026-12-15T21:10:00.000000Z",
+    "teams": [
+     {
+      "id": "265553",
+      "slug": "naito-yuki",
+      "name": "Юки Наито",
+      "short_name": "Наито",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9f3/e6f/62ff76a12817bc01fdec4461d4014c35fa.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "679485",
+      "slug": "elyse-tse",
+      "name": "Елисе Це",
+      "short_name": "Тсе",
+      "country": {
+       "slug": "new-zealand",
+       "name": "Новая Зеландия",
+       "name_gen_ru": "Новой Зеландии",
+       "iso": "NZL",
+       "logo": "https://static.scores24.live/upload/country/origin/57f/512/f144f71ce0559b24beda9ebf5758d1c257.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:3"
+     },
+     {
+      "type": "2",
+      "value": "2:0"
+     }
+    ],
+    "slug": "16-12-2026-y-naito-e-tse",
+    "sport_slug": "tennis",
+    "league_slug": "itf-w50-tauranga-new-zealand-women-singles",
+    "unique_tournament_name": "ITF Новая Зеландия W50 Тауранга",
+    "unique_tournament": {
+     "name": "ITF Новая Зеландия W50 Тауранга",
+     "short_name": "ITF Новая Зеландия W50 Тауранга",
+     "slug": "itf-w50-tauranga-new-zealand-women-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/efa/18d/d4be97707a5402ec67b6de52ec7f2b9874.webp",
+     "surface": "hardcourt_outdoor",
+     "isActual": false,
+     "country": {
+      "slug": "itf-women-singles",
+      "name": "ITF женщины",
+      "iso": "T_ITWS"
+     }
+    },
+    "country": {
+     "slug": "itf-women-singles",
+     "name": "ITF женщины",
+     "iso": "T_ITWS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "15",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "77746136": {
+   "sport": "tennis",
+   "league": "UTR PTT Nashville Men 03",
+   "teams": "Ноа Лопес Черубиньо - Cheam, Nadaul",
+   "first_seen": "2026-12-15T22:23:15Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-15T22:23:15Z",
+     "score": "1:0",
+     "sets": [
+      "7:5",
+      "3:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77746136",
+    "match_date": "2026-12-15T21:05:00.000000Z",
+    "teams": [
+     {
+      "id": "1004551",
+      "slug": "lopez-cherubino-noah",
+      "name": "Ноа Лопес Черубиньо",
+      "short_name": "Лопес Черубиньо",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/d0e/ff0/99ad3f0e3bf32d5af467d347eac298d137.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1223857",
+      "slug": "cheam-nadaul",
+      "name": "Cheam, Nadaul",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "iso": "USA"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:5"
+     },
+     {
+      "type": "2",
+      "value": "3:1"
+     }
+    ],
+    "slug": "15-12-2026-lopez-cherubino-noah-cheam-nadaul",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-nashville-men-03-",
+    "unique_tournament_name": "UTR PTT Nashville Men 03",
+    "unique_tournament": {
+     "name": "UTR PTT Nashville Men 03",
+     "short_name": "",
+     "slug": "utr-ptt-nashville-men-03-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "30",
+     "away_score": "30"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "gs_5_2656808": {
+   "sport": "tennis",
+   "league": "ITF Новая Зеландия M25 Тауранга",
+   "teams": "Хайден Джонс - Имерали Ибраими",
+   "first_seen": "2026-12-15T22:23:15Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-15T22:23:15Z",
+     "score": "1:0",
+     "sets": [
+      "6:4",
+      "3:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "gs_5_2656808",
+    "match_date": "2026-12-15T21:20:00.000000Z",
+    "teams": [
+     {
+      "id": "819556",
+      "slug": "hayden-jones",
+      "name": "Хайден Джонс",
+      "short_name": "Джонс",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "name_gen_ru": "Австралии",
+       "iso": "AUS",
+       "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/460/7c5/2f89bbe7d956b4a70967a439ba42751b3a.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1109069",
+      "slug": "ibraimi-ymerali",
+      "name": "Имерали Ибраими",
+      "short_name": "Ибраими",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "iso": "AUS"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:4"
+     },
+     {
+      "type": "2",
+      "value": "3:1"
+     }
+    ],
+    "slug": "16-12-2026-h-jones-y-ibraimi",
+    "sport_slug": "tennis",
+    "league_slug": "itf-m25-tauranga-new-zealand-men-singles",
+    "unique_tournament_name": "ITF Новая Зеландия M25 Тауранга",
+    "unique_tournament": {
+     "name": "ITF Новая Зеландия M25 Тауранга",
+     "short_name": "ITF Новая Зеландия M25 Тауранга",
+     "slug": "itf-m25-tauranga-new-zealand-men-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/efa/18d/d4be97707a5402ec67b6de52ec7f2b9874.webp",
+     "surface": "hardcourt_outdoor",
+     "isActual": false,
+     "country": {
+      "slug": "itf-men-singles",
+      "name": "ITF мужчины",
+      "iso": "T_ITMS"
+     }
+    },
+    "country": {
+     "slug": "itf-men-singles",
+     "name": "ITF мужчины",
+     "iso": "T_ITMS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "15",
+     "away_score": "40"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {},
  "prev_odd": {},
  "stats": {
   "alive": 0,
-  "dead": 84,
+  "dead": 86,
   "other": 0,
   "fulfilled": 0,
-  "late": 9,
+  "late": 10,
   "ghost": 4,
   "verify_ok": 0,
   "verify_fail": 0,
-  "cycles": 8,
+  "cycles": 9,
   "broken": 0,
   "tennis_dead": 0
  }
