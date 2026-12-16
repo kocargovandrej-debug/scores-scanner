@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797452064
+  "last": 1797454374
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -30583,6 +30583,213 @@
      "set1": []
     }
    }
+  },
+  "ba_13605653": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Якуб Шенк - Степан Режент",
+   "first_seen": "2026-12-16T20:52:54Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T20:52:54Z",
+     "score": "0:1",
+     "sets": [
+      "11:13",
+      "3:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13605653",
+    "match_date": "2026-12-16T20:45:00.000000Z",
+    "teams": [
+     {
+      "id": "905705",
+      "slug": "jakub-senk-2",
+      "name": "Якуб Шенк",
+      "short_name": "Шенк",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_423031",
+      "slug": "stepan-rejent-2",
+      "name": "Степан Режент",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:13"
+     },
+     {
+      "type": "2",
+      "value": "3:3"
+     }
+    ],
+    "slug": "16-12-2026-jakub-senk-stepan-rejent",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "77841332": {
+   "sport": "tennis",
+   "league": "UTR PTT Boca Raton Men 08",
+   "teams": "Gaskell, Lachlan - Erlewein, Tarek",
+   "first_seen": "2026-12-16T20:52:54Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T20:52:54Z",
+     "score": "1:0",
+     "sets": [
+      "6:1",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77841332",
+    "match_date": "2026-12-16T20:10:00.000000Z",
+    "teams": [
+     {
+      "id": "1125979",
+      "slug": "gaskell-lachlan",
+      "name": "Gaskell, Lachlan",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "iso": "USA"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1265133",
+      "slug": "erlewein-tarek",
+      "name": "Erlewein, Tarek",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "iso": "DEU"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:1"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "15-12-2026-gaskell-lachlan-erlewein-tarek",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-boca-raton-men-08-",
+    "unique_tournament_name": "UTR PTT Boca Raton Men 08",
+    "unique_tournament": {
+     "name": "UTR PTT Boca Raton Men 08",
+     "short_name": "",
+     "slug": "utr-ptt-boca-raton-men-08-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": false,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -30595,15 +30802,15 @@
  },
  "stats": {
   "alive": 0,
-  "dead": 360,
+  "dead": 375,
   "other": 3,
   "fulfilled": 4,
-  "late": 32,
-  "ghost": 30,
+  "late": 34,
+  "ghost": 33,
   "verify_ok": 0,
   "verify_fail": 3,
-  "cycles": 38,
-  "broken": 1,
+  "cycles": 39,
+  "broken": 2,
   "tennis_dead": 0
  },
  "sf_cache": {
