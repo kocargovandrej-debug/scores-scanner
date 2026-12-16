@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797420818
+  "last": 1797423459
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -18422,6 +18422,914 @@
      "set1": []
     }
    }
+  },
+  "ts_pxwrx5tx6ezpqyk": {
+   "sport": "basketball",
+   "league": "ЖКБА",
+   "teams": "Хэбэй (Ж) - Сычуань Блю Уэйлз (Ж)",
+   "first_seen": "2026-12-16T12:17:39Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T12:17:39Z",
+     "score": "47:36",
+     "sets": [
+      "22:20",
+      "25:16"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrx5tx6ezpqyk",
+    "match_date": "2026-12-16T11:30:00.000000Z",
+    "teams": [
+     {
+      "id": "265845",
+      "slug": "hebei",
+      "name": "Хэбэй (Ж)",
+      "short_name": "Хэбэй",
+      "country": {
+       "slug": "china",
+       "name": "Китай",
+       "name_gen_ru": "Китая",
+       "iso": "CHN",
+       "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c6e/63a/bfaca1e49a0cfa26c300165401af9e7ffb.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "265837",
+      "slug": "sichuan-jinqiang-blue-whale-2856",
+      "name": "Сычуань Блю Уэйлз (Ж)",
+      "short_name": "Блю Уэйлз",
+      "country": {
+       "slug": "china",
+       "name": "Китай",
+       "name_gen_ru": "Китая",
+       "iso": "CHN",
+       "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/50c/75b/fc0b2d2783d2c7c2f30aedcbe6247045e6.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "47:36",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "22:20"
+     },
+     {
+      "type": "2",
+      "value": "25:16"
+     },
+     {
+      "type": "FT",
+      "value": "47:36"
+     }
+    ],
+    "slug": "16-12-2026-hebei-w-sichuan-jinqiang-blue-whale-w-",
+    "sport_slug": "basketball",
+    "league_slug": "china-wcba",
+    "unique_tournament_name": "ЖКБА",
+    "unique_tournament": {
+     "name": "ЖКБА",
+     "short_name": "ВКБА",
+     "slug": "china-wcba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/e57/612/e4bac4a06f72f4e2673d07adfe52d4973b.png",
+     "country": {
+      "slug": "china",
+      "name": "Китай",
+      "iso": "CHN"
+     }
+    },
+    "country": {
+     "slug": "china",
+     "name": "Китай",
+     "iso": "CHN"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_1l4rjztjw13dm7v": {
+   "sport": "basketball",
+   "league": "КБА",
+   "teams": "Цзянсу Дрэгонс - Чжэцзян Лайонс",
+   "first_seen": "2026-12-16T12:17:39Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T12:17:39Z",
+     "score": "35:42",
+     "sets": [
+      "21:27",
+      "14:15"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_1l4rjztjw13dm7v",
+    "match_date": "2026-12-16T11:35:00.000000Z",
+    "teams": [
+     {
+      "id": "130108",
+      "slug": "jiangsu-dragons",
+      "name": "Цзянсу Дрэгонс",
+      "short_name": "Цзянсу ",
+      "country": {
+       "slug": "china",
+       "name": "Китай",
+       "name_gen_ru": "Китая",
+       "iso": "CHN",
+       "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b25/983/59b43161d23aafd3ab3fbc1706b996addc.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "130104",
+      "slug": "zhejiang-guangsha-lions",
+      "name": "Чжэцзян Лайонс",
+      "short_name": "Чжэцзян",
+      "country": {
+       "slug": "china",
+       "name": "Китай",
+       "name_gen_ru": "Китая",
+       "iso": "CHN",
+       "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b3e/ea7/d79de6e8295e55f29b090367818106d3a2.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "35:42",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "21:27"
+     },
+     {
+      "type": "2",
+      "value": "14:15"
+     },
+     {
+      "type": "FT",
+      "value": "35:42"
+     }
+    ],
+    "slug": "16-12-2026-jiangsu-dragons-zhejiang-guangsha-lions",
+    "sport_slug": "basketball",
+    "league_slug": "china-cba",
+    "unique_tournament_name": "КБА",
+    "unique_tournament": {
+     "name": "КБА",
+     "short_name": "КБА",
+     "slug": "china-cba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/f14/d90/4a1ce24085a25d1188a0b66ccdfda94803.png",
+     "isActual": false,
+     "country": {
+      "slug": "china",
+      "name": "Китай",
+      "name_gen_ru": "Китая",
+      "iso": "CHN",
+      "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+     }
+    },
+    "country": {
+     "slug": "china",
+     "name": "Китай",
+     "name_gen_ru": "Китая",
+     "iso": "CHN",
+     "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 11
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ts_965mk0t0d913q1g": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Радек Бенеш - Радек Седлачек",
+   "first_seen": "2026-12-16T12:17:39Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T12:17:39Z",
+     "score": "0:1",
+     "sets": [
+      "7:11",
+      "4:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mk0t0d913q1g",
+    "match_date": "2026-12-16T12:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_y0or53t2xlnmwzv",
+      "slug": "benes-radek",
+      "name": "Радек Бенеш",
+      "short_name": "Бенеш",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_6ypq3jtj654rd7o",
+      "slug": "sedlacek-radek",
+      "name": "Радек Седлачек",
+      "short_name": "Седлачек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "4:2"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "16-12-2026-radek-benes-radek-sedlacek",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13605009": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Иевхен Скоробахатии - Максим Тиутиунник",
+   "first_seen": "2026-12-16T12:17:39Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T12:17:39Z",
+     "score": "0:1",
+     "sets": [
+      "7:11",
+      "6:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13605009",
+    "match_date": "2026-12-16T12:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_354375",
+      "slug": "yevhen-skorobahatyi-3",
+      "name": "Иевхен Скоробахатии",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_887745",
+      "slug": "maksym-tiutiunnyk",
+      "name": "Максим Тиутиунник",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "6:9"
+     }
+    ],
+    "slug": "16-12-2026-yevhen-skorobahatyi-maksym-tiutiunnyk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_6ypq3kt72ewxmd7": {
+   "sport": "basketball",
+   "league": "ЖКБА",
+   "teams": "Гуандун Долфинс (Ж) - Юхан Шеньфан (Ж)",
+   "first_seen": "2026-12-16T12:17:39Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T12:17:39Z",
+     "score": "49:31",
+     "sets": [
+      "26:16",
+      "23:15"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3kt72ewxmd7",
+    "match_date": "2026-12-16T11:30:00.000000Z",
+    "teams": [
+     {
+      "id": "233992",
+      "slug": "guangdong-dolphins-3208",
+      "name": "Гуандун Долфинс (Ж)",
+      "short_name": "Гуандун Долфинс",
+      "country": {
+       "slug": "china",
+       "name": "Китай",
+       "name_gen_ru": "Китая",
+       "iso": "CHN",
+       "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/406/3f1/adae92ac7434fa3ae2f38008b2a8bf1926.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "513668",
+      "slug": "wuhan-shengfan",
+      "name": "Юхан Шеньфан (Ж)",
+      "short_name": "Юхан Шеньфан",
+      "country": {
+       "slug": "china",
+       "name": "Китай",
+       "name_gen_ru": "Китая",
+       "iso": "CHN",
+       "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/943/aee/8918b9bbee04622704df34129c59f409f9.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "49:31",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "26:16"
+     },
+     {
+      "type": "2",
+      "value": "23:15"
+     },
+     {
+      "type": "FT",
+      "value": "49:31"
+     }
+    ],
+    "slug": "16-12-2026-guangdong-dolphins-w-wuhan-shengfan-w-",
+    "sport_slug": "basketball",
+    "league_slug": "china-wcba",
+    "unique_tournament_name": "ЖКБА",
+    "unique_tournament": {
+     "name": "ЖКБА",
+     "short_name": "ВКБА",
+     "slug": "china-wcba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/e57/612/e4bac4a06f72f4e2673d07adfe52d4973b.png",
+     "country": {
+      "slug": "china",
+      "name": "Китай",
+      "iso": "CHN"
+     }
+    },
+    "country": {
+     "slug": "china",
+     "name": "Китай",
+     "iso": "CHN"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_2y8m4ptw2x8kml0": {
+   "sport": "basketball",
+   "league": "ЖКБА",
+   "teams": "Сямынь (Ж) - Гуаньси Циньхай (Ж)",
+   "first_seen": "2026-12-16T12:17:39Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T12:17:39Z",
+     "score": "46:31",
+     "sets": [
+      "30:14",
+      "16:17"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m4ptw2x8kml0",
+    "match_date": "2026-12-16T11:30:00.000000Z",
+    "teams": [
+     {
+      "id": "1072102",
+      "slug": "fujian-bailu",
+      "name": "Сямынь (Ж)",
+      "short_name": "Сямынь",
+      "country": {
+       "slug": "china",
+       "name": "Китай",
+       "name_gen_ru": "Китая",
+       "iso": "CHN",
+       "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/0e7/916/3bcb170caab642c28fd87050640f6d9276.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ts_1l4rjztze5lm7vx",
+      "slug": "guangxi-jinhai-women",
+      "name": "Гуаньси Циньхай (Ж)",
+      "short_name": "Гуаньси Циньхай (Ж)",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/2e49b96d5faf8fe50d2b2feb17ac73e3.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "46:31",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "30:14"
+     },
+     {
+      "type": "2",
+      "value": "16:17"
+     },
+     {
+      "type": "FT",
+      "value": "46:31"
+     }
+    ],
+    "slug": "16-12-2026-xiamen-w-guangxi-jinhai-w-",
+    "sport_slug": "basketball",
+    "league_slug": "china-wcba",
+    "unique_tournament_name": "ЖКБА",
+    "unique_tournament": {
+     "name": "ЖКБА",
+     "short_name": "ВКБА",
+     "slug": "china-wcba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/e57/612/e4bac4a06f72f4e2673d07adfe52d4973b.png",
+     "country": {
+      "slug": "china",
+      "name": "Китай",
+      "iso": "CHN"
+     }
+    },
+    "country": {
+     "slug": "china",
+     "name": "Китай",
+     "iso": "CHN"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "77792874": {
+   "sport": "tennis",
+   "league": "UTR PTT Trnava Men 06",
+   "teams": "Войтех Валес - Guzmicky, Dominik",
+   "first_seen": "2026-12-16T12:17:39Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T12:17:39Z",
+     "score": "1:0",
+     "sets": [
+      "6:2",
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77792874",
+    "match_date": "2026-12-16T11:30:00.000000Z",
+    "teams": [
+     {
+      "id": "1016099",
+      "slug": "vales-vojtech",
+      "name": "Войтех Валес",
+      "short_name": "Валес",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/437/78b/6383cf32231ec37e3e05c0f8e3654cea23.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1385402",
+      "slug": "guzmicky-dominik",
+      "name": "Guzmicky, Dominik",
+      "country": {
+       "slug": "slovakia",
+       "name": "Словакия",
+       "iso": "SVK"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:2"
+     },
+     {
+      "type": "2",
+      "value": "0:1"
+     }
+    ],
+    "slug": "14-12-2026-vales-vojtech-guzmicky-dominik",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-trnava-men-06-",
+    "unique_tournament_name": "UTR PTT Trnava Men 06",
+    "unique_tournament": {
+     "name": "UTR PTT Trnava Men 06",
+     "short_name": "",
+     "slug": "utr-ptt-trnava-men-06-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "15"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l5ergytlzwoor8k": {
+   "sport": "basketball",
+   "league": "Китайская Национальная Баскетбольная Лига",
+   "teams": "Гуйчжоу Рэпторс - Янтай Уайт Сваллоу",
+   "first_seen": "2026-12-16T12:17:39Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T12:17:39Z",
+     "score": "42:28",
+     "sets": [
+      "21:14",
+      "21:14",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5ergytlzwoor8k",
+    "match_date": "2026-12-16T11:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_1l4rjztzxd2m7vx",
+      "slug": "guizhou-raptors",
+      "name": "Гуйчжоу Рэпторс",
+      "short_name": "Гуйчжоу Рэпторс",
+      "country": {
+       "slug": "china",
+       "name": "Китай",
+       "name_gen_ru": "Китая",
+       "iso": "CHN",
+       "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/62ed9d90c3d030310c6316a001f302dd.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_jw2r02tx1dlqz84",
+      "slug": "yantai-white-swallow",
+      "name": "Янтай Уайт Сваллоу",
+      "short_name": "Янтай Уайт Сваллоу",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/4ab5b8396cc4df3adae119a1d2091e03.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "42:28",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "21:14"
+     },
+     {
+      "type": "2",
+      "value": "21:14"
+     },
+     {
+      "type": "3",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "42:28"
+     }
+    ],
+    "slug": "16-12-2026-guizhou-raptors-yantai-white-swallow",
+    "sport_slug": "basketball",
+    "league_slug": "china-national-basketball-league",
+    "unique_tournament_name": "Китайская Национальная Баскетбольная Лига",
+    "unique_tournament": {
+     "name": "Китайская Национальная Баскетбольная Лига",
+     "short_name": "China NBL",
+     "slug": "china-national-basketball-league",
+     "logo": "https://static.scores24.live/static/bk/froala/aed/764/b472c21bad6babf1e8f023e5b49d0cdb90.png",
+     "isActual": false,
+     "country": {
+      "slug": "china",
+      "name": "Китай",
+      "name_gen_ru": "Китая",
+      "iso": "CHN",
+      "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+     }
+    },
+    "country": {
+     "slug": "china",
+     "name": "Китай",
+     "name_gen_ru": "Китая",
+     "iso": "CHN",
+     "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -18434,14 +19342,14 @@
  },
  "stats": {
   "alive": 0,
-  "dead": 165,
+  "dead": 186,
   "other": 3,
   "fulfilled": 2,
   "late": 27,
-  "ghost": 13,
+  "ghost": 16,
   "verify_ok": 0,
   "verify_fail": 3,
-  "cycles": 25,
+  "cycles": 26,
   "broken": 1,
   "tennis_dead": 0
  },
