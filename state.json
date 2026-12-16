@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797439691
+  "last": 1797441681
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -24624,6 +24624,684 @@
      ]
     }
    }
+  },
+  "ba_13604971": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Максим Тиутиунник - Даниил Хабрельян",
+   "first_seen": "2026-12-16T17:21:21Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T17:21:21Z",
+     "score": "0:1",
+     "sets": [
+      "5:11",
+      "8:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13604971",
+    "match_date": "2026-12-16T17:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_887745",
+      "slug": "maksym-tiutiunnyk",
+      "name": "Максим Тиутиунник",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_729918",
+      "slug": "daniil-habrelyan",
+      "name": "Даниил Хабрельян",
+      "short_name": "Хабрельян",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "5:11"
+     },
+     {
+      "type": "2",
+      "value": "8:11"
+     }
+    ],
+    "slug": "16-12-2026-maksym-tiutiunnyk-daniil-habrelyan",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_1l4rj1bgp002r7v": {
+   "sport": "ice-hockey",
+   "league": "Первая лига",
+   "teams": "Славия Прага - Горачка Тршебич",
+   "first_seen": "2026-12-16T17:21:21Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T17:21:21Z",
+     "score": "0:1",
+     "sets": [
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_1l4rj1bgp002r7v",
+    "match_date": "2026-12-16T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3878",
+      "slug": "hc-slavia-prague-1",
+      "name": "Славия Прага",
+      "short_name": "Славия ",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9a2/ec7/efbc30e02922fa86f33c4fcaffb123bd4c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "37846",
+      "slug": "horacka-trebic-1",
+      "name": "Горачка Тршебич",
+      "short_name": "Горачка ",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/12f/de4/f0bcb369dcc0b5e8e6b62f06b5a19a06d2.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "16-12-2026-slavia-prague-horacka-trebic",
+    "sport_slug": "ice-hockey",
+    "league_slug": "czech-republic-1st-liga",
+    "unique_tournament_name": "Первая лига",
+    "unique_tournament": {
+     "name": "Первая лига",
+     "short_name": "Первая лига",
+     "slug": "czech-republic-1st-liga",
+     "logo": "https://static.scores24.live/static/bk/froala/72e/20a/deabe9223c5a2d04c5e11577b3f28f4fd8.webp",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "480",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_n54ql7tp09eorvy": {
+   "sport": "basketball",
+   "league": "Корислига",
+   "teams": "Кипина Баскет - Бизонз Лоайма",
+   "first_seen": "2026-12-16T17:21:21Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T17:21:21Z",
+     "score": "66:42",
+     "sets": [
+      "30:24",
+      "36:18"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54ql7tp09eorvy",
+    "match_date": "2026-12-16T16:30:00.000000Z",
+    "teams": [
+     {
+      "id": "845634",
+      "slug": "kipina-basket",
+      "name": "Кипина Баскет",
+      "country": {
+       "slug": "finland",
+       "name": "Финляндия",
+       "name_gen_ru": "Финляндии",
+       "iso": "FIN",
+       "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/460/919/7db45201a0a2df31060667dd3abeb704c0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "57319",
+      "slug": "bisons-loimaa",
+      "name": "Бизонз Лоайма",
+      "short_name": "Лоайма",
+      "country": {
+       "slug": "finland",
+       "name": "Финляндия",
+       "name_gen_ru": "Финляндии",
+       "iso": "FIN",
+       "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/7c6/e27/b0895138af42f1f2369003fb51a82d22f6.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "66:42",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "30:24"
+     },
+     {
+      "type": "2",
+      "value": "36:18"
+     },
+     {
+      "type": "FT",
+      "value": "66:42"
+     }
+    ],
+    "slug": "16-12-2026-kipina-basket-bisons-loimaa",
+    "sport_slug": "basketball",
+    "league_slug": "finland-korisliigan",
+    "unique_tournament_name": "Корислига",
+    "unique_tournament": {
+     "name": "Корислига",
+     "short_name": "Корислига",
+     "slug": "finland-korisliigan",
+     "logo": "https://static.scores24.live/upload/tournament/origin/e98/fd2/4f9061797770541fbc186f83b80164d795.png",
+     "level": 1,
+     "country": {
+      "slug": "finland",
+      "name": "Финляндия",
+      "name_gen_ru": "Финляндии",
+      "iso": "FIN",
+      "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+     }
+    },
+    "country": {
+     "slug": "finland",
+     "name": "Финляндия",
+     "name_gen_ru": "Финляндии",
+     "iso": "FIN",
+     "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ts_4jwq25tz26v4q0v": {
+   "sport": "basketball",
+   "league": "Корислига, Женщины",
+   "teams": "Вимпелин Вето (Ж) - Пиринто (Ж)",
+   "first_seen": "2026-12-16T17:21:21Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T17:21:21Z",
+     "score": "49:43",
+     "sets": [
+      "31:19",
+      "18:24"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq25tz26v4q0v",
+    "match_date": "2026-12-16T16:30:00.000000Z",
+    "teams": [
+     {
+      "id": "525869",
+      "slug": "vimpeli-veto",
+      "name": "Вимпелин Вето (Ж)",
+      "short_name": "Вимпелин Вето",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/70f/ba0/22c7e2db8c9526e4a1616d4553c490c9e1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "748721",
+      "slug": "pyrinto",
+      "name": "Пиринто (Ж)",
+      "short_name": "Пиринто",
+      "country": {
+       "slug": "finland",
+       "name": "Финляндия",
+       "name_gen_ru": "Финляндии",
+       "iso": "FIN",
+       "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/1f6/174/ec64aaba816491e445a465134f74933a7d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "49:43",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "31:19"
+     },
+     {
+      "type": "2",
+      "value": "18:24"
+     },
+     {
+      "type": "FT",
+      "value": "49:43"
+     }
+    ],
+    "slug": "16-12-2026-vimpeli-veto-w-pyrinto-w-",
+    "sport_slug": "basketball",
+    "league_slug": "korisliiga-women-1",
+    "unique_tournament_name": "Корислига, Женщины",
+    "unique_tournament": {
+     "name": "Корислига, Женщины",
+     "short_name": "",
+     "slug": "korisliiga-women-1",
+     "logo": "https://static.scores24.live/static/bk/froala/049/e6e/9e8eb7a40874cbf340675c9a591424a028.png",
+     "isActual": true,
+     "country": {
+      "slug": "finland",
+      "name": "Финляндия",
+      "iso": "FIN"
+     }
+    },
+    "country": {
+     "slug": "finland",
+     "name": "Финляндия",
+     "iso": "FIN"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 2,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ba_13605098": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Грегор Голо - Ihor Sukovatyi",
+   "first_seen": "2026-12-16T17:21:21Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T17:21:21Z",
+     "score": "2:0",
+     "sets": [
+      "14:12",
+      "11:8",
+      "4:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13605098",
+    "match_date": "2026-12-16T17:05:00.000000Z",
+    "teams": [
+     {
+      "id": "905967",
+      "slug": "gregor-gallo",
+      "name": "Грегор Голо",
+      "country": {
+       "slug": "slovakia",
+       "name": "Словакия",
+       "name_gen_ru": "Словакии",
+       "iso": "SVK",
+       "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1251056",
+      "slug": "ihor-sukovatyi",
+      "name": "Ihor Sukovatyi",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "14:12"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     },
+     {
+      "type": "3",
+      "value": "4:3"
+     }
+    ],
+    "slug": "16-12-2026-gregory-kuzmenko-ihor-sukovatyi-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_8yomovtgp94eq0j": {
+   "sport": "basketball",
+   "league": "Корислига, Женщины",
+   "teams": "Нокиа (Ж) - Тапиолан Хонка (Ж)",
+   "first_seen": "2026-12-16T17:21:21Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T17:21:21Z",
+     "score": "50:40",
+     "sets": [
+      "29:14",
+      "21:26"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomovtgp94eq0j",
+    "match_date": "2026-12-16T16:30:00.000000Z",
+    "teams": [
+     {
+      "id": "591569",
+      "slug": "bc-nokia-12467",
+      "name": "Нокиа (Ж)",
+      "country": {
+       "slug": "finland",
+       "name": "Финляндия",
+       "name_gen_ru": "Финляндии",
+       "iso": "FIN",
+       "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/8ab/784/e3e63fedc50c3f9bb2dcf88abfa6c409a8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "543913",
+      "slug": "honka-12",
+      "name": "Тапиолан Хонка (Ж)",
+      "short_name": "Хонка",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a47/e3f/21dfadb66f7ddc1bf1bc0607a0c297c8b0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "50:40",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "29:14"
+     },
+     {
+      "type": "2",
+      "value": "21:26"
+     },
+     {
+      "type": "FT",
+      "value": "50:40"
+     }
+    ],
+    "slug": "16-12-2026-nokia-w-honka-w-",
+    "sport_slug": "basketball",
+    "league_slug": "korisliiga-women-1",
+    "unique_tournament_name": "Корислига, Женщины",
+    "unique_tournament": {
+     "name": "Корислига, Женщины",
+     "short_name": "",
+     "slug": "korisliiga-women-1",
+     "logo": "https://static.scores24.live/static/bk/froala/049/e6e/9e8eb7a40874cbf340675c9a591424a028.png",
+     "isActual": true,
+     "country": {
+      "slug": "finland",
+      "name": "Финляндия",
+      "iso": "FIN"
+     }
+    },
+    "country": {
+     "slug": "finland",
+     "name": "Финляндия",
+     "iso": "FIN"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 3,
+       "teamB": 7
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -24636,14 +25314,14 @@
  },
  "stats": {
   "alive": 0,
-  "dead": 255,
+  "dead": 276,
   "other": 3,
   "fulfilled": 2,
   "late": 32,
   "ghost": 26,
   "verify_ok": 0,
   "verify_fail": 3,
-  "cycles": 32,
+  "cycles": 33,
   "broken": 1,
   "tennis_dead": 0
  },
