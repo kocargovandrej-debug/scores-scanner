@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797441681
+  "last": 1797443584
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -25302,6 +25302,966 @@
      ]
     }
    }
+  },
+  "ts_vjxm8xt519w8q6o": {
+   "sport": "basketball",
+   "league": "Корислига, Женщины",
+   "teams": "Эспоо Тим (Ж) - Коувоттарет (Ж)",
+   "first_seen": "2026-12-16T17:53:04Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T17:53:04Z",
+     "score": "43:32",
+     "sets": [
+      "24:22",
+      "19:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm8xt519w8q6o",
+    "match_date": "2026-12-16T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "544487",
+      "slug": "espoo-basket-team",
+      "name": "Эспоо Тим (Ж)",
+      "short_name": "Эспоо Тим",
+      "country": {
+       "slug": "finland",
+       "name": "Финляндия",
+       "name_gen_ru": "Финляндии",
+       "iso": "FIN",
+       "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9ac/f3c/1fa14a847c54faf5d9c9b9c5ffa052489e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "401831",
+      "slug": "kouvottaret",
+      "name": "Коувоттарет (Ж)",
+      "short_name": "Коувоттарет",
+      "country": {
+       "slug": "finland",
+       "name": "Финляндия",
+       "name_gen_ru": "Финляндии",
+       "iso": "FIN",
+       "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/676/898/a26741378f3787fa3782d64ae95daefa39.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "43:32",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "24:22"
+     },
+     {
+      "type": "2",
+      "value": "19:10"
+     },
+     {
+      "type": "FT",
+      "value": "43:32"
+     }
+    ],
+    "slug": "16-12-2026-espoo-team-w-kouvottaret-w-",
+    "sport_slug": "basketball",
+    "league_slug": "korisliiga-women-1",
+    "unique_tournament_name": "Корислига, Женщины",
+    "unique_tournament": {
+     "name": "Корислига, Женщины",
+     "short_name": "",
+     "slug": "korisliiga-women-1",
+     "logo": "https://static.scores24.live/static/bk/froala/049/e6e/9e8eb7a40874cbf340675c9a591424a028.png",
+     "isActual": true,
+     "country": {
+      "slug": "finland",
+      "name": "Финляндия",
+      "iso": "FIN"
+     }
+    },
+    "country": {
+     "slug": "finland",
+     "name": "Финляндия",
+     "iso": "FIN"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 3
+      }
+     ]
+    }
+   }
+  },
+  "ts_pxwrx5tx4geoqyk": {
+   "sport": "basketball",
+   "league": "Евролига",
+   "teams": "Бешикташ - Олимпия Милан",
+   "first_seen": "2026-12-16T17:53:04Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T17:53:04Z",
+     "score": "36:44",
+     "sets": [
+      "13:23",
+      "23:21"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrx5tx4geoqyk",
+    "match_date": "2026-12-16T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "6678",
+      "slug": "besiktas-jk",
+      "name": "Бешикташ",
+      "short_name": "Бешикташ",
+      "country": {
+       "slug": "turkey",
+       "name": "Турция",
+       "name_gen_ru": "Турции",
+       "iso": "TUR",
+       "logo": "https://static.scores24.live/upload/country/origin/124/31c/ad073acb732f71f8ec8c531dd3fd4e7e4e.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/5d5/77b/b98c95c267ba45a13858eb4b1df7886beb.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3580",
+      "slug": "ea7-emporio-armani-milano",
+      "name": "Олимпия Милан",
+      "short_name": "Олимпия",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a8b/f26/2b8b42d0b12316a40411844ccfb88aef72.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "36:44",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "13:23"
+     },
+     {
+      "type": "2",
+      "value": "23:21"
+     },
+     {
+      "type": "FT",
+      "value": "36:44"
+     }
+    ],
+    "slug": "16-12-2026-besiktas-olimpia-milano",
+    "sport_slug": "basketball",
+    "league_slug": "international-euroleague",
+    "unique_tournament_name": "Евролига",
+    "unique_tournament": {
+     "name": "Евролига",
+     "short_name": "Евролига",
+     "slug": "international-euroleague",
+     "logo": "https://static.scores24.live/upload/tournament/origin/785/d99/4f93144322a66d11d9e15e195f975c82f6.png",
+     "isActual": true,
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ts_x7lm73t31n18r2w": {
+   "sport": "basketball",
+   "league": "Кубок Европы ФИБА",
+   "teams": "Промитеас - Сплит",
+   "first_seen": "2026-12-16T17:53:04Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T17:53:04Z",
+     "score": "49:51",
+     "sets": [
+      "24:27",
+      "25:24"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_x7lm73t31n18r2w",
+    "match_date": "2026-12-16T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "285905",
+      "slug": "asp-promitheas",
+      "name": "Промитеас",
+      "short_name": "Промитеас",
+      "country": {
+       "slug": "greece",
+       "name": "Греция",
+       "name_gen_ru": "Греции",
+       "iso": "GRC",
+       "logo": "https://static.scores24.live/upload/country/origin/e5d/4de/fa334ecb4bfbe3dcb5d4c23383c227789f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/0ff/3dc/24435d79fda51093dc09e7c8703f41df69.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "6646",
+      "slug": "kk-split",
+      "name": "Сплит",
+      "short_name": "Сплит",
+      "country": {
+       "slug": "croatia",
+       "name": "Хорватия",
+       "name_gen_ru": "Хорватии",
+       "iso": "HRV",
+       "logo": "https://static.scores24.live/upload/country/origin/b56/df6/03afaaae501f775f7612707e97a602dc12.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/88c/553/e9dd3e78dc8419b19258dfb83062198e6e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "49:51",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "24:27"
+     },
+     {
+      "type": "2",
+      "value": "25:24"
+     },
+     {
+      "type": "FT",
+      "value": "49:51"
+     }
+    ],
+    "slug": "16-12-2026-promitheas-patras-split",
+    "sport_slug": "basketball",
+    "league_slug": "international-europe-cup",
+    "unique_tournament_name": "Кубок Европы ФИБА",
+    "unique_tournament": {
+     "name": "Кубок Европы ФИБА",
+     "short_name": "Кубок Европы ФИБА",
+     "slug": "international-europe-cup",
+     "logo": "https://static.scores24.live/upload/tournament/origin/949/cba/a776d98dc8cce2e6a4bbc85b08730b97e8.png",
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 13
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 8
+      }
+     ]
+    }
+   }
+  },
+  "ts_1l4rj1bg7k09r7v": {
+   "sport": "ice-hockey",
+   "league": "АХЛ",
+   "teams": "Чикаго Вулвз - Милуоки Адмиралс",
+   "first_seen": "2026-12-16T17:53:04Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T17:53:04Z",
+     "score": "0:0",
+     "sets": [
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_1l4rj1bg7k09r7v",
+    "match_date": "2026-12-16T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "45159",
+      "slug": "chicago-wolves",
+      "name": "Чикаго Вулвз",
+      "short_name": "Чикаго ",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/113/e86/d60f3e8c48f8036321d00fa665a1dd4bf7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "45168",
+      "slug": "milwaukee-admirals-45292",
+      "name": "Милуоки Адмиралс",
+      "short_name": "Милуоки ",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/4ff/eaf/9b90a9d3e0a12f71342a3d7b9763a7a461.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "0:0"
+     }
+    ],
+    "slug": "16-12-2026-chicago-wolves-milwaukee-admirals",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-ahl",
+    "unique_tournament_name": "АХЛ",
+    "unique_tournament": {
+     "name": "АХЛ",
+     "short_name": "АХЛ",
+     "slug": "usa-ahl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/1ee/207/f3f39bbe522a8d2529029023f87597fa62.png",
+     "level": 2,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_pxwrx5txkv6oqyk": {
+   "sport": "basketball",
+   "league": "Чемпионат Сербии",
+   "teams": "Слобода Ужице - Раднички",
+   "first_seen": "2026-12-16T17:53:04Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T17:53:04Z",
+     "score": "48:38",
+     "sets": [
+      "25:15",
+      "23:23"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrx5txkv6oqyk",
+    "match_date": "2026-12-16T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "45343",
+      "slug": "kk-sloboda-uzice-1",
+      "name": "Слобода Ужице",
+      "short_name": "Слобода ",
+      "country": {
+       "slug": "serbia",
+       "name": "Сербия",
+       "name_gen_ru": "Сербии",
+       "iso": "SRB",
+       "logo": "https://static.scores24.live/upload/country/origin/bed/553/23b66fdd9333d406e9a13b93012f918058.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/619/f5b/ba517ff5cc717c6ba29c472d555758a121.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "949491",
+      "slug": "spd-radnicki-kragujevac",
+      "name": "Раднички",
+      "country": {
+       "slug": "serbia",
+       "name": "Сербия",
+       "name_gen_ru": "Сербии",
+       "iso": "SRB",
+       "logo": "https://static.scores24.live/upload/country/origin/bed/553/23b66fdd9333d406e9a13b93012f918058.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/907/191/c3aac2a208e51746f89c62870dce1a4e22.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "48:38",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "25:15"
+     },
+     {
+      "type": "2",
+      "value": "23:23"
+     },
+     {
+      "type": "FT",
+      "value": "48:38"
+     }
+    ],
+    "slug": "15-12-2026-sloboda-uzice-spd-radnicki-kragujevac",
+    "sport_slug": "basketball",
+    "league_slug": "serbia-a1-league",
+    "unique_tournament_name": "Чемпионат Сербии",
+    "unique_tournament": {
+     "name": "Чемпионат Сербии",
+     "short_name": "Чемпионат Сербии",
+     "slug": "serbia-a1-league",
+     "logo": "https://static.scores24.live/upload/tournament/origin/aad/931/f92182bdb05e0e4b0a4701823688cb1ee7.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "serbia",
+      "name": "Сербия",
+      "iso": "SRB"
+     }
+    },
+    "country": {
+     "slug": "serbia",
+     "name": "Сербия",
+     "iso": "SRB"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 15,
+       "teamB": 10
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_23xmv1tpng34mg8": {
+   "sport": "basketball",
+   "league": "Чемпионат Сербии",
+   "teams": "Златибор - Младость Земун",
+   "first_seen": "2026-12-16T17:53:04Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T17:53:04Z",
+     "score": "45:41",
+     "sets": [
+      "23:23",
+      "22:18"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_23xmv1tpng34mg8",
+    "match_date": "2026-12-16T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "302028",
+      "slug": "zlatibor-cajetina",
+      "name": "Златибор",
+      "short_name": "Zlatibor",
+      "country": {
+       "slug": "serbia",
+       "name": "Сербия",
+       "name_gen_ru": "Сербии",
+       "iso": "SRB",
+       "logo": "https://static.scores24.live/upload/country/origin/bed/553/23b66fdd9333d406e9a13b93012f918058.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/913/70f/437e740b53cdc40decd42c58e34652a416.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "221974",
+      "slug": "kk-mladost-zemun-2",
+      "name": "Младость Земун",
+      "short_name": "Младость Земун",
+      "country": {
+       "slug": "serbia",
+       "name": "Сербия",
+       "name_gen_ru": "Сербии",
+       "iso": "SRB",
+       "logo": "https://static.scores24.live/upload/country/origin/bed/553/23b66fdd9333d406e9a13b93012f918058.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/daa/591/7909628f134f473643b509ff6af34966cf.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "45:41",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "23:23"
+     },
+     {
+      "type": "2",
+      "value": "22:18"
+     },
+     {
+      "type": "FT",
+      "value": "45:41"
+     }
+    ],
+    "slug": "15-12-2026-zlatibor-mladost-zemun",
+    "sport_slug": "basketball",
+    "league_slug": "serbia-a1-league",
+    "unique_tournament_name": "Чемпионат Сербии",
+    "unique_tournament": {
+     "name": "Чемпионат Сербии",
+     "short_name": "Чемпионат Сербии",
+     "slug": "serbia-a1-league",
+     "logo": "https://static.scores24.live/upload/tournament/origin/aad/931/f92182bdb05e0e4b0a4701823688cb1ee7.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "serbia",
+      "name": "Сербия",
+      "iso": "SRB"
+     }
+    },
+    "country": {
+     "slug": "serbia",
+     "name": "Сербия",
+     "iso": "SRB"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_4jwq25tz8d7lq0v": {
+   "sport": "basketball",
+   "league": "Евролига женщины",
+   "teams": "Кибиркстис (Ж) - Галатасарай (Ж)",
+   "first_seen": "2026-12-16T17:53:04Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T17:53:04Z",
+     "score": "35:35",
+     "sets": [
+      "26:23",
+      "9:12"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq25tz8d7lq0v",
+    "match_date": "2026-12-16T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "107515",
+      "slug": "kibirkstis-vici",
+      "name": "Кибиркстис (Ж)",
+      "short_name": "Кибиркстис (Ж)",
+      "country": {
+       "slug": "lithuania",
+       "name": "Литва",
+       "name_gen_ru": "Литвы",
+       "iso": "LTU",
+       "logo": "https://static.scores24.live/upload/country/origin/1a6/f5e/c77995e712dad43b90e1be593641e9eb47.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/136/777/5a9501d87c86fe730f1b18be36ceaece0d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "80829",
+      "slug": "galatasaray",
+      "name": "Галатасарай (Ж)",
+      "short_name": "Галатасарай (Ж)",
+      "country": {
+       "slug": "turkey",
+       "name": "Турция",
+       "name_gen_ru": "Турции",
+       "iso": "TUR",
+       "logo": "https://static.scores24.live/upload/country/origin/124/31c/ad073acb732f71f8ec8c531dd3fd4e7e4e.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/abf/59d/f168962bdf239d0f7dc3591a9625b69327.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "35:35",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "26:23"
+     },
+     {
+      "type": "2",
+      "value": "9:12"
+     },
+     {
+      "type": "FT",
+      "value": "35:35"
+     }
+    ],
+    "slug": "16-12-2026-kibirkstis-vici-w-galatasaray-w-",
+    "sport_slug": "basketball",
+    "league_slug": "international-euroleague-women",
+    "unique_tournament_name": "Евролига женщины",
+    "unique_tournament": {
+     "name": "Евролига женщины",
+     "short_name": "Евролига женщины",
+     "slug": "international-euroleague-women",
+     "logo": "https://static.scores24.live/upload/tournament/origin/dec/1cc/3fa9fee1b7b4694b1769eeb932230e04a6.png",
+     "isActual": false,
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 3
+      }
+     ]
+    }
+   }
+  },
+  "ts_ednm9kt2jwnkryo": {
+   "sport": "basketball",
+   "league": "Еврокубок",
+   "teams": "Клуж-Напока - Шауляй",
+   "first_seen": "2026-12-16T17:53:04Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T17:53:04Z",
+     "score": "57:43",
+     "sets": [
+      "32:23",
+      "25:20"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm9kt2jwnkryo",
+    "match_date": "2026-12-16T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "59003",
+      "slug": "u-banca-transilvania",
+      "name": "Клуж-Напока",
+      "short_name": "Клуж-Напока",
+      "country": {
+       "slug": "romania",
+       "name": "Румыния",
+       "name_gen_ru": "Румынии",
+       "iso": "ROU",
+       "logo": "https://static.scores24.live/upload/country/origin/98d/199/8c52166f7c48812779a0bece12ba230289.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/dc7/cae/3b1f27b80427ce09b3791a14f3e0aedf8d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "25759",
+      "slug": "bc-siauliai",
+      "name": "Шауляй",
+      "short_name": "Шауляй",
+      "country": {
+       "slug": "lithuania",
+       "name": "Литва",
+       "name_gen_ru": "Литвы",
+       "iso": "LTU",
+       "logo": "https://static.scores24.live/upload/country/origin/1a6/f5e/c77995e712dad43b90e1be593641e9eb47.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a7b/997/9461d6c2aba5f77570fc3a7cde9bd58a58.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "57:43",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "32:23"
+     },
+     {
+      "type": "2",
+      "value": "25:20"
+     },
+     {
+      "type": "FT",
+      "value": "57:43"
+     }
+    ],
+    "slug": "16-12-2026-universitatea-cluj-napoca-siauliai",
+    "sport_slug": "basketball",
+    "league_slug": "international-eurocup",
+    "unique_tournament_name": "Еврокубок",
+    "unique_tournament": {
+     "name": "Еврокубок",
+     "short_name": "Еврокубок",
+     "slug": "international-eurocup",
+     "logo": "https://static.scores24.live/upload/tournament/origin/6ae/d38/e11d7cf90a6eab51ba6f93a3acc6b23568.png",
+     "isActual": true,
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 4
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -25314,14 +26274,14 @@
  },
  "stats": {
   "alive": 0,
-  "dead": 276,
+  "dead": 303,
   "other": 3,
   "fulfilled": 2,
   "late": 32,
-  "ghost": 26,
+  "ghost": 27,
   "verify_ok": 0,
   "verify_fail": 3,
-  "cycles": 33,
+  "cycles": 34,
   "broken": 1,
   "tennis_dead": 0
  },
