@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797397581
+  "last": 1797399876
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -13392,47 +13392,143 @@
     }
    }
   },
-  "ba_13599546": {
-   "sport": "table-tennis",
-   "league": "Сетка Кап",
-   "teams": "Артем Чепурной - Павел Плакущий",
-   "first_seen": "2026-12-16T05:06:21Z",
+  "77653312": {
+   "sport": "tennis",
+   "league": "Челленджер Нонтхабури 4",
+   "teams": "Роберт Стромбахс - Фитриади Рифки",
+   "first_seen": "2026-12-16T05:44:36Z",
    "snapshots": [
     {
-     "ts": "2026-12-16T05:06:21Z",
-     "score": "2:0",
+     "ts": "2026-12-16T05:44:36Z",
+     "score": "1:0",
      "sets": [
-      "12:10",
-      "12:10",
-      "2:2"
+      "6:3",
+      "0:0"
      ],
      "live": true
     }
    ],
    "last": {
-    "id": "ba_13599546",
-    "match_date": "2026-12-16T04:55:00.000000Z",
+    "id": "77653312",
+    "match_date": "2026-12-16T05:00:00.000000Z",
     "teams": [
      {
-      "id": "ba_326425",
-      "slug": "artem-chepurnyi-2",
-      "name": "Артем Чепурной",
-      "short_name": "Чепурной",
+      "id": "369630",
+      "slug": "strombachs-robert",
+      "name": "Роберт Стромбахс",
+      "short_name": "Стромбахс",
       "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+       "slug": "latvia",
+       "name": "Латвия",
+       "name_gen_ru": "Латвии",
+       "iso": "LVA",
+       "logo": "https://static.scores24.live/upload/country/origin/bac/d69/af5c4cc49f94b6176a2172588787eda1ff.png"
       },
+      "logo": "https://static.scores24.live/upload/team/origin/183/8cf/406da4d1243874d91abb93de99ae6bea3e.png",
       "temporarily_qualified": false,
-      "national_team": false
+      "national_team": false,
+      "gender": "M"
      },
      {
-      "id": "ba_734390",
-      "slug": "pavel-plakushchyi",
-      "name": "Павел Плакущий",
-      "short_name": "Плакущий",
+      "id": "301822",
+      "slug": "m-rifqi-fitriadi",
+      "name": "Фитриади Рифки",
+      "short_name": "Рифки",
+      "country": {
+       "slug": "indonesia",
+       "name": "Индонезия",
+       "name_gen_ru": "Индонезии",
+       "iso": "IDN",
+       "logo": "https://static.scores24.live/upload/country/origin/e4f/7ce/cc5a4df1251990d83f3ce48182ed50b98f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/4b2/730/60d63235dc66a8c85fb2b3bddc4873df35.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:3"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "16-12-2026-strombachs-robert-fitriadi-m-rifqi",
+    "sport_slug": "tennis",
+    "league_slug": "atp-challenger-nonthaburi-4-thailand-men-singles",
+    "unique_tournament_name": "Челленджер Нонтхабури 4",
+    "unique_tournament": {
+     "name": "Челленджер Нонтхабури 4",
+     "short_name": "Челленджер Нонтхабури 4",
+     "slug": "atp-challenger-nonthaburi-4-thailand-men-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/e77/202/dbc5a82cf4c2ecf6c375416222d73fea88.webp",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": false,
+     "country": {
+      "slug": "challenger_singles",
+      "name": "Челленджер",
+      "iso": "T_CHLS"
+     }
+    },
+    "country": {
+     "slug": "challenger_singles",
+     "name": "Челленджер",
+     "iso": "T_CHLS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13604670": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Михаил Сеник - Алексей Анатольевич Кульбах",
+   "first_seen": "2026-12-16T05:44:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T05:44:36Z",
+     "score": "0:1",
+     "sets": [
+      "3:11",
+      "6:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13604670",
+    "match_date": "2026-12-16T05:35:00.000000Z",
+    "teams": [
+     {
+      "id": "771354",
+      "slug": "mykhailo-senyk-1",
+      "name": "Михаил Сеник",
       "country": {
        "slug": "ukraine",
        "name": "Украина",
@@ -13443,24 +13539,34 @@
       "temporarily_qualified": false,
       "national_team": false,
       "gender": "M"
+     },
+     {
+      "id": "771356",
+      "slug": "oleksii-anatoliiovych-kulbach",
+      "name": "Алексей Анатольевич Кульбах",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
      }
     ],
-    "result_score": "2:0",
+    "result_score": "0:1",
     "result_scores": [
      {
       "type": "1",
-      "value": "12:10"
+      "value": "3:11"
      },
      {
       "type": "2",
-      "value": "12:10"
-     },
-     {
-      "type": "3",
-      "value": "2:2"
+      "value": "6:9"
      }
     ],
-    "slug": "16-12-2026-artem-chepurnyi-pavel-plakushchyi",
+    "slug": "16-12-2026-mykhailo-senyk-oleksii-kulbach",
     "sport_slug": "table-tennis",
     "league_slug": "setka-cup-0",
     "unique_tournament_name": "Сетка Кап",
@@ -13482,8 +13588,120 @@
      "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
     },
     "status": {
-     "code": 10,
-     "name": "3-ий сет"
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13605214": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Андрей Грицай - Артем Юрков",
+   "first_seen": "2026-12-16T05:44:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T05:44:36Z",
+     "score": "2:1",
+     "sets": [
+      "12:10",
+      "6:11",
+      "11:8",
+      "2:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13605214",
+    "match_date": "2026-12-16T05:30:00.000000Z",
+    "teams": [
+     {
+      "id": "693201",
+      "slug": "andrii-hrytsai",
+      "name": "Андрей Грицай",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_326133",
+      "slug": "artem-yurkov-3",
+      "name": "Артем Юрков",
+      "short_name": "Юрков",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:10"
+     },
+     {
+      "type": "2",
+      "value": "6:11"
+     },
+     {
+      "type": "3",
+      "value": "11:8"
+     },
+     {
+      "type": "4",
+      "value": "2:4"
+     }
+    ],
+    "slug": "16-12-2026-andrii-hrabskyi-artem-yurkov",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
     },
     "is_live": true,
     "is_finished": false,
@@ -13499,103 +13717,106 @@
     }
    }
   },
-  "ts_4jwq25tz8jj2q0v": {
+  "ts_ednm9kt2n0kxryo": {
    "sport": "basketball",
-   "league": "D-Лига",
-   "teams": "Чханвон LG Сейкерс 2 - Сангму 2",
-   "first_seen": "2026-12-16T05:06:21Z",
+   "league": "НБА",
+   "teams": "Портленд Трэйл Блэйзерс - Денвер Наггетс",
+   "first_seen": "2026-12-16T05:44:36Z",
    "snapshots": [
     {
-     "ts": "2026-12-16T05:06:21Z",
-     "score": "41:71",
+     "ts": "2026-12-16T05:44:36Z",
+     "score": "58:75",
      "sets": [
-      "15:22",
-      "15:34",
-      "11:15"
+      "26:24",
+      "19:32",
+      "13:19"
      ],
      "live": true
     }
    ],
    "last": {
-    "id": "ts_4jwq25tz8jj2q0v",
+    "id": "ts_ednm9kt2n0kxryo",
     "match_date": "2026-12-16T04:00:00.000000Z",
     "teams": [
      {
-      "id": "ts_k82re8t91j8repz",
-      "slug": "changwon-lg-sakers-2-",
-      "name": "Чханвон LG Сейкерс 2",
-      "short_name": "Changwon LG Sakers 2",
+      "id": "3414",
+      "slug": "portland-trail-blazers",
+      "name": "Портленд Трэйл Блэйзерс",
+      "short_name": "Портленд",
       "country": {
-       "slug": "world",
-       "name": "Мир",
-       "iso": "WLD",
-       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
       },
-      "logo": "https://img.thesports.com/basketball/team/a88507a45d95fe3e1b666f3b05fb0a96.png",
+      "logo": "https://static.scores24.live/upload/team/origin/e35/469/eff51d7000f1dcfa13effb2791caa94b04.png",
       "temporarily_qualified": false,
       "national_team": false,
       "gender": "M"
      },
      {
-      "id": "ts_4jwq25tk2zgq0ve",
-      "slug": "sangmu-2-",
-      "name": "Сангму 2",
-      "short_name": "",
+      "id": "3417",
+      "slug": "denver-nuggets",
+      "name": "Денвер Наггетс",
+      "short_name": "Денвер",
       "country": {
-       "slug": "south-korea",
-       "name": "Южная Корея",
-       "name_gen_ru": "Южной Кореи",
-       "iso": "KOR",
-       "logo": "https://static.scores24.live/upload/country/origin/4f8/5bf/11708087600d95f7c5ddaec09ddb5b37b8.png"
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
       },
-      "logo": "https://img.thesports.com/basketball/team/8b258005a47876bbe2f33d836264d9ac.png",
+      "logo": "https://static.scores24.live/upload/team/origin/89f/a96/0adadb386c19e177b8b3ab09f23b03446a.png",
       "temporarily_qualified": false,
       "national_team": false,
       "gender": "M"
      }
     ],
-    "result_score": "41:71",
+    "result_score": "58:75",
     "result_scores": [
      {
       "type": "1",
-      "value": "15:22"
+      "value": "26:24"
      },
      {
       "type": "2",
-      "value": "15:34"
+      "value": "19:32"
      },
      {
       "type": "3",
-      "value": "11:15"
+      "value": "13:19"
      },
      {
       "type": "FT",
-      "value": "41:71"
+      "value": "58:75"
      }
     ],
-    "slug": "16-12-2026-changwon-lg-sakers-2-sangmu-2-",
+    "slug": "16-12-2026-portland-trail-blazers-denver-nuggets",
     "sport_slug": "basketball",
-    "league_slug": "south-korea-d-league-29",
-    "unique_tournament_name": "D-Лига",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
     "unique_tournament": {
-     "name": "D-Лига",
-     "short_name": "D-league",
-     "slug": "south-korea-d-league-29",
-     "isActual": false,
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
      "country": {
-      "slug": "south-korea",
-      "name": "Южная Корея",
-      "name_gen_ru": "Южной Кореи",
-      "iso": "KOR",
-      "logo": "https://static.scores24.live/upload/country/origin/4f8/5bf/11708087600d95f7c5ddaec09ddb5b37b8.png"
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
      }
     },
     "country": {
-     "slug": "south-korea",
-     "name": "Южная Корея",
-     "name_gen_ru": "Южной Кореи",
-     "iso": "KOR",
-     "logo": "https://static.scores24.live/upload/country/origin/4f8/5bf/11708087600d95f7c5ddaec09ddb5b37b8.png"
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
     },
     "status": {
      "code": 15,
@@ -13603,9 +13824,9 @@
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "00:20",
+    "minute": "06:34",
     "has_trends": true,
-    "has_prediction": false,
+    "has_prediction": true,
     "expected_prediction": false,
     "lang_slug": "ru",
     "batting_team": null,
@@ -13613,125 +13834,17 @@
      "total": [
       {
        "type": "fouls",
-       "teamA": 0,
-       "teamB": 0
+       "teamA": 17,
+       "teamB": 14
       }
      ],
-     "set1": []
-    }
-   }
-  },
-  "ts_23xmv1tpej1zmg8": {
-   "sport": "basketball",
-   "league": "ASEAN University Games Men's Basketball",
-   "teams": "Сингапур Слингрес - Филиппины Унив",
-   "first_seen": "2026-12-16T05:06:21Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-16T05:06:21Z",
-     "score": "47:51",
-     "sets": [
-      "10:32",
-      "29:13",
-      "8:6"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ts_23xmv1tpej1zmg8",
-    "match_date": "2026-12-16T04:00:00.000000Z",
-    "teams": [
-     {
-      "id": "162466",
-      "slug": "singapore-slingers",
-      "name": "Сингапур Слингрес",
-      "country": {
-       "slug": "singapore",
-       "name": "Сингапур",
-       "name_gen_ru": "Сингапура",
-       "iso": "SGP",
-       "logo": "https://static.scores24.live/upload/country/origin/fa4/6a9/59eb7295ae8390fcdee7f35eabf82d3cdd.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/9f0/077/80a78d2160483909cd0c6258554994d804.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "ts_8y39mp4tl4omojx",
-      "slug": "philippines-univ",
-      "name": "Филиппины Унив",
-      "short_name": "Philippines Univ",
-      "country": {
-       "slug": "philippines",
-       "name": "Филиппины",
-       "name_gen_ru": "Филиппин",
-       "iso": "PHL",
-       "logo": "https://static.scores24.live/upload/country/origin/545/c94/b205c47636de959df7b429d5d81ef1c73e.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/1aa/921/8c05f5974240d99c747e088464a4f1bdf6.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "47:51",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "10:32"
-     },
-     {
-      "type": "2",
-      "value": "29:13"
-     },
-     {
-      "type": "3",
-      "value": "8:6"
-     },
-     {
-      "type": "FT",
-      "value": "47:51"
-     }
-    ],
-    "slug": "16-12-2026-singapore-university-philippines-univ",
-    "sport_slug": "basketball",
-    "league_slug": "asean-university-games-men-s-basketball",
-    "unique_tournament_name": "ASEAN University Games Men's Basketball",
-    "unique_tournament": {
-     "name": "ASEAN University Games Men's Basketball",
-     "short_name": "ASEAN University Games Men's Basketball",
-     "slug": "asean-university-games-men-s-basketball",
-     "isActual": false,
-     "country": {
-      "slug": "world",
-      "name": "Мир",
-      "iso": "WLD",
-      "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
-     }
-    },
-    "country": {
-     "slug": "world",
-     "name": "Мир",
-     "iso": "WLD",
-     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
-    },
-    "status": {
-     "code": 15,
-     "name": "3-я четверть"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": "03:33",
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
-     "set1": []
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 3
+      }
+     ]
     }
    }
   }
@@ -13746,14 +13859,14 @@
  },
  "stats": {
   "alive": 0,
-  "dead": 121,
+  "dead": 124,
   "other": 3,
   "fulfilled": 0,
   "late": 19,
   "ghost": 5,
   "verify_ok": 0,
   "verify_fail": 3,
-  "cycles": 17,
+  "cycles": 18,
   "broken": 1,
   "tennis_dead": 0
  },
