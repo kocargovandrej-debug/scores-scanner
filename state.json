@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797385613
+  "last": 1797388032
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -10345,6 +10345,14 @@
       "0:1"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-16T02:27:12Z",
+     "score": "1:1",
+     "sets": [
+      "1:1"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -10386,15 +10394,15 @@
       "gender": "M"
      }
     ],
-    "result_score": "0:1",
+    "result_score": "1:1",
     "result_scores": [
      {
       "type": "1",
-      "value": "0:1"
+      "value": "1:1"
      },
      {
       "type": "FT",
-      "value": "0:1"
+      "value": "1:1"
      }
     ],
     "slug": "16-12-2026-tucson-roadrunners-ontario-reign",
@@ -10424,12 +10432,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
     },
     "status": {
-     "code": 1,
-     "name": "1-ый период"
+     "code": 30,
+     "name": "Перерыв"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "720",
+    "minute": null,
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": false,
@@ -10439,15 +10447,15 @@
      "total": [
       {
        "type": "shots_on_target",
-       "teamA": 3,
-       "teamB": 2
+       "teamA": 7,
+       "teamB": 7
       }
      ],
      "set1": [
       {
        "type": "shots_on_target",
-       "teamA": 3,
-       "teamB": 2
+       "teamA": 7,
+       "teamB": 7
       }
      ]
     }
@@ -10593,6 +10601,15 @@
       "0:0"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-16T02:27:12Z",
+     "score": "1:1",
+     "sets": [
+      "0:0",
+      "1:1"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -10634,7 +10651,7 @@
       "gender": "M"
      }
     ],
-    "result_score": "0:0",
+    "result_score": "1:1",
     "result_scores": [
      {
       "type": "1",
@@ -10642,11 +10659,11 @@
      },
      {
       "type": "2",
-      "value": "0:0"
+      "value": "1:1"
      },
      {
       "type": "FT",
-      "value": "0:0"
+      "value": "1:1"
      }
     ],
     "slug": "15-12-2026-st-louis-blues-winnipeg-jets",
@@ -10676,12 +10693,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
     },
     "status": {
-     "code": 30,
-     "name": "Перерыв"
+     "code": 2,
+     "name": "2-ой период"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": null,
+    "minute": "318",
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": false,
@@ -10691,14 +10708,14 @@
      "total": [
       {
        "type": "shots_on_target",
-       "teamA": 11,
-       "teamB": 9
+       "teamA": 19,
+       "teamB": 16
       }
      ],
      "set1": [
       {
        "type": "shots_on_target",
-       "teamA": 11,
+       "teamA": 10,
        "teamB": 9
       }
      ]
@@ -11287,21 +11304,707 @@
      "set1": []
     }
    }
+  },
+  "ba_13599590": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Ярослав Тебенко - Микола Слозка",
+   "first_seen": "2026-12-16T02:27:12Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T02:27:12Z",
+     "score": "1:0",
+     "sets": [
+      "11:9",
+      "2:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13599590",
+    "match_date": "2026-12-16T02:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_355265",
+      "slug": "yaroslav-tebenko",
+      "name": "Ярослав Тебенко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_655687",
+      "slug": "mykola-slozka",
+      "name": "Микола Слозка",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "2:1"
+     }
+    ],
+    "slug": "16-12-2026-yaroslav-tebenko-mykola-slozka",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "gs_5_2656811": {
+   "sport": "tennis",
+   "league": "ITF Новая Зеландия M25 Тауранга",
+   "teams": "Матсев Ширер - Brown, Oscar",
+   "first_seen": "2026-12-16T02:27:12Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T02:27:12Z",
+     "score": "0:1",
+     "sets": [
+      "3:6",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "gs_5_2656811",
+    "match_date": "2026-12-16T01:45:00.000000Z",
+    "teams": [
+     {
+      "id": "975187",
+      "slug": "shearer-matthew",
+      "name": "Матсев Ширер",
+      "short_name": "Ширер",
+      "country": {
+       "slug": "new-zealand",
+       "name": "Новая Зеландия",
+       "name_gen_ru": "Новой Зеландии",
+       "iso": "NZL",
+       "logo": "https://static.scores24.live/upload/country/origin/57f/512/f144f71ce0559b24beda9ebf5758d1c257.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1147131",
+      "slug": "brown-oscar",
+      "name": "Brown, Oscar",
+      "country": {
+       "slug": "england",
+       "name": "Великобритания",
+       "iso": "GBR"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "3:6"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "16-12-2026-m-shearer-o-brown",
+    "sport_slug": "tennis",
+    "league_slug": "itf-m25-tauranga-new-zealand-men-singles",
+    "unique_tournament_name": "ITF Новая Зеландия M25 Тауранга",
+    "unique_tournament": {
+     "name": "ITF Новая Зеландия M25 Тауранга",
+     "short_name": "ITF Новая Зеландия M25 Тауранга",
+     "slug": "itf-m25-tauranga-new-zealand-men-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/efa/18d/d4be97707a5402ec67b6de52ec7f2b9874.webp",
+     "surface": "hardcourt_outdoor",
+     "isActual": false,
+     "country": {
+      "slug": "itf-men-singles",
+      "name": "ITF мужчины",
+      "iso": "T_ITMS"
+     }
+    },
+    "country": {
+     "slug": "itf-men-singles",
+     "name": "ITF мужчины",
+     "iso": "T_ITMS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "gs_5_2656818": {
+   "sport": "tennis",
+   "league": "ITF Новая Зеландия W50 Тауранга",
+   "teams": "Мика Бучник - Эшли Лэйхи",
+   "first_seen": "2026-12-16T02:27:12Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T02:27:12Z",
+     "score": "0:1",
+     "sets": [
+      "1:6",
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "gs_5_2656818",
+    "match_date": "2026-12-16T01:40:00.000000Z",
+    "teams": [
+     {
+      "id": "724535",
+      "slug": "mika-buchnik",
+      "name": "Мика Бучник",
+      "short_name": "Бучник",
+      "country": {
+       "slug": "israel",
+       "name": "Израиль",
+       "name_gen_ru": "Израиля",
+       "iso": "ISR",
+       "logo": "https://static.scores24.live/upload/country/origin/20d/c81/04ff0e6bdbdec2b59d7c0ab332e0d5a532.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/19c/ed0/5a7b8afa41281c944df6304f4fbc853041.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "244985",
+      "slug": "lahey-ashley",
+      "name": "Эшли Лэйхи",
+      "short_name": "Лэйхи",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9eb/c5a/ddbc0ec086e46f23b3f2fe21c90d0d6bd7.jpeg",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:6"
+     },
+     {
+      "type": "2",
+      "value": "1:1"
+     }
+    ],
+    "slug": "16-12-2026-m-buchnik-a-lahey",
+    "sport_slug": "tennis",
+    "league_slug": "itf-w50-tauranga-new-zealand-women-singles",
+    "unique_tournament_name": "ITF Новая Зеландия W50 Тауранга",
+    "unique_tournament": {
+     "name": "ITF Новая Зеландия W50 Тауранга",
+     "short_name": "ITF Новая Зеландия W50 Тауранга",
+     "slug": "itf-w50-tauranga-new-zealand-women-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/efa/18d/d4be97707a5402ec67b6de52ec7f2b9874.webp",
+     "surface": "hardcourt_outdoor",
+     "isActual": false,
+     "country": {
+      "slug": "itf-women-singles",
+      "name": "ITF женщины",
+      "iso": "T_ITWS"
+     }
+    },
+    "country": {
+     "slug": "itf-women-singles",
+     "name": "ITF женщины",
+     "iso": "T_ITWS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "30"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4jwq25tz2946q0v": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Кливленд Кавальерс - Сан-Антонио Сперс",
+   "first_seen": "2026-12-16T02:27:12Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T02:27:12Z",
+     "score": "59:65",
+     "sets": [
+      "34:34",
+      "25:31"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq25tz2946q0v",
+    "match_date": "2026-12-16T01:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3432",
+      "slug": "cleveland-cavaliers",
+      "name": "Кливленд Кавальерс",
+      "short_name": "Кливленд",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/25e/cdf/acc07e04119a9ae58917ef0a7aac552e30.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3429",
+      "slug": "san-antonio-spurs",
+      "name": "Сан-Антонио Сперс",
+      "short_name": "Сан-Антонио",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/509/57b/6ce8fcef32f07c970a4b0e986a9cd82438.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "59:65",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "34:34"
+     },
+     {
+      "type": "2",
+      "value": "25:31"
+     },
+     {
+      "type": "FT",
+      "value": "59:65"
+     }
+    ],
+    "slug": "16-12-2026-cleveland-cavaliers-san-antonio-spurs",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "12:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_ednm95bone9nryo": {
+   "sport": "ice-hockey",
+   "league": "АХЛ",
+   "teams": "Колорадо Иглз - Сан-Диего Гуллс",
+   "first_seen": "2026-12-16T02:27:12Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T02:27:12Z",
+     "score": "1:1",
+     "sets": [
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm95bone9nryo",
+    "match_date": "2026-12-16T02:05:00.000000Z",
+    "teams": [
+     {
+      "id": "383044",
+      "slug": "colorado-eagles-30363",
+      "name": "Колорадо Иглз",
+      "short_name": "Колорадо",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a70/158/2906b6d7d0759cb43e5a11c3f398e34bee.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "45169",
+      "slug": "san-diego-gulls-9845",
+      "name": "Сан-Диего Гуллс",
+      "short_name": "Сан-Диего",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/72f/d56/f7b62ddb471b98109059b322b6d17415ea.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "16-12-2026-colorado-eagles-san-diego-gulls",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-ahl",
+    "unique_tournament_name": "АХЛ",
+    "unique_tournament": {
+     "name": "АХЛ",
+     "short_name": "АХЛ",
+     "slug": "usa-ahl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/1ee/207/f3f39bbe522a8d2529029023f87597fa62.png",
+     "level": 2,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "480",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 6,
+       "teamB": 2
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 6,
+       "teamB": 2
+      }
+     ]
+    }
+   }
+  },
+  "ts_4wyrn9bw3j5km86": {
+   "sport": "ice-hockey",
+   "league": "НХЛ",
+   "teams": "Юта Мамонт - Нью-Йорк Айлендерс",
+   "first_seen": "2026-12-16T02:27:12Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T02:27:12Z",
+     "score": "0:1",
+     "sets": [
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn9bw3j5km86",
+    "match_date": "2026-12-16T02:00:00.000000Z",
+    "teams": [
+     {
+      "id": "1148725",
+      "slug": "utah-hockey-club",
+      "name": "Юта Мамонт",
+      "short_name": "Юта ",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "iso": "USA"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/2eb/768/81783868384284731e8e28e730440db10d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3703",
+      "slug": "new-york-islanders",
+      "name": "Нью-Йорк Айлендерс",
+      "short_name": "Айлендерс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/add/07a/e435a2b57ba174eea435fdb0b40c723673.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "15-12-2026-utah-mammoth-new-york-islanders",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-nhl",
+    "unique_tournament_name": "НХЛ",
+    "unique_tournament": {
+     "name": "НХЛ",
+     "short_name": "НХЛ",
+     "slug": "usa-nhl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/31f/e46/687aeaf91d3be4acbe7381d373f917e476.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "494",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 1,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 1,
+       "teamB": 8
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {},
  "prev_odd": {},
  "stats": {
   "alive": 0,
-  "dead": 104,
+  "dead": 111,
   "other": 0,
   "fulfilled": 0,
-  "late": 14,
+  "late": 15,
   "ghost": 5,
   "verify_ok": 0,
   "verify_fail": 0,
-  "cycles": 12,
-  "broken": 0,
+  "cycles": 13,
+  "broken": 1,
   "tennis_dead": 0
  }
 }
