@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797454374
+  "last": 1797456361
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -30790,6 +30790,664 @@
      "set1": []
     }
    }
+  },
+  "ts_4jwq2ot5yd35r0v": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Мэйрк Дласк - Радек Земан",
+   "first_seen": "2026-12-16T21:26:01Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T21:26:01Z",
+     "score": "1:0",
+     "sets": [
+      "11:8",
+      "5:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq2ot5yd35r0v",
+    "match_date": "2026-12-16T21:20:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_1l4rj0tdvjwq7vx",
+      "slug": "marek-dlask-5",
+      "name": "Мэйрк Дласк",
+      "short_name": "М.Дласк",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_dn1m1vt4vv49moe",
+      "slug": "zeman-radek",
+      "name": "Радек Земан",
+      "short_name": "Земан",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "5:4"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "16-12-2026-marek-dlask-radek-zeman",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13608203": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Володимир Коробко - Серхии Прус",
+   "first_seen": "2026-12-16T21:26:01Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T21:26:01Z",
+     "score": "1:0",
+     "sets": [
+      "11:7",
+      "11:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13608203",
+    "match_date": "2026-12-16T21:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_377353",
+      "slug": "volodymyr-korobko-4",
+      "name": "Володимир Коробко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_377084",
+      "slug": "serhii-prus",
+      "name": "Серхии Прус",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "11:4"
+     }
+    ],
+    "slug": "16-12-2026-volodymyr-korobko-serhii-prus",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_318q6xt3yd55qo9": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Ярослав Нойвирт - Йокиэл Патрик",
+   "first_seen": "2026-12-16T21:26:01Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T21:26:01Z",
+     "score": "1:1",
+     "sets": [
+      "8:11",
+      "11:7",
+      "2:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6xt3yd55qo9",
+    "match_date": "2026-12-16T21:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_l7oqd0tp7y5m510",
+      "slug": "neuwirth-jr-jaroslav",
+      "name": "Ярослав Нойвирт",
+      "short_name": "Нойвирт",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_768336",
+      "slug": "jokiel-patrik",
+      "name": "Йокиэл Патрик",
+      "short_name": "Патрик",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     },
+     {
+      "type": "3",
+      "value": "2:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "16-12-2026-neuwirth-jaroslav-patrik-jokiel",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_k82reytjpd7kqep": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Adam Kanak - Lasota, Laurent",
+   "first_seen": "2026-12-16T21:26:01Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T21:26:01Z",
+     "score": "1:1",
+     "sets": [
+      "14:12",
+      "9:11",
+      "2:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_k82reytjpd7kqep",
+    "match_date": "2026-12-16T21:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_l5erg0ton30lq8k",
+      "slug": "adam-kanak",
+      "name": "Adam Kanak",
+      "short_name": "A.Kanak",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_965mk0t7e8w0q1g",
+      "slug": "lasota-laurent-1",
+      "name": "Lasota, Laurent",
+      "short_name": "Lasota, Laurent",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "14:12"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "2:7"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "16-12-2026-adam-kanak-laurent-lasota",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "77746088": {
+   "sport": "tennis",
+   "league": "UTR PTT Nashville Women 02",
+   "teams": "Анна Григорева - Софя Вебстер",
+   "first_seen": "2026-12-16T21:26:01Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T21:26:01Z",
+     "score": "1:0",
+     "sets": [
+      "7:6",
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77746088",
+    "match_date": "2026-12-16T20:00:00.000000Z",
+    "teams": [
+     {
+      "id": "686705",
+      "slug": "anna-grigoreva",
+      "name": "Анна Григорева",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "900375",
+      "slug": "sophia-webster-3",
+      "name": "Софя Вебстер",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:6",
+      "away_tiebreak_score": 2,
+      "home_tiebreak_score": 7
+     },
+     {
+      "type": "2",
+      "value": "1:0"
+     }
+    ],
+    "slug": "15-12-2026-grigoreva-anna-webster-sophia",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-nashville-women-02-",
+    "unique_tournament_name": "UTR PTT Nashville Women 02",
+    "unique_tournament": {
+     "name": "UTR PTT Nashville Women 02",
+     "short_name": "",
+     "slug": "utr-ptt-nashville-women-02-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "77746144": {
+   "sport": "tennis",
+   "league": "UTR PTT Nashville Men 03",
+   "teams": "Раджат Ширур - Эзекиль Кларк",
+   "first_seen": "2026-12-16T21:26:01Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T21:26:01Z",
+     "score": "0:1",
+     "sets": [
+      "5:7",
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77746144",
+    "match_date": "2026-12-16T20:00:00.000000Z",
+    "teams": [
+     {
+      "id": "1240719",
+      "slug": "shirur-rajat",
+      "name": "Раджат Ширур",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "iso": "USA"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "211426",
+      "slug": "clark-ezekiel",
+      "name": "Эзекиль Кларк",
+      "short_name": "Кларк",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/84a/b4c/ae26bb78baa9567ac83975d2db330efab7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "5:7"
+     },
+     {
+      "type": "2",
+      "value": "1:0"
+     }
+    ],
+    "slug": "15-12-2026-shirur-rajat-clark-ezekiel",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-nashville-men-03-",
+    "unique_tournament_name": "UTR PTT Nashville Men 03",
+    "unique_tournament": {
+     "name": "UTR PTT Nashville Men 03",
+     "short_name": "",
+     "slug": "utr-ptt-nashville-men-03-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "40",
+     "away_score": "15"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -30802,15 +31460,15 @@
  },
  "stats": {
   "alive": 0,
-  "dead": 375,
+  "dead": 381,
   "other": 3,
   "fulfilled": 4,
-  "late": 34,
+  "late": 36,
   "ghost": 33,
   "verify_ok": 0,
   "verify_fail": 3,
-  "cycles": 39,
-  "broken": 2,
+  "cycles": 40,
+  "broken": 3,
   "tennis_dead": 0
  },
  "sf_cache": {
