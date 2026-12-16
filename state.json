@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797460503
+  "last": 1797462350
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -33092,6 +33092,675 @@
      "set1": []
     }
    }
+  },
+  "ts_ednm97tpyp32qyo": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Ян Варцл Младший - Милан Колар",
+   "first_seen": "2026-12-16T23:05:50Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T23:05:50Z",
+     "score": "1:0",
+     "sets": [
+      "11:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm97tpyp32qyo",
+    "match_date": "2026-12-16T23:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_y0or53tw740mwzv",
+      "slug": "varcl-jan-jr-3",
+      "name": "Ян Варцл Младший",
+      "short_name": "Варцл",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_6ypq3jtp2e1rd7o",
+      "slug": "kolar-milan-2",
+      "name": "Милан Колар",
+      "short_name": "Колар",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "16-12-2026-jan-varcl-jr-milan-kolar",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l7oqd0t9w9xxm51": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Zmuda Petr - Алес Хлаватсчке",
+   "first_seen": "2026-12-16T23:05:50Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T23:05:50Z",
+     "score": "0:1",
+     "sets": [
+      "5:11",
+      "2:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l7oqd0t9w9xxm51",
+    "match_date": "2026-12-16T23:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_y39mppt3j4ggmoj",
+      "slug": "zmuda-petr",
+      "name": "Zmuda Petr",
+      "short_name": "Z.Petr",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "964009",
+      "slug": "ales-hlawatschke",
+      "name": "Алес Хлаватсчке",
+      "short_name": "Хлаватсчке",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "5:11"
+     },
+     {
+      "type": "2",
+      "value": "2:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "16-12-2026-zmuda-petr-ales-hlawatschke",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l7oqd0t9w9j3m51": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Томаш Франек - Матоуш Климента",
+   "first_seen": "2026-12-16T23:05:50Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T23:05:50Z",
+     "score": "1:0",
+     "sets": [
+      "11:7",
+      "5:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l7oqd0t9w9j3m51",
+    "match_date": "2026-12-16T23:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_y0or53t7elemwzv",
+      "slug": "franek-tomas",
+      "name": "Томаш Франек",
+      "short_name": "Франек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "728561",
+      "slug": "matous-klimenta",
+      "name": "Матоуш Климента",
+      "short_name": "Климента",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "5:7"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "16-12-2026-tomas-franek-matous-klimenta",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "gs_5_2657252": {
+   "sport": "tennis",
+   "league": "ITF Новая Зеландия M25 Тауранга",
+   "teams": "Фонс Ван Самбек  - Ерик Трипати",
+   "first_seen": "2026-12-16T23:05:50Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T23:05:50Z",
+     "score": "1:0",
+     "sets": [
+      "6:2",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "gs_5_2657252",
+    "match_date": "2026-12-16T22:15:00.000000Z",
+    "teams": [
+     {
+      "id": "739687",
+      "slug": "fons-van-sambeek",
+      "name": "Фонс Ван Самбек ",
+      "short_name": "Ван Самбек ",
+      "country": {
+       "slug": "netherlands",
+       "name": "Нидерланды",
+       "name_gen_ru": "Нидерландов",
+       "iso": "NLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b7c/60c/517a7b53ada43c487aa31fcc793f19cff1.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "887417",
+      "slug": "eric-tripathi-1",
+      "name": "Ерик Трипати",
+      "short_name": "Трипати",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "name_gen_ru": "Австралии",
+       "iso": "AUS",
+       "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:2"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "17-12-2026-f-van-sambeek-e-tripathi",
+    "sport_slug": "tennis",
+    "league_slug": "itf-m25-tauranga-new-zealand-men-singles",
+    "unique_tournament_name": "ITF Новая Зеландия M25 Тауранга",
+    "unique_tournament": {
+     "name": "ITF Новая Зеландия M25 Тауранга",
+     "short_name": "ITF Новая Зеландия M25 Тауранга",
+     "slug": "itf-m25-tauranga-new-zealand-men-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/efa/18d/d4be97707a5402ec67b6de52ec7f2b9874.webp",
+     "surface": "hardcourt_outdoor",
+     "isActual": false,
+     "country": {
+      "slug": "itf-men-singles",
+      "name": "ITF мужчины",
+      "iso": "T_ITMS"
+     }
+    },
+    "country": {
+     "slug": "itf-men-singles",
+     "name": "ITF мужчины",
+     "iso": "T_ITMS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_1l4rj0tdo7yzq7v": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Лукаш Вич - Збынек Выскоцил",
+   "first_seen": "2026-12-16T23:05:50Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T23:05:50Z",
+     "score": "1:2",
+     "sets": [
+      "13:15",
+      "11:9",
+      "7:11",
+      "2:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_1l4rj0tdo7yzq7v",
+    "match_date": "2026-12-16T22:50:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_823582",
+      "slug": "lukas-vich",
+      "name": "Лукаш Вич",
+      "short_name": "Вич",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_x7lm7wtd3k7q2wd",
+      "slug": "zbynek-vyskocil-3",
+      "name": "Збынек Выскоцил",
+      "short_name": "Выскоцил",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "13:15"
+     },
+     {
+      "type": "2",
+      "value": "11:9"
+     },
+     {
+      "type": "3",
+      "value": "7:11"
+     },
+     {
+      "type": "4",
+      "value": "2:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:2"
+     }
+    ],
+    "slug": "16-12-2026-lukas-vich-zbynek-vyskocil",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4jwq25tz8yk1q0v": {
+   "sport": "basketball",
+   "league": "NCAA Женщины, Регулярный Сезон",
+   "teams": "Рэдфорд (Ж) - Чаттануга (Ж)",
+   "first_seen": "2026-12-16T23:05:50Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T23:05:50Z",
+     "score": "27:24",
+     "sets": [
+      "13:12",
+      "12:12",
+      "2:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq25tz8yk1q0v",
+    "match_date": "2026-12-16T22:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_y39mp4t3ddkmojx",
+      "slug": "radford-women",
+      "name": "Рэдфорд (Ж)",
+      "short_name": "Рэдфорд (Ж)",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/c8c7dca65afa45e3ef926c41c57536bc.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "248533",
+      "slug": "tennessee-chattanooga-mocs",
+      "name": "Чаттануга (Ж)",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/5a5/ca0/9e65dc20fedae2dcb99d7c0bd8fa76d69a.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "27:24",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "13:12"
+     },
+     {
+      "type": "2",
+      "value": "12:12"
+     },
+     {
+      "type": "3",
+      "value": "2:0"
+     },
+     {
+      "type": "FT",
+      "value": "27:24"
+     }
+    ],
+    "slug": "16-12-2026-radford-women-chattanooga-women",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-women-1",
+    "unique_tournament_name": "NCAA Женщины, Регулярный Сезон",
+    "unique_tournament": {
+     "name": "NCAA Женщины, Регулярный Сезон",
+     "short_name": "NCAA Женщины, Регулярный Сезон",
+     "slug": "ncaa-women-1",
+     "logo": "https://static.scores24.live/upload/tournament/origin/28b/039/784c42dfa89e5361d154a26bf092c7f337.png",
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "08:59",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -33104,14 +33773,14 @@
  },
  "stats": {
   "alive": 0,
-  "dead": 392,
+  "dead": 401,
   "other": 3,
   "fulfilled": 4,
   "late": 42,
   "ghost": 33,
   "verify_ok": 0,
   "verify_fail": 3,
-  "cycles": 42,
+  "cycles": 43,
   "broken": 3,
   "tennis_dead": 0
  },
