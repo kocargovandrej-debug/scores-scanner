@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797456361
+  "last": 1797458550
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -31448,6 +31448,550 @@
      "set1": []
     }
    }
+  },
+  "ts_x7lm7wt2ydl7q2w": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Марек Кулишек - Давид Бочняк",
+   "first_seen": "2026-12-16T22:02:30Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T22:02:30Z",
+     "score": "1:0",
+     "sets": [
+      "11:9",
+      "4:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_x7lm7wt2ydl7q2w",
+    "match_date": "2026-12-16T21:55:00.000000Z",
+    "teams": [
+     {
+      "id": "738553",
+      "slug": "marek-kulisek",
+      "name": "Марек Кулишек",
+      "short_name": "Кулишек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_4jwq2ote9jjr0ve",
+      "slug": "david-bochnak-3",
+      "name": "Давид Бочняк",
+      "short_name": "Бочняк",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "4:4"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "16-12-2026-marek-kulisek-david-bochnak",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "gs_5_2657262": {
+   "sport": "tennis",
+   "league": "ITF Новая Зеландия M25 Тауранга",
+   "teams": "Хайден Джонс - Джек Лоутит",
+   "first_seen": "2026-12-16T22:02:30Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T22:02:30Z",
+     "score": "1:0",
+     "sets": [
+      "6:3",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "gs_5_2657262",
+    "match_date": "2026-12-16T21:10:00.000000Z",
+    "teams": [
+     {
+      "id": "819556",
+      "slug": "hayden-jones",
+      "name": "Хайден Джонс",
+      "short_name": "Джонс",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "name_gen_ru": "Австралии",
+       "iso": "AUS",
+       "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/460/7c5/2f89bbe7d956b4a70967a439ba42751b3a.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "870881",
+      "slug": "jack-loutit",
+      "name": "Джек Лоутит",
+      "short_name": "Лоутит",
+      "country": {
+       "slug": "new-zealand",
+       "name": "Новая Зеландия",
+       "name_gen_ru": "Новой Зеландии",
+       "iso": "NZL",
+       "logo": "https://static.scores24.live/upload/country/origin/57f/512/f144f71ce0559b24beda9ebf5758d1c257.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:3"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "17-12-2026-h-jones-j-loutit",
+    "sport_slug": "tennis",
+    "league_slug": "itf-m25-tauranga-new-zealand-men-singles",
+    "unique_tournament_name": "ITF Новая Зеландия M25 Тауранга",
+    "unique_tournament": {
+     "name": "ITF Новая Зеландия M25 Тауранга",
+     "short_name": "ITF Новая Зеландия M25 Тауранга",
+     "slug": "itf-m25-tauranga-new-zealand-men-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/efa/18d/d4be97707a5402ec67b6de52ec7f2b9874.webp",
+     "surface": "hardcourt_outdoor",
+     "isActual": false,
+     "country": {
+      "slug": "itf-men-singles",
+      "name": "ITF мужчины",
+      "iso": "T_ITMS"
+     }
+    },
+    "country": {
+     "slug": "itf-men-singles",
+     "name": "ITF мужчины",
+     "iso": "T_ITMS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "15",
+     "away_score": "30"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13605672": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Ярослав Тебенко - Денис Малцев",
+   "first_seen": "2026-12-16T22:02:30Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T22:02:30Z",
+     "score": "1:1",
+     "sets": [
+      "11:8",
+      "9:11",
+      "11:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13605672",
+    "match_date": "2026-12-16T21:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_355265",
+      "slug": "yaroslav-tebenko",
+      "name": "Ярослав Тебенко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_661146",
+      "slug": "denys-maltsev",
+      "name": "Денис Малцев",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "11:9"
+     }
+    ],
+    "slug": "16-12-2026-yaroslav-tebenko-denys-maltsev-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "77746086": {
+   "sport": "tennis",
+   "league": "UTR PTT Nashville Women 02",
+   "teams": "Саваннах Вебстер - Zigliara, Chloe",
+   "first_seen": "2026-12-16T22:02:30Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T22:02:30Z",
+     "score": "1:0",
+     "sets": [
+      "6:2",
+      "4:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77746086",
+    "match_date": "2026-12-16T21:00:00.000000Z",
+    "teams": [
+     {
+      "id": "900373",
+      "slug": "savannah-webster-1",
+      "name": "Саваннах Вебстер",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "1298415",
+      "slug": "zigliara-chloe",
+      "name": "Zigliara, Chloe",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "iso": "USA"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:2"
+     },
+     {
+      "type": "2",
+      "value": "4:1"
+     }
+    ],
+    "slug": "15-12-2026-webster-savannah-zigliara-chloe",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-nashville-women-02-",
+    "unique_tournament_name": "UTR PTT Nashville Women 02",
+    "unique_tournament": {
+     "name": "UTR PTT Nashville Women 02",
+     "short_name": "",
+     "slug": "utr-ptt-nashville-women-02-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "gs_5_2657244": {
+   "sport": "tennis",
+   "league": "ITF Новая Зеландия M25 Тауранга",
+   "teams": "Исаак Бекрофт - Штефан Шторх",
+   "first_seen": "2026-12-16T22:02:30Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T22:02:30Z",
+     "score": "1:0",
+     "sets": [
+      "6:0",
+      "2:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "gs_5_2657244",
+    "match_date": "2026-12-16T21:10:00.000000Z",
+    "teams": [
+     {
+      "id": "457167",
+      "slug": "isaac-becroft-1",
+      "name": "Исаак Бекрофт",
+      "short_name": "Бекрофт",
+      "country": {
+       "slug": "new-zealand",
+       "name": "Новая Зеландия",
+       "name_gen_ru": "Новой Зеландии",
+       "iso": "NZL",
+       "logo": "https://static.scores24.live/upload/country/origin/57f/512/f144f71ce0559b24beda9ebf5758d1c257.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b95/ad1/7aa7f58ca28dc39a140a35215747e38866.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "405971",
+      "slug": "stefan-storch",
+      "name": "Штефан Шторх",
+      "short_name": "Сторх",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "name_gen_ru": "Австралии",
+       "iso": "AUS",
+       "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:0"
+     },
+     {
+      "type": "2",
+      "value": "2:3"
+     }
+    ],
+    "slug": "17-12-2026-i-becroft-s-storch",
+    "sport_slug": "tennis",
+    "league_slug": "itf-m25-tauranga-new-zealand-men-singles",
+    "unique_tournament_name": "ITF Новая Зеландия M25 Тауранга",
+    "unique_tournament": {
+     "name": "ITF Новая Зеландия M25 Тауранга",
+     "short_name": "ITF Новая Зеландия M25 Тауранга",
+     "slug": "itf-m25-tauranga-new-zealand-men-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/efa/18d/d4be97707a5402ec67b6de52ec7f2b9874.webp",
+     "surface": "hardcourt_outdoor",
+     "isActual": false,
+     "country": {
+      "slug": "itf-men-singles",
+      "name": "ITF мужчины",
+      "iso": "T_ITMS"
+     }
+    },
+    "country": {
+     "slug": "itf-men-singles",
+     "name": "ITF мужчины",
+     "iso": "T_ITMS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -31460,14 +32004,14 @@
  },
  "stats": {
   "alive": 0,
-  "dead": 381,
+  "dead": 388,
   "other": 3,
   "fulfilled": 4,
-  "late": 36,
+  "late": 41,
   "ghost": 33,
   "verify_ok": 0,
   "verify_fail": 3,
-  "cycles": 40,
+  "cycles": 41,
   "broken": 3,
   "tennis_dead": 0
  },
