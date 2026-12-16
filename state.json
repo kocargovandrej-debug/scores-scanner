@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797381700
+  "last": 1797385613
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -10205,20 +10205,1102 @@
      "set1": []
     }
    }
+  },
+  "ts_dn1m15bxj5gjqoe": {
+   "sport": "ice-hockey",
+   "league": "НХЛ",
+   "teams": "Миннесота Уайлд - Торонто Мейпл Лифс ",
+   "first_seen": "2026-12-16T01:46:53Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T01:46:53Z",
+     "score": "1:2",
+     "sets": [
+      "1:2",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dn1m15bxj5gjqoe",
+    "match_date": "2026-12-16T01:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3689",
+      "slug": "minnesota-wild",
+      "name": "Миннесота Уайлд",
+      "short_name": "Миннесота",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/d20/381/cc588dd8e758ba853a94f9d205024196ce.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3693",
+      "slug": "toronto-maple-leafs",
+      "name": "Торонто Мейпл Лифс ",
+      "short_name": "Торонто",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/612/122/d5e17031b31bbbc46e0343e17e7b1d05eb.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:2"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:2"
+     }
+    ],
+    "slug": "15-12-2026-minnesota-wild-toronto-maple-leafs",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-nhl",
+    "unique_tournament_name": "НХЛ",
+    "unique_tournament": {
+     "name": "НХЛ",
+     "short_name": "НХЛ",
+     "slug": "usa-nhl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/31f/e46/687aeaf91d3be4acbe7381d373f917e476.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 13,
+       "teamB": 5
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 13,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ts_dj2ry0bponlpq1z": {
+   "sport": "ice-hockey",
+   "league": "АХЛ",
+   "teams": "Туксон Роадраннерс - Онтарио Рэйн",
+   "first_seen": "2026-12-16T01:46:53Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T01:46:53Z",
+     "score": "0:1",
+     "sets": [
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dj2ry0bponlpq1z",
+    "match_date": "2026-12-16T01:30:00.000000Z",
+    "teams": [
+     {
+      "id": "45176",
+      "slug": "tucson-roadrunners-39914",
+      "name": "Туксон Роадраннерс",
+      "short_name": "Туксон ",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6d1/862/4e48f652778ab5283ad4e533e1b555635f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "45166",
+      "slug": "ontario-reign-49754",
+      "name": "Онтарио Рэйн",
+      "short_name": "Онтарио ",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/318/a8c/16879889dc4708f404adb6f1ea873dc587.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "16-12-2026-tucson-roadrunners-ontario-reign",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-ahl",
+    "unique_tournament_name": "АХЛ",
+    "unique_tournament": {
+     "name": "АХЛ",
+     "short_name": "АХЛ",
+     "slug": "usa-ahl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/1ee/207/f3f39bbe522a8d2529029023f87597fa62.png",
+     "level": 2,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "720",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 3,
+       "teamB": 2
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 3,
+       "teamB": 2
+      }
+     ]
+    }
+   }
+  },
+  "ts_318q6wb1e93ymo9": {
+   "sport": "ice-hockey",
+   "league": "НХЛ",
+   "teams": "Нэшвилл Предаторз - Сиэтл Кракен",
+   "first_seen": "2026-12-16T01:46:53Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T01:46:53Z",
+     "score": "1:2",
+     "sets": [
+      "1:2",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6wb1e93ymo9",
+    "match_date": "2026-12-16T01:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3705",
+      "slug": "nashville-predators",
+      "name": "Нэшвилл Предаторз",
+      "short_name": "Нэшвилл",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/8f3/c6d/94ca2f4201453305bfe3e098aaae09aa6d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "794340",
+      "slug": "seattle-kraken-7",
+      "name": "Сиэтл Кракен",
+      "short_name": "Сиэтл ",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/990/81c/ae0e34a14a39f1f5f5b591ed217a2341ed.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:2"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:2"
+     }
+    ],
+    "slug": "15-12-2026-nashville-predators-seattle-kraken",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-nhl",
+    "unique_tournament_name": "НХЛ",
+    "unique_tournament": {
+     "name": "НХЛ",
+     "short_name": "НХЛ",
+     "slug": "usa-nhl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/31f/e46/687aeaf91d3be4acbe7381d373f917e476.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 6,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 6,
+       "teamB": 9
+      }
+     ]
+    }
+   }
+  },
+  "ts_k82reebek5j4rep": {
+   "sport": "ice-hockey",
+   "league": "НХЛ",
+   "teams": "Сент-Луис Блюз - Виннипег Джетс",
+   "first_seen": "2026-12-16T01:46:53Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T01:46:53Z",
+     "score": "0:0",
+     "sets": [
+      "0:0",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_k82reebek5j4rep",
+    "match_date": "2026-12-16T01:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3695",
+      "slug": "st-louis-blues",
+      "name": "Сент-Луис Блюз",
+      "short_name": "Сент Луис",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c44/369/7c1cced08e9e020a51ebd8423a4744d896.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3676",
+      "slug": "winnipeg-jets",
+      "name": "Виннипег Джетс",
+      "short_name": "Виннипег",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/349/1d3/84c527c10957635730ee6448a8a1526628.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:0"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "0:0"
+     }
+    ],
+    "slug": "15-12-2026-st-louis-blues-winnipeg-jets",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-nhl",
+    "unique_tournament_name": "НХЛ",
+    "unique_tournament": {
+     "name": "НХЛ",
+     "short_name": "НХЛ",
+     "slug": "usa-nhl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/31f/e46/687aeaf91d3be4acbe7381d373f917e476.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 11,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 11,
+       "teamB": 9
+      }
+     ]
+    }
+   }
+  },
+  "ts_x7lm73t3leexr2w": {
+   "sport": "basketball",
+   "league": "Лига Майор",
+   "teams": "Тандер Сан Сальвадор - Блид Грин",
+   "first_seen": "2026-12-16T01:46:53Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T01:46:53Z",
+     "score": "28:21",
+     "sets": [
+      "16:13",
+      "12:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_x7lm73t3leexr2w",
+    "match_date": "2026-12-16T01:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_y39mp4tj93ymojx",
+      "slug": "thunder-san-salvador",
+      "name": "Тандер Сан Сальвадор",
+      "short_name": "Тандер Сан Сальвадор",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/23d/02d/bb29fbbd1ed2f4677f82b9050115163fc7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "919355",
+      "slug": "bleed-green",
+      "name": "Блид Грин",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/05c/4f1/decbbdebba09cc6e0cfeb3c33ed08ac64e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "28:21",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "16:13"
+     },
+     {
+      "type": "2",
+      "value": "12:8"
+     },
+     {
+      "type": "FT",
+      "value": "28:21"
+     }
+    ],
+    "slug": "16-12-2026-thunder-san-salvador-green",
+    "sport_slug": "basketball",
+    "league_slug": "salvador-liga-mayor-basketball-115",
+    "unique_tournament_name": "Лига Майор",
+    "unique_tournament": {
+     "name": "Лига Майор",
+     "short_name": "Salvador LMB",
+     "slug": "salvador-liga-mayor-basketball-115",
+     "logo": "https://static.scores24.live/static/bk/froala/15f/04a/80c38a04eb72c45065302a95e7bcbad5a9.jpeg",
+     "isActual": false,
+     "country": {
+      "slug": "el-salvador",
+      "name": "Сальвадор",
+      "name_gen_ru": "Сальвадора",
+      "iso": "SLV",
+      "logo": "https://static.scores24.live/upload/country/origin/19a/f2d/8a3c161978f3f8023d87f988e0eee4d8f1.png"
+     }
+    },
+    "country": {
+     "slug": "el-salvador",
+     "name": "Сальвадор",
+     "name_gen_ru": "Сальвадора",
+     "iso": "SLV",
+     "logo": "https://static.scores24.live/upload/country/origin/19a/f2d/8a3c161978f3f8023d87f988e0eee4d8f1.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "04:57",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_6ypq3kt72oynmd7": {
+   "sport": "basketball",
+   "league": "NCAA Женщины, Регулярный Сезон",
+   "teams": "Мерсихерст Лейкерс (Ж) - Миннесота (Ж)",
+   "first_seen": "2026-12-16T01:46:53Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T01:46:53Z",
+     "score": "39:32",
+     "sets": [
+      "18:20",
+      "21:12"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3kt72oynmd7",
+    "match_date": "2026-12-16T01:00:00.000000Z",
+    "teams": [
+     {
+      "id": "475594",
+      "slug": "mercyhurst-lakers-3",
+      "name": "Мерсихерст Лейкерс (Ж)",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f01/26e/cba90d5b5bb463e63423ece892b3805ac9.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ts_8yomovt72weq0j6",
+      "slug": "minnesota-women",
+      "name": "Миннесота (Ж)",
+      "short_name": "Minnesota Women",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/f647aecbf16b43f8b36d9f52fac5b955.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "39:32",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "18:20"
+     },
+     {
+      "type": "2",
+      "value": "21:12"
+     },
+     {
+      "type": "FT",
+      "value": "39:32"
+     }
+    ],
+    "slug": "16-12-2026-mercyhurst-women-minnesota-women",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-women-1",
+    "unique_tournament_name": "NCAA Женщины, Регулярный Сезон",
+    "unique_tournament": {
+     "name": "NCAA Женщины, Регулярный Сезон",
+     "short_name": "NCAA Женщины, Регулярный Сезон",
+     "slug": "ncaa-women-1",
+     "logo": "https://static.scores24.live/upload/tournament/origin/28b/039/784c42dfa89e5361d154a26bf092c7f337.png",
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_pxwrx5tx6ooxqyk": {
+   "sport": "basketball",
+   "league": "ЛЛФ Женщины",
+   "teams": "Томас де Рокамор (Ж) - Кильмес (Ж)",
+   "first_seen": "2026-12-16T01:46:53Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T01:46:53Z",
+     "score": "35:48",
+     "sets": [
+      "17:26",
+      "18:22"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrx5tx6ooxqyk",
+    "match_date": "2026-12-16T01:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_vjxm8xt4jgjq6od",
+      "slug": "tomas-de-rocamor-women-33",
+      "name": "Томас де Рокамор (Ж)",
+      "short_name": "Tomas de Rocamor Women",
+      "country": {
+       "slug": "argentina",
+       "name": "Аргентина",
+       "name_gen_ru": "Аргентины",
+       "iso": "ARG",
+       "logo": "https://static.scores24.live/upload/country/origin/4ac/ae2/17ea234edc2be2ce84e9d0caf2ce542968.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/d23/4bc/840b60c1d37b8849d76f8c10943eac8de0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ts_318q6ntvk63mo9j",
+      "slug": "quilmes-women",
+      "name": "Кильмес (Ж)",
+      "short_name": "Кильмес (Ж)",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b5f/8d8/11314913a931b18cb9e071110ffe30fd6f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "35:48",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "17:26"
+     },
+     {
+      "type": "2",
+      "value": "18:22"
+     },
+     {
+      "type": "FT",
+      "value": "35:48"
+     }
+    ],
+    "slug": "16-12-2026-tomas-de-rocamor-women-quilmes-women",
+    "sport_slug": "basketball",
+    "league_slug": "argentina-women-s-llf-161",
+    "unique_tournament_name": "ЛЛФ Женщины",
+    "unique_tournament": {
+     "name": "ЛЛФ Женщины",
+     "short_name": "Argentina WLLF",
+     "slug": "argentina-women-s-llf-161",
+     "logo": "https://static.scores24.live/static/bk/froala/9e4/ea6/b4915d2f8e0f60a5ab640e24a8e10f4b15.webp",
+     "isActual": false,
+     "country": {
+      "slug": "argentina",
+      "name": "Аргентина",
+      "name_gen_ru": "Аргентины",
+      "iso": "ARG",
+      "logo": "https://static.scores24.live/upload/country/origin/4ac/ae2/17ea234edc2be2ce84e9d0caf2ce542968.png"
+     }
+    },
+    "country": {
+     "slug": "argentina",
+     "name": "Аргентина",
+     "name_gen_ru": "Аргентины",
+     "iso": "ARG",
+     "logo": "https://static.scores24.live/upload/country/origin/4ac/ae2/17ea234edc2be2ce84e9d0caf2ce542968.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_l7oqd0t9wjkdm51": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Иржи Грохсготт - Ян Потенски",
+   "first_seen": "2026-12-16T01:46:53Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T01:46:53Z",
+     "score": "2:1",
+     "sets": [
+      "11:9",
+      "11:2",
+      "7:11",
+      "2:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l7oqd0t9wjkdm51",
+    "match_date": "2026-12-16T01:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_pxwrxetggjj2qyk",
+      "slug": "grohsgott-jiri",
+      "name": "Иржи Грохсготт",
+      "short_name": "Grohsgott, Jiri",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "891185",
+      "slug": "jan-potensky",
+      "name": "Ян Потенски",
+      "short_name": "Потенски",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "11:2"
+     },
+     {
+      "type": "3",
+      "value": "7:11"
+     },
+     {
+      "type": "4",
+      "value": "2:0"
+     },
+     {
+      "type": "FT",
+      "value": "2:1"
+     }
+    ],
+    "slug": "16-12-2026-jiri-grohsgott-jan-potensky",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_x7lm73t314lor2w": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Централ Арканзас Беарс - Техас Эй и Эм Комерс Лайонс",
+   "first_seen": "2026-12-16T01:46:53Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-16T01:46:53Z",
+     "score": "44:44",
+     "sets": [
+      "44:44"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_x7lm73t314lor2w",
+    "match_date": "2026-12-16T00:30:00.000000Z",
+    "teams": [
+     {
+      "id": "101867",
+      "slug": "central-arkansas-bears-28231",
+      "name": "Централ Арканзас Беарс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/477/f54/fbbe920f83f9d00b761ae9f48b7a5e52a6.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "420441",
+      "slug": "texas-a-m-commerce-lions",
+      "name": "Техас Эй и Эм Комерс Лайонс",
+      "short_name": "Техас Эй и Эм Комерс Лайонс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/783/572/52cc0ef236216747167044e7e89aec5eb3.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "44:44",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "44:44"
+     },
+     {
+      "type": "FT",
+      "value": "44:44"
+     }
+    ],
+    "slug": "16-12-2026-central-arkansas-bears-texas-a-m-commerce-lions",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 14,
+       "teamB": 14
+      }
+     ],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {},
  "prev_odd": {},
  "stats": {
   "alive": 0,
-  "dead": 89,
+  "dead": 104,
   "other": 0,
   "fulfilled": 0,
   "late": 14,
   "ghost": 5,
   "verify_ok": 0,
   "verify_fail": 0,
-  "cycles": 11,
+  "cycles": 12,
   "broken": 0,
   "tennis_dead": 0
  }
