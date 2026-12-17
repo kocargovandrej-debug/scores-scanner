@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797474465
+  "last": 1797477062
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -37800,6 +37800,15 @@
       "0:0"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-17T03:11:02Z",
+     "score": "1:1",
+     "sets": [
+      "1:1",
+      "0:0"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -37841,15 +37850,19 @@
       "gender": "M"
      }
     ],
-    "result_score": "0:0",
+    "result_score": "1:1",
     "result_scores": [
      {
       "type": "1",
+      "value": "1:1"
+     },
+     {
+      "type": "2",
       "value": "0:0"
      },
      {
       "type": "FT",
-      "value": "0:0"
+      "value": "1:1"
      }
     ],
     "slug": "16-12-2026-anaheim-ducks-vancouver-canucks",
@@ -37879,12 +37892,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
     },
     "status": {
-     "code": 1,
-     "name": "1-ый период"
+     "code": 30,
+     "name": "Перерыв"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "788",
+    "minute": null,
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": false,
@@ -38856,6 +38869,1002 @@
      ]
     }
    }
+  },
+  "ba_13605526": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Mykhailo Skliar - Артем Деревинскии",
+   "first_seen": "2026-12-17T03:11:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T03:11:02Z",
+     "score": "1:0",
+     "sets": [
+      "11:6",
+      "6:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13605526",
+    "match_date": "2026-12-17T03:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1290301",
+      "slug": "mykhailo-skliar",
+      "name": "Mykhailo Skliar",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_328893",
+      "slug": "artem-derevinskii-1",
+      "name": "Артем Деревинскии",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:6"
+     },
+     {
+      "type": "2",
+      "value": "6:4"
+     }
+    ],
+    "slug": "17-12-2026-mykhailo-skliar-artem-derevinskii",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13605523": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Oleksandr Pohonov - Владимир Кайдаков",
+   "first_seen": "2026-12-17T03:11:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T03:11:02Z",
+     "score": "0:1",
+     "sets": [
+      "6:11",
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13605523",
+    "match_date": "2026-12-17T03:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_836252",
+      "slug": "oleksandr-pohonov",
+      "name": "Oleksandr Pohonov",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_810654",
+      "slug": "volodymyr-kaidakov",
+      "name": "Владимир Кайдаков",
+      "short_name": "Кайдаков",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:11"
+     },
+     {
+      "type": "2",
+      "value": "1:0"
+     }
+    ],
+    "slug": "17-12-2026-oleksandr-pohonov-volodymyr-kaidakov",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4jwq2ot5y5j7r0v": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Томаш Регнер - Милан Колар",
+   "first_seen": "2026-12-17T03:11:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T03:11:02Z",
+     "score": "0:1",
+     "sets": [
+      "9:11",
+      "6:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq2ot5y5j7r0v",
+    "match_date": "2026-12-17T03:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_2y8m42tol0lql07",
+      "slug": "regner-tomas",
+      "name": "Томаш Регнер",
+      "short_name": "Регнер",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_6ypq3jtp2e1rd7o",
+      "slug": "kolar-milan-2",
+      "name": "Милан Колар",
+      "short_name": "Колар",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "6:3"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "17-12-2026-tomas-regner-milan-kolar",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_965mk0t0d084q1g": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Мартин Скакал - Матоуш Климента",
+   "first_seen": "2026-12-17T03:11:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T03:11:02Z",
+     "score": "2:0",
+     "sets": [
+      "11:8",
+      "11:8",
+      "2:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mk0t0d084q1g",
+    "match_date": "2026-12-17T03:00:00.000000Z",
+    "teams": [
+     {
+      "id": "894965",
+      "slug": "martin-skakal-1",
+      "name": "Мартин Скакал",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "728561",
+      "slug": "matous-klimenta",
+      "name": "Матоуш Климента",
+      "short_name": "Климента",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     },
+     {
+      "type": "3",
+      "value": "2:2"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "17-12-2026-martin-skakal-matous-klimenta",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_8yomopt6l68oq0j": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Карел Шопф - Алес Хлаватсчке",
+   "first_seen": "2026-12-17T03:11:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T03:11:02Z",
+     "score": "1:1",
+     "sets": [
+      "11:1",
+      "9:11",
+      "6:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomopt6l68oq0j",
+    "match_date": "2026-12-17T03:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_k82reytv95j1qep",
+      "slug": "karel-schopf",
+      "name": "Карел Шопф",
+      "short_name": "K.Schopf",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "964009",
+      "slug": "ales-hlawatschke",
+      "name": "Алес Хлаватсчке",
+      "short_name": "Хлаватсчке",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:1"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "6:3"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "17-12-2026-karel-schopf-ales-hlawatschke",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13605479": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Ян Крол - Серхии Хандецкии",
+   "first_seen": "2026-12-17T03:11:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T03:11:02Z",
+     "score": "2:1",
+     "sets": [
+      "11:13",
+      "11:8",
+      "11:8",
+      "2:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13605479",
+    "match_date": "2026-12-17T02:55:00.000000Z",
+    "teams": [
+     {
+      "id": "720203",
+      "slug": "yan-krol",
+      "name": "Ян Крол",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_330070",
+      "slug": "serhii-khandetskyi",
+      "name": "Серхии Хандецкии",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:13"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     },
+     {
+      "type": "3",
+      "value": "11:8"
+     },
+     {
+      "type": "4",
+      "value": "2:1"
+     }
+    ],
+    "slug": "17-12-2026-yan-krol-serhii-khandetskyi",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_3glrwyt3vdzyqdy": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Луисвилл Кардиналз - ЛИУ Шаркс",
+   "first_seen": "2026-12-17T03:11:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T03:11:02Z",
+     "score": "37:26",
+     "sets": [
+      "37:26",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwyt3vdzyqdy",
+    "match_date": "2026-12-17T02:00:00.000000Z",
+    "teams": [
+     {
+      "id": "34662",
+      "slug": "louisville-cardinals-31437",
+      "name": "Луисвилл Кардиналз",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/893/049/92c3aea925318ee3d86c908c76a2cc9a3e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "597660",
+      "slug": "liu-sharks-2",
+      "name": "ЛИУ Шаркс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/5e8/a8b/c1f3c5eb94ab90af4b8017fcfe9605636a.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "37:26",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "37:26"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "37:26"
+     }
+    ],
+    "slug": "17-12-2026-louisville-cardinals-liu-sharks",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "20:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 9
+      }
+     ]
+    }
+   }
+  },
+  "ba_13608247": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Денис Малцев - Серхии Прус",
+   "first_seen": "2026-12-17T03:11:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T03:11:02Z",
+     "score": "1:2",
+     "sets": [
+      "11:7",
+      "10:12",
+      "9:11",
+      "9:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13608247",
+    "match_date": "2026-12-17T02:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_661146",
+      "slug": "denys-maltsev",
+      "name": "Денис Малцев",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_377084",
+      "slug": "serhii-prus",
+      "name": "Серхии Прус",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "10:12"
+     },
+     {
+      "type": "3",
+      "value": "9:11"
+     },
+     {
+      "type": "4",
+      "value": "9:8"
+     }
+    ],
+    "slug": "17-12-2026-denys-maltsev-serhii-prus",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_ednm95bpe71vryo": {
+   "sport": "ice-hockey",
+   "league": "Западная хоккейная лига",
+   "teams": "Келоуна Рокетс - Принц Джордж Кугарс",
+   "first_seen": "2026-12-17T03:11:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T03:11:02Z",
+     "score": "1:0",
+     "sets": [
+      "1:0",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm95bpe71vryo",
+    "match_date": "2026-12-17T02:05:00.000000Z",
+    "teams": [
+     {
+      "id": "285977",
+      "slug": "kelowna-rockets-30330",
+      "name": "Келоуна Рокетс",
+      "short_name": "Келоуна",
+      "country": {
+       "slug": "canada",
+       "name": "Канада",
+       "name_gen_ru": "Канады",
+       "iso": "CAN",
+       "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b43/b14/d2ec33272cf53ef21368b79424798dd6fd.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "285947",
+      "slug": "prince-george-cougars-53255",
+      "name": "Принц Джордж Кугарс",
+      "short_name": "Принц Джордж ",
+      "country": {
+       "slug": "canada",
+       "name": "Канада",
+       "name_gen_ru": "Канады",
+       "iso": "CAN",
+       "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/67f/684/95aa60ba1b895e465ace8e51d891857744.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "17-12-2026-kelowna-rockets-prince-george-cougars",
+    "sport_slug": "ice-hockey",
+    "league_slug": "canada-whl",
+    "unique_tournament_name": "Западная хоккейная лига",
+    "unique_tournament": {
+     "name": "Западная хоккейная лига",
+     "short_name": "Западная хоккейная лига",
+     "slug": "canada-whl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/85b/b35/7bb1bc77a5c4524203efd9da863e358c16.png",
+     "isActual": false,
+     "country": {
+      "slug": "canada",
+      "name": "Канада",
+      "name_gen_ru": "Канады",
+      "iso": "CAN",
+      "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+     }
+    },
+    "country": {
+     "slug": "canada",
+     "name": "Канада",
+     "name_gen_ru": "Канады",
+     "iso": "CAN",
+     "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+    },
+    "status": {
+     "code": 2,
+     "name": "2-ой период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "900",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -38887,14 +39896,14 @@
  },
  "stats": {
   "alive": 3,
-  "dead": 440,
+  "dead": 449,
   "other": 13,
   "fulfilled": 4,
-  "late": 43,
+  "late": 44,
   "ghost": 33,
   "verify_ok": 0,
   "verify_fail": 15,
-  "cycles": 48,
+  "cycles": 49,
   "broken": 3,
   "tennis_dead": 0
  },
