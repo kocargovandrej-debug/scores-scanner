@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797479233
+  "last": 1797481681
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -39744,111 +39744,6 @@
     }
    }
   },
-  "ba_13605478": {
-   "sport": "table-tennis",
-   "league": "Сетка Кап",
-   "teams": "Никита Фиялко - Vadym Slabyshev",
-   "first_seen": "2026-12-17T03:47:13Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-17T03:47:13Z",
-     "score": "0:2",
-     "sets": [
-      "9:11",
-      "6:11",
-      "6:5"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ba_13605478",
-    "match_date": "2026-12-17T03:35:00.000000Z",
-    "teams": [
-     {
-      "id": "726673",
-      "slug": "mykyta-fiialko",
-      "name": "Никита Фиялко",
-      "country": {
-       "slug": "world",
-       "name": "Мир",
-       "name_gen_ru": "Мира",
-       "iso": "WLD",
-       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false
-     },
-     {
-      "id": "ba_1331031",
-      "slug": "vadym-slabyshev",
-      "name": "Vadym Slabyshev",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "0:2",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "9:11"
-     },
-     {
-      "type": "2",
-      "value": "6:11"
-     },
-     {
-      "type": "3",
-      "value": "6:5"
-     }
-    ],
-    "slug": "17-12-2026-mykyta-fomin-vadym-slabyshev",
-    "sport_slug": "table-tennis",
-    "league_slug": "setka-cup-0",
-    "unique_tournament_name": "Сетка Кап",
-    "unique_tournament": {
-     "name": "Сетка Кап",
-     "short_name": "",
-     "slug": "setka-cup-0",
-     "sport_slug": "table-tennis",
-     "country": {
-      "slug": "ukraine",
-      "name": "Украина",
-      "iso": "UKR"
-     }
-    },
-    "country": {
-     "slug": "ukraine",
-     "name": "Украина",
-     "iso": "UKR",
-     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-    },
-    "status": {
-     "code": 10,
-     "name": "3-ий сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
-     "set1": []
-    }
-   }
-  },
   "ts_965mknb0zypnm1g": {
    "sport": "ice-hockey",
    "league": "Западная хоккейная лига",
@@ -39860,6 +39755,15 @@
      "score": "2:0",
      "sets": [
       "2:0"
+     ],
+     "live": true
+    },
+    {
+     "ts": "2026-12-17T04:28:01Z",
+     "score": "4:1",
+     "sets": [
+      "2:0",
+      "2:1"
      ],
      "live": true
     }
@@ -39903,15 +39807,19 @@
       "gender": "M"
      }
     ],
-    "result_score": "2:0",
+    "result_score": "4:1",
     "result_scores": [
      {
       "type": "1",
       "value": "2:0"
      },
      {
+      "type": "2",
+      "value": "2:1"
+     },
+     {
       "type": "FT",
-      "value": "2:0"
+      "value": "4:1"
      }
     ],
     "slug": "17-12-2026-everett-silvertips-calgary-hitmen",
@@ -39940,12 +39848,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
     },
     "status": {
-     "code": 30,
-     "name": "Перерыв"
+     "code": 2,
+     "name": "2-ой период"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": null,
+    "minute": "60",
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": false,
@@ -39969,6 +39877,17 @@
      "sets": [
       "21:16",
       "15:9"
+     ],
+     "live": true
+    },
+    {
+     "ts": "2026-12-17T04:28:01Z",
+     "score": "59:43",
+     "sets": [
+      "21:16",
+      "15:11",
+      "18:10",
+      "5:6"
      ],
      "live": true
     }
@@ -40011,7 +39930,7 @@
       "gender": "F"
      }
     ],
-    "result_score": "36:25",
+    "result_score": "59:43",
     "result_scores": [
      {
       "type": "1",
@@ -40019,11 +39938,19 @@
      },
      {
       "type": "2",
-      "value": "15:9"
+      "value": "15:11"
+     },
+     {
+      "type": "3",
+      "value": "18:10"
+     },
+     {
+      "type": "4",
+      "value": "5:6"
      },
      {
       "type": "FT",
-      "value": "36:25"
+      "value": "59:43"
      }
     ],
     "slug": "17-12-2026-usc-women-miami-florida-women",
@@ -40050,19 +39977,25 @@
      "iso": "USA"
     },
     "status": {
-     "code": 30,
-     "name": "Перерыв"
+     "code": 16,
+     "name": "4-я четверть"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "10:00",
+    "minute": "06:11",
     "has_trends": true,
     "has_prediction": false,
     "expected_prediction": false,
     "lang_slug": "ru",
     "batting_team": null,
     "statistic": {
-     "total": [],
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
      "set1": []
     }
    }
@@ -40871,6 +40804,503 @@
      ]
     }
    }
+  },
+  "ts_pxwrx5txkdp6qyk": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Орегон Дакс - Саутерн Юниверсити Ягуарс",
+   "first_seen": "2026-12-17T04:28:01Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T04:28:01Z",
+     "score": "49:39",
+     "sets": [
+      "49:39"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrx5txkdp6qyk",
+    "match_date": "2026-12-17T03:30:00.000000Z",
+    "teams": [
+     {
+      "id": "86814",
+      "slug": "oregon-ducks-1820",
+      "name": "Орегон Дакс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/694/c2e/d0b3d82d7537fd7f1e0ed926e6302a7d53.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "88922",
+      "slug": "southern-univ--36437",
+      "name": "Саутерн Юниверсити Ягуарс",
+      "short_name": "Саутерн Ягуарс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/3ad/f07/54b1763bfea075132bc3a678f776290440.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "49:39",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "49:39"
+     },
+     {
+      "type": "FT",
+      "value": "49:39"
+     }
+    ],
+    "slug": "16-12-2026-oregon-ducks-southern-university-jaguars",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 11
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_2y8m43b7o2djrl0": {
+   "sport": "ice-hockey",
+   "league": "НХЛ",
+   "teams": "Вегас Голден Найтс - Сан-Хосе Шаркс",
+   "first_seen": "2026-12-17T04:28:01Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T04:28:01Z",
+     "score": "3:2",
+     "sets": [
+      "2:1",
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m43b7o2djrl0",
+    "match_date": "2026-12-17T03:00:00.000000Z",
+    "teams": [
+     {
+      "id": "344158",
+      "slug": "vegas-golden-knights",
+      "name": "Вегас Голден Найтс",
+      "short_name": "Вегас",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/342/d84/0dbc184bcd47e6dbb3666dd2e0d30a64b8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3696",
+      "slug": "san-jose-sharks",
+      "name": "Сан-Хосе Шаркс",
+      "short_name": "Сан Хосе",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a68/b79/e037988aa9503b20498eb3664b097a4942.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "3:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:1"
+     },
+     {
+      "type": "2",
+      "value": "1:1"
+     },
+     {
+      "type": "FT",
+      "value": "3:2"
+     }
+    ],
+    "slug": "16-12-2026-vegas-golden-knights-san-jose-sharks",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-nhl",
+    "unique_tournament_name": "НХЛ",
+    "unique_tournament": {
+     "name": "НХЛ",
+     "short_name": "НХЛ",
+     "slug": "usa-nhl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/31f/e46/687aeaf91d3be4acbe7381d373f917e476.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 2,
+     "name": "2-ой период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "587",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 17,
+       "teamB": 7
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 14,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ts_318q6wb1ej74mo9": {
+   "sport": "ice-hockey",
+   "league": "АХЛ",
+   "teams": "Коачелла Вэлли - Сан-Хосе Барракуда",
+   "first_seen": "2026-12-17T04:28:01Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T04:28:01Z",
+     "score": "1:3",
+     "sets": [
+      "1:0",
+      "0:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6wb1ej74mo9",
+    "match_date": "2026-12-17T03:00:00.000000Z",
+    "teams": [
+     {
+      "id": "923167",
+      "slug": "coachella-valley-firebirds-3",
+      "name": "Коачелла Вэлли",
+      "short_name": "Коачелла",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/aa9/743/c89b22a2a39dde6d6c00149c7343b2f337.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "45180",
+      "slug": "san-jose-barracuda-20392",
+      "name": "Сан-Хосе Барракуда",
+      "short_name": "Сан-Хосе",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/dab/95d/11b0a81ede4e42361a7254795353c06b34.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:3",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "2",
+      "value": "0:3"
+     },
+     {
+      "type": "FT",
+      "value": "1:3"
+     }
+    ],
+    "slug": "17-12-2026-coachella-valley-firebirds-san-jose-barracuda",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-ahl",
+    "unique_tournament_name": "АХЛ",
+    "unique_tournament": {
+     "name": "АХЛ",
+     "short_name": "АХЛ",
+     "slug": "usa-ahl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/1ee/207/f3f39bbe522a8d2529029023f87597fa62.png",
+     "level": 2,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 2,
+     "name": "2-ой период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "480",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 11,
+       "teamB": 19
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 9,
+       "teamB": 7
+      }
+     ]
+    }
+   }
+  },
+  "ts_6ypq3kt79n02md7": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Миннесота Тимбервулвз - Лос-Анджелес Лейкерс",
+   "first_seen": "2026-12-17T04:28:01Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T04:28:01Z",
+     "score": "81:86",
+     "sets": [
+      "30:49",
+      "27:18",
+      "24:19"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3kt79n02md7",
+    "match_date": "2026-12-17T02:47:00.000000Z",
+    "teams": [
+     {
+      "id": "3426",
+      "slug": "minnesota-timberwolves",
+      "name": "Миннесота Тимбервулвз",
+      "short_name": "Миннесота",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/5cf/c05/4bf63d8e8978752085a67e518494de09f5.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3427",
+      "slug": "los-angeles-lakers",
+      "name": "Лос-Анджелес Лейкерс",
+      "short_name": "Лейкерс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/295/e3d/efa11e3298a4ade83fc52ff08674b39933.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "81:86",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "30:49"
+     },
+     {
+      "type": "2",
+      "value": "27:18"
+     },
+     {
+      "type": "3",
+      "value": "24:19"
+     },
+     {
+      "type": "FT",
+      "value": "81:86"
+     }
+    ],
+    "slug": "17-12-2026-minnesota-timberwolves-los-angeles-lakers",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "03:59",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 17,
+       "teamB": 14
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 4
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -40905,11 +41335,11 @@
   "dead": 452,
   "other": 13,
   "fulfilled": 4,
-  "late": 47,
+  "late": 49,
   "ghost": 35,
   "verify_ok": 0,
   "verify_fail": 15,
-  "cycles": 50,
+  "cycles": 51,
   "broken": 3,
   "tennis_dead": 0
  },
