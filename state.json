@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797539064
+  "last": 1797541226
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -59743,6 +59743,221 @@
      "set1": []
     }
    }
+  },
+  "ts_4jwq2ot5y2pgr0v": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Яким Себл - Войтех Кутник",
+   "first_seen": "2026-12-17T21:00:26Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T21:00:26Z",
+     "score": "1:0",
+     "sets": [
+      "14:12",
+      "2:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq2ot5y2pgr0v",
+    "match_date": "2026-12-17T20:50:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_381284",
+      "slug": "jachym-sebl",
+      "name": "Яким Себл",
+      "short_name": "Себл",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "826724",
+      "slug": "vojtech-koutnik",
+      "name": "Войтех Кутник",
+      "short_name": "Кутник",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "14:12"
+     },
+     {
+      "type": "2",
+      "value": "2:3"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "17-12-2026-jachym-sebl-vojtech-koutnik",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13610527": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Милослав Уллман - Лукас Рулц",
+   "first_seen": "2026-12-17T21:00:26Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T21:00:26Z",
+     "score": "0:2",
+     "sets": [
+      "5:11",
+      "7:11",
+      "9:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13610527",
+    "match_date": "2026-12-17T20:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_678100",
+      "slug": "miloslav-ullman-5",
+      "name": "Милослав Уллман",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_659412",
+      "slug": "lukas-rulc-2",
+      "name": "Лукас Рулц",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "5:11"
+     },
+     {
+      "type": "2",
+      "value": "7:11"
+     },
+     {
+      "type": "3",
+      "value": "9:10"
+     }
+    ],
+    "slug": "17-12-2026-miloslav-ullman-lukas-rulc",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -59774,14 +59989,14 @@
  },
  "stats": {
   "alive": 3,
-  "dead": 612,
+  "dead": 614,
   "other": 13,
   "fulfilled": 6,
   "late": 66,
-  "ghost": 55,
+  "ghost": 64,
   "verify_ok": 0,
   "verify_fail": 15,
-  "cycles": 74,
+  "cycles": 75,
   "broken": 4,
   "tennis_dead": 0
  },
