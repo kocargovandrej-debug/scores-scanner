@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797504089
+  "last": 1797506254
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -46236,6 +46236,911 @@
      "set1": []
     }
    }
+  },
+  "ba_13609651": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Бохдан Чаиковскии - Ihor Sukovatyi",
+   "first_seen": "2026-12-17T11:17:34Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T11:17:34Z",
+     "score": "0:1",
+     "sets": [
+      "9:11",
+      "8:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13609651",
+    "match_date": "2026-12-17T11:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_382358",
+      "slug": "bohdan-chaikovskyi",
+      "name": "Бохдан Чаиковскии",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1251056",
+      "slug": "ihor-sukovatyi",
+      "name": "Ihor Sukovatyi",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "8:11"
+     }
+    ],
+    "slug": "17-12-2026-bohdan-chaikovskyi-ihor-sukovatyi",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_23xmvetl1115qg8": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Радек Нетерда - Якуб Горький",
+   "first_seen": "2026-12-17T11:17:34Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T11:17:34Z",
+     "score": "0:2",
+     "sets": [
+      "10:12",
+      "9:11",
+      "4:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_23xmvetl1115qg8",
+    "match_date": "2026-12-17T11:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_l5erg0to361oq8k",
+      "slug": "neterda-radek",
+      "name": "Радек Нетерда",
+      "short_name": "Нетерда",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l7oqd0tn009dm51",
+      "slug": "horky-jakub",
+      "name": "Якуб Горький",
+      "short_name": "Horky, Jakub",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "10:12"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "4:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:2"
+     }
+    ],
+    "slug": "17-12-2026-radek-neterda-jakub-horky",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_vjxm88t7d6evm6o": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Михал Седлачек - Якуб Пильх",
+   "first_seen": "2026-12-17T11:17:34Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T11:17:34Z",
+     "score": "1:2",
+     "sets": [
+      "8:11",
+      "11:0",
+      "1:11",
+      "6:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm88t7d6evm6o",
+    "match_date": "2026-12-17T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_23xmvetnvoyqg8n",
+      "slug": "sedlacek-michal",
+      "name": "Михал Седлачек",
+      "short_name": "Седлачек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_n54qlgt2xw04rvy",
+      "slug": "jakub-pilch-1",
+      "name": "Якуб Пильх",
+      "short_name": "Пильх",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "11:0"
+     },
+     {
+      "type": "3",
+      "value": "1:11"
+     },
+     {
+      "type": "4",
+      "value": "6:4"
+     },
+     {
+      "type": "FT",
+      "value": "1:2"
+     }
+    ],
+    "slug": "17-12-2026-michal-sedlacek-jakub-pilch",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13610008": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Максим Губенко - Дмитро Прилепа",
+   "first_seen": "2026-12-17T11:17:34Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T11:17:34Z",
+     "score": "2:1",
+     "sets": [
+      "9:11",
+      "11:8",
+      "11:9",
+      "7:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13610008",
+    "match_date": "2026-12-17T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_712999",
+      "slug": "maksym-hubenko",
+      "name": "Максим Губенко",
+      "short_name": "Губенко",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_695723",
+      "slug": "dmytro-prylepa",
+      "name": "Дмитро Прилепа",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     },
+     {
+      "type": "3",
+      "value": "11:9"
+     },
+     {
+      "type": "4",
+      "value": "7:6"
+     }
+    ],
+    "slug": "17-12-2026-maksym-hubenko-dmytro-prylepa",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_23xmvetl1jpkqg8": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Лукас Велебиль - Матяс Нэйвдла",
+   "first_seen": "2026-12-17T11:17:34Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T11:17:34Z",
+     "score": "2:1",
+     "sets": [
+      "11:7",
+      "11:7",
+      "10:12",
+      "1:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_23xmvetl1jpkqg8",
+    "match_date": "2026-12-17T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_vjxm88t48l5dm6o",
+      "slug": "velebil-lukas",
+      "name": "Лукас Велебиль",
+      "short_name": "Велебил",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_687678",
+      "slug": "matyas-navedla",
+      "name": "Матяс Нэйвдла",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     },
+     {
+      "type": "3",
+      "value": "10:12"
+     },
+     {
+      "type": "4",
+      "value": "1:3"
+     },
+     {
+      "type": "FT",
+      "value": "2:1"
+     }
+    ],
+    "slug": "17-12-2026-lukas-velebil-matyas-navedla",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_6ypq3jtpyonjrd7": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Ярослав Новотны - Вацлав Нохейл",
+   "first_seen": "2026-12-17T11:17:34Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T11:17:34Z",
+     "score": "2:1",
+     "sets": [
+      "5:11",
+      "11:8",
+      "11:6",
+      "8:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3jtpyonjrd7",
+    "match_date": "2026-12-17T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_965mk0td1kjq1ge",
+      "slug": "jaroslav-novotny-4",
+      "name": "Ярослав Новотны",
+      "short_name": "Новотны",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "912479",
+      "slug": "vaclav-nohejl",
+      "name": "Вацлав Нохейл",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "5:11"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     },
+     {
+      "type": "3",
+      "value": "11:6"
+     },
+     {
+      "type": "4",
+      "value": "8:1"
+     },
+     {
+      "type": "FT",
+      "value": "2:1"
+     }
+    ],
+    "slug": "17-12-2026-jaroslav-novotny-vaclav-nohejl",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_zp5rz4tdv9wxq82": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Павел Кулганек - Милан Халупничек",
+   "first_seen": "2026-12-17T11:17:34Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T11:17:34Z",
+     "score": "2:2",
+     "sets": [
+      "11:9",
+      "4:11",
+      "10:12",
+      "11:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_zp5rz4tdv9wxq82",
+    "match_date": "2026-12-17T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "882803",
+      "slug": "pavel-kulhanek",
+      "name": "Павел Кулганек",
+      "short_name": " Кулганек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_dn1m1vtjpvlmoep",
+      "slug": "chalupnicek-milan",
+      "name": "Милан Халупничек",
+      "short_name": "Халупничек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "4:11"
+     },
+     {
+      "type": "3",
+      "value": "10:12"
+     },
+     {
+      "type": "4",
+      "value": "11:7"
+     },
+     {
+      "type": "FT",
+      "value": "2:2"
+     }
+    ],
+    "slug": "17-12-2026-pavel-kulhanek-chalupnicek-milan",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "77652326": {
+   "sport": "tennis",
+   "league": "Челленджер Нонтхабури 4 Пары",
+   "teams": "Johnson S / Papa C - Delaney J / Purcell M",
+   "first_seen": "2026-12-17T11:17:34Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T11:17:34Z",
+     "score": "0:1",
+     "sets": [
+      "4:6",
+      "1:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77652326",
+    "match_date": "2026-12-17T10:20:00.000000Z",
+    "teams": [
+     {
+      "id": "1417426",
+      "slug": "johnson-s-papa-c",
+      "name": "Johnson S / Papa C",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "230480",
+      "slug": "delaney-j-purcell-m",
+      "name": "Delaney J / Purcell M",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "4:6"
+     },
+     {
+      "type": "2",
+      "value": "1:3"
+     }
+    ],
+    "slug": "17-12-2026-johnson-s-papa-c-delaney-j-purcell-m",
+    "sport_slug": "tennis",
+    "league_slug": "atp-challenger-nonthaburi-4-thailand-men-doubles",
+    "unique_tournament_name": "Челленджер Нонтхабури 4 Пары",
+    "unique_tournament": {
+     "name": "Челленджер Нонтхабури 4 Пары",
+     "short_name": "Челленджер Нонтхабури 4 Пары",
+     "slug": "atp-challenger-nonthaburi-4-thailand-men-doubles",
+     "logo": "https://static.scores24.live/static/bk/froala/82e/797/753ab8ea13a373c41cd669d15388010d77.png",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": false,
+     "country": {
+      "slug": "challenger_double",
+      "name": "Челленджер пары",
+      "iso": "T_CHLD"
+     }
+    },
+    "country": {
+     "slug": "challenger_double",
+     "name": "Челленджер пары",
+     "iso": "T_CHLD"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "15",
+     "away_score": "15"
+    },
+    "type": "doubles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -46267,14 +47172,14 @@
  },
  "stats": {
   "alive": 3,
-  "dead": 477,
+  "dead": 478,
   "other": 13,
   "fulfilled": 4,
   "late": 57,
-  "ghost": 43,
+  "ghost": 44,
   "verify_ok": 0,
   "verify_fail": 15,
-  "cycles": 59,
+  "cycles": 60,
   "broken": 4,
   "tennis_dead": 0
  },
