@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797514274
+  "last": 1797517263
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -49397,6 +49397,773 @@
      "set1": []
     }
    }
+  },
+  "ts_4jwq2ot5y3z2r0v": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Алеш Чижек - Бруно Мроветц",
+   "first_seen": "2026-12-17T14:21:03Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T14:21:03Z",
+     "score": "1:0",
+     "sets": [
+      "11:7",
+      "2:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq2ot5y3z2r0v",
+    "match_date": "2026-12-17T14:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_jw2r0ltljjgprz8",
+      "slug": "ales-cizek",
+      "name": "Алеш Чижек",
+      "short_name": "Чижек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_vjxm88t488kwm6o",
+      "slug": "bruno-mrowetz",
+      "name": "Бруно Мроветц",
+      "short_name": "B.Mrowetz",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "2:6"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "17-12-2026-ales-cizek-bruno-mrowetz-2",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13610141": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Максим Бадай - Серхии Чухаи",
+   "first_seen": "2026-12-17T14:21:03Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T14:21:03Z",
+     "score": "0:1",
+     "sets": [
+      "12:14",
+      "11:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13610141",
+    "match_date": "2026-12-17T14:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_580656",
+      "slug": "maksym-baday",
+      "name": "Максим Бадай",
+      "short_name": "Бадай",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_701777",
+      "slug": "serhii-chuhai",
+      "name": "Серхии Чухаи",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:14"
+     },
+     {
+      "type": "2",
+      "value": "11:5"
+     }
+    ],
+    "slug": "17-12-2026-maksym-baday-serhii-chuhai",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l5ergytlz6gyr8k": {
+   "sport": "basketball",
+   "league": "Национальный чемпионат Анголы, Женщины",
+   "teams": "Клуб Д Эскорпиао де Виана (Ж) - Луанда (Ж)",
+   "first_seen": "2026-12-17T14:21:03Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T14:21:03Z",
+     "score": "4:25",
+     "sets": [
+      "4:25",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5ergytlz6gyr8k",
+    "match_date": "2026-12-17T14:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_l5ergytvn3vr8k0",
+      "slug": "clube-d-escorpiao-de-viana-w",
+      "name": "Клуб Д Эскорпиао де Виана (Ж)",
+      "short_name": "Клуб Д Эскорпиао де Виана (Ж)",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/94809638af731ec4db064c3f525c50c4.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ts_965mk8t3e8zm1ge",
+      "slug": "luanda-women",
+      "name": "Луанда (Ж)",
+      "short_name": "",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/6e4d1263b1d0eac7a3a9ea0578c7726f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "4:25",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "4:25"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "4:25"
+     }
+    ],
+    "slug": "17-12-2026-clube-d-escorpiao-de-viana-w-luanda-women",
+    "sport_slug": "basketball",
+    "league_slug": "campeonato-nacional-de-angola-women",
+    "unique_tournament_name": "Национальный чемпионат Анголы, Женщины",
+    "unique_tournament": {
+     "name": "Национальный чемпионат Анголы, Женщины",
+     "short_name": "Campeonato Nacional de Angola W",
+     "slug": "campeonato-nacional-de-angola-women",
+     "logo": "https://static.scores24.live/static/bk/froala/124/1e5/95c145fe318725d6f84aa691c9c7c68655.webp",
+     "isActual": false,
+     "country": {
+      "slug": "angola",
+      "name": "Ангола",
+      "name_gen_ru": "Анголы",
+      "iso": "AGO",
+      "logo": "https://static.scores24.live/upload/country/origin/fad/4ca/a302e5e3d8072199b2412d61ada9837805.png"
+     }
+    },
+    "country": {
+     "slug": "angola",
+     "name": "Ангола",
+     "name_gen_ru": "Анголы",
+     "iso": "AGO",
+     "logo": "https://static.scores24.live/upload/country/origin/fad/4ca/a302e5e3d8072199b2412d61ada9837805.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "07:32",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ba_13610228": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Avraham Nazrin - Володимир Кузмич",
+   "first_seen": "2026-12-17T14:21:03Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T14:21:03Z",
+     "score": "1:1",
+     "sets": [
+      "14:12",
+      "7:11",
+      "4:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13610228",
+    "match_date": "2026-12-17T14:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_355710",
+      "slug": "avraham-nazrin",
+      "name": "Avraham Nazrin",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_376999",
+      "slug": "volodymyr-kuzmych-4",
+      "name": "Володимир Кузмич",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "14:12"
+     },
+     {
+      "type": "2",
+      "value": "7:11"
+     },
+     {
+      "type": "3",
+      "value": "4:2"
+     }
+    ],
+    "slug": "17-12-2026-avraham-nazrin-volodymyr-kuzmych",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_dn1m15bg1ypeqoe": {
+   "sport": "ice-hockey",
+   "league": "Чемпионат Казахстана",
+   "teams": "Бейбарыс - Алматы",
+   "first_seen": "2026-12-17T14:21:03Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T14:21:03Z",
+     "score": "2:1",
+     "sets": [
+      "2:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dn1m15bg1ypeqoe",
+    "match_date": "2026-12-17T14:00:00.000000Z",
+    "teams": [
+     {
+      "id": "220326",
+      "slug": "hk-beibarys-atyrau-2",
+      "name": "Бейбарыс",
+      "short_name": "Бейбарыс",
+      "country": {
+       "slug": "kazakhstan",
+       "name": "Казахстан",
+       "name_gen_ru": "Казахстана",
+       "iso": "KAZ",
+       "logo": "https://static.scores24.live/upload/country/origin/a0e/831/47ed3a24f010600f002ad00d84543cd6ee.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/7de/97c/f5bafa9430e596984e32c575006834a620.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "388878",
+      "slug": "hc-almaty-2",
+      "name": "Алматы",
+      "short_name": "Алматы",
+      "country": {
+       "slug": "kazakhstan",
+       "name": "Казахстан",
+       "name_gen_ru": "Казахстана",
+       "iso": "KAZ",
+       "logo": "https://static.scores24.live/upload/country/origin/a0e/831/47ed3a24f010600f002ad00d84543cd6ee.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9b7/5fc/df86b1272d5d44f9c332e9da81b6c68533.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:1"
+     },
+     {
+      "type": "FT",
+      "value": "2:1"
+     }
+    ],
+    "slug": "17-12-2026-beibarys-atyrau-hc-almaty",
+    "sport_slug": "ice-hockey",
+    "league_slug": "vysshaya-league-2",
+    "unique_tournament_name": "Чемпионат Казахстана",
+    "unique_tournament": {
+     "name": "Чемпионат Казахстана",
+     "short_name": "Высшая лига",
+     "slug": "vysshaya-league-2",
+     "logo": "https://static.scores24.live/static/bk/froala/e44/59b/226f57f4e9390cd0ccb1d284e5f1351503.webp",
+     "isActual": false,
+     "country": {
+      "slug": "kazakhstan",
+      "name": "Казахстан",
+      "name_gen_ru": "Казахстана",
+      "iso": "KAZ"
+     }
+    },
+    "country": {
+     "slug": "kazakhstan",
+     "name": "Казахстан",
+     "name_gen_ru": "Казахстана",
+     "iso": "KAZ"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "480",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "77732582": {
+   "sport": "tennis",
+   "league": "UTR Оломоуц W03",
+   "teams": "Никола Добнерова - Адéла Кроисовá",
+   "first_seen": "2026-12-17T14:21:03Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T14:21:03Z",
+     "score": "0:1",
+     "sets": [
+      "5:7",
+      "2:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77732582",
+    "match_date": "2026-12-17T13:05:00.000000Z",
+    "teams": [
+     {
+      "id": "777530",
+      "slug": "nikola-daubnerova-3",
+      "name": "Никола Добнерова",
+      "short_name": "Добнерова",
+      "country": {
+       "slug": "slovakia",
+       "name": "Словакия",
+       "name_gen_ru": "Словакии",
+       "iso": "SVK",
+       "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "835918",
+      "slug": "ad-la-kroisov--1",
+      "name": "Адéла Кроисовá",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "5:7"
+     },
+     {
+      "type": "2",
+      "value": "2:1"
+     }
+    ],
+    "slug": "14-12-2026-daubnerova-nikola-kroisova-adela",
+    "sport_slug": "tennis",
+    "league_slug": "utr-olomouc-w03",
+    "unique_tournament_name": "UTR Оломоуц W03",
+    "unique_tournament": {
+     "name": "UTR Оломоуц W03",
+     "short_name": "",
+     "slug": "utr-olomouc-w03",
+     "sport_slug": "tennis",
+     "surface": "carpet_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_2y8m42tey9nvql0": {
+   "sport": "table-tennis",
+   "league": "Челленджер Серия ТТ",
+   "teams": "Даниэль Риндерер - Марлон Шпис",
+   "first_seen": "2026-12-17T14:21:03Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T14:21:03Z",
+     "score": "2:1",
+     "sets": [
+      "11:9",
+      "11:9",
+      "5:11",
+      "2:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m42tey9nvql0",
+    "match_date": "2026-12-17T14:00:00.000000Z",
+    "teams": [
+     {
+      "id": "359570",
+      "slug": "daniel-rinderer",
+      "name": "Даниэль Риндерер",
+      "short_name": "Риндерер",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "451779",
+      "slug": "marlon-spiess",
+      "name": "Марлон Шпис",
+      "short_name": "Шпис",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "11:9"
+     },
+     {
+      "type": "3",
+      "value": "5:11"
+     },
+     {
+      "type": "4",
+      "value": "2:0"
+     },
+     {
+      "type": "FT",
+      "value": "2:1"
+     }
+    ],
+    "slug": "17-12-2026-daniel-rinderer-marlon-spiess",
+    "sport_slug": "table-tennis",
+    "league_slug": "challenger-series-tt",
+    "unique_tournament_name": "Челленджер Серия ТТ",
+    "unique_tournament": {
+     "name": "Челленджер Серия ТТ",
+     "short_name": "",
+     "slug": "challenger-series-tt",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "germany",
+      "name": "Германия",
+      "iso": "DEU"
+     }
+    },
+    "country": {
+     "slug": "germany",
+     "name": "Германия",
+     "iso": "DEU",
+     "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -49428,14 +50195,14 @@
  },
  "stats": {
   "alive": 3,
-  "dead": 497,
+  "dead": 501,
   "other": 13,
   "fulfilled": 4,
   "late": 59,
-  "ghost": 46,
+  "ghost": 47,
   "verify_ok": 0,
   "verify_fail": 15,
-  "cycles": 63,
+  "cycles": 64,
   "broken": 4,
   "tennis_dead": 0
  },
