@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797481681
+  "last": 1797484421
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -39744,262 +39744,6 @@
     }
    }
   },
-  "ts_965mknb0zypnm1g": {
-   "sport": "ice-hockey",
-   "league": "Западная хоккейная лига",
-   "teams": "Эверетт Сильвертипс - Калгари Хитмен",
-   "first_seen": "2026-12-17T03:47:13Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-17T03:47:13Z",
-     "score": "2:0",
-     "sets": [
-      "2:0"
-     ],
-     "live": true
-    },
-    {
-     "ts": "2026-12-17T04:28:01Z",
-     "score": "4:1",
-     "sets": [
-      "2:0",
-      "2:1"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ts_965mknb0zypnm1g",
-    "match_date": "2026-12-17T03:05:00.000000Z",
-    "teams": [
-     {
-      "id": "285951",
-      "slug": "everett-silvertips-30329",
-      "name": "Эверетт Сильвертипс",
-      "short_name": "Эверетт",
-      "country": {
-       "slug": "canada",
-       "name": "Канада",
-       "name_gen_ru": "Канады",
-       "iso": "CAN",
-       "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/38b/6a2/b4f1351f2cd3f989ed67dcfe4578872714.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "285323",
-      "slug": "calgary-hitmen",
-      "name": "Калгари Хитмен",
-      "short_name": "Калгари",
-      "country": {
-       "slug": "canada",
-       "name": "Канада",
-       "name_gen_ru": "Канады",
-       "iso": "CAN",
-       "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/e71/25f/a30aee08b59369b019ecbc672f022aa744.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "4:1",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "2:0"
-     },
-     {
-      "type": "2",
-      "value": "2:1"
-     },
-     {
-      "type": "FT",
-      "value": "4:1"
-     }
-    ],
-    "slug": "17-12-2026-everett-silvertips-calgary-hitmen",
-    "sport_slug": "ice-hockey",
-    "league_slug": "canada-whl",
-    "unique_tournament_name": "Западная хоккейная лига",
-    "unique_tournament": {
-     "name": "Западная хоккейная лига",
-     "short_name": "Западная хоккейная лига",
-     "slug": "canada-whl",
-     "logo": "https://static.scores24.live/upload/tournament/origin/85b/b35/7bb1bc77a5c4524203efd9da863e358c16.png",
-     "isActual": false,
-     "country": {
-      "slug": "canada",
-      "name": "Канада",
-      "name_gen_ru": "Канады",
-      "iso": "CAN",
-      "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
-     }
-    },
-    "country": {
-     "slug": "canada",
-     "name": "Канада",
-     "name_gen_ru": "Канады",
-     "iso": "CAN",
-     "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
-    },
-    "status": {
-     "code": 2,
-     "name": "2-ой период"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": "60",
-    "has_trends": true,
-    "has_prediction": true,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
-     "set1": []
-    }
-   }
-  },
-  "ts_n54ql7tplgxervy": {
-   "sport": "basketball",
-   "league": "NCAA Женщины, Регулярный Сезон",
-   "teams": "USC Women - Майами Харрикейнс (Ж)",
-   "first_seen": "2026-12-17T03:47:13Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-17T03:47:13Z",
-     "score": "36:25",
-     "sets": [
-      "21:16",
-      "15:9"
-     ],
-     "live": true
-    },
-    {
-     "ts": "2026-12-17T04:28:01Z",
-     "score": "59:43",
-     "sets": [
-      "21:16",
-      "15:11",
-      "18:10",
-      "5:6"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ts_n54ql7tplgxervy",
-    "match_date": "2026-12-17T02:30:00.000000Z",
-    "teams": [
-     {
-      "id": "ts_l5ergyto4p1r8k0",
-      "slug": "usc-women-26",
-      "name": "USC Women",
-      "short_name": "USC (w)",
-      "country": {
-       "slug": "world",
-       "name": "Мир",
-       "iso": "WLD",
-       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
-      },
-      "logo": "https://img.thesports.com/basketball/team/ebc9403d864786f2b469fd9683f0b8a8.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "F"
-     },
-     {
-      "id": "248485",
-      "slug": "miami-florida-hurricanes-56636",
-      "name": "Майами Харрикейнс (Ж)",
-      "short_name": "",
-      "country": {
-       "slug": "usa",
-       "name": "США",
-       "name_gen_ru": "США",
-       "iso": "USA",
-       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/e38/44a/0d44aea35fe4082c0febe01f5d713fca21.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "F"
-     }
-    ],
-    "result_score": "59:43",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "21:16"
-     },
-     {
-      "type": "2",
-      "value": "15:11"
-     },
-     {
-      "type": "3",
-      "value": "18:10"
-     },
-     {
-      "type": "4",
-      "value": "5:6"
-     },
-     {
-      "type": "FT",
-      "value": "59:43"
-     }
-    ],
-    "slug": "17-12-2026-usc-women-miami-florida-women",
-    "sport_slug": "basketball",
-    "league_slug": "ncaa-women-1",
-    "unique_tournament_name": "NCAA Женщины, Регулярный Сезон",
-    "unique_tournament": {
-     "name": "NCAA Женщины, Регулярный Сезон",
-     "short_name": "NCAA Женщины, Регулярный Сезон",
-     "slug": "ncaa-women-1",
-     "logo": "https://static.scores24.live/upload/tournament/origin/28b/039/784c42dfa89e5361d154a26bf092c7f337.png",
-     "isActual": false,
-     "country": {
-      "slug": "usa",
-      "name": "США",
-      "name_gen_ru": "США",
-      "iso": "USA"
-     }
-    },
-    "country": {
-     "slug": "usa",
-     "name": "США",
-     "name_gen_ru": "США",
-     "iso": "USA"
-    },
-    "status": {
-     "code": 16,
-     "name": "4-я четверть"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": "06:11",
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [
-      {
-       "type": "fouls",
-       "teamA": 0,
-       "teamB": 0
-      }
-     ],
-     "set1": []
-    }
-   }
-  },
   "ba_13605531": {
    "sport": "table-tennis",
    "league": "Сетка Кап",
@@ -41301,6 +41045,769 @@
      ]
     }
    }
+  },
+  "ba_13605625": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Артем Деревинскии - Никита Фиялко",
+   "first_seen": "2026-12-17T05:13:41Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T05:13:41Z",
+     "score": "1:0",
+     "sets": [
+      "11:5",
+      "6:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13605625",
+    "match_date": "2026-12-17T05:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_328893",
+      "slug": "artem-derevinskii-1",
+      "name": "Артем Деревинскии",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "726673",
+      "slug": "mykyta-fiialko",
+      "name": "Никита Фиялко",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:5"
+     },
+     {
+      "type": "2",
+      "value": "6:11"
+     }
+    ],
+    "slug": "17-12-2026-artem-derevinskii-mykyta-fomin",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13605519": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Серхии Хандецкии - Даниил Ус",
+   "first_seen": "2026-12-17T05:13:41Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T05:13:41Z",
+     "score": "2:1",
+     "sets": [
+      "3:11",
+      "11:9",
+      "17:15",
+      "9:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13605519",
+    "match_date": "2026-12-17T04:55:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_330070",
+      "slug": "serhii-khandetskyi",
+      "name": "Серхии Хандецкии",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_1070032",
+      "slug": "danylo-us",
+      "name": "Даниил Ус",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "3:11"
+     },
+     {
+      "type": "2",
+      "value": "11:9"
+     },
+     {
+      "type": "3",
+      "value": "17:15"
+     },
+     {
+      "type": "4",
+      "value": "9:11"
+     }
+    ],
+    "slug": "17-12-2026-serhii-khandetskyi-danylo-us",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "77728784": {
+   "sport": "tennis",
+   "league": "UTR PTT Phan Thiet Men 05",
+   "teams": "Матс Бредшнайдер - Жессе Де Ягер",
+   "first_seen": "2026-12-17T05:13:41Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T05:13:41Z",
+     "score": "1:0",
+     "sets": [
+      "6:1",
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77728784",
+    "match_date": "2026-12-17T04:15:00.000000Z",
+    "teams": [
+     {
+      "id": "1007897",
+      "slug": "bredschneijder-mats",
+      "name": "Матс Бредшнайдер",
+      "short_name": "Бредшнайдер",
+      "country": {
+       "slug": "netherlands",
+       "name": "Нидерланды",
+       "name_gen_ru": "Нидерландов",
+       "iso": "NLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b7c/60c/517a7b53ada43c487aa31fcc793f19cff1.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "739651",
+      "slug": "jesse-de-jager-1",
+      "name": "Жессе Де Ягер",
+      "country": {
+       "slug": "netherlands",
+       "name": "Нидерланды",
+       "name_gen_ru": "Нидерландов",
+       "iso": "NLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b7c/60c/517a7b53ada43c487aa31fcc793f19cff1.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:1"
+     },
+     {
+      "type": "2",
+      "value": "1:0"
+     }
+    ],
+    "slug": "14-12-2026-bredschneijder-mats-de-jager-jesse",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-phan-thiet-men-05-",
+    "unique_tournament_name": "UTR PTT Phan Thiet Men 05",
+    "unique_tournament": {
+     "name": "UTR PTT Phan Thiet Men 05",
+     "short_name": "",
+     "slug": "utr-ptt-phan-thiet-men-05-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "40",
+     "away_score": "A"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "77727984": {
+   "sport": "tennis",
+   "league": "UTR PTT Phan Thiet Women 02",
+   "teams": "Александра Дьокич - Азуса Ишии",
+   "first_seen": "2026-12-17T05:13:41Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T05:13:41Z",
+     "score": "0:1",
+     "sets": [
+      "3:6",
+      "0:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77727984",
+    "match_date": "2026-12-17T04:00:00.000000Z",
+    "teams": [
+     {
+      "id": "1239015",
+      "slug": "djokic-aleksandra",
+      "name": "Александра Дьокич",
+      "short_name": "Дьокич",
+      "country": {
+       "slug": "serbia",
+       "name": "Сербия",
+       "iso": "SRB"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "1067162",
+      "slug": "ishii-azusa",
+      "name": "Азуса Ишии",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e90/8de/364d54346683928e528bd5157635c41115.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "3:6"
+     },
+     {
+      "type": "2",
+      "value": "0:2"
+     }
+    ],
+    "slug": "14-12-2026-djokic-aleksandra-ishii-azusa",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-phan-thiet-women-02-",
+    "unique_tournament_name": "UTR PTT Phan Thiet Women 02",
+    "unique_tournament": {
+     "name": "UTR PTT Phan Thiet Women 02",
+     "short_name": "",
+     "slug": "utr-ptt-phan-thiet-women-02-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "40",
+     "away_score": "30"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "77653322": {
+   "sport": "tennis",
+   "league": "Челленджер Нонтхабури 4",
+   "teams": "Хироки Мория - Праджвал Дев",
+   "first_seen": "2026-12-17T05:13:41Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T05:13:41Z",
+     "score": "1:0",
+     "sets": [
+      "6:4",
+      "4:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77653322",
+    "match_date": "2026-12-17T04:00:00.000000Z",
+    "teams": [
+     {
+      "id": "32466",
+      "slug": "moriya-hiroki",
+      "name": "Хироки Мория",
+      "short_name": "Мория",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/796/30c/c9838621cc2ecd0ba058fe4834c9cddb19.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "193912",
+      "slug": "dev-s-d-prajwal",
+      "name": "Праджвал Дев",
+      "short_name": "Дев",
+      "country": {
+       "slug": "india",
+       "name": "Индия",
+       "name_gen_ru": "Индии",
+       "iso": "IND",
+       "logo": "https://static.scores24.live/upload/country/origin/882/69b/1ab52fd616a4dac1cd65b7609eec6d4d8c.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/928/f44/d64a13089119ff2a20397dc54c2fb3340e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:4"
+     },
+     {
+      "type": "2",
+      "value": "4:1"
+     }
+    ],
+    "slug": "16-12-2026-moriya-hiroki-dev-s-d-prajwal",
+    "sport_slug": "tennis",
+    "league_slug": "atp-challenger-nonthaburi-4-thailand-men-singles",
+    "unique_tournament_name": "Челленджер Нонтхабури 4",
+    "unique_tournament": {
+     "name": "Челленджер Нонтхабури 4",
+     "short_name": "Челленджер Нонтхабури 4",
+     "slug": "atp-challenger-nonthaburi-4-thailand-men-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/e77/202/dbc5a82cf4c2ecf6c375416222d73fea88.webp",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": false,
+     "country": {
+      "slug": "challenger_singles",
+      "name": "Челленджер",
+      "iso": "T_CHLS"
+     }
+    },
+    "country": {
+     "slug": "challenger_singles",
+     "name": "Челленджер",
+     "iso": "T_CHLS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "77727960": {
+   "sport": "tennis",
+   "league": "UTR PTT Phan Thiet Women 02",
+   "teams": "Александра Матева - Изабела Хайнцова",
+   "first_seen": "2026-12-17T05:13:41Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T05:13:41Z",
+     "score": "0:1",
+     "sets": [
+      "3:6",
+      "0:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77727960",
+    "match_date": "2026-12-17T04:00:00.000000Z",
+    "teams": [
+     {
+      "id": "833342",
+      "slug": "aleksandra-mateva",
+      "name": "Александра Матева",
+      "short_name": "Матева",
+      "country": {
+       "slug": "bulgaria",
+       "name": "Болгария",
+       "name_gen_ru": "Болгарии",
+       "iso": "BGR",
+       "logo": "https://static.scores24.live/upload/country/origin/d27/261/dce13b644755c03245348ad2318b301004.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "496374",
+      "slug": "izabela-heinzova",
+      "name": "Изабела Хайнцова",
+      "short_name": "Хеинзова",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "3:6"
+     },
+     {
+      "type": "2",
+      "value": "0:2"
+     }
+    ],
+    "slug": "14-12-2026-mateva-aleksandra-heinzova-izabela",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-phan-thiet-women-02-",
+    "unique_tournament_name": "UTR PTT Phan Thiet Women 02",
+    "unique_tournament": {
+     "name": "UTR PTT Phan Thiet Women 02",
+     "short_name": "",
+     "slug": "utr-ptt-phan-thiet-women-02-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "30"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "77728762": {
+   "sport": "tennis",
+   "league": "UTR PTT Phan Thiet Men 05",
+   "teams": "Кристян Тумбас Кажго - Милос Микович",
+   "first_seen": "2026-12-17T05:13:41Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T05:13:41Z",
+     "score": "0:1",
+     "sets": [
+      "1:6",
+      "2:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77728762",
+    "match_date": "2026-12-17T04:05:00.000000Z",
+    "teams": [
+     {
+      "id": "799404",
+      "slug": "tumbas-kajgo-kristian",
+      "name": "Кристян Тумбас Кажго",
+      "short_name": "Тумбас Кажго",
+      "country": {
+       "slug": "croatia",
+       "name": "Хорватия",
+       "name_gen_ru": "Хорватии",
+       "iso": "HRV",
+       "logo": "https://static.scores24.live/upload/country/origin/b56/df6/03afaaae501f775f7612707e97a602dc12.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "810718",
+      "slug": "milos-mikovic",
+      "name": "Милос Микович",
+      "short_name": "Микович",
+      "country": {
+       "slug": "serbia",
+       "name": "Сербия",
+       "name_gen_ru": "Сербии",
+       "iso": "SRB",
+       "logo": "https://static.scores24.live/upload/country/origin/bed/553/23b66fdd9333d406e9a13b93012f918058.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:6"
+     },
+     {
+      "type": "2",
+      "value": "2:2"
+     }
+    ],
+    "slug": "14-12-2026-tumbas-kajgo-kristian-mikovic-milos",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-phan-thiet-men-05-",
+    "unique_tournament_name": "UTR PTT Phan Thiet Men 05",
+    "unique_tournament": {
+     "name": "UTR PTT Phan Thiet Men 05",
+     "short_name": "",
+     "slug": "utr-ptt-phan-thiet-men-05-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "30",
+     "away_score": "15"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -41332,14 +41839,14 @@
  },
  "stats": {
   "alive": 3,
-  "dead": 452,
+  "dead": 454,
   "other": 13,
   "fulfilled": 4,
   "late": 49,
-  "ghost": 35,
+  "ghost": 39,
   "verify_ok": 0,
   "verify_fail": 15,
-  "cycles": 51,
+  "cycles": 52,
   "broken": 3,
   "tennis_dead": 0
  },
