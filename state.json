@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797477062
+  "last": 1797479233
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -37787,128 +37787,6 @@
     }
    }
   },
-  "ts_dj2ry0bpow3kq1z": {
-   "sport": "ice-hockey",
-   "league": "НХЛ",
-   "teams": "Анахайм Дакс - Ванкувер Кэнакс",
-   "first_seen": "2026-12-17T02:27:45Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-17T02:27:45Z",
-     "score": "0:0",
-     "sets": [
-      "0:0"
-     ],
-     "live": true
-    },
-    {
-     "ts": "2026-12-17T03:11:02Z",
-     "score": "1:1",
-     "sets": [
-      "1:1",
-      "0:0"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ts_dj2ry0bpow3kq1z",
-    "match_date": "2026-12-17T02:00:00.000000Z",
-    "teams": [
-     {
-      "id": "3675",
-      "slug": "anaheim-ducks",
-      "name": "Анахайм Дакс",
-      "short_name": "Анахайм",
-      "country": {
-       "slug": "usa",
-       "name": "США",
-       "name_gen_ru": "США",
-       "iso": "USA",
-       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/ea7/85f/50e9ffc0c4eb49043c013940850cf97b39.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "3692",
-      "slug": "vancouver-canucks",
-      "name": "Ванкувер Кэнакс",
-      "short_name": "Ванкувер",
-      "country": {
-       "slug": "usa",
-       "name": "США",
-       "name_gen_ru": "США",
-       "iso": "USA",
-       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/a3b/99e/7371af7c6bea1d159ebfef1241d0c2ac0d.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "1:1",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "1:1"
-     },
-     {
-      "type": "2",
-      "value": "0:0"
-     },
-     {
-      "type": "FT",
-      "value": "1:1"
-     }
-    ],
-    "slug": "16-12-2026-anaheim-ducks-vancouver-canucks",
-    "sport_slug": "ice-hockey",
-    "league_slug": "usa-nhl",
-    "unique_tournament_name": "НХЛ",
-    "unique_tournament": {
-     "name": "НХЛ",
-     "short_name": "НХЛ",
-     "slug": "usa-nhl",
-     "logo": "https://static.scores24.live/upload/tournament/origin/31f/e46/687aeaf91d3be4acbe7381d373f917e476.png",
-     "level": 1,
-     "isActual": true,
-     "country": {
-      "slug": "usa",
-      "name": "США",
-      "name_gen_ru": "США",
-      "iso": "USA",
-      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
-     }
-    },
-    "country": {
-     "slug": "usa",
-     "name": "США",
-     "name_gen_ru": "США",
-     "iso": "USA",
-     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
-    },
-    "status": {
-     "code": 30,
-     "name": "Перерыв"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": true,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
-     "set1": []
-    }
-   }
-  },
   "ts_l7oqd2bxpvzyr51": {
    "sport": "ice-hockey",
    "league": "НХЛ",
@@ -39865,6 +39743,1134 @@
      "set1": []
     }
    }
+  },
+  "ba_13605478": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Никита Фиялко - Vadym Slabyshev",
+   "first_seen": "2026-12-17T03:47:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T03:47:13Z",
+     "score": "0:2",
+     "sets": [
+      "9:11",
+      "6:11",
+      "6:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13605478",
+    "match_date": "2026-12-17T03:35:00.000000Z",
+    "teams": [
+     {
+      "id": "726673",
+      "slug": "mykyta-fiialko",
+      "name": "Никита Фиялко",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_1331031",
+      "slug": "vadym-slabyshev",
+      "name": "Vadym Slabyshev",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "6:11"
+     },
+     {
+      "type": "3",
+      "value": "6:5"
+     }
+    ],
+    "slug": "17-12-2026-mykyta-fomin-vadym-slabyshev",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_965mknb0zypnm1g": {
+   "sport": "ice-hockey",
+   "league": "Западная хоккейная лига",
+   "teams": "Эверетт Сильвертипс - Калгари Хитмен",
+   "first_seen": "2026-12-17T03:47:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T03:47:13Z",
+     "score": "2:0",
+     "sets": [
+      "2:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mknb0zypnm1g",
+    "match_date": "2026-12-17T03:05:00.000000Z",
+    "teams": [
+     {
+      "id": "285951",
+      "slug": "everett-silvertips-30329",
+      "name": "Эверетт Сильвертипс",
+      "short_name": "Эверетт",
+      "country": {
+       "slug": "canada",
+       "name": "Канада",
+       "name_gen_ru": "Канады",
+       "iso": "CAN",
+       "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/38b/6a2/b4f1351f2cd3f989ed67dcfe4578872714.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "285323",
+      "slug": "calgary-hitmen",
+      "name": "Калгари Хитмен",
+      "short_name": "Калгари",
+      "country": {
+       "slug": "canada",
+       "name": "Канада",
+       "name_gen_ru": "Канады",
+       "iso": "CAN",
+       "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e71/25f/a30aee08b59369b019ecbc672f022aa744.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:0"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "17-12-2026-everett-silvertips-calgary-hitmen",
+    "sport_slug": "ice-hockey",
+    "league_slug": "canada-whl",
+    "unique_tournament_name": "Западная хоккейная лига",
+    "unique_tournament": {
+     "name": "Западная хоккейная лига",
+     "short_name": "Западная хоккейная лига",
+     "slug": "canada-whl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/85b/b35/7bb1bc77a5c4524203efd9da863e358c16.png",
+     "isActual": false,
+     "country": {
+      "slug": "canada",
+      "name": "Канада",
+      "name_gen_ru": "Канады",
+      "iso": "CAN",
+      "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+     }
+    },
+    "country": {
+     "slug": "canada",
+     "name": "Канада",
+     "name_gen_ru": "Канады",
+     "iso": "CAN",
+     "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_n54ql7tplgxervy": {
+   "sport": "basketball",
+   "league": "NCAA Женщины, Регулярный Сезон",
+   "teams": "USC Women - Майами Харрикейнс (Ж)",
+   "first_seen": "2026-12-17T03:47:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T03:47:13Z",
+     "score": "36:25",
+     "sets": [
+      "21:16",
+      "15:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54ql7tplgxervy",
+    "match_date": "2026-12-17T02:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_l5ergyto4p1r8k0",
+      "slug": "usc-women-26",
+      "name": "USC Women",
+      "short_name": "USC (w)",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/ebc9403d864786f2b469fd9683f0b8a8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "248485",
+      "slug": "miami-florida-hurricanes-56636",
+      "name": "Майами Харрикейнс (Ж)",
+      "short_name": "",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e38/44a/0d44aea35fe4082c0febe01f5d713fca21.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "36:25",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "21:16"
+     },
+     {
+      "type": "2",
+      "value": "15:9"
+     },
+     {
+      "type": "FT",
+      "value": "36:25"
+     }
+    ],
+    "slug": "17-12-2026-usc-women-miami-florida-women",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-women-1",
+    "unique_tournament_name": "NCAA Женщины, Регулярный Сезон",
+    "unique_tournament": {
+     "name": "NCAA Женщины, Регулярный Сезон",
+     "short_name": "NCAA Женщины, Регулярный Сезон",
+     "slug": "ncaa-women-1",
+     "logo": "https://static.scores24.live/upload/tournament/origin/28b/039/784c42dfa89e5361d154a26bf092c7f337.png",
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13605531": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Дмитрий Щегельский - Vitalii Krokhmal",
+   "first_seen": "2026-12-17T03:47:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T03:47:13Z",
+     "score": "1:2",
+     "sets": [
+      "5:11",
+      "11:8",
+      "5:11",
+      "1:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13605531",
+    "match_date": "2026-12-17T03:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_950489",
+      "slug": "dmytro-shchegelskyi",
+      "name": "Дмитрий Щегельский",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1278109",
+      "slug": "vitalii-krokhmal",
+      "name": "Vitalii Krokhmal",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "5:11"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     },
+     {
+      "type": "3",
+      "value": "5:11"
+     },
+     {
+      "type": "4",
+      "value": "1:4"
+     }
+    ],
+    "slug": "17-12-2026-dmytro-shchegelskyi-vitalii-krokhmal",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_3glrwetg2g81rdy": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Франтишек Бриза - Ян Варцл Младший",
+   "first_seen": "2026-12-17T03:47:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T03:47:13Z",
+     "score": "1:2",
+     "sets": [
+      "6:11",
+      "11:7",
+      "11:13",
+      "3:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwetg2g81rdy",
+    "match_date": "2026-12-17T03:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_807181",
+      "slug": "frantisek-briza",
+      "name": "Франтишек Бриза",
+      "short_name": "Бриза",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_y0or53tw740mwzv",
+      "slug": "varcl-jan-jr-3",
+      "name": "Ян Варцл Младший",
+      "short_name": "Варцл",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:11"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     },
+     {
+      "type": "3",
+      "value": "11:13"
+     },
+     {
+      "type": "4",
+      "value": "3:6"
+     },
+     {
+      "type": "FT",
+      "value": "1:2"
+     }
+    ],
+    "slug": "17-12-2026-frantisek-briza-jan-varcl-jr",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l5erg0t7x7d4q8k": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Chlebecek, Marek - Zmuda Petr",
+   "first_seen": "2026-12-17T03:47:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T03:47:13Z",
+     "score": "2:2",
+     "sets": [
+      "3:11",
+      "11:3",
+      "6:11",
+      "11:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5erg0t7x7d4q8k",
+    "match_date": "2026-12-17T03:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_23xmvet33901qg8",
+      "slug": "chlebecek-marek",
+      "name": "Chlebecek, Marek",
+      "short_name": "Chlebecek, Marek",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_y39mppt3j4ggmoj",
+      "slug": "zmuda-petr",
+      "name": "Zmuda Petr",
+      "short_name": "Z.Petr",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "3:11"
+     },
+     {
+      "type": "2",
+      "value": "11:3"
+     },
+     {
+      "type": "3",
+      "value": "6:11"
+     },
+     {
+      "type": "4",
+      "value": "11:9"
+     },
+     {
+      "type": "FT",
+      "value": "2:2"
+     }
+    ],
+    "slug": "17-12-2026-marek-chlebecek-zmuda-petr",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13605574": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Володимир Коробко - Ярослав Тебенко",
+   "first_seen": "2026-12-17T03:47:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T03:47:13Z",
+     "score": "2:2",
+     "sets": [
+      "10:12",
+      "11:5",
+      "11:6",
+      "8:11",
+      "11:13"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13605574",
+    "match_date": "2026-12-17T03:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_377353",
+      "slug": "volodymyr-korobko-4",
+      "name": "Володимир Коробко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_355265",
+      "slug": "yaroslav-tebenko",
+      "name": "Ярослав Тебенко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "10:12"
+     },
+     {
+      "type": "2",
+      "value": "11:5"
+     },
+     {
+      "type": "3",
+      "value": "11:6"
+     },
+     {
+      "type": "4",
+      "value": "8:11"
+     },
+     {
+      "type": "5",
+      "value": "11:13"
+     }
+    ],
+    "slug": "17-12-2026-volodymyr-korobko-yaroslav-tebenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "77746058": {
+   "sport": "tennis",
+   "league": "UTR PTT Newport Beach Men 30",
+   "teams": "Nguyen, Andy - Эндрю Хайдук II",
+   "first_seen": "2026-12-17T03:47:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T03:47:13Z",
+     "score": "1:0",
+     "sets": [
+      "6:2",
+      "2:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77746058",
+    "match_date": "2026-12-17T02:40:00.000000Z",
+    "teams": [
+     {
+      "id": "1242865",
+      "slug": "nguyen-andy",
+      "name": "Nguyen, Andy",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "iso": "USA"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1218031",
+      "slug": "hayduke-ii-andrew",
+      "name": "Эндрю Хайдук II",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "iso": "USA"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:2"
+     },
+     {
+      "type": "2",
+      "value": "2:1"
+     }
+    ],
+    "slug": "15-12-2026-nguyen-andy-hayduke-ii-andrew",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-newport-beach-men-30-",
+    "unique_tournament_name": "UTR PTT Newport Beach Men 30",
+    "unique_tournament": {
+     "name": "UTR PTT Newport Beach Men 30",
+     "short_name": "",
+     "slug": "utr-ptt-newport-beach-men-30-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "15",
+     "away_score": "15"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "77745916": {
+   "sport": "tennis",
+   "league": "UTR PTT Newport Beach Women 30",
+   "teams": "Жессика Бернэйлс - Анастасия Гречкина",
+   "first_seen": "2026-12-17T03:47:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T03:47:13Z",
+     "score": "1:0",
+     "sets": [
+      "6:4",
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77745916",
+    "match_date": "2026-12-17T02:30:00.000000Z",
+    "teams": [
+     {
+      "id": "842922",
+      "slug": "jessica-bernales",
+      "name": "Жессика Бернэйлс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "833330",
+      "slug": "anastasia-grechkina",
+      "name": "Анастасия Гречкина",
+      "short_name": "Гречкина",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a85/0e7/d19f5370a21ea9167579204c7a7f2d259a.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:4"
+     },
+     {
+      "type": "2",
+      "value": "1:1"
+     }
+    ],
+    "slug": "15-12-2026-bernales-jessica-grechkina-anastasia",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-newport-beach-women-30-",
+    "unique_tournament_name": "UTR PTT Newport Beach Women 30",
+    "unique_tournament": {
+     "name": "UTR PTT Newport Beach Women 30",
+     "short_name": "",
+     "slug": "utr-ptt-newport-beach-women-30-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "A",
+     "away_score": "40"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y39mp9bol1k5roj": {
+   "sport": "ice-hockey",
+   "league": "АХЛ",
+   "teams": "Бейкерсфилд Кондорс - Хендерсон Силвер Найтс",
+   "first_seen": "2026-12-17T03:47:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T03:47:13Z",
+     "score": "3:3",
+     "sets": [
+      "3:3",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mp9bol1k5roj",
+    "match_date": "2026-12-17T02:40:00.000000Z",
+    "teams": [
+     {
+      "id": "45182",
+      "slug": "bakersfield-condors",
+      "name": "Бейкерсфилд Кондорс",
+      "short_name": "Бейкерсфилд ",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/eb7/553/b6388278586a62a5632b0ed78349d26d5f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "771360",
+      "slug": "henderson-silver-knights-2",
+      "name": "Хендерсон Силвер Найтс",
+      "short_name": "Хендерсон ",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a81/60f/470a8cd1735b9aed0cf6d8fde6a1135428.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "3:3",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "3:3"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "3:3"
+     }
+    ],
+    "slug": "17-12-2026-bakersfield-condors-henderson-silver-knights",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-ahl",
+    "unique_tournament_name": "АХЛ",
+    "unique_tournament": {
+     "name": "АХЛ",
+     "short_name": "АХЛ",
+     "slug": "usa-ahl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/1ee/207/f3f39bbe522a8d2529029023f87597fa62.png",
+     "level": 2,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 2,
+     "name": "2-ой период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "960",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 10,
+       "teamB": 20
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 10,
+       "teamB": 18
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -39896,14 +40902,14 @@
  },
  "stats": {
   "alive": 3,
-  "dead": 449,
+  "dead": 452,
   "other": 13,
   "fulfilled": 4,
-  "late": 44,
-  "ghost": 33,
+  "late": 47,
+  "ghost": 35,
   "verify_ok": 0,
   "verify_fail": 15,
-  "cycles": 49,
+  "cycles": 50,
   "broken": 3,
   "tennis_dead": 0
  },
