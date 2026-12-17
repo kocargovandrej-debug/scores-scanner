@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797517263
+  "last": 1797519865
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -50164,6 +50164,1109 @@
      "set1": []
     }
    }
+  },
+  "ts_pxwrxet08o09qyk": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Тибор Коленич - Патрик Клусачек",
+   "first_seen": "2026-12-17T15:04:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T15:04:25Z",
+     "score": "0:1",
+     "sets": [
+      "9:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrxet08o09qyk",
+    "match_date": "2026-12-17T15:00:00.000000Z",
+    "teams": [
+     {
+      "id": "881507",
+      "slug": "tibor-kolenic",
+      "name": "Тибор Коленич",
+      "short_name": "Коленич",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_pxwrxetg1od7qyk",
+      "slug": "klusacek-patrik",
+      "name": "Патрик Клусачек",
+      "short_name": "Klusacek, Patrik",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "17-12-2026-tibor-kolenic-patrik-klusacek",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13610153": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Павло Чиж - Дмитрий Беланчик",
+   "first_seen": "2026-12-17T15:04:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T15:04:25Z",
+     "score": "0:1",
+     "sets": [
+      "9:11",
+      "11:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13610153",
+    "match_date": "2026-12-17T14:55:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_336583",
+      "slug": "pavlo-chyzh-2",
+      "name": "Павло Чиж",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_340456",
+      "slug": "dmitriy-belanchik-3",
+      "name": "Дмитрий Беланчик",
+      "short_name": "Беланчик",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "11:5"
+     }
+    ],
+    "slug": "17-12-2026-pavlo-chyzh-dmitriy-belanchik",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "gs_5_2657412": {
+   "sport": "tennis",
+   "league": "ITF Перу M25 Лима",
+   "teams": "Маурисио Эчазу - Ноа Лопес Черубиньо",
+   "first_seen": "2026-12-17T15:04:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T15:04:25Z",
+     "score": "0:1",
+     "sets": [
+      "1:6",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "gs_5_2657412",
+    "match_date": "2026-12-17T14:10:00.000000Z",
+    "teams": [
+     {
+      "id": "17037",
+      "slug": "echazu-mauricio",
+      "name": "Маурисио Эчазу",
+      "short_name": "Ехазу",
+      "country": {
+       "slug": "peru",
+       "name": "Перу",
+       "name_gen_ru": "Перу",
+       "iso": "PER",
+       "logo": "https://static.scores24.live/upload/country/origin/25e/939/94562722f9ae328919c91070f069d8b1ea.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1004551",
+      "slug": "lopez-cherubino-noah",
+      "name": "Ноа Лопес Черубиньо",
+      "short_name": "Лопес Черубиньо",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/d0e/ff0/99ad3f0e3bf32d5af467d347eac298d137.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:6"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "17-12-2026-m-echazu-n-lopez",
+    "sport_slug": "tennis",
+    "league_slug": "itf-m25-lima-peru-men-singles",
+    "unique_tournament_name": "ITF Перу M25 Лима",
+    "unique_tournament": {
+     "name": "ITF Перу M25 Лима",
+     "short_name": "ITF Перу M25 Лима",
+     "slug": "itf-m25-lima-peru-men-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/efa/18d/d4be97707a5402ec67b6de52ec7f2b9874.webp",
+     "surface": "red_clay",
+     "isActual": false,
+     "country": {
+      "slug": "itf-men-singles",
+      "name": "ITF мужчины",
+      "iso": "T_ITMS"
+     }
+    },
+    "country": {
+     "slug": "itf-men-singles",
+     "name": "ITF мужчины",
+     "iso": "T_ITMS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "77651834": {
+   "sport": "tennis",
+   "league": "Челленджер Блюменау",
+   "teams": "Гонсало Вильянуэва - Сантьяго Де Ла Фуэнте",
+   "first_seen": "2026-12-17T15:04:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T15:04:25Z",
+     "score": "0:1",
+     "sets": [
+      "4:6",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77651834",
+    "match_date": "2026-12-17T14:00:00.000000Z",
+    "teams": [
+     {
+      "id": "85877",
+      "slug": "villanueva-gonzalo",
+      "name": "Гонсало Вильянуэва",
+      "short_name": "Вильянуэва",
+      "country": {
+       "slug": "argentina",
+       "name": "Аргентина",
+       "name_gen_ru": "Аргентины",
+       "iso": "ARG",
+       "logo": "https://static.scores24.live/upload/country/origin/4ac/ae2/17ea234edc2be2ce84e9d0caf2ce542968.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/338/7b2/71363c22d5db6ac54828b11ebba7580316.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "441576",
+      "slug": "santiago-de-la-fuente-1",
+      "name": "Сантьяго Де Ла Фуэнте",
+      "short_name": "Де Ла Фуэнте",
+      "country": {
+       "slug": "argentina",
+       "name": "Аргентина",
+       "name_gen_ru": "Аргентины",
+       "iso": "ARG",
+       "logo": "https://static.scores24.live/upload/country/origin/4ac/ae2/17ea234edc2be2ce84e9d0caf2ce542968.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/980/186/3e5a092cca9548161e312af450cf7eab8e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "4:6"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "17-12-2026-villanueva-gonzalo-de-la-fuente-santiago",
+    "sport_slug": "tennis",
+    "league_slug": "atp-challenger-blumenau-brazil-men-singles-0",
+    "unique_tournament_name": "Челленджер Блюменау",
+    "unique_tournament": {
+     "name": "Челленджер Блюменау",
+     "short_name": "Бразилия, Блуменау",
+     "slug": "atp-challenger-blumenau-brazil-men-singles-0",
+     "sport_slug": "tennis",
+     "surface": "red_clay",
+     "isActual": false,
+     "country": {
+      "slug": "challenger_singles",
+      "name": "Челленджер",
+      "iso": "T_CHLS"
+     }
+    },
+    "country": {
+     "slug": "challenger_singles",
+     "name": "Челленджер",
+     "iso": "T_CHLS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "gs_5_2657333": {
+   "sport": "tennis",
+   "league": "ITF Перу M25 Лима",
+   "teams": "Валентино Гриппо - Мануел Плунгер",
+   "first_seen": "2026-12-17T15:04:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T15:04:25Z",
+     "score": "0:1",
+     "sets": [
+      "2:6",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "gs_5_2657333",
+    "match_date": "2026-12-17T14:10:00.000000Z",
+    "teams": [
+     {
+      "id": "1078952",
+      "slug": "grippo-valentino",
+      "name": "Валентино Гриппо",
+      "short_name": "Гриппо",
+      "country": {
+       "slug": "argentina",
+       "name": "Аргентина",
+       "name_gen_ru": "Аргентины",
+       "iso": "ARG",
+       "logo": "https://static.scores24.live/upload/country/origin/4ac/ae2/17ea234edc2be2ce84e9d0caf2ce542968.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "960119",
+      "slug": "plunger-manuel-1",
+      "name": "Мануел Плунгер",
+      "short_name": "Плунгер",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:6"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "17-12-2026-v-grippo-m-plunger",
+    "sport_slug": "tennis",
+    "league_slug": "itf-m25-lima-peru-men-singles",
+    "unique_tournament_name": "ITF Перу M25 Лима",
+    "unique_tournament": {
+     "name": "ITF Перу M25 Лима",
+     "short_name": "ITF Перу M25 Лима",
+     "slug": "itf-m25-lima-peru-men-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/efa/18d/d4be97707a5402ec67b6de52ec7f2b9874.webp",
+     "surface": "red_clay",
+     "isActual": false,
+     "country": {
+      "slug": "itf-men-singles",
+      "name": "ITF мужчины",
+      "iso": "T_ITMS"
+     }
+    },
+    "country": {
+     "slug": "itf-men-singles",
+     "name": "ITF мужчины",
+     "iso": "T_ITMS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "15"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "77651828": {
+   "sport": "tennis",
+   "league": "Челленджер Блюменау",
+   "teams": "Сантьяго Фа Родригес Таверна - Федерико Агилар Кардосо",
+   "first_seen": "2026-12-17T15:04:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T15:04:25Z",
+     "score": "1:0",
+     "sets": [
+      "7:5",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77651828",
+    "match_date": "2026-12-17T14:00:00.000000Z",
+    "teams": [
+     {
+      "id": "185434",
+      "slug": "rodriguez-taverna-santiago-fa",
+      "name": "Сантьяго Фа Родригес Таверна",
+      "short_name": "Таверна",
+      "country": {
+       "slug": "argentina",
+       "name": "Аргентина",
+       "name_gen_ru": "Аргентины",
+       "iso": "ARG",
+       "logo": "https://static.scores24.live/upload/country/origin/4ac/ae2/17ea234edc2be2ce84e9d0caf2ce542968.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/0bf/078/fa1bebe1cc214a7ff53c9c89eb6a71b104.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "225092",
+      "slug": "aguilar-federico-juan",
+      "name": "Федерико Агилар Кардосо",
+      "short_name": "Агилар Кардосо",
+      "country": {
+       "slug": "uruguay",
+       "name": "Уругвай",
+       "name_gen_ru": "Уругвая",
+       "iso": "URY",
+       "logo": "https://static.scores24.live/upload/country/origin/7ac/cee/12f56abbd472ea48f7aabc8d6af68aadd4.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/63e/0ec/b43a69bf6fc77fbb16e485f5930c7e3522.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:5"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "16-12-2026-rodriguez-taverna-santiago-aguilar-cardozo-federico",
+    "sport_slug": "tennis",
+    "league_slug": "atp-challenger-blumenau-brazil-men-singles-0",
+    "unique_tournament_name": "Челленджер Блюменау",
+    "unique_tournament": {
+     "name": "Челленджер Блюменау",
+     "short_name": "Бразилия, Блуменау",
+     "slug": "atp-challenger-blumenau-brazil-men-singles-0",
+     "sport_slug": "tennis",
+     "surface": "red_clay",
+     "isActual": false,
+     "country": {
+      "slug": "challenger_singles",
+      "name": "Челленджер",
+      "iso": "T_CHLS"
+     }
+    },
+    "country": {
+     "slug": "challenger_singles",
+     "name": "Челленджер",
+     "iso": "T_CHLS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "gs_5_2657366": {
+   "sport": "tennis",
+   "league": "ITF Перу W35 Лима",
+   "teams": "Виктория Родригес - Ава Родригес",
+   "first_seen": "2026-12-17T15:04:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T15:04:25Z",
+     "score": "1:0",
+     "sets": [
+      "6:1",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "gs_5_2657366",
+    "match_date": "2026-12-17T14:10:00.000000Z",
+    "teams": [
+     {
+      "id": "78785",
+      "slug": "rodriguez-victoria",
+      "name": "Виктория Родригес",
+      "short_name": "Родригес",
+      "country": {
+       "slug": "mexico",
+       "name": "Мексика",
+       "name_gen_ru": "Мексики",
+       "iso": "MEX",
+       "logo": "https://static.scores24.live/upload/country/origin/7dd/712/49dadc97404840bb7457fc753dbbabcb04.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/7b7/012/0d61dc62df9991dd3ceb4d8ab9ea40e28a.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "1256273",
+      "slug": "rodriguez-ava",
+      "name": "Ава Родригес",
+      "short_name": "Родригес",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "iso": "USA"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:1"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "17-12-2026-v-rodriguez-a-rodriguez",
+    "sport_slug": "tennis",
+    "league_slug": "itf-w35-lima-peru-women-singles",
+    "unique_tournament_name": "ITF Перу W35 Лима",
+    "unique_tournament": {
+     "name": "ITF Перу W35 Лима",
+     "short_name": "ITF Перу W35 Лима",
+     "slug": "itf-w35-lima-peru-women-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/efa/18d/d4be97707a5402ec67b6de52ec7f2b9874.webp",
+     "surface": "red_clay",
+     "isActual": false,
+     "country": {
+      "slug": "itf-women-singles",
+      "name": "ITF женщины",
+      "iso": "T_ITWS"
+     }
+    },
+    "country": {
+     "slug": "itf-women-singles",
+     "name": "ITF женщины",
+     "iso": "T_ITWS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "40",
+     "away_score": "15"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13610491": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Мэйрк Дрбохлав - Лукас Провазник",
+   "first_seen": "2026-12-17T15:04:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T15:04:25Z",
+     "score": "1:1",
+     "sets": [
+      "11:9",
+      "11:13",
+      "9:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13610491",
+    "match_date": "2026-12-17T14:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_687377",
+      "slug": "marek-drbohlav",
+      "name": "Мэйрк Дрбохлав",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_683410",
+      "slug": "lukas-provaznik-4",
+      "name": "Лукас Провазник",
+      "short_name": "Провазник",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "11:13"
+     },
+     {
+      "type": "3",
+      "value": "9:7"
+     }
+    ],
+    "slug": "17-12-2026-marek-drbohlav-lukas-provaznik",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_8yomodb8ok85q0j": {
+   "sport": "ice-hockey",
+   "league": "КХЛ",
+   "teams": "Барыс - Трактор",
+   "first_seen": "2026-12-17T15:04:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T15:04:25Z",
+     "score": "0:1",
+     "sets": [
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomodb8ok85q0j",
+    "match_date": "2026-12-17T14:30:00.000000Z",
+    "teams": [
+     {
+      "id": "24985",
+      "slug": "hc-barys-astana",
+      "name": "Барыс",
+      "short_name": "Барыс",
+      "country": {
+       "slug": "kazakhstan",
+       "name": "Казахстан",
+       "name_gen_ru": "Казахстана",
+       "iso": "KAZ",
+       "logo": "https://static.scores24.live/upload/country/origin/a0e/831/47ed3a24f010600f002ad00d84543cd6ee.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/0bc/255/a86d839e7b8de0a0af4a1d20c453b3b11f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "6333",
+      "slug": "hc-traktor-chelyabinsk",
+      "name": "Трактор",
+      "short_name": "Трактор",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e6d/d33/8ad99ed83d97666aef74c1f057c172d5b6.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "17-12-2026-barys-astana-traktor-chelyabinsk",
+    "sport_slug": "ice-hockey",
+    "league_slug": "russia-khl",
+    "unique_tournament_name": "КХЛ",
+    "unique_tournament": {
+     "name": "КХЛ",
+     "short_name": "КХЛ",
+     "slug": "russia-khl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/38f/8be/c990c54c92189e34541dcf903b5f6d8e7d.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "russia",
+      "name": "Россия",
+      "name_gen_ru": "России",
+      "iso": "RUS",
+      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+     }
+    },
+    "country": {
+     "slug": "russia",
+     "name": "Россия",
+     "name_gen_ru": "России",
+     "iso": "RUS",
+     "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "133",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 7,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 7,
+       "teamB": 10
+      }
+     ]
+    }
+   }
+  },
+  "ts_y0or5gtzp7k9qwz": {
+   "sport": "basketball",
+   "league": "Суперлига",
+   "teams": "Металлург - Динамо Грозный",
+   "first_seen": "2026-12-17T15:04:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T15:04:25Z",
+     "score": "31:41",
+     "sets": [
+      "23:19",
+      "8:22"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or5gtzp7k9qwz",
+    "match_date": "2026-12-17T14:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_zp5rzkt7w6or82w",
+      "slug": "metallurg-magnitogorsk-31217",
+      "name": "Металлург",
+      "short_name": "Metallurg",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/6bbafe7cd67ad3374f2e6aa1f95a8b1b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1001805",
+      "slug": "bk-dynamo-grozny",
+      "name": "Динамо Грозный",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/12c/d1f/59ee932233cf526e9f1ce8820201948b2b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "31:41",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "23:19"
+     },
+     {
+      "type": "2",
+      "value": "8:22"
+     },
+     {
+      "type": "FT",
+      "value": "31:41"
+     }
+    ],
+    "slug": "17-12-2026-metallurg-magnitogorsk-bk-dynamo-grozny",
+    "sport_slug": "basketball",
+    "league_slug": "basketball-super-league-1--184",
+    "unique_tournament_name": "Суперлига",
+    "unique_tournament": {
+     "name": "Суперлига",
+     "short_name": "Super League",
+     "slug": "basketball-super-league-1--184",
+     "logo": "https://static.scores24.live/static/bk/froala/e1f/bbc/56d56cadacec5e177d7b84d606f4947cd0.webp",
+     "isActual": false,
+     "country": {
+      "slug": "russia",
+      "name": "Россия",
+      "name_gen_ru": "России",
+      "iso": "RUS",
+      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+     }
+    },
+    "country": {
+     "slug": "russia",
+     "name": "Россия",
+     "name_gen_ru": "России",
+     "iso": "RUS",
+     "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 17
+      }
+     ],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -50195,14 +51298,14 @@
  },
  "stats": {
   "alive": 3,
-  "dead": 501,
+  "dead": 517,
   "other": 13,
   "fulfilled": 4,
   "late": 59,
   "ghost": 47,
   "verify_ok": 0,
   "verify_fail": 15,
-  "cycles": 64,
+  "cycles": 65,
   "broken": 4,
   "tennis_dead": 0
  },
