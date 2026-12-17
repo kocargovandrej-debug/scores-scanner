@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797535430
+  "last": 1797537335
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -57919,6 +57919,930 @@
      "set1": []
     }
    }
+  },
+  "ts_x7lm7wt2y6nnq2w": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Войтех Кутник - Габор Дохнал",
+   "first_seen": "2026-12-17T19:55:35Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T19:55:35Z",
+     "score": "1:0",
+     "sets": [
+      "11:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_x7lm7wt2y6nnq2w",
+    "match_date": "2026-12-17T19:50:00.000000Z",
+    "teams": [
+     {
+      "id": "826724",
+      "slug": "vojtech-koutnik",
+      "name": "Войтех Кутник",
+      "short_name": "Кутник",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "894199",
+      "slug": "gabor-dohnal",
+      "name": "Габор Дохнал",
+      "short_name": "-",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "17-12-2026-vojtech-koutnik-jaroslav-dohnal",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13610552": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Матей Милер - Лукас Рулц",
+   "first_seen": "2026-12-17T19:55:35Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T19:55:35Z",
+     "score": "0:1",
+     "sets": [
+      "9:11",
+      "5:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13610552",
+    "match_date": "2026-12-17T19:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1050250",
+      "slug": "matej-myler",
+      "name": "Матей Милер",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_659412",
+      "slug": "lukas-rulc-2",
+      "name": "Лукас Рулц",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "5:4"
+     }
+    ],
+    "slug": "17-12-2026-matej-myler-lukas-rulc",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4wyrn1to37gdq86": {
+   "sport": "basketball",
+   "league": "Премьер-лига",
+   "teams": "УМФ Синдри - Альфтанес",
+   "first_seen": "2026-12-17T19:55:35Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T19:55:35Z",
+     "score": "39:56",
+     "sets": [
+      "23:32",
+      "16:24"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn1to37gdq86",
+    "match_date": "2026-12-17T19:15:00.000000Z",
+    "teams": [
+     {
+      "id": "834526",
+      "slug": "umf-sindri-1",
+      "name": "УМФ Синдри",
+      "country": {
+       "slug": "iceland",
+       "name": "Исландия",
+       "name_gen_ru": "Исландии",
+       "iso": "ISL",
+       "logo": "https://static.scores24.live/upload/country/origin/66f/2d6/762219d9fc915e2077ea0a59a0fd6099d5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/bf2/e5e/6e13cc261eccb95d1a785792e81149bc24.jpeg",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "655233",
+      "slug": "alftanes-3",
+      "name": "Альфтанес",
+      "country": {
+       "slug": "iceland",
+       "name": "Исландия",
+       "name_gen_ru": "Исландии",
+       "iso": "ISL",
+       "logo": "https://static.scores24.live/upload/country/origin/66f/2d6/762219d9fc915e2077ea0a59a0fd6099d5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b57/e51/db93d34b081c70879b506a8f51eb18f83c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "39:56",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "23:32"
+     },
+     {
+      "type": "2",
+      "value": "16:24"
+     },
+     {
+      "type": "FT",
+      "value": "39:56"
+     }
+    ],
+    "slug": "17-12-2026-umf-sindri-alftanes",
+    "sport_slug": "basketball",
+    "league_slug": "iceland-urvalsdeild",
+    "unique_tournament_name": "Премьер-лига",
+    "unique_tournament": {
+     "name": "Премьер-лига",
+     "short_name": "Премьер-лига",
+     "slug": "iceland-urvalsdeild",
+     "logo": "https://static.scores24.live/upload/tournament/origin/689/edd/28f70517b10bf0bb5cd98b0ee7220adefe.png",
+     "isActual": false,
+     "country": {
+      "slug": "iceland",
+      "name": "Исландия",
+      "name_gen_ru": "Исландии",
+      "iso": "ISL",
+      "logo": "https://static.scores24.live/upload/country/origin/66f/2d6/762219d9fc915e2077ea0a59a0fd6099d5.png"
+     }
+    },
+    "country": {
+     "slug": "iceland",
+     "name": "Исландия",
+     "name_gen_ru": "Исландии",
+     "iso": "ISL",
+     "logo": "https://static.scores24.live/upload/country/origin/66f/2d6/762219d9fc915e2077ea0a59a0fd6099d5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "gs_5_2657361": {
+   "sport": "tennis",
+   "league": "ITF Доминикана M25 Пунта-Кана 3",
+   "teams": "Жулян Алонсо Виванко - Гарретт Джонс",
+   "first_seen": "2026-12-17T19:55:35Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T19:55:35Z",
+     "score": "0:1",
+     "sets": [
+      "6:7",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "gs_5_2657361",
+    "match_date": "2026-12-17T18:35:00.000000Z",
+    "teams": [
+     {
+      "id": "953121",
+      "slug": "alonso-vivanco-julian-1",
+      "name": "Жулян Алонсо Виванко",
+      "short_name": "Алонсо Виванко",
+      "country": {
+       "slug": "spain",
+       "name": "Испания",
+       "name_gen_ru": "Испании",
+       "iso": "ESP",
+       "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "303862",
+      "slug": "johns-garrett",
+      "name": "Гарретт Джонс",
+      "short_name": "Джонс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/90e/e8b/4c837551b2716a2c7796cc970422903318.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:7",
+      "away_tiebreak_score": 7,
+      "home_tiebreak_score": 4
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "17-12-2026-j-alonso-g-johns",
+    "sport_slug": "tennis",
+    "league_slug": "itf-m25-punta-cana-3-dominican-republic-men-singles",
+    "unique_tournament_name": "ITF Доминикана M25 Пунта-Кана 3",
+    "unique_tournament": {
+     "name": "ITF Доминикана M25 Пунта-Кана 3",
+     "short_name": "ITF Доминикана M25 Пунта-Кана 3",
+     "slug": "itf-m25-punta-cana-3-dominican-republic-men-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/efa/18d/d4be97707a5402ec67b6de52ec7f2b9874.webp",
+     "surface": "red_clay",
+     "isActual": false,
+     "country": {
+      "slug": "itf-men-singles",
+      "name": "ITF мужчины",
+      "iso": "T_ITMS"
+     }
+    },
+    "country": {
+     "slug": "itf-men-singles",
+     "name": "ITF мужчины",
+     "iso": "T_ITMS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y39mp4t0l35lmoj": {
+   "sport": "basketball",
+   "league": "Евролига",
+   "teams": "Фенербахче - Маккаби Тель-Авив",
+   "first_seen": "2026-12-17T19:55:35Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T19:55:35Z",
+     "score": "45:44",
+     "sets": [
+      "24:17",
+      "21:27"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mp4t0l35lmoj",
+    "match_date": "2026-12-17T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3514",
+      "slug": "fenerbahce",
+      "name": "Фенербахче",
+      "short_name": "Фенербахче",
+      "country": {
+       "slug": "turkey",
+       "name": "Турция",
+       "name_gen_ru": "Турции",
+       "iso": "TUR",
+       "logo": "https://static.scores24.live/upload/country/origin/124/31c/ad073acb732f71f8ec8c531dd3fd4e7e4e.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a23/87f/7589c6646648c501a1ba600a5d4930d9a0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "6655",
+      "slug": "maccabi-tel-aviv",
+      "name": "Маккаби Тель-Авив",
+      "short_name": "Маккаби",
+      "country": {
+       "slug": "israel",
+       "name": "Израиль",
+       "name_gen_ru": "Израиля",
+       "iso": "ISR",
+       "logo": "https://static.scores24.live/upload/country/origin/20d/c81/04ff0e6bdbdec2b59d7c0ab332e0d5a532.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e28/692/14fcc2f3a61093d031c8ab0bea257ce01e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "45:44",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "24:17"
+     },
+     {
+      "type": "2",
+      "value": "21:27"
+     },
+     {
+      "type": "FT",
+      "value": "45:44"
+     }
+    ],
+    "slug": "17-12-2026-fenerbahce-istanbul-maccabi-tel-aviv",
+    "sport_slug": "basketball",
+    "league_slug": "international-euroleague",
+    "unique_tournament_name": "Евролига",
+    "unique_tournament": {
+     "name": "Евролига",
+     "short_name": "Евролига",
+     "slug": "international-euroleague",
+     "logo": "https://static.scores24.live/upload/tournament/origin/785/d99/4f93144322a66d11d9e15e195f975c82f6.png",
+     "isActual": true,
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_965mk8t263evm1g": {
+   "sport": "basketball",
+   "league": "Лига Про А",
+   "teams": "Нантер 92 - Ле Ман",
+   "first_seen": "2026-12-17T19:55:35Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T19:55:35Z",
+     "score": "51:41",
+     "sets": [
+      "27:25",
+      "24:16"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mk8t263evm1g",
+    "match_date": "2026-12-17T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "53125",
+      "slug": "jsf-nanterre",
+      "name": "Нантер 92",
+      "short_name": "Нантер",
+      "country": {
+       "slug": "france",
+       "name": "Франция",
+       "name_gen_ru": "Франции",
+       "iso": "FRA",
+       "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/526/96b/5bf1e32e747a83d191c09a197b6727b29f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3537",
+      "slug": "le-mans-basket",
+      "name": "Ле Ман",
+      "short_name": "Ле Ман",
+      "country": {
+       "slug": "france",
+       "name": "Франция",
+       "name_gen_ru": "Франции",
+       "iso": "FRA",
+       "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c74/00b/412614582559ffd8ad8801571cfecbb1da.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "51:41",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "27:25"
+     },
+     {
+      "type": "2",
+      "value": "24:16"
+     },
+     {
+      "type": "FT",
+      "value": "51:41"
+     }
+    ],
+    "slug": "22-12-2026-nanterre-92-le-mans-sarthe-basket",
+    "sport_slug": "basketball",
+    "league_slug": "france-pro-a",
+    "unique_tournament_name": "Лига Про А",
+    "unique_tournament": {
+     "name": "Лига Про А",
+     "short_name": "Лига Про А",
+     "slug": "france-pro-a",
+     "logo": "https://static.scores24.live/static/bk/froala/082/47c/e6eefa70e9997472096c3c42fc6f6298ed.webp",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "france",
+      "name": "Франция",
+      "name_gen_ru": "Франции",
+      "iso": "FRA",
+      "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+     }
+    },
+    "country": {
+     "slug": "france",
+     "name": "Франция",
+     "name_gen_ru": "Франции",
+     "iso": "FRA",
+     "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 7
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_l5ergytl1o2lr8k": {
+   "sport": "basketball",
+   "league": "Евролига",
+   "teams": "АСВЕЛ - Дубай",
+   "first_seen": "2026-12-17T19:55:35Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T19:55:35Z",
+     "score": "35:54",
+     "sets": [
+      "22:25",
+      "13:29"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5ergytl1o2lr8k",
+    "match_date": "2026-12-17T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3536",
+      "slug": "asvel-basket",
+      "name": "АСВЕЛ",
+      "short_name": "АСВЕЛ",
+      "country": {
+       "slug": "france",
+       "name": "Франция",
+       "name_gen_ru": "Франции",
+       "iso": "FRA",
+       "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/2d0/034/11f6b6a641f8e0b8a2ddaebfb650bdb05a.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1149035",
+      "slug": "bc-dubai",
+      "name": "Дубай",
+      "short_name": "Дубай",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/423/e9b/c1c1291a22f79dc1a3ee64b480bcf43d8b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "35:54",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "22:25"
+     },
+     {
+      "type": "2",
+      "value": "13:29"
+     },
+     {
+      "type": "FT",
+      "value": "35:54"
+     }
+    ],
+    "slug": "17-12-2026-asvel-lyon-villeurbanne-bc-dubai",
+    "sport_slug": "basketball",
+    "league_slug": "international-euroleague",
+    "unique_tournament_name": "Евролига",
+    "unique_tournament": {
+     "name": "Евролига",
+     "short_name": "Евролига",
+     "slug": "international-euroleague",
+     "logo": "https://static.scores24.live/upload/tournament/origin/785/d99/4f93144322a66d11d9e15e195f975c82f6.png",
+     "isActual": true,
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 6
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "77651894": {
+   "sport": "tennis",
+   "league": "Челленджер Блюменау Пары",
+   "teams": "Дутра Да Силва Д / Гонсало Виллануэва - Aguilar Cardozo F / Aguilar Cardozo J",
+   "first_seen": "2026-12-17T19:55:35Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T19:55:35Z",
+     "score": "0:1",
+     "sets": [
+      "3:6",
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77651894",
+    "match_date": "2026-12-17T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "968287",
+      "slug": "dutra-da-silva-d-villanueva-g",
+      "name": "Дутра Да Силва Д / Гонсало Виллануэва",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "962679",
+      "slug": "aguilar-cardozo-f-aguilar-cardozo-j",
+      "name": "Aguilar Cardozo F / Aguilar Cardozo J",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "3:6"
+     },
+     {
+      "type": "2",
+      "value": "1:1"
+     }
+    ],
+    "slug": "17-12-2026-dutra-da-silva-d-villanueva-g-aguilar-cardozo-f-aguilar-cardozo-j",
+    "sport_slug": "tennis",
+    "league_slug": "atp-challenger-blumenau-brazil-men-double-0",
+    "unique_tournament_name": "Челленджер Блюменау Пары",
+    "unique_tournament": {
+     "name": "Челленджер Блюменау Пары",
+     "short_name": "Челленджер Блюменау Пары",
+     "slug": "atp-challenger-blumenau-brazil-men-double-0",
+     "logo": "https://static.scores24.live/static/bk/froala/82e/797/753ab8ea13a373c41cd669d15388010d77.png",
+     "sport_slug": "tennis",
+     "surface": "red_clay",
+     "country": {
+      "slug": "challenger_double",
+      "name": "Челленджер пары",
+      "iso": "T_CHLD"
+     }
+    },
+    "country": {
+     "slug": "challenger_double",
+     "name": "Челленджер пары",
+     "iso": "T_CHLD"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "15"
+    },
+    "type": "doubles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -57950,14 +58874,14 @@
  },
  "stats": {
   "alive": 3,
-  "dead": 585,
+  "dead": 606,
   "other": 13,
   "fulfilled": 6,
   "late": 66,
-  "ghost": 52,
+  "ghost": 54,
   "verify_ok": 0,
   "verify_fail": 15,
-  "cycles": 72,
+  "cycles": 73,
   "broken": 4,
   "tennis_dead": 0
  },
