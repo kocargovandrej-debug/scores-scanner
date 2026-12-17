@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797530438
+  "last": 1797532649
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -56009,6 +56009,992 @@
      "set1": []
     }
    }
+  },
+  "ba_13614981": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Mykola Zavoloka - Александр Левицкий",
+   "first_seen": "2026-12-17T18:37:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T18:37:30Z",
+     "score": "0:1",
+     "sets": [
+      "12:14",
+      "6:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13614981",
+    "match_date": "2026-12-17T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1297733",
+      "slug": "mykola-zavoloka",
+      "name": "Mykola Zavoloka",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_1005977",
+      "slug": "oleksandr-levytskyi",
+      "name": "Александр Левицкий",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:14"
+     },
+     {
+      "type": "2",
+      "value": "6:2"
+     }
+    ],
+    "slug": "17-12-2026-mykola-zavoloka-oleksandr-levytskyi",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_8yomodb88p73q0j": {
+   "sport": "ice-hockey",
+   "league": "Элитсериен",
+   "teams": "Бьоркловен - Регле",
+   "first_seen": "2026-12-17T18:37:30Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T18:37:30Z",
+     "score": "1:0",
+     "sets": [
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomodb88p73q0j",
+    "match_date": "2026-12-17T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3747",
+      "slug": "if-bjorkloven-1",
+      "name": "Бьоркловен",
+      "short_name": "Бьоркловен",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/141/a22/11a94f3bab3340f15347522982e3d26ac1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3758",
+      "slug": "rogle-bk",
+      "name": "Регле",
+      "short_name": "Регле",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/17a/b81/4cb4f9f0c11707d3c0418a0887d7876039.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "17-12-2026-bjorkloven-rogle",
+    "sport_slug": "ice-hockey",
+    "league_slug": "sweden-shl",
+    "unique_tournament_name": "Элитсериен",
+    "unique_tournament": {
+     "name": "Элитсериен",
+     "short_name": "СХЛ (Швеция)",
+     "slug": "sweden-shl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/62b/94e/43454e8a3a1345590f86c6776c4e6ed5ba.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "sweden",
+      "name": "Швеция",
+      "name_gen_ru": "Швеции",
+      "iso": "SWE",
+      "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+     }
+    },
+    "country": {
+     "slug": "sweden",
+     "name": "Швеция",
+     "name_gen_ru": "Швеции",
+     "iso": "SWE",
+     "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 14,
+       "teamB": 1
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 14,
+       "teamB": 1
+      }
+     ]
+    }
+   }
+  },
+  "ba_13610542": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Йозеф Долежал - Лукас Рулц",
+   "first_seen": "2026-12-17T18:37:30Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T18:37:30Z",
+     "score": "1:0",
+     "sets": [
+      "11:5",
+      "5:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13610542",
+    "match_date": "2026-12-17T18:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_654256",
+      "slug": "josef-dolezal",
+      "name": "Йозеф Долежал",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_659412",
+      "slug": "lukas-rulc-2",
+      "name": "Лукас Рулц",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:5"
+     },
+     {
+      "type": "2",
+      "value": "5:6"
+     }
+    ],
+    "slug": "17-12-2026-josef-dolezal-lukas-rulc",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_pxwrx0bnn4glryk": {
+   "sport": "ice-hockey",
+   "league": "Элитсериен",
+   "teams": "Тимро - Мальме",
+   "first_seen": "2026-12-17T18:37:30Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T18:37:30Z",
+     "score": "3:1",
+     "sets": [
+      "3:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrx0bnn4glryk",
+    "match_date": "2026-12-17T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3731",
+      "slug": "timraa-ik",
+      "name": "Тимро",
+      "short_name": "Тимро",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/fff/ec7/0bb59a47a527c2706802efd2dc97a0b737.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3736",
+      "slug": "malmo-if",
+      "name": "Мальме",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/05a/806/7daafa830e83dab451f1b0df9cec6c014c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "3:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "3:1"
+     },
+     {
+      "type": "FT",
+      "value": "3:1"
+     }
+    ],
+    "slug": "17-12-2026-timraa-malmo",
+    "sport_slug": "ice-hockey",
+    "league_slug": "sweden-shl",
+    "unique_tournament_name": "Элитсериен",
+    "unique_tournament": {
+     "name": "Элитсериен",
+     "short_name": "СХЛ (Швеция)",
+     "slug": "sweden-shl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/62b/94e/43454e8a3a1345590f86c6776c4e6ed5ba.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "sweden",
+      "name": "Швеция",
+      "name_gen_ru": "Швеции",
+      "iso": "SWE",
+      "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+     }
+    },
+    "country": {
+     "slug": "sweden",
+     "name": "Швеция",
+     "name_gen_ru": "Швеции",
+     "iso": "SWE",
+     "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 10,
+       "teamB": 6
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 10,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "ts_zp5rzybo83jnq82": {
+   "sport": "ice-hockey",
+   "league": "ХоккейЭттан",
+   "teams": "Тиринг Сос - Карлскрона",
+   "first_seen": "2026-12-17T18:37:30Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T18:37:30Z",
+     "score": "0:3",
+     "sets": [
+      "0:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_zp5rzybo83jnq82",
+    "match_date": "2026-12-17T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3795",
+      "slug": "tyringe-sos-1",
+      "name": "Тиринг Сос",
+      "short_name": "Тиринг Сос",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/dea/6f9/74233795b4c54ffb5b63f4bd6de2966a57.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "37080",
+      "slug": "karlskrona-hk",
+      "name": "Карлскрона",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/492/668/d09375e50b2a7d1c3417f338b1dae65cc1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:3",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:3"
+     },
+     {
+      "type": "FT",
+      "value": "0:3"
+     }
+    ],
+    "slug": "17-12-2026-tyringe-sos-karlskrona",
+    "sport_slug": "ice-hockey",
+    "league_slug": "sweden-division-1-",
+    "unique_tournament_name": "ХоккейЭттан",
+    "unique_tournament": {
+     "name": "ХоккейЭттан",
+     "short_name": "ХоккейЭттан",
+     "slug": "sweden-division-1-",
+     "logo": "https://static.scores24.live/upload/tournament/origin/cdb/67e/4217150029dea2b7389e9726c896742199.png",
+     "level": 3,
+     "country": {
+      "slug": "sweden",
+      "name": "Швеция",
+      "name_gen_ru": "Швеции",
+      "iso": "SWE",
+      "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+     }
+    },
+    "country": {
+     "slug": "sweden",
+     "name": "Швеция",
+     "name_gen_ru": "Швеции",
+     "iso": "SWE",
+     "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_vjxm88t7ddz7m6o": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Кшиштоф Запала - Павел Кос",
+   "first_seen": "2026-12-17T18:37:30Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T18:37:30Z",
+     "score": "0:1",
+     "sets": [
+      "9:11",
+      "5:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm88t7ddz7m6o",
+    "match_date": "2026-12-17T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "932659",
+      "slug": "krzysztof-zapala",
+      "name": "Кшиштоф Запала",
+      "short_name": "Запала",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "954951",
+      "slug": "pawel-kos",
+      "name": "Павел Кос",
+      "short_name": "Кос",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "5:2"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "17-12-2026-krzysztof-zapala-pawel-kos-",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13610472": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Франтайск Щмидтмаир - Ладислав Тума",
+   "first_seen": "2026-12-17T18:37:30Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T18:37:30Z",
+     "score": "1:0",
+     "sets": [
+      "11:8",
+      "5:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13610472",
+    "match_date": "2026-12-17T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_695439",
+      "slug": "frantisek-schmidtmayer",
+      "name": "Франтайск Щмидтмаир",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_633095",
+      "slug": "ladislav-tuma",
+      "name": "Ладислав Тума",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "5:7"
+     }
+    ],
+    "slug": "17-12-2026-frantisek-schmidtmayer-ladislav-tuma",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l5erg0t7x9dyq8k": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Вацлав Грушка-старший - Леос Хаврда",
+   "first_seen": "2026-12-17T18:37:30Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T18:37:30Z",
+     "score": "1:0",
+     "sets": [
+      "11:6",
+      "5:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5erg0t7x9dyq8k",
+    "match_date": "2026-12-17T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_606056",
+      "slug": "vaclav-hruska-sr",
+      "name": "Вацлав Грушка-старший",
+      "short_name": "Грушка",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "902035",
+      "slug": "leos-havrda",
+      "name": "Леос Хаврда",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:6"
+     },
+     {
+      "type": "2",
+      "value": "5:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "17-12-2026-vaclav-hruska-leos-havrda",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_3glrwdb998w9qdy": {
+   "sport": "ice-hockey",
+   "league": "Элитсериен",
+   "teams": "Лулео - Фрелунда",
+   "first_seen": "2026-12-17T18:37:30Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T18:37:30Z",
+     "score": "0:0",
+     "sets": [
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwdb998w9qdy",
+    "match_date": "2026-12-17T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3729",
+      "slug": "lulea-hockey",
+      "name": "Лулео",
+      "short_name": "Лулео",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/abd/a66/d7e614008a3db97a655b9778779bf6446d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3734",
+      "slug": "frolunda-hc",
+      "name": "Фрелунда",
+      "short_name": "Фрелунда",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/943/c2a/1a60b4152f34fb5638291a8c1903b37a42.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "0:0"
+     }
+    ],
+    "slug": "17-12-2026-lulea-frolunda",
+    "sport_slug": "ice-hockey",
+    "league_slug": "sweden-shl",
+    "unique_tournament_name": "Элитсериен",
+    "unique_tournament": {
+     "name": "Элитсериен",
+     "short_name": "СХЛ (Швеция)",
+     "slug": "sweden-shl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/62b/94e/43454e8a3a1345590f86c6776c4e6ed5ba.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "sweden",
+      "name": "Швеция",
+      "name_gen_ru": "Швеции",
+      "iso": "SWE",
+      "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+     }
+    },
+    "country": {
+     "slug": "sweden",
+     "name": "Швеция",
+     "name_gen_ru": "Швеции",
+     "iso": "SWE",
+     "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 7,
+       "teamB": 7
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 7,
+       "teamB": 7
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -56040,14 +57026,14 @@
  },
  "stats": {
   "alive": 3,
-  "dead": 561,
+  "dead": 578,
   "other": 13,
   "fulfilled": 6,
-  "late": 64,
+  "late": 65,
   "ghost": 52,
   "verify_ok": 0,
   "verify_fail": 15,
-  "cycles": 70,
+  "cycles": 71,
   "broken": 4,
   "tennis_dead": 0
  },
