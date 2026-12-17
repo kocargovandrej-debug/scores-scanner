@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797526788
+  "last": 1797528544
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -54429,6 +54429,588 @@
      "set1": []
     }
    }
+  },
+  "ts_x7lm7wt2yen6q2w": {
+   "sport": "table-tennis",
+   "league": "Челленджер Серия ТТ",
+   "teams": "Дауд Чеиб - Мауро Шаррер",
+   "first_seen": "2026-12-17T17:29:04Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T17:29:04Z",
+     "score": "0:1",
+     "sets": [
+      "6:11",
+      "3:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_x7lm7wt2yen6q2w",
+    "match_date": "2026-12-17T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "296020",
+      "slug": "dauud-cheaib",
+      "name": "Дауд Чеиб",
+      "short_name": "Чеиб",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ca8/681/e7127fb0eba3fd5afb10e8717ea8a070e6.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "464211",
+      "slug": "mauro-scharrer",
+      "name": "Мауро Шаррер",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:11"
+     },
+     {
+      "type": "2",
+      "value": "3:4"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "17-12-2026-dauud-cheaib-mauro-scharrer",
+    "sport_slug": "table-tennis",
+    "league_slug": "challenger-series-tt",
+    "unique_tournament_name": "Челленджер Серия ТТ",
+    "unique_tournament": {
+     "name": "Челленджер Серия ТТ",
+     "short_name": "",
+     "slug": "challenger-series-tt",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "germany",
+      "name": "Германия",
+      "iso": "DEU"
+     }
+    },
+    "country": {
+     "slug": "germany",
+     "name": "Германия",
+     "iso": "DEU",
+     "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "77731682": {
+   "sport": "tennis",
+   "league": "UTR PTT Carvoeiro Women 11",
+   "teams": "Мирьяна Йованович - Лори Барендсе",
+   "first_seen": "2026-12-17T17:29:04Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T17:29:04Z",
+     "score": "1:0",
+     "sets": [
+      "6:3",
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77731682",
+    "match_date": "2026-12-17T16:35:00.000000Z",
+    "teams": [
+     {
+      "id": "720635",
+      "slug": "jovanovic-mirjana-3",
+      "name": "Мирьяна Йованович",
+      "short_name": "Йованович",
+      "country": {
+       "slug": "serbia",
+       "name": "Сербия",
+       "name_gen_ru": "Сербии",
+       "iso": "SRB",
+       "logo": "https://static.scores24.live/upload/country/origin/bed/553/23b66fdd9333d406e9a13b93012f918058.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "1254733",
+      "slug": "barendse-laurie",
+      "name": "Лори Барендсе",
+      "short_name": "Барендсе",
+      "country": {
+       "slug": "netherlands",
+       "name": "Нидерланды",
+       "iso": "NLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:3"
+     },
+     {
+      "type": "2",
+      "value": "0:1"
+     }
+    ],
+    "slug": "14-12-2026-jovanovic-mirjana-barendse-laurie",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-carvoeiro-women-11-",
+    "unique_tournament_name": "UTR PTT Carvoeiro Women 11",
+    "unique_tournament": {
+     "name": "UTR PTT Carvoeiro Women 11",
+     "short_name": "",
+     "slug": "utr-ptt-carvoeiro-women-11-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_k82re8t07xd7rep": {
+   "sport": "basketball",
+   "league": "Чемпионат Болгарии",
+   "teams": "Шумен - Черно Море",
+   "first_seen": "2026-12-17T17:29:04Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T17:29:04Z",
+     "score": "36:27",
+     "sets": [
+      "20:15",
+      "16:12"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_k82re8t07xd7rep",
+    "match_date": "2026-12-17T16:30:00.000000Z",
+    "teams": [
+     {
+      "id": "300606",
+      "slug": "shumen",
+      "name": "Шумен",
+      "short_name": "Шумен",
+      "country": {
+       "slug": "bulgaria",
+       "name": "Болгария",
+       "name_gen_ru": "Болгарии",
+       "iso": "BGR",
+       "logo": "https://static.scores24.live/upload/country/origin/d27/261/dce13b644755c03245348ad2318b301004.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/4cc/f10/5cac01512d114258ab8f6af68a0b3f7165.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "176630",
+      "slug": "cherno-more-ig",
+      "name": "Черно Море",
+      "short_name": "Черно Море",
+      "country": {
+       "slug": "bulgaria",
+       "name": "Болгария",
+       "name_gen_ru": "Болгарии",
+       "iso": "BGR",
+       "logo": "https://static.scores24.live/upload/country/origin/d27/261/dce13b644755c03245348ad2318b301004.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/1c3/f12/85ace11b4301e147dc60d0af4ca44c3a6c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "36:27",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "20:15"
+     },
+     {
+      "type": "2",
+      "value": "16:12"
+     },
+     {
+      "type": "FT",
+      "value": "36:27"
+     }
+    ],
+    "slug": "17-12-2026-shumen-cherno-more-ig",
+    "sport_slug": "basketball",
+    "league_slug": "bulgaria-nbl",
+    "unique_tournament_name": "Чемпионат Болгарии",
+    "unique_tournament": {
+     "name": "Чемпионат Болгарии",
+     "short_name": "Чемпионат Болгарии",
+     "slug": "bulgaria-nbl",
+     "logo": "https://static.scores24.live/static/bk/froala/abf/b6a/b751754a4118ece054933e371e51127434.webp",
+     "isActual": false,
+     "country": {
+      "slug": "bulgaria",
+      "name": "Болгария",
+      "name_gen_ru": "Болгарии",
+      "iso": "BGR",
+      "logo": "https://static.scores24.live/upload/country/origin/d27/261/dce13b644755c03245348ad2318b301004.png"
+     }
+    },
+    "country": {
+     "slug": "bulgaria",
+     "name": "Болгария",
+     "name_gen_ru": "Болгарии",
+     "iso": "BGR",
+     "logo": "https://static.scores24.live/upload/country/origin/d27/261/dce13b644755c03245348ad2318b301004.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 11
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ts_6ypq3jtpy9gwrd7": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Борек Моравец - Франтишек Халоупка",
+   "first_seen": "2026-12-17T17:29:04Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T17:29:04Z",
+     "score": "2:2",
+     "sets": [
+      "3:11",
+      "9:11",
+      "11:8",
+      "11:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3jtpy9gwrd7",
+    "match_date": "2026-12-17T17:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_4jwq2ot280wr0ve",
+      "slug": "moravec-borek",
+      "name": "Борек Моравец",
+      "short_name": "Моравец",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_dn1m1vtw373moep",
+      "slug": "chaloupka-frantisek",
+      "name": "Франтишек Халоупка",
+      "short_name": "Халоупка",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "3:11"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "11:8"
+     },
+     {
+      "type": "4",
+      "value": "11:3"
+     },
+     {
+      "type": "FT",
+      "value": "2:2"
+     }
+    ],
+    "slug": "17-12-2026-moravec-borek-frantisek-chaloupka",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_23xmv0b2z462rg8": {
+   "sport": "ice-hockey",
+   "league": "Экстралига",
+   "teams": "Карловы Вары - Оцеларжи Тринец",
+   "first_seen": "2026-12-17T17:29:04Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T17:29:04Z",
+     "score": "1:0",
+     "sets": [
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_23xmv0b2z462rg8",
+    "match_date": "2026-12-17T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3874",
+      "slug": "hc-karlovy-vary",
+      "name": "Карловы Вары",
+      "short_name": "Карловы Вары",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b2a/c0e/1ae210fe3e19fa09f9ec9f40a64a370de4.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "368576",
+      "slug": "ocelari-trinec-1",
+      "name": "Оцеларжи Тринец",
+      "short_name": "Оцеларжи",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/be0/bac/14c3a57c416227711d05d466fb0d54e3b8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "18-12-2026-karlovy-vary-ocelari-trinec",
+    "sport_slug": "ice-hockey",
+    "league_slug": "czech-republic-extraliga",
+    "unique_tournament_name": "Экстралига",
+    "unique_tournament": {
+     "name": "Экстралига",
+     "short_name": "Экстралига",
+     "slug": "czech-republic-extraliga",
+     "logo": "https://static.scores24.live/static/bk/froala/815/fa9/a88fbf5586eacb83df5f722e1d6c3747ae.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "name_gen_ru": "Чехии",
+      "iso": "CZE",
+      "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "name_gen_ru": "Чехии",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "213",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 13,
+       "teamB": 3
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 13,
+       "teamB": 3
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -54460,14 +55042,14 @@
  },
  "stats": {
   "alive": 3,
-  "dead": 539,
+  "dead": 549,
   "other": 13,
   "fulfilled": 5,
-  "late": 63,
-  "ghost": 49,
+  "late": 64,
+  "ghost": 51,
   "verify_ok": 0,
   "verify_fail": 15,
-  "cycles": 68,
+  "cycles": 69,
   "broken": 4,
   "tennis_dead": 0
  },
