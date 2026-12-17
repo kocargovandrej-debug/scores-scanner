@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797524343
+  "last": 1797526788
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -53592,6 +53592,843 @@
      "set1": []
     }
    }
+  },
+  "ts_23xmv1tp576xmg8": {
+   "sport": "basketball",
+   "league": "Суперлига",
+   "teams": "Тамбов - Темп-СУМЗ",
+   "first_seen": "2026-12-17T16:59:48Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T16:59:48Z",
+     "score": "25:35",
+     "sets": [
+      "11:20",
+      "14:15"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_23xmv1tp576xmg8",
+    "match_date": "2026-12-17T16:00:00.000000Z",
+    "teams": [
+     {
+      "id": "397140",
+      "slug": "bc-tambov-595",
+      "name": "Тамбов",
+      "short_name": "Тамбов",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e1e/84e/5b14ecd01df467b79e66916c23c1de5501.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "388160",
+      "slug": "temp-sumz-revda",
+      "name": "Темп-СУМЗ",
+      "short_name": "Темп-СУМЗ",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/162/6d3/c187eb1b8c8282665ddc80e97f5cd2c32c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "25:35",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:20"
+     },
+     {
+      "type": "2",
+      "value": "14:15"
+     },
+     {
+      "type": "FT",
+      "value": "25:35"
+     }
+    ],
+    "slug": "17-12-2026-bc-tambov-temp-sumz-revda",
+    "sport_slug": "basketball",
+    "league_slug": "basketball-super-league-1--184",
+    "unique_tournament_name": "Суперлига",
+    "unique_tournament": {
+     "name": "Суперлига",
+     "short_name": "Super League",
+     "slug": "basketball-super-league-1--184",
+     "logo": "https://static.scores24.live/static/bk/froala/e1f/bbc/56d56cadacec5e177d7b84d606f4947cd0.webp",
+     "isActual": false,
+     "country": {
+      "slug": "russia",
+      "name": "Россия",
+      "name_gen_ru": "России",
+      "iso": "RUS",
+      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+     }
+    },
+    "country": {
+     "slug": "russia",
+     "name": "Россия",
+     "name_gen_ru": "России",
+     "iso": "RUS",
+     "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 14,
+       "teamB": 12
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_l5erg6bd6ogpq8k": {
+   "sport": "ice-hockey",
+   "league": "КХЛ",
+   "teams": "Торпедо - ЦСКА",
+   "first_seen": "2026-12-17T16:59:48Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T16:59:48Z",
+     "score": "1:0",
+     "sets": [
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5erg6bd6ogpq8k",
+    "match_date": "2026-12-17T16:30:00.000000Z",
+    "teams": [
+     {
+      "id": "7857",
+      "slug": "torpedo-n-novgorod",
+      "name": "Торпедо",
+      "short_name": "Торпедо",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/88e/3c4/b17dc43e0a04a1e8d3557c8ffe7862b936.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3946",
+      "slug": "cska-moscow",
+      "name": "ЦСКА",
+      "short_name": "ЦСКА",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/51f/b7a/358d8f0db53b83869fedcc374cd45bfb5f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "17-12-2026-torpedo-n-novgorod-cska-moscow",
+    "sport_slug": "ice-hockey",
+    "league_slug": "russia-khl",
+    "unique_tournament_name": "КХЛ",
+    "unique_tournament": {
+     "name": "КХЛ",
+     "short_name": "КХЛ",
+     "slug": "russia-khl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/38f/8be/c990c54c92189e34541dcf903b5f6d8e7d.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "russia",
+      "name": "Россия",
+      "name_gen_ru": "России",
+      "iso": "RUS",
+      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+     }
+    },
+    "country": {
+     "slug": "russia",
+     "name": "Россия",
+     "name_gen_ru": "России",
+     "iso": "RUS",
+     "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "253",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 10,
+       "teamB": 2
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 10,
+       "teamB": 2
+      }
+     ]
+    }
+   }
+  },
+  "ts_dj2ry4t96o4kr1z": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Давид Скулина - Ян Крупник",
+   "first_seen": "2026-12-17T16:59:48Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T16:59:48Z",
+     "score": "3:1",
+     "sets": [
+      "11:9",
+      "11:7",
+      "5:11",
+      "11:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dj2ry4t96o4kr1z",
+    "match_date": "2026-12-17T16:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_932612",
+      "slug": "david-skulina",
+      "name": "Давид Скулина",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l7oqd0t512xm510",
+      "slug": "krupnik-jan",
+      "name": "Ян Крупник",
+      "short_name": "Крупник",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "3:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     },
+     {
+      "type": "3",
+      "value": "5:11"
+     },
+     {
+      "type": "4",
+      "value": "11:9"
+     },
+     {
+      "type": "FT",
+      "value": "3:1"
+     }
+    ],
+    "slug": "17-12-2026-david-skulina-jan-krupnik",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_zp5rzkt6k97kr82": {
+   "sport": "basketball",
+   "league": "Единая лига ВТБ",
+   "teams": "Зенит - Локомотив-Кубань",
+   "first_seen": "2026-12-17T16:59:48Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T16:59:48Z",
+     "score": "40:42",
+     "sets": [
+      "12:12",
+      "28:30"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_zp5rzkt6k97kr82",
+    "match_date": "2026-12-17T16:00:00.000000Z",
+    "teams": [
+     {
+      "id": "32426",
+      "slug": "zenit-st-petersburg",
+      "name": "Зенит",
+      "short_name": "Зенит",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ae8/6d3/ba774d8628d45b05b117a249c38381c9b9.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "32423",
+      "slug": "bc-lokomotiv-kuban-krasnodar",
+      "name": "Локомотив-Кубань",
+      "short_name": "Локомотив-Кубань",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/da3/a9c/972df82f3430927dd8c027acb8c0057d1b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "40:42",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:12"
+     },
+     {
+      "type": "2",
+      "value": "28:30"
+     },
+     {
+      "type": "FT",
+      "value": "40:42"
+     }
+    ],
+    "slug": "17-12-2026-zenit-saint-petersburg-lokomotiv-kuban",
+    "sport_slug": "basketball",
+    "league_slug": "international-united-league",
+    "unique_tournament_name": "Единая лига ВТБ",
+    "unique_tournament": {
+     "name": "Единая лига ВТБ",
+     "short_name": "ВТБ",
+     "slug": "international-united-league",
+     "logo": "https://static.scores24.live/upload/tournament/origin/730/f2f/bdf21bbf478967c76606e4c1183c5195fd.png",
+     "isActual": true,
+     "country": {
+      "slug": "russia",
+      "name": "Россия",
+      "name_gen_ru": "России",
+      "iso": "RUS",
+      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+     }
+    },
+    "country": {
+     "slug": "russia",
+     "name": "Россия",
+     "name_gen_ru": "России",
+     "iso": "RUS",
+     "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 8
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_1l4rj1bgppejr7v": {
+   "sport": "ice-hockey",
+   "league": "Финская высшая лига",
+   "teams": "Кярпят Оулу - Киекко-Эспоо",
+   "first_seen": "2026-12-17T16:59:48Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T16:59:48Z",
+     "score": "1:1",
+     "sets": [
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_1l4rj1bgppejr7v",
+    "match_date": "2026-12-17T16:30:00.000000Z",
+    "teams": [
+     {
+      "id": "3835",
+      "slug": "karpat-oulu",
+      "name": "Кярпят Оулу",
+      "short_name": "Кярпят",
+      "country": {
+       "slug": "finland",
+       "name": "Финляндия",
+       "name_gen_ru": "Финляндии",
+       "iso": "FIN",
+       "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/aa7/baf/980bc4402ec9a1ffff535d7182cf1d68f4.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "552575",
+      "slug": "kiekko-espoo-4",
+      "name": "Киекко-Эспоо",
+      "short_name": "Киекко-Эспоо",
+      "country": {
+       "slug": "finland",
+       "name": "Финляндия",
+       "name_gen_ru": "Финляндии",
+       "iso": "FIN",
+       "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/1fd/577/a27d4857f7f513258e1d215fa6d42474f2.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "17-12-2026-karpat-oulu-k-espoo",
+    "sport_slug": "ice-hockey",
+    "league_slug": "finland-liiga",
+    "unique_tournament_name": "Финская высшая лига",
+    "unique_tournament": {
+     "name": "Финская высшая лига",
+     "short_name": "Финская хоккейная лига",
+     "slug": "finland-liiga",
+     "logo": "https://static.scores24.live/upload/tournament/origin/194/fed/f8ad483a158e1c40a3ffe7bcbaf71eeef1.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "finland",
+      "name": "Финляндия",
+      "name_gen_ru": "Финляндии",
+      "iso": "FIN",
+      "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+     }
+    },
+    "country": {
+     "slug": "finland",
+     "name": "Финляндия",
+     "name_gen_ru": "Финляндии",
+     "iso": "FIN",
+     "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "289",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 14,
+       "teamB": 16
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 14,
+       "teamB": 16
+      }
+     ]
+    }
+   }
+  },
+  "ts_6ypq3kt72d8xmd7": {
+   "sport": "basketball",
+   "league": "Баскетбольная лига НКЛ",
+   "teams": "Омега Таурас - Вилкавишкис",
+   "first_seen": "2026-12-17T16:59:48Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T16:59:48Z",
+     "score": "40:50",
+     "sets": [
+      "21:23",
+      "19:27",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3kt72d8xmd7",
+    "match_date": "2026-12-17T16:00:00.000000Z",
+    "teams": [
+     {
+      "id": "677081",
+      "slug": "omega-kauno",
+      "name": "Омега Таурас",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ba8/ce6/446a4c0a40a777590e062febd9fe51aca9.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "751213",
+      "slug": "bc-vilkaviskio-perlas",
+      "name": "Вилкавишкис",
+      "short_name": "",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f32/fe8/724dc0e7843b0eff23b7d622b3755c17a9.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "40:50",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "21:23"
+     },
+     {
+      "type": "2",
+      "value": "19:27"
+     },
+     {
+      "type": "3",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "40:50"
+     }
+    ],
+    "slug": "17-12-2026-omega-tauras-kauno-vilkaviskio-perlas",
+    "sport_slug": "basketball",
+    "league_slug": "nkl",
+    "unique_tournament_name": "Баскетбольная лига НКЛ",
+    "unique_tournament": {
+     "name": "Баскетбольная лига НКЛ",
+     "short_name": "НКЛ",
+     "slug": "nkl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/4fa/eec/e3aa8dbe3b5fd8f2576d146a7de67fa745.png",
+     "level": 2,
+     "country": {
+      "slug": "lithuania",
+      "name": "Литва",
+      "name_gen_ru": "Литвы",
+      "iso": "LTU",
+      "logo": "https://static.scores24.live/upload/country/origin/1a6/f5e/c77995e712dad43b90e1be593641e9eb47.png"
+     }
+    },
+    "country": {
+     "slug": "lithuania",
+     "name": "Литва",
+     "name_gen_ru": "Литвы",
+     "iso": "LTU",
+     "logo": "https://static.scores24.live/upload/country/origin/1a6/f5e/c77995e712dad43b90e1be593641e9eb47.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 11
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ba_13610010": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Иван Ефименко - Oleksandr Blashkun",
+   "first_seen": "2026-12-17T16:59:48Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T16:59:48Z",
+     "score": "1:2",
+     "sets": [
+      "5:11",
+      "12:10",
+      "8:11",
+      "11:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13610010",
+    "match_date": "2026-12-17T16:40:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_327239",
+      "slug": "ivan-efimenko-4",
+      "name": "Иван Ефименко",
+      "short_name": "Ефименко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_337449",
+      "slug": "oleksandr-blashkun",
+      "name": "Oleksandr Blashkun",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "5:11"
+     },
+     {
+      "type": "2",
+      "value": "12:10"
+     },
+     {
+      "type": "3",
+      "value": "8:11"
+     },
+     {
+      "type": "4",
+      "value": "11:8"
+     }
+    ],
+    "slug": "17-12-2026-ivan-efimenko-oleksandr-blashkun",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -53623,14 +54460,14 @@
  },
  "stats": {
   "alive": 3,
-  "dead": 525,
+  "dead": 539,
   "other": 13,
-  "fulfilled": 4,
-  "late": 59,
-  "ghost": 48,
+  "fulfilled": 5,
+  "late": 63,
+  "ghost": 49,
   "verify_ok": 0,
   "verify_fail": 15,
-  "cycles": 67,
+  "cycles": 68,
   "broken": 4,
   "tennis_dead": 0
  },
