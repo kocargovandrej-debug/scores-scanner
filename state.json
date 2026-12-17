@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797496037
+  "last": 1797499011
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -43554,6 +43554,811 @@
      "set1": []
     }
    }
+  },
+  "ts_dn1m17tpy6j2moe": {
+   "sport": "basketball",
+   "league": "НБЛ",
+   "teams": "Сидней Кингс - Кэрнс Тайпанс",
+   "first_seen": "2026-12-17T09:16:51Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T09:16:51Z",
+     "score": "50:26",
+     "sets": [
+      "23:9",
+      "27:17"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dn1m17tpy6j2moe",
+    "match_date": "2026-12-17T08:30:00.000000Z",
+    "teams": [
+     {
+      "id": "3614",
+      "slug": "sydney-kings",
+      "name": "Сидней Кингс",
+      "short_name": "Сидней ",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "name_gen_ru": "Австралии",
+       "iso": "AUS",
+       "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/50e/982/8ec70baef434cb96bcd3c20b2b8afd6d6e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3604",
+      "slug": "cairns-taipans",
+      "name": "Кэрнс Тайпанс",
+      "short_name": "Кэрнс Тайпанс",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "name_gen_ru": "Австралии",
+       "iso": "AUS",
+       "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/3e6/19e/47e1a2fe214d91b3c467699d26c831084f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "50:26",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "23:9"
+     },
+     {
+      "type": "2",
+      "value": "27:17"
+     },
+     {
+      "type": "FT",
+      "value": "50:26"
+     }
+    ],
+    "slug": "17-12-2026-sydney-kings-cairns-taipans",
+    "sport_slug": "basketball",
+    "league_slug": "australia-nbl",
+    "unique_tournament_name": "НБЛ",
+    "unique_tournament": {
+     "name": "НБЛ",
+     "short_name": "НБЛ",
+     "slug": "australia-nbl",
+     "logo": "https://static.scores24.live/static/bk/froala/2a8/93b/1bd06022a8fad7fb170778592ba7dabd5f.webp",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "australia",
+      "name": "Австралия",
+      "name_gen_ru": "Австралии",
+      "iso": "AUS",
+      "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+     }
+    },
+    "country": {
+     "slug": "australia",
+     "name": "Австралия",
+     "name_gen_ru": "Австралии",
+     "iso": "AUS",
+     "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 1,
+       "teamB": 7
+      }
+     ]
+    }
+   }
+  },
+  "ba_13609879": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Олег Миклуха - Серхии Семенец",
+   "first_seen": "2026-12-17T09:16:51Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T09:16:51Z",
+     "score": "1:1",
+     "sets": [
+      "6:11",
+      "11:9",
+      "3:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13609879",
+    "match_date": "2026-12-17T09:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1095923",
+      "slug": "oleh-miklukha",
+      "name": "Олег Миклуха",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_326298",
+      "slug": "serhii-semenets",
+      "name": "Серхии Семенец",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:11"
+     },
+     {
+      "type": "2",
+      "value": "11:9"
+     },
+     {
+      "type": "3",
+      "value": "3:3"
+     }
+    ],
+    "slug": "17-12-2026-oleh-miklukha-serhii-semenets",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_965mk0t0dx1eq1g": {
+   "sport": "table-tennis",
+   "league": "Челленджер Серия ТТ",
+   "teams": "Мауро Шаррер - Свен Хаппек",
+   "first_seen": "2026-12-17T09:16:51Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T09:16:51Z",
+     "score": "1:1",
+     "sets": [
+      "11:7",
+      "9:11",
+      "5:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mk0t0dx1eq1g",
+    "match_date": "2026-12-17T09:00:00.000000Z",
+    "teams": [
+     {
+      "id": "464211",
+      "slug": "mauro-scharrer",
+      "name": "Мауро Шаррер",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "309402",
+      "slug": "sven-happek",
+      "name": "Свен Хаппек",
+      "short_name": "Хаппек",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/280/b3b/eaf8c50a0863717f7c37f135fd8956a71c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "5:6"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "17-12-2026-mauro-scharrer-sven-happek",
+    "sport_slug": "table-tennis",
+    "league_slug": "challenger-series-tt",
+    "unique_tournament_name": "Челленджер Серия ТТ",
+    "unique_tournament": {
+     "name": "Челленджер Серия ТТ",
+     "short_name": "",
+     "slug": "challenger-series-tt",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "germany",
+      "name": "Германия",
+      "iso": "DEU"
+     }
+    },
+    "country": {
+     "slug": "germany",
+     "name": "Германия",
+     "iso": "DEU",
+     "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l7oqd0t9wkozm51": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Лукас Мартинак - Petr Danko",
+   "first_seen": "2026-12-17T09:16:51Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T09:16:51Z",
+     "score": "2:1",
+     "sets": [
+      "11:7",
+      "10:12",
+      "11:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l7oqd0t9wkozm51",
+    "match_date": "2026-12-17T09:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_686799",
+      "slug": "lukas-martinak",
+      "name": "Лукас Мартинак",
+      "short_name": "Мартинак",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_n54qlgt28kjwrvy",
+      "slug": "petr-danko",
+      "name": "Petr Danko",
+      "short_name": "P.Danko",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "10:12"
+     },
+     {
+      "type": "3",
+      "value": "11:8"
+     },
+     {
+      "type": "FT",
+      "value": "2:1"
+     }
+    ],
+    "slug": "17-12-2026-lukas-martinak-petr-danko",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_ednm97tpy426qyo": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Ян Потенски - Александр Хейдук",
+   "first_seen": "2026-12-17T09:16:51Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T09:16:51Z",
+     "score": "2:0",
+     "sets": [
+      "11:8",
+      "11:7",
+      "12:12"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm97tpy426qyo",
+    "match_date": "2026-12-17T09:00:00.000000Z",
+    "teams": [
+     {
+      "id": "891185",
+      "slug": "jan-potensky",
+      "name": "Ян Потенски",
+      "short_name": "Потенски",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "923251",
+      "slug": "alexander-hejduk",
+      "name": "Александр Хейдук",
+      "short_name": "Хейдук",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     },
+     {
+      "type": "3",
+      "value": "12:12"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "17-12-2026-jan-potensky-alexander-hejduk",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_2y8m42tey9pyql0": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Schneeberger, Antonin - Владимир Гавличек",
+   "first_seen": "2026-12-17T09:16:51Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T09:16:51Z",
+     "score": "1:2",
+     "sets": [
+      "11:8",
+      "12:14",
+      "5:11",
+      "4:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m42tey9pyql0",
+    "match_date": "2026-12-17T09:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_2y8m42t3g47pql0",
+      "slug": "schneeberger-antonin",
+      "name": "Schneeberger, Antonin",
+      "short_name": "Schneeberger, Antonin",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_dj2ry4t9wo0r1zp",
+      "slug": "vladimir-havlicek-3",
+      "name": "Владимир Гавличек",
+      "short_name": "Гавличек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "12:14"
+     },
+     {
+      "type": "3",
+      "value": "5:11"
+     },
+     {
+      "type": "4",
+      "value": "4:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:2"
+     }
+    ],
+    "slug": "17-12-2026-antonin-schneeberger-vladimir-havlicek",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_2y8m43be19xjrl0": {
+   "sport": "ice-hockey",
+   "league": "ЖХЛ",
+   "teams": "СКСО (Ж) - Агидель Уфа (Ж)",
+   "first_seen": "2026-12-17T09:16:51Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T09:16:51Z",
+     "score": "1:3",
+     "sets": [
+      "1:2",
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m43be19xjrl0",
+    "match_date": "2026-12-17T08:00:00.000000Z",
+    "teams": [
+     {
+      "id": "388526",
+      "slug": "skso-1",
+      "name": "СКСО (Ж)",
+      "short_name": "СКСО",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/2da/ac2/df755e224112319676d856c6ab98d33bd2.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "388054",
+      "slug": "agidel-ufa",
+      "name": "Агидель Уфа (Ж)",
+      "short_name": "Агидель (Ж)",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/7c2/d38/0c12e6621faf6f76bafe1df10571167ba2.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:3",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:2"
+     },
+     {
+      "type": "2",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:3"
+     }
+    ],
+    "slug": "17-12-2026-skso-yekaterinburg-w-agidel-ufa-w-",
+    "sport_slug": "ice-hockey",
+    "league_slug": "whl-0",
+    "unique_tournament_name": "ЖХЛ",
+    "unique_tournament": {
+     "name": "ЖХЛ",
+     "short_name": "ЖХЛ",
+     "slug": "whl-0",
+     "logo": "https://static.scores24.live/static/bk/froala/1fa/4ef/4b05d8b834f776fe6e066ee0a481860dd5.png",
+     "isActual": false,
+     "country": {
+      "slug": "russia",
+      "name": "Россия",
+      "name_gen_ru": "России",
+      "iso": "RUS",
+      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+     }
+    },
+    "country": {
+     "slug": "russia",
+     "name": "Россия",
+     "name_gen_ru": "России",
+     "iso": "RUS",
+     "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+    },
+    "status": {
+     "code": 2,
+     "name": "2-ой период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "840",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -43585,15 +44390,15 @@
  },
  "stats": {
   "alive": 3,
-  "dead": 465,
+  "dead": 469,
   "other": 13,
   "fulfilled": 4,
-  "late": 49,
+  "late": 53,
   "ghost": 41,
   "verify_ok": 0,
   "verify_fail": 15,
-  "cycles": 56,
-  "broken": 3,
+  "cycles": 57,
+  "broken": 4,
   "tennis_dead": 0
  },
  "sf_cache": {
