@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797486759
+  "last": 1797489088
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -41046,130 +41046,6 @@
     }
    }
   },
-  "77728784": {
-   "sport": "tennis",
-   "league": "UTR PTT Phan Thiet Men 05",
-   "teams": "Матс Бредшнайдер - Жессе Де Ягер",
-   "first_seen": "2026-12-17T05:13:41Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-17T05:13:41Z",
-     "score": "1:0",
-     "sets": [
-      "6:1",
-      "1:0"
-     ],
-     "live": true
-    },
-    {
-     "ts": "2026-12-17T05:52:39Z",
-     "score": "1:1",
-     "sets": [
-      "6:1",
-      "2:6",
-      "0:0"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "77728784",
-    "match_date": "2026-12-17T04:15:00.000000Z",
-    "teams": [
-     {
-      "id": "1007897",
-      "slug": "bredschneijder-mats",
-      "name": "Матс Бредшнайдер",
-      "short_name": "Бредшнайдер",
-      "country": {
-       "slug": "netherlands",
-       "name": "Нидерланды",
-       "name_gen_ru": "Нидерландов",
-       "iso": "NLD",
-       "logo": "https://static.scores24.live/upload/country/origin/b7c/60c/517a7b53ada43c487aa31fcc793f19cff1.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "739651",
-      "slug": "jesse-de-jager-1",
-      "name": "Жессе Де Ягер",
-      "country": {
-       "slug": "netherlands",
-       "name": "Нидерланды",
-       "name_gen_ru": "Нидерландов",
-       "iso": "NLD",
-       "logo": "https://static.scores24.live/upload/country/origin/b7c/60c/517a7b53ada43c487aa31fcc793f19cff1.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "1:1",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "6:1"
-     },
-     {
-      "type": "2",
-      "value": "2:6"
-     },
-     {
-      "type": "3",
-      "value": "0:0"
-     }
-    ],
-    "slug": "14-12-2026-bredschneijder-mats-de-jager-jesse",
-    "sport_slug": "tennis",
-    "league_slug": "utr-ptt-phan-thiet-men-05-",
-    "unique_tournament_name": "UTR PTT Phan Thiet Men 05",
-    "unique_tournament": {
-     "name": "UTR PTT Phan Thiet Men 05",
-     "short_name": "",
-     "slug": "utr-ptt-phan-thiet-men-05-",
-     "sport_slug": "tennis",
-     "surface": "hardcourt_outdoor",
-     "isActual": true,
-     "country": {
-      "slug": "world",
-      "name": "Мир",
-      "iso": "WLD"
-     }
-    },
-    "country": {
-     "slug": "world",
-     "name": "Мир",
-     "iso": "WLD",
-     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
-    },
-    "status": {
-     "code": 10,
-     "name": "3ый_сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "serving": "away",
-    "lang_slug": "ru",
-    "batting_team": null,
-    "game_state": {
-     "home_score": "4",
-     "away_score": "7"
-    },
-    "type": "singles",
-    "statistic": {
-     "total": [],
-     "set1": []
-    }
-   }
-  },
   "77727960": {
    "sport": "tennis",
    "league": "UTR PTT Phan Thiet Women 02",
@@ -41406,6 +41282,16 @@
       "0:1"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-17T06:31:28Z",
+     "score": "1:1",
+     "sets": [
+      "6:3",
+      "2:6",
+      "0:0"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -41440,7 +41326,7 @@
       "gender": "M"
      }
     ],
-    "result_score": "1:0",
+    "result_score": "1:1",
     "result_scores": [
      {
       "type": "1",
@@ -41448,7 +41334,11 @@
      },
      {
       "type": "2",
-      "value": "0:1"
+      "value": "2:6"
+     },
+     {
+      "type": "3",
+      "value": "0:0"
      }
     ],
     "slug": "15-12-2026-taheri-kaveh-brian-jayaraman-saahith",
@@ -41475,8 +41365,8 @@
      "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
     },
     "status": {
-     "code": 9,
-     "name": "2ой_сет"
+     "code": 10,
+     "name": "3ый_сет"
     },
     "is_live": true,
     "is_finished": false,
@@ -41484,12 +41374,12 @@
     "has_trends": true,
     "has_prediction": false,
     "expected_prediction": false,
-    "serving": "home",
+    "serving": "away",
     "lang_slug": "ru",
     "batting_team": null,
     "game_state": {
-     "home_score": "15",
-     "away_score": "40"
+     "home_score": "6",
+     "away_score": "5"
     },
     "type": "singles",
     "statistic": {
@@ -41733,6 +41623,322 @@
      "set1": []
     }
    }
+  },
+  "ba_13609692": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Анатолии Николенко - Олег Мартыненко",
+   "first_seen": "2026-12-17T06:31:28Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T06:31:28Z",
+     "score": "0:1",
+     "sets": [
+      "7:11",
+      "2:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13609692",
+    "match_date": "2026-12-17T06:25:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_389015",
+      "slug": "anatolii-nikolenko",
+      "name": "Анатолии Николенко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_782242",
+      "slug": "oleh-martynenko",
+      "name": "Олег Мартыненко",
+      "short_name": "Мартыненко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "2:5"
+     }
+    ],
+    "slug": "17-12-2026-anatolii-nikolenko-oleh-martynenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13609820": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Мартин Коцвара - Петр Вежвода",
+   "first_seen": "2026-12-17T06:31:28Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T06:31:28Z",
+     "score": "1:0",
+     "sets": [
+      "14:12",
+      "15:13"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13609820",
+    "match_date": "2026-12-17T06:15:00.000000Z",
+    "teams": [
+     {
+      "id": "826966",
+      "slug": "martin-kocvara",
+      "name": "Мартин Коцвара",
+      "short_name": "Коцвара",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_2y8m42t30ddkql0",
+      "slug": "wejwoda-petr",
+      "name": "Петр Вежвода",
+      "short_name": "Wejwoda, Petr",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "14:12"
+     },
+     {
+      "type": "2",
+      "value": "15:13"
+     }
+    ],
+    "slug": "17-12-2026-martin-kocvara-petr-wasik",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "77653316": {
+   "sport": "tennis",
+   "league": "Челленджер Нонтхабури 4",
+   "teams": "Билли Харрис - Огнжен Милиц",
+   "first_seen": "2026-12-17T06:31:28Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T06:31:28Z",
+     "score": "1:0",
+     "sets": [
+      "6:3",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77653316",
+    "match_date": "2026-12-17T05:35:00.000000Z",
+    "teams": [
+     {
+      "id": "111837",
+      "slug": "billy-harris",
+      "name": "Билли Харрис",
+      "short_name": "Харрис",
+      "country": {
+       "slug": "england",
+       "name": "Великобритания",
+       "name_gen_ru": "Великобритании",
+       "iso": "GBR",
+       "logo": "https://static.scores24.live/upload/country/origin/6b5/17b/7b8dd37dab1edf459b7a31c8df0bd4cb7f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/8c3/2fd/445145c08ca6d8438e7befeebab515479e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1021133",
+      "slug": "milic-ognjen",
+      "name": "Огнжен Милиц",
+      "short_name": "Милиц",
+      "country": {
+       "slug": "serbia",
+       "name": "Сербия",
+       "name_gen_ru": "Сербии",
+       "iso": "SRB",
+       "logo": "https://static.scores24.live/upload/country/origin/bed/553/23b66fdd9333d406e9a13b93012f918058.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f0c/730/3c1ab25cbd396eee6af4727ce3d8571fcd.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:3"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "17-12-2026-harris-billy-milic-ognjen",
+    "sport_slug": "tennis",
+    "league_slug": "atp-challenger-nonthaburi-4-thailand-men-singles",
+    "unique_tournament_name": "Челленджер Нонтхабури 4",
+    "unique_tournament": {
+     "name": "Челленджер Нонтхабури 4",
+     "short_name": "Челленджер Нонтхабури 4",
+     "slug": "atp-challenger-nonthaburi-4-thailand-men-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/e77/202/dbc5a82cf4c2ecf6c375416222d73fea88.webp",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": false,
+     "country": {
+      "slug": "challenger_singles",
+      "name": "Челленджер",
+      "iso": "T_CHLS"
+     }
+    },
+    "country": {
+     "slug": "challenger_singles",
+     "name": "Челленджер",
+     "iso": "T_CHLS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "15",
+     "away_score": "15"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -41764,14 +41970,14 @@
  },
  "stats": {
   "alive": 3,
-  "dead": 454,
+  "dead": 456,
   "other": 13,
   "fulfilled": 4,
   "late": 49,
   "ghost": 40,
   "verify_ok": 0,
   "verify_fail": 15,
-  "cycles": 53,
+  "cycles": 54,
   "broken": 3,
   "tennis_dead": 0
  },
