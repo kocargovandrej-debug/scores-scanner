@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797532649
+  "last": 1797535430
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -56995,6 +56995,930 @@
      ]
     }
    }
+  },
+  "ts_vjxm88t7d132m6o": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Давид Сарганек - Петр Вихерек",
+   "first_seen": "2026-12-17T19:23:50Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T19:23:50Z",
+     "score": "2:0",
+     "sets": [
+      "11:9",
+      "11:4",
+      "0:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm88t7d132m6o",
+    "match_date": "2026-12-17T19:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_318q6xtelg0qo9j",
+      "slug": "sarganek-david",
+      "name": "Давид Сарганек",
+      "short_name": "Сарганек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_vjxm88tzv21m6od",
+      "slug": "vicherek-petr",
+      "name": "Петр Вихерек",
+      "short_name": "Вихерек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "11:4"
+     },
+     {
+      "type": "3",
+      "value": "0:3"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "17-12-2026-david-sarganek-petr-vicherek",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_x7lm7wt2y68nq2w": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Ян Видурек - Давид Гонс",
+   "first_seen": "2026-12-17T19:23:50Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T19:23:50Z",
+     "score": "2:0",
+     "sets": [
+      "11:6",
+      "12:10",
+      "3:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_x7lm7wt2y68nq2w",
+    "match_date": "2026-12-17T19:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_y39mpptn79xmojx",
+      "slug": "vidourek-jan",
+      "name": "Ян Видурек",
+      "short_name": "Видурек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_ednm97tkklxwqyo",
+      "slug": "hons-david",
+      "name": "Давид Гонс",
+      "short_name": "Hons, David",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:6"
+     },
+     {
+      "type": "2",
+      "value": "12:10"
+     },
+     {
+      "type": "3",
+      "value": "3:4"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "17-12-2026-jan-vidourek-david-hons",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "77912486": {
+   "sport": "tennis",
+   "league": "UTR PTT Nashville Men 03",
+   "teams": "Есунге Ндумбе - Stan, Matei Daniel",
+   "first_seen": "2026-12-17T19:23:50Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T19:23:50Z",
+     "score": "0:1",
+     "sets": [
+      "3:6",
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77912486",
+    "match_date": "2026-12-17T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "965787",
+      "slug": "esunge-ndumbe-2",
+      "name": "Есунге Ндумбе",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1283019",
+      "slug": "stan-matei-daniel",
+      "name": "Stan, Matei Daniel",
+      "country": {
+       "slug": "romania",
+       "name": "Румыния",
+       "iso": "ROU"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "3:6"
+     },
+     {
+      "type": "2",
+      "value": "1:0"
+     }
+    ],
+    "slug": "17-12-2026-ndumbe-esunge-stan-matei-daniel",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-nashville-men-03-",
+    "unique_tournament_name": "UTR PTT Nashville Men 03",
+    "unique_tournament": {
+     "name": "UTR PTT Nashville Men 03",
+     "short_name": "",
+     "slug": "utr-ptt-nashville-men-03-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_2y8m4ptw2yg9ml0": {
+   "sport": "basketball",
+   "league": "Swiss Women's Basketball Cup",
+   "teams": "Эльфик Фрибур (Ж) - Ньон (Ж)",
+   "first_seen": "2026-12-17T19:23:50Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T19:23:50Z",
+     "score": "47:27",
+     "sets": [
+      "25:9",
+      "22:18"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m4ptw2yg9ml0",
+    "match_date": "2026-12-17T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "331583",
+      "slug": "elfic-fribourg",
+      "name": "Эльфик Фрибур (Ж)",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e30/8fc/c59f9d716bfd17e3d4a337b8b767b3b790.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "842452",
+      "slug": "nyon-basket",
+      "name": "Ньон (Ж)",
+      "short_name": "Ньон (Ж)",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/2bf/90b/07f8c2552c99cea789d94c584254dba6f2.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "47:27",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "25:9"
+     },
+     {
+      "type": "2",
+      "value": "22:18"
+     },
+     {
+      "type": "FT",
+      "value": "47:27"
+     }
+    ],
+    "slug": "17-12-2026-elfic-fribourg-women-nyon-basket-women",
+    "sport_slug": "basketball",
+    "league_slug": "swiss-women-s-basketball-cup",
+    "unique_tournament_name": "Swiss Women's Basketball Cup",
+    "unique_tournament": {
+     "name": "Swiss Women's Basketball Cup",
+     "short_name": "Swiss Women's Basketball Cup",
+     "slug": "swiss-women-s-basketball-cup",
+     "isActual": false,
+     "country": {
+      "slug": "switzerland",
+      "name": "Швейцария",
+      "name_gen_ru": "Швейцарии",
+      "iso": "CHE",
+      "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+     }
+    },
+    "country": {
+     "slug": "switzerland",
+     "name": "Швейцария",
+     "name_gen_ru": "Швейцарии",
+     "iso": "CHE",
+     "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 9
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_4jwq2lbwy056r0v": {
+   "sport": "ice-hockey",
+   "league": "ДЕЛ",
+   "teams": "Ингольштадт - Кельнер Хайе",
+   "first_seen": "2026-12-17T19:23:50Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T19:23:50Z",
+     "score": "4:0",
+     "sets": [
+      "4:0",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq2lbwy056r0v",
+    "match_date": "2026-12-17T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "3863",
+      "slug": "erc-ingolstadt",
+      "name": "Ингольштадт",
+      "short_name": "Ингольштадт",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/cc5/a8d/ac2235d13983c544e9599e2c5fa9e07d83.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3847",
+      "slug": "cologne-haie",
+      "name": "Кельнер Хайе",
+      "short_name": "Кельнер",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/59c/c02/78bd5866e8a11a9e9a72521cb954877c00.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "4:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "4:0"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "4:0"
+     }
+    ],
+    "slug": "17-12-2026-erc-ingolstadt-cologne-haie",
+    "sport_slug": "ice-hockey",
+    "league_slug": "germany-del",
+    "unique_tournament_name": "ДЕЛ",
+    "unique_tournament": {
+     "name": "ДЕЛ",
+     "short_name": "Чемпионат Германии",
+     "slug": "germany-del",
+     "logo": "https://static.scores24.live/static/bk/froala/075/f64/045e3dc808b3847a43764942b83aab13d7.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "germany",
+      "name": "Германия",
+      "name_gen_ru": "Германии",
+      "iso": "DEU",
+      "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+     }
+    },
+    "country": {
+     "slug": "germany",
+     "name": "Германия",
+     "name_gen_ru": "Германии",
+     "iso": "DEU",
+     "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 10,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 10,
+       "teamB": 8
+      }
+     ]
+    }
+   }
+  },
+  "ba_13610375": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Владимир Максута - Максим Тиутиунник",
+   "first_seen": "2026-12-17T19:23:50Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T19:23:50Z",
+     "score": "2:2",
+     "sets": [
+      "6:11",
+      "12:10",
+      "11:6",
+      "9:11",
+      "5:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13610375",
+    "match_date": "2026-12-17T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_328771",
+      "slug": "volodymir-maksuta",
+      "name": "Владимир Максута",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_887745",
+      "slug": "maksym-tiutiunnyk",
+      "name": "Максим Тиутиунник",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:11"
+     },
+     {
+      "type": "2",
+      "value": "12:10"
+     },
+     {
+      "type": "3",
+      "value": "11:6"
+     },
+     {
+      "type": "4",
+      "value": "9:11"
+     },
+     {
+      "type": "5",
+      "value": "5:3"
+     }
+    ],
+    "slug": "17-12-2026-volodymir-maksuta-maksym-tiutiunnyk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_ednm95bpd84zryo": {
+   "sport": "ice-hockey",
+   "league": "Альпийская хоккейная лига",
+   "teams": "Азиаго - Риттен Спорт",
+   "first_seen": "2026-12-17T19:23:50Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T19:23:50Z",
+     "score": "2:0",
+     "sets": [
+      "2:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm95bpd84zryo",
+    "match_date": "2026-12-17T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "24948",
+      "slug": "hc-asiago",
+      "name": "Азиаго",
+      "short_name": "Азиаго",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/008/60a/0ba5bf6c89d48a6307f21afcf699d9a697.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "24951",
+      "slug": "ritten-sport-1",
+      "name": "Риттен Спорт",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f28/ffe/154424b19e821b2d35bebc9930e876be15.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:0"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "17-12-2026-asiago-ritten-sport",
+    "sport_slug": "ice-hockey",
+    "league_slug": "international-alps-hockey-league",
+    "unique_tournament_name": "Альпийская хоккейная лига",
+    "unique_tournament": {
+     "name": "Альпийская хоккейная лига",
+     "short_name": "Альпийская хоккейная лига",
+     "slug": "international-alps-hockey-league",
+     "logo": "https://static.scores24.live/upload/tournament/origin/66a/f3b/8efee265eb3af8a8cacf8f2b427f1f9bbb.png",
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "60",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_pxwrxet08oe6qyk": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Ростислав Незгода - Ондрей Парил",
+   "first_seen": "2026-12-17T19:23:50Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T19:23:50Z",
+     "score": "2:2",
+     "sets": [
+      "12:10",
+      "9:11",
+      "7:11",
+      "12:10",
+      "6:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrxet08oe6qyk",
+    "match_date": "2026-12-17T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_23xmvet57e9qg8n",
+      "slug": "niezgoda-rostislav",
+      "name": "Ростислав Незгода",
+      "short_name": "Незгода",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l7oqd0tp73om510",
+      "slug": "paril-ondrej",
+      "name": "Ондрей Парил",
+      "short_name": "Парил",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:10"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "7:11"
+     },
+     {
+      "type": "4",
+      "value": "12:10"
+     },
+     {
+      "type": "5",
+      "value": "6:7"
+     },
+     {
+      "type": "FT",
+      "value": "2:2"
+     }
+    ],
+    "slug": "17-12-2026-rostislav-niezgoda-paril-ondrej",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -57026,14 +57950,14 @@
  },
  "stats": {
   "alive": 3,
-  "dead": 578,
+  "dead": 585,
   "other": 13,
   "fulfilled": 6,
-  "late": 65,
+  "late": 66,
   "ghost": 52,
   "verify_ok": 0,
   "verify_fail": 15,
-  "cycles": 71,
+  "cycles": 72,
   "broken": 4,
   "tennis_dead": 0
  },
