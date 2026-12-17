@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797528544
+  "last": 1797530438
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -55011,6 +55011,1004 @@
      ]
     }
    }
+  },
+  "ts_dn1m15bg1op5qoe": {
+   "sport": "ice-hockey",
+   "league": "Эрсте Лига",
+   "teams": "Йегешмедвек - Корона Брашов",
+   "first_seen": "2026-12-17T18:00:38Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T18:00:38Z",
+     "score": "1:0",
+     "sets": [
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dn1m15bg1op5qoe",
+    "match_date": "2026-12-17T17:30:00.000000Z",
+    "teams": [
+     {
+      "id": "124110",
+      "slug": "miskolci-jjse",
+      "name": "Йегешмедвек",
+      "short_name": "Йегешмедвек",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/195/7f5/cbb9f2694a5dc95a4fa07dc1033ae65b37.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "124118",
+      "slug": "corona-brasov",
+      "name": "Корона Брашов",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/14d/4c0/e85c392ff0e895b954d85d5403e5a0223e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "17-12-2026-jegesmedv-k-corona-brasov",
+    "sport_slug": "ice-hockey",
+    "league_slug": "international-mol-liga",
+    "unique_tournament_name": "Эрсте Лига",
+    "unique_tournament": {
+     "name": "Эрсте Лига",
+     "short_name": "",
+     "slug": "international-mol-liga",
+     "logo": "https://static.scores24.live/static/bk/froala/bcc/0ed/dffa632cfa0370c95df89493b0fe3eec2f.webp",
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "77651832": {
+   "sport": "tennis",
+   "league": "Челленджер Блюменау",
+   "teams": "Владислав Орлов - Николас Кикер",
+   "first_seen": "2026-12-17T18:00:38Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T18:00:38Z",
+     "score": "1:0",
+     "sets": [
+      "6:2",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77651832",
+    "match_date": "2026-12-17T17:10:00.000000Z",
+    "teams": [
+     {
+      "id": "154570",
+      "slug": "orlov-vladyslav",
+      "name": "Владислав Орлов",
+      "short_name": "Орлов",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/2e7/531/55de93d4fb924e9b5d410cfd6aefd99d40.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "66086",
+      "slug": "kicker-nicolas",
+      "name": "Николас Кикер",
+      "short_name": "Кикер",
+      "country": {
+       "slug": "argentina",
+       "name": "Аргентина",
+       "name_gen_ru": "Аргентины",
+       "iso": "ARG",
+       "logo": "https://static.scores24.live/upload/country/origin/4ac/ae2/17ea234edc2be2ce84e9d0caf2ce542968.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a8e/10b/adb12a66fe591c550adb0853ecf55f8ed5.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:2"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "16-12-2026-orlov-vladyslav-kicker-nicolas",
+    "sport_slug": "tennis",
+    "league_slug": "atp-challenger-blumenau-brazil-men-singles-0",
+    "unique_tournament_name": "Челленджер Блюменау",
+    "unique_tournament": {
+     "name": "Челленджер Блюменау",
+     "short_name": "Бразилия, Блуменау",
+     "slug": "atp-challenger-blumenau-brazil-men-singles-0",
+     "sport_slug": "tennis",
+     "surface": "red_clay",
+     "isActual": false,
+     "country": {
+      "slug": "challenger_singles",
+      "name": "Челленджер",
+      "iso": "T_CHLS"
+     }
+    },
+    "country": {
+     "slug": "challenger_singles",
+     "name": "Челленджер",
+     "iso": "T_CHLS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": [],
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4jwq2ot5y3w4r0v": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Давид Скулина - Ян Крупник",
+   "first_seen": "2026-12-17T18:00:38Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T18:00:38Z",
+     "score": "0:2",
+     "sets": [
+      "9:11",
+      "8:11",
+      "3:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq2ot5y3w4r0v",
+    "match_date": "2026-12-17T17:50:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_932612",
+      "slug": "david-skulina",
+      "name": "Давид Скулина",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l7oqd0t512xm510",
+      "slug": "krupnik-jan",
+      "name": "Ян Крупник",
+      "short_name": "Крупник",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "8:11"
+     },
+     {
+      "type": "3",
+      "value": "3:2"
+     },
+     {
+      "type": "FT",
+      "value": "0:2"
+     }
+    ],
+    "slug": "17-12-2026-david-skulina-jan-krupnik-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y0or53twykj2mwz": {
+   "sport": "table-tennis",
+   "league": "Челленджер Серия ТТ",
+   "teams": "Дамиан Зех - Свен Хаппек",
+   "first_seen": "2026-12-17T18:00:38Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T18:00:38Z",
+     "score": "0:1",
+     "sets": [
+      "4:11",
+      "13:13"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or53twykj2mwz",
+    "match_date": "2026-12-17T17:40:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_y0or53t9kl6mwzv",
+      "slug": "-damian-zech-1",
+      "name": "Дамиан Зех",
+      "short_name": "Зех",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "309402",
+      "slug": "sven-happek",
+      "name": "Свен Хаппек",
+      "short_name": "Хаппек",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/280/b3b/eaf8c50a0863717f7c37f135fd8956a71c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "4:11"
+     },
+     {
+      "type": "2",
+      "value": "13:13"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "17-12-2026-damian-zech-sven-happek",
+    "sport_slug": "table-tennis",
+    "league_slug": "challenger-series-tt",
+    "unique_tournament_name": "Челленджер Серия ТТ",
+    "unique_tournament": {
+     "name": "Челленджер Серия ТТ",
+     "short_name": "",
+     "slug": "challenger-series-tt",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "germany",
+      "name": "Германия",
+      "iso": "DEU"
+     }
+    },
+    "country": {
+     "slug": "germany",
+     "name": "Германия",
+     "iso": "DEU",
+     "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "77652216": {
+   "sport": "tennis",
+   "league": "Лимож женщины",
+   "teams": "Алис Тубелло - Сара Соррибес Тормо",
+   "first_seen": "2026-12-17T18:00:38Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T18:00:38Z",
+     "score": "1:0",
+     "sets": [
+      "6:3",
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77652216",
+    "match_date": "2026-12-17T16:55:00.000000Z",
+    "teams": [
+     {
+      "id": "227490",
+      "slug": "tubello-alice",
+      "name": "Алис Тубелло",
+      "short_name": "Тубелло",
+      "country": {
+       "slug": "france",
+       "name": "Франция",
+       "name_gen_ru": "Франции",
+       "iso": "FRA",
+       "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f2a/f7f/16e4208bd8a63ffbfca13581e303c519f1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "60392",
+      "slug": "sara-sorribes-tormo",
+      "name": "Сара Соррибес Тормо",
+      "short_name": "Соррибес Тормо",
+      "country": {
+       "slug": "spain",
+       "name": "Испания",
+       "name_gen_ru": "Испании",
+       "iso": "ESP",
+       "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/87e/c33/c7f25d61a493447ed2a81d7ddf4aa3b637.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:3"
+     },
+     {
+      "type": "2",
+      "value": "0:1"
+     }
+    ],
+    "slug": "17-12-2026-tubello-alice-sorribes-tormo-sara",
+    "sport_slug": "tennis",
+    "league_slug": "wta-125k-wta-125k-limoges-france-women-singles",
+    "unique_tournament_name": "Лимож женщины",
+    "unique_tournament": {
+     "name": "Лимож женщины",
+     "short_name": "Франция, Лимож",
+     "slug": "wta-125k-wta-125k-limoges-france-women-singles",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "wta_singles",
+      "name": "WTA",
+      "iso": "T_WTAS"
+     }
+    },
+    "country": {
+     "slug": "wta_singles",
+     "name": "WTA",
+     "iso": "T_WTAS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": [],
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_8yomovtgwonyq0j": {
+   "sport": "basketball",
+   "league": "Национальный чемпионат Анголы, Женщины",
+   "teams": "Каза Пессоаль де Порто Лобито (Ж) - Wiliete SC de Benguela (W)",
+   "first_seen": "2026-12-17T18:00:38Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T18:00:38Z",
+     "score": "44:31",
+     "sets": [
+      "21:16",
+      "23:15",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomovtgwonyq0j",
+    "match_date": "2026-12-17T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_k82re8ty3vlrepz",
+      "slug": "casa-pessoal-do-porto-do-lobito-w",
+      "name": "Каза Пессоаль де Порто Лобито (Ж)",
+      "short_name": "Каза Пессоаль де Порто Лобито (Ж)",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/927a7abcfdecf91005546f02abc3a286.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ts_23xmv1tdx5jmg8n",
+      "slug": "wiliete-sc-de-benguela-w-",
+      "name": "Wiliete SC de Benguela (W)",
+      "short_name": "",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/ee09ed730dd3cb5677cfbd030fdc3701.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "44:31",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "21:16"
+     },
+     {
+      "type": "2",
+      "value": "23:15"
+     },
+     {
+      "type": "3",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "44:31"
+     }
+    ],
+    "slug": "17-12-2026-casa-pessoal-do-porto-do-lobito-w-wiliete-sc-de-benguela-w-",
+    "sport_slug": "basketball",
+    "league_slug": "campeonato-nacional-de-angola-women",
+    "unique_tournament_name": "Национальный чемпионат Анголы, Женщины",
+    "unique_tournament": {
+     "name": "Национальный чемпионат Анголы, Женщины",
+     "short_name": "Campeonato Nacional de Angola W",
+     "slug": "campeonato-nacional-de-angola-women",
+     "logo": "https://static.scores24.live/static/bk/froala/124/1e5/95c145fe318725d6f84aa691c9c7c68655.webp",
+     "isActual": false,
+     "country": {
+      "slug": "angola",
+      "name": "Ангола",
+      "name_gen_ru": "Анголы",
+      "iso": "AGO",
+      "logo": "https://static.scores24.live/upload/country/origin/fad/4ca/a302e5e3d8072199b2412d61ada9837805.png"
+     }
+    },
+    "country": {
+     "slug": "angola",
+     "name": "Ангола",
+     "name_gen_ru": "Анголы",
+     "iso": "AGO",
+     "logo": "https://static.scores24.live/upload/country/origin/fad/4ca/a302e5e3d8072199b2412d61ada9837805.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "77651806": {
+   "sport": "tennis",
+   "league": "Челленджер Блюменау",
+   "teams": "Ориоль Рока Баталья - Педро Энрике Шабалгойти",
+   "first_seen": "2026-12-17T18:00:38Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T18:00:38Z",
+     "score": "1:0",
+     "sets": [
+      "7:6",
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77651806",
+    "match_date": "2026-12-17T16:30:00.000000Z",
+    "teams": [
+     {
+      "id": "51100",
+      "slug": "roca-batalla-oriol",
+      "name": "Ориоль Рока Баталья",
+      "short_name": "Баталья",
+      "country": {
+       "slug": "spain",
+       "name": "Испания",
+       "name_gen_ru": "Испании",
+       "iso": "ESP",
+       "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ff4/d2a/1783252216278e0649fd42c46c67871a3b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1257513",
+      "slug": "chabalgoity-pedro-henrique",
+      "name": "Педро Энрике Шабалгойти",
+      "country": {
+       "slug": "brazil",
+       "name": "Бразилия",
+       "iso": "BRA"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:6",
+      "away_tiebreak_score": 7,
+      "home_tiebreak_score": 9
+     },
+     {
+      "type": "2",
+      "value": "1:0"
+     }
+    ],
+    "slug": "17-12-2026-roca-batalla-oriol-chabalgoity-pedro-henrique",
+    "sport_slug": "tennis",
+    "league_slug": "atp-challenger-blumenau-brazil-men-singles-0",
+    "unique_tournament_name": "Челленджер Блюменау",
+    "unique_tournament": {
+     "name": "Челленджер Блюменау",
+     "short_name": "Бразилия, Блуменау",
+     "slug": "atp-challenger-blumenau-brazil-men-singles-0",
+     "sport_slug": "tennis",
+     "surface": "red_clay",
+     "isActual": false,
+     "country": {
+      "slug": "challenger_singles",
+      "name": "Челленджер",
+      "iso": "T_CHLS"
+     }
+    },
+    "country": {
+     "slug": "challenger_singles",
+     "name": "Челленджер",
+     "iso": "T_CHLS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_dj2ry7tez286r1z": {
+   "sport": "basketball",
+   "league": "Чемпионат Сербии",
+   "teams": "Тамис - Динамик",
+   "first_seen": "2026-12-17T18:00:38Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T18:00:38Z",
+     "score": "48:36",
+     "sets": [
+      "22:14",
+      "26:22"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dj2ry7tez286r1z",
+    "match_date": "2026-12-17T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "38321",
+      "slug": "kk-tamis",
+      "name": "Тамис",
+      "short_name": "Тамис",
+      "country": {
+       "slug": "serbia",
+       "name": "Сербия",
+       "name_gen_ru": "Сербии",
+       "iso": "SRB",
+       "logo": "https://static.scores24.live/upload/country/origin/bed/553/23b66fdd9333d406e9a13b93012f918058.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/16e/47c/52a69468ab1822abc3a5e7251cdae7fd73.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "285909",
+      "slug": "kk-dynamic-bg",
+      "name": "Динамик",
+      "short_name": "",
+      "country": {
+       "slug": "serbia",
+       "name": "Сербия",
+       "name_gen_ru": "Сербии",
+       "iso": "SRB",
+       "logo": "https://static.scores24.live/upload/country/origin/bed/553/23b66fdd9333d406e9a13b93012f918058.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/04e/b3d/0a6ee6b383b55670c92b21ded4a8e5700e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "48:36",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "22:14"
+     },
+     {
+      "type": "2",
+      "value": "26:22"
+     },
+     {
+      "type": "FT",
+      "value": "48:36"
+     }
+    ],
+    "slug": "15-12-2026-tamis-dynamic",
+    "sport_slug": "basketball",
+    "league_slug": "serbia-a1-league",
+    "unique_tournament_name": "Чемпионат Сербии",
+    "unique_tournament": {
+     "name": "Чемпионат Сербии",
+     "short_name": "Чемпионат Сербии",
+     "slug": "serbia-a1-league",
+     "logo": "https://static.scores24.live/upload/tournament/origin/aad/931/f92182bdb05e0e4b0a4701823688cb1ee7.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "serbia",
+      "name": "Сербия",
+      "iso": "SRB"
+     }
+    },
+    "country": {
+     "slug": "serbia",
+     "name": "Сербия",
+     "iso": "SRB"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 17,
+       "teamB": 10
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_k82reebj8y16rep": {
+   "sport": "ice-hockey",
+   "league": "ОХЛ",
+   "teams": "Хоккей Панкс Вильнус - Энергия Электренай",
+   "first_seen": "2026-12-17T18:00:38Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-17T18:00:38Z",
+     "score": "0:1",
+     "sets": [
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_k82reebj8y16rep",
+    "match_date": "2026-12-17T17:30:00.000000Z",
+    "teams": [
+     {
+      "id": "399645",
+      "slug": "hockey-punks-vilnius-3",
+      "name": "Хоккей Панкс Вильнус",
+      "country": {
+       "slug": "lithuania",
+       "name": "Литва",
+       "name_gen_ru": "Литвы",
+       "iso": "LTU",
+       "logo": "https://static.scores24.live/upload/country/origin/1a6/f5e/c77995e712dad43b90e1be593641e9eb47.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/656/60d/f1245ec639b65b2b5cac9a06c15aca78cf.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "935627",
+      "slug": "airwell-energija",
+      "name": "Энергия Электренай",
+      "country": {
+       "slug": "lithuania",
+       "name": "Литва",
+       "name_gen_ru": "Литвы",
+       "iso": "LTU",
+       "logo": "https://static.scores24.live/upload/country/origin/1a6/f5e/c77995e712dad43b90e1be593641e9eb47.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ec5/069/870c5dcbf8579737dad22c0ac0e919da17.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "17-12-2026-hockey-punks-vilnius-airwell-energija",
+    "sport_slug": "ice-hockey",
+    "league_slug": "latvia-latvian-hockey-league",
+    "unique_tournament_name": "ОХЛ",
+    "unique_tournament": {
+     "name": "ОХЛ",
+     "short_name": "ОХЛ",
+     "slug": "latvia-latvian-hockey-league",
+     "logo": "https://static.scores24.live/upload/tournament/origin/f5e/e4b/1bddb6758f6d9b34121d82c35e71836839.png",
+     "country": {
+      "slug": "latvia",
+      "name": "Латвия",
+      "name_gen_ru": "Латвии",
+      "iso": "LVA",
+      "logo": "https://static.scores24.live/upload/country/origin/bac/d69/af5c4cc49f94b6176a2172588787eda1ff.png"
+     }
+    },
+    "country": {
+     "slug": "latvia",
+     "name": "Латвия",
+     "name_gen_ru": "Латвии",
+     "iso": "LVA",
+     "logo": "https://static.scores24.live/upload/country/origin/bac/d69/af5c4cc49f94b6176a2172588787eda1ff.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "300",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -55042,14 +56040,14 @@
  },
  "stats": {
   "alive": 3,
-  "dead": 549,
+  "dead": 561,
   "other": 13,
-  "fulfilled": 5,
+  "fulfilled": 6,
   "late": 64,
-  "ghost": 51,
+  "ghost": 52,
   "verify_ok": 0,
   "verify_fail": 15,
-  "cycles": 69,
+  "cycles": 70,
   "broken": 4,
   "tennis_dead": 0
  },
