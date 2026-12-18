@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797565824
+  "last": 1797568307
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -66995,114 +66995,6 @@
     }
    }
   },
-  "77798416": {
-   "sport": "tennis",
-   "league": "UTR PTT Newport Beach Women 30",
-   "teams": "Оливия Аллегре - Паци Даугхтерс",
-   "first_seen": "2026-12-18T03:50:24Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-18T03:50:24Z",
-     "score": "1:0",
-     "sets": [
-      "7:5",
-      "0:0"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "77798416",
-    "match_date": "2026-12-18T02:35:00.000000Z",
-    "teams": [
-     {
-      "id": "1213461",
-      "slug": "allegre-olivia",
-      "name": "Оливия Аллегре",
-      "country": {
-       "slug": "usa",
-       "name": "США",
-       "iso": "USA"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "F"
-     },
-     {
-      "id": "955381",
-      "slug": "daughters-patsy-1",
-      "name": "Паци Даугхтерс",
-      "short_name": "Даугхтерс",
-      "country": {
-       "slug": "usa",
-       "name": "США",
-       "name_gen_ru": "США",
-       "iso": "USA",
-       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "F"
-     }
-    ],
-    "result_score": "1:0",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "7:5"
-     },
-     {
-      "type": "2",
-      "value": "0:0"
-     }
-    ],
-    "slug": "15-12-2026-allegre-olivia-daughters-patsy",
-    "sport_slug": "tennis",
-    "league_slug": "utr-ptt-newport-beach-women-30-",
-    "unique_tournament_name": "UTR PTT Newport Beach Women 30",
-    "unique_tournament": {
-     "name": "UTR PTT Newport Beach Women 30",
-     "short_name": "",
-     "slug": "utr-ptt-newport-beach-women-30-",
-     "sport_slug": "tennis",
-     "surface": "hardcourt_outdoor",
-     "isActual": true,
-     "country": {
-      "slug": "world",
-      "name": "Мир",
-      "iso": "WLD"
-     }
-    },
-    "country": {
-     "slug": "world",
-     "name": "Мир",
-     "iso": "WLD",
-     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
-    },
-    "status": {
-     "code": 9,
-     "name": "2ой_сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "serving": "home",
-    "lang_slug": "ru",
-    "batting_team": null,
-    "game_state": {
-     "home_score": "40",
-     "away_score": "40"
-    },
-    "type": "singles",
-    "statistic": {
-     "total": [],
-     "set1": []
-    }
-   }
-  },
   "ts_4jwq25tz8y0zq0v": {
    "sport": "basketball",
    "league": "NCAA Женщины, Регулярный Сезон",
@@ -67115,6 +67007,17 @@
      "sets": [
       "16:10",
       "23:21"
+     ],
+     "live": true
+    },
+    {
+     "ts": "2026-12-18T04:31:47Z",
+     "score": "58:43",
+     "sets": [
+      "16:10",
+      "23:21",
+      "16:10",
+      "3:2"
      ],
      "live": true
     }
@@ -67156,7 +67059,7 @@
       "gender": "F"
      }
     ],
-    "result_score": "39:31",
+    "result_score": "58:43",
     "result_scores": [
      {
       "type": "1",
@@ -67167,8 +67070,16 @@
       "value": "23:21"
      },
      {
+      "type": "3",
+      "value": "16:10"
+     },
+     {
+      "type": "4",
+      "value": "3:2"
+     },
+     {
       "type": "FT",
-      "value": "39:31"
+      "value": "58:43"
      }
     ],
     "slug": "18-12-2026-arizona-state-women-stanford-women",
@@ -67195,12 +67106,12 @@
      "iso": "USA"
     },
     "status": {
-     "code": 30,
-     "name": "Перерыв"
+     "code": 16,
+     "name": "4-я четверть"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "600",
+    "minute": "08:11",
     "has_trends": true,
     "has_prediction": false,
     "expected_prediction": false,
@@ -67218,116 +67129,6 @@
     }
    }
   },
-  "ba_13610595": {
-   "sport": "table-tennis",
-   "league": "Сетка Кап",
-   "teams": "Mykhailo Skliar - Артем Деревинскии",
-   "first_seen": "2026-12-18T03:50:24Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-18T03:50:24Z",
-     "score": "1:2",
-     "sets": [
-      "11:6",
-      "8:11",
-      "6:11",
-      "7:7"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ba_13610595",
-    "match_date": "2026-12-18T03:35:00.000000Z",
-    "teams": [
-     {
-      "id": "ba_1290301",
-      "slug": "mykhailo-skliar",
-      "name": "Mykhailo Skliar",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "ba_328893",
-      "slug": "artem-derevinskii-1",
-      "name": "Артем Деревинскии",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false
-     }
-    ],
-    "result_score": "1:2",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "11:6"
-     },
-     {
-      "type": "2",
-      "value": "8:11"
-     },
-     {
-      "type": "3",
-      "value": "6:11"
-     },
-     {
-      "type": "4",
-      "value": "7:7"
-     }
-    ],
-    "slug": "18-12-2026-mykhailo-skliar-artem-derevinskii",
-    "sport_slug": "table-tennis",
-    "league_slug": "setka-cup-0",
-    "unique_tournament_name": "Сетка Кап",
-    "unique_tournament": {
-     "name": "Сетка Кап",
-     "short_name": "",
-     "slug": "setka-cup-0",
-     "sport_slug": "table-tennis",
-     "country": {
-      "slug": "ukraine",
-      "name": "Украина",
-      "iso": "UKR"
-     }
-    },
-    "country": {
-     "slug": "ukraine",
-     "name": "Украина",
-     "iso": "UKR",
-     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-    },
-    "status": {
-     "code": 11,
-     "name": "4-ый сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
-     "set1": []
-    }
-   }
-  },
   "ts_1l4rjztj8o3lm7v": {
    "sport": "basketball",
    "league": "NCAA Женщины, Регулярный Сезон",
@@ -67340,6 +67141,17 @@
      "sets": [
       "8:30",
       "15:27"
+     ],
+     "live": true
+    },
+    {
+     "ts": "2026-12-18T04:31:47Z",
+     "score": "47:96",
+     "sets": [
+      "8:30",
+      "15:27",
+      "12:27",
+      "12:12"
      ],
      "live": true
     }
@@ -67381,7 +67193,7 @@
       "gender": "F"
      }
     ],
-    "result_score": "23:57",
+    "result_score": "47:96",
     "result_scores": [
      {
       "type": "1",
@@ -67392,8 +67204,16 @@
       "value": "15:27"
      },
      {
+      "type": "3",
+      "value": "12:27"
+     },
+     {
+      "type": "4",
+      "value": "12:12"
+     },
+     {
       "type": "FT",
-      "value": "23:57"
+      "value": "47:96"
      }
     ],
     "slug": "18-12-2026-santa-clara-women-washington-women",
@@ -67420,12 +67240,12 @@
      "iso": "USA"
     },
     "status": {
-     "code": 30,
-     "name": "Перерыв"
+     "code": 16,
+     "name": "4-я четверть"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "600",
+    "minute": "00:22",
     "has_trends": true,
     "has_prediction": false,
     "expected_prediction": false,
@@ -67439,130 +67259,6 @@
        "teamB": 0
       }
      ],
-     "set1": []
-    }
-   }
-  },
-  "ts_2y8m42tey9wyql0": {
-   "sport": "table-tennis",
-   "league": "Лига Про",
-   "teams": "Петр Пичек - Милан Смрчек",
-   "first_seen": "2026-12-18T03:50:24Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-18T03:50:24Z",
-     "score": "2:2",
-     "sets": [
-      "11:3",
-      "11:9",
-      "6:11",
-      "9:11",
-      "8:10"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ts_2y8m42tey9wyql0",
-    "match_date": "2026-12-18T03:30:00.000000Z",
-    "teams": [
-     {
-      "id": "935547",
-      "slug": "petr-picek",
-      "name": "Петр Пичек",
-      "short_name": "Пичек",
-      "country": {
-       "slug": "czech-republic",
-       "name": "Чехия",
-       "name_gen_ru": "Чехии",
-       "iso": "CZE",
-       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "ts_zp5rz4tdn43q82w",
-      "slug": "smrcek-milan-1",
-      "name": "Милан Смрчек",
-      "short_name": "Смрчек",
-      "country": {
-       "slug": "czech-republic",
-       "name": "Чехия",
-       "name_gen_ru": "Чехии",
-       "iso": "CZE",
-       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "2:2",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "11:3"
-     },
-     {
-      "type": "2",
-      "value": "11:9"
-     },
-     {
-      "type": "3",
-      "value": "6:11"
-     },
-     {
-      "type": "4",
-      "value": "9:11"
-     },
-     {
-      "type": "5",
-      "value": "8:10"
-     },
-     {
-      "type": "FT",
-      "value": "2:2"
-     }
-    ],
-    "slug": "18-12-2026-petr-picek-smrcek-milan",
-    "sport_slug": "table-tennis",
-    "league_slug": "czech-liga-pro-1",
-    "unique_tournament_name": "Лига Про",
-    "unique_tournament": {
-     "name": "Лига Про",
-     "short_name": "Лига Про",
-     "slug": "czech-liga-pro-1",
-     "sport_slug": "table-tennis",
-     "isActual": false,
-     "country": {
-      "slug": "czech-republic",
-      "name": "Чехия",
-      "iso": "CZE"
-     }
-    },
-    "country": {
-     "slug": "czech-republic",
-     "name": "Чехия",
-     "iso": "CZE",
-     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
-    },
-    "status": {
-     "code": 12,
-     "name": "5-ый сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "serving": "home",
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
      "set1": []
     }
    }
@@ -67921,6 +67617,442 @@
      "set1": []
     }
    }
+  },
+  "ba_13610590": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Владимир Панасенко - Роман Гноевой",
+   "first_seen": "2026-12-18T04:31:47Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T04:31:47Z",
+     "score": "0:1",
+     "sets": [
+      "2:11",
+      "11:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13610590",
+    "match_date": "2026-12-18T04:25:00.000000Z",
+    "teams": [
+     {
+      "id": "723609",
+      "slug": "volodymyr-panasenko",
+      "name": "Владимир Панасенко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_336698",
+      "slug": "roman-gnoevoy",
+      "name": "Роман Гноевой",
+      "short_name": "Гноевой",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:11"
+     },
+     {
+      "type": "2",
+      "value": "11:4"
+     }
+    ],
+    "slug": "18-12-2026-volodymyr-panasenko-roman-gnoevoy",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "gs_5_2657435": {
+   "sport": "tennis",
+   "league": "ITF Новая Зеландия W50 Тауранга",
+   "teams": "Юки Наито - Астра Шарма ",
+   "first_seen": "2026-12-18T04:31:47Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T04:31:47Z",
+     "score": "1:1",
+     "sets": [
+      "6:4",
+      "0:6",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "gs_5_2657435",
+    "match_date": "2026-12-18T03:20:00.000000Z",
+    "teams": [
+     {
+      "id": "265553",
+      "slug": "naito-yuki",
+      "name": "Юки Наито",
+      "short_name": "Наито",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9f3/e6f/62ff76a12817bc01fdec4461d4014c35fa.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "58053",
+      "slug": "sharma-astra",
+      "name": "Астра Шарма ",
+      "short_name": "Шарма ",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "name_gen_ru": "Австралии",
+       "iso": "AUS",
+       "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/bb5/6e1/688f3f848f2720e2789543d581bffaf965.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:4"
+     },
+     {
+      "type": "2",
+      "value": "0:6"
+     },
+     {
+      "type": "3",
+      "value": "0:0"
+     }
+    ],
+    "slug": "18-12-2026-y-naito-a-sharma",
+    "sport_slug": "tennis",
+    "league_slug": "itf-w50-tauranga-new-zealand-women-singles",
+    "unique_tournament_name": "ITF Новая Зеландия W50 Тауранга",
+    "unique_tournament": {
+     "name": "ITF Новая Зеландия W50 Тауранга",
+     "short_name": "ITF Новая Зеландия W50 Тауранга",
+     "slug": "itf-w50-tauranga-new-zealand-women-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/efa/18d/d4be97707a5402ec67b6de52ec7f2b9874.webp",
+     "surface": "hardcourt_outdoor",
+     "isActual": false,
+     "country": {
+      "slug": "itf-women-singles",
+      "name": "ITF женщины",
+      "iso": "T_ITWS"
+     }
+    },
+    "country": {
+     "slug": "itf-women-singles",
+     "name": "ITF женщины",
+     "iso": "T_ITWS"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "77745962": {
+   "sport": "tennis",
+   "league": "UTR PTT Newport Beach Women 30",
+   "teams": "Эмили Морган - Мидори Кастильо Меза",
+   "first_seen": "2026-12-18T04:31:47Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T04:31:47Z",
+     "score": "1:0",
+     "sets": [
+      "7:5",
+      "3:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77745962",
+    "match_date": "2026-12-18T02:30:00.000000Z",
+    "teams": [
+     {
+      "id": "1220681",
+      "slug": "morgan-emily",
+      "name": "Эмили Морган",
+      "short_name": "Морган",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "iso": "USA"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "552505",
+      "slug": "midori-castillo-meza",
+      "name": "Мидори Кастильо Меза",
+      "short_name": "Меза",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:5"
+     },
+     {
+      "type": "2",
+      "value": "3:2"
+     }
+    ],
+    "slug": "15-12-2026-morgan-emily-castillo-meza-midori",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-newport-beach-women-30-",
+    "unique_tournament_name": "UTR PTT Newport Beach Women 30",
+    "unique_tournament": {
+     "name": "UTR PTT Newport Beach Women 30",
+     "short_name": "",
+     "slug": "utr-ptt-newport-beach-women-30-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "77764594": {
+   "sport": "tennis",
+   "league": "UTR PTT Newport Beach Men 30",
+   "teams": "Han, Cooper - Антрис Джакурис",
+   "first_seen": "2026-12-18T04:31:47Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T04:31:47Z",
+     "score": "0:1",
+     "sets": [
+      "4:6",
+      "3:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77764594",
+    "match_date": "2026-12-18T02:30:00.000000Z",
+    "teams": [
+     {
+      "id": "1214053",
+      "slug": "han-cooper",
+      "name": "Han, Cooper",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "iso": "USA"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "332659",
+      "slug": "antreas-djakouris",
+      "name": "Антрис Джакурис",
+      "short_name": "Джакурис",
+      "country": {
+       "slug": "cyprus",
+       "name": "Кипр",
+       "name_gen_ru": "Кипра",
+       "iso": "CYP",
+       "logo": "https://static.scores24.live/upload/country/origin/c58/56b/619c9c18df6cec78a91de60d2e0ab627c0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/5ca/b00/4c7c959a2cdeae72aef539ffef6d329d9c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "4:6"
+     },
+     {
+      "type": "2",
+      "value": "3:2"
+     }
+    ],
+    "slug": "15-12-2026-han-cooper-djakouris-antreas",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-newport-beach-men-30-",
+    "unique_tournament_name": "UTR PTT Newport Beach Men 30",
+    "unique_tournament": {
+     "name": "UTR PTT Newport Beach Men 30",
+     "short_name": "",
+     "slug": "utr-ptt-newport-beach-men-30-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "30"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -67957,14 +68089,14 @@
  },
  "stats": {
   "alive": 3,
-  "dead": 676,
+  "dead": 678,
   "other": 16,
   "fulfilled": 6,
   "late": 80,
-  "ghost": 68,
+  "ghost": 70,
   "verify_ok": 0,
   "verify_fail": 18,
-  "cycles": 86,
+  "cycles": 87,
   "broken": 4,
   "tennis_dead": 0
  },
