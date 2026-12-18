@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797619942
+  "last": 1797622248
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -82447,6 +82447,881 @@
      "set1": []
     }
    }
+  },
+  "ts_n54ql0b30e6wqvy": {
+   "sport": "ice-hockey",
+   "league": "Швейцарская лига",
+   "teams": "Чур - Сиерре  Анниверс",
+   "first_seen": "2026-12-18T19:30:48Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T19:30:48Z",
+     "score": "0:2",
+     "sets": [
+      "0:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54ql0b30e6wqvy",
+    "match_date": "2026-12-18T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3892",
+      "slug": "ehc-chur-capricorns",
+      "name": "Чур",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a20/dc7/f63469b4aa1e4758d88f474edd536831cb.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "5573",
+      "slug": "hc-sierre-1",
+      "name": "Сиерре  Анниверс",
+      "short_name": "Сиерре Анниверс",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/4a2/534/232716446095d52ac4da28b46151cfdd5c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:2"
+     },
+     {
+      "type": "FT",
+      "value": "0:2"
+     }
+    ],
+    "slug": "18-12-2026-chur-capricorns-sierre",
+    "sport_slug": "ice-hockey",
+    "league_slug": "switzerland-national-league-b",
+    "unique_tournament_name": "Швейцарская лига",
+    "unique_tournament": {
+     "name": "Швейцарская лига",
+     "short_name": "Национальная лига Б",
+     "slug": "switzerland-national-league-b",
+     "logo": "https://static.scores24.live/static/bk/froala/42c/785/de573898fdcf37e6335c4d3d41853ca168.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "switzerland",
+      "name": "Швейцария",
+      "iso": "CHE"
+     }
+    },
+    "country": {
+     "slug": "switzerland",
+     "name": "Швейцария",
+     "iso": "CHE"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_8yomopt6p7koq0j": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Зденек Заградка - Якуб Дворак",
+   "first_seen": "2026-12-18T19:30:48Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T19:30:48Z",
+     "score": "1:0",
+     "sets": [
+      "11:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomopt6p7koq0j",
+    "match_date": "2026-12-18T19:25:00.000000Z",
+    "teams": [
+     {
+      "id": "887161",
+      "slug": "zdenek-zahradka",
+      "name": "Зденек Заградка",
+      "short_name": "Заградка",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "964963",
+      "slug": "jakub-dvorak",
+      "name": "Якуб Дворак",
+      "short_name": "Дворак",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:5"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "18-12-2026-zdenek-zahradka-jakub-dvorak-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y39mp4t0xgkdmoj": {
+   "sport": "basketball",
+   "league": "Баскетбольная Лига до 22",
+   "teams": "Бильбао Баскет до 22 - Бакси Манреса до 22",
+   "first_seen": "2026-12-18T19:30:48Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T19:30:48Z",
+     "score": "45:35",
+     "sets": [
+      "23:22",
+      "22:13"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mp4t0xgkdmoj",
+    "match_date": "2026-12-18T18:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_318q6ntv4jlmo9j",
+      "slug": "bilbao-basket-u22",
+      "name": "Бильбао Баскет до 22",
+      "short_name": "",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/b16cf59ff5cb13080578faaab58e89b7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_n54ql7tx8dgrvy9",
+      "slug": "baxi-manresa-u22",
+      "name": "Бакси Манреса до 22",
+      "short_name": "",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/ca9d8ba340c79fddead4c0541f3a0321.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "45:35",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "23:22"
+     },
+     {
+      "type": "2",
+      "value": "22:13"
+     },
+     {
+      "type": "FT",
+      "value": "45:35"
+     }
+    ],
+    "slug": "18-12-2026-bilbao-basket-u22-baxi-manresa-u22",
+    "sport_slug": "basketball",
+    "league_slug": "spain-basketball-league-u22",
+    "unique_tournament_name": "Баскетбольная Лига до 22",
+    "unique_tournament": {
+     "name": "Баскетбольная Лига до 22",
+     "short_name": "Spain U22",
+     "slug": "spain-basketball-league-u22",
+     "isActual": false,
+     "country": {
+      "slug": "spain",
+      "name": "Испания",
+      "name_gen_ru": "Испании",
+      "iso": "ESP",
+      "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+     }
+    },
+    "country": {
+     "slug": "spain",
+     "name": "Испания",
+     "name_gen_ru": "Испании",
+     "iso": "ESP",
+     "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_l5erg0t7xg79q8k": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Томас Воришек - Мартин Стусек",
+   "first_seen": "2026-12-18T19:30:48Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T19:30:48Z",
+     "score": "1:0",
+     "sets": [
+      "12:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5erg0t7xg79q8k",
+    "match_date": "2026-12-18T19:20:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_n54qlgt7zogrvy9",
+      "slug": "tomas-vorisek-5",
+      "name": "Томас Воришек",
+      "short_name": "Воришек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "738419",
+      "slug": "martin-stusek",
+      "name": "Мартин Стусек",
+      "short_name": "Стусек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:10"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "18-12-2026-tomas-vorisek-martin-stusek",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13615588": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Артем Чепурной - Евгений Криворотко",
+   "first_seen": "2026-12-18T19:30:48Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T19:30:48Z",
+     "score": "0:1",
+     "sets": [
+      "3:11",
+      "2:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13615588",
+    "match_date": "2026-12-18T19:25:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_326425",
+      "slug": "artem-chepurnyi-2",
+      "name": "Артем Чепурной",
+      "short_name": "Чепурной",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_387004",
+      "slug": "yevhenii-kryvorotko",
+      "name": "Евгений Криворотко",
+      "country": {
+       "name": "ua"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "3:11"
+     },
+     {
+      "type": "2",
+      "value": "2:0"
+     }
+    ],
+    "slug": "18-12-2026-artem-chepurnyi-yevhenii-kryvorotko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_3glrwdb9ejoeqdy": {
+   "sport": "ice-hockey",
+   "league": "Аллсвенскан",
+   "teams": "АИК - Вестерос",
+   "first_seen": "2026-12-18T19:30:48Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T19:30:48Z",
+     "score": "2:3",
+     "sets": [
+      "2:2",
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwdb9ejoeqdy",
+    "match_date": "2026-12-18T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3738",
+      "slug": "aik-stockholm",
+      "name": "АИК",
+      "short_name": "АИК",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/edc/384/511135270b73afed8a33fa62c13f66bb29.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3752",
+      "slug": "vik-vasteraas",
+      "name": "Вестерос",
+      "short_name": "Вестерос",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f5e/937/d008e774acfbfda4150f110b10018c34c0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:3",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:2"
+     },
+     {
+      "type": "2",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "2:3"
+     }
+    ],
+    "slug": "18-12-2026-aik-stockholm-vik-vasteraas",
+    "sport_slug": "ice-hockey",
+    "league_slug": "sweden-allsvenskan",
+    "unique_tournament_name": "Аллсвенскан",
+    "unique_tournament": {
+     "name": "Аллсвенскан",
+     "short_name": "Аллсвенскан ",
+     "slug": "sweden-allsvenskan",
+     "logo": "https://static.scores24.live/static/bk/froala/fbc/41c/7d0aba01ec0157dc95a09f4658fc8b0310.webp",
+     "level": 3,
+     "isActual": false,
+     "country": {
+      "slug": "sweden",
+      "name": "Швеция",
+      "name_gen_ru": "Швеции",
+      "iso": "SWE",
+      "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+     }
+    },
+    "country": {
+     "slug": "sweden",
+     "name": "Швеция",
+     "name_gen_ru": "Швеции",
+     "iso": "SWE",
+     "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 22,
+       "teamB": 13
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 9,
+       "teamB": 10
+      }
+     ]
+    }
+   }
+  },
+  "77651982": {
+   "sport": "tennis",
+   "league": "Челленджер Ла-Пас 2",
+   "teams": "Серхио Луис Хернандес Рамирес - Матеус Алвес",
+   "first_seen": "2026-12-18T19:30:48Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T19:30:48Z",
+     "score": "0:1",
+     "sets": [
+      "1:6",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77651982",
+    "match_date": "2026-12-18T18:50:00.000000Z",
+    "teams": [
+     {
+      "id": "169882",
+      "slug": "hernandez-ramirez-sergio-luis",
+      "name": "Серхио Луис Хернандес Рамирес",
+      "short_name": "Хернандес Рамирес",
+      "country": {
+       "slug": "colombia",
+       "name": "Колумбия",
+       "name_gen_ru": "Колумбии",
+       "iso": "COL",
+       "logo": "https://static.scores24.live/upload/country/origin/b37/b55/31c45af6a89dde1ae534b8ef6cbfb26505.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/534/da0/dbf55a7c75f7a9b039b386067fac1c3764.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "221556",
+      "slug": "mateus-de-carvalho-cardoso-alves",
+      "name": "Матеус Алвес",
+      "short_name": "Алвес",
+      "country": {
+       "slug": "brazil",
+       "name": "Бразилия",
+       "name_gen_ru": "Бразилии",
+       "iso": "BRA",
+       "logo": "https://static.scores24.live/upload/country/origin/86e/91c/029e53ed160ad0205f4b15b87a4d89f208.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/11d/852/fad6e15fb0ea3a283525e3b2f854983bfe.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:6"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "18-12-2026-hernandez-ramirez-sergio-luis-alves-mateus",
+    "sport_slug": "tennis",
+    "league_slug": "atp-challenger-la-paz-2-bolivia-men-singles",
+    "unique_tournament_name": "Челленджер Ла-Пас 2",
+    "unique_tournament": {
+     "name": "Челленджер Ла-Пас 2",
+     "short_name": "Челленджер Ла-Пас 2",
+     "slug": "atp-challenger-la-paz-2-bolivia-men-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/e77/202/dbc5a82cf4c2ecf6c375416222d73fea88.webp",
+     "sport_slug": "tennis",
+     "surface": "red_clay",
+     "isActual": false,
+     "country": {
+      "slug": "challenger_singles",
+      "name": "Челленджер",
+      "iso": "T_CHLS"
+     }
+    },
+    "country": {
+     "slug": "challenger_singles",
+     "name": "Челленджер",
+     "iso": "T_CHLS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_965mk8t2jd5km1g": {
+   "sport": "basketball",
+   "league": "Националь 1",
+   "teams": "Салонаис - Орши",
+   "first_seen": "2026-12-18T19:30:48Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T19:30:48Z",
+     "score": "20:14",
+     "sets": [
+      "20:14"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mk8t2jd5km1g",
+    "match_date": "2026-12-18T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_dj2ry7tjje4r1zp",
+      "slug": "pays-salonais",
+      "name": "Салонаис",
+      "short_name": "",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/126/2f9/e96417b7155844efc3d05aceb389c66190.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "114983",
+      "slug": "bc-orchies-4",
+      "name": "Орши",
+      "country": {
+       "slug": "france",
+       "name": "Франция",
+       "name_gen_ru": "Франции",
+       "iso": "FRA",
+       "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/33c/269/287eb1d3f12489db0f3b4762c9a5e7b952.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "20:14",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "20:14"
+     },
+     {
+      "type": "FT",
+      "value": "20:14"
+     }
+    ],
+    "slug": "18-12-2026-pays-salonais-orchies",
+    "sport_slug": "basketball",
+    "league_slug": "france-nationale-1--44",
+    "unique_tournament_name": "Националь 1",
+    "unique_tournament": {
+     "name": "Националь 1",
+     "short_name": "France FNB1",
+     "slug": "france-nationale-1--44",
+     "logo": "https://static.scores24.live/static/bk/froala/335/57f/5ad22df649bc473c4272c43ffd7dde50ef.webp",
+     "isActual": false,
+     "country": {
+      "slug": "france",
+      "name": "Франция",
+      "name_gen_ru": "Франции",
+      "iso": "FRA",
+      "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+     }
+    },
+    "country": {
+     "slug": "france",
+     "name": "Франция",
+     "name_gen_ru": "Франции",
+     "iso": "FRA",
+     "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 4
+      }
+     ],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -82485,14 +83360,14 @@
  },
  "stats": {
   "alive": 4,
-  "dead": 838,
+  "dead": 845,
   "other": 16,
-  "fulfilled": 8,
-  "late": 99,
+  "fulfilled": 9,
+  "late": 101,
   "ghost": 80,
   "verify_ok": 0,
   "verify_fail": 19,
-  "cycles": 108,
+  "cycles": 109,
   "broken": 4,
   "tennis_dead": 0
  },
