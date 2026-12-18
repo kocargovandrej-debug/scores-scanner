@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797609611
+  "last": 1797611479
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -78047,6 +78047,544 @@
      ]
     }
    }
+  },
+  "ba_13615370": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Davyd Lysak - Volodymyr Dunas",
+   "first_seen": "2026-12-18T16:31:19Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T16:31:19Z",
+     "score": "0:1",
+     "sets": [
+      "8:11",
+      "2:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13615370",
+    "match_date": "2026-12-18T16:25:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1367857",
+      "slug": "davyd-lysak",
+      "name": "Davyd Lysak",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_1353603",
+      "slug": "volodymyr-dunas",
+      "name": "Volodymyr Dunas",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "2:1"
+     }
+    ],
+    "slug": "18-12-2026-davyd-lysak-volodymyr-dunas",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_318q6xt3yl1xqo9": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Якуб Дворак - Адам Крал",
+   "first_seen": "2026-12-18T16:31:19Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T16:31:19Z",
+     "score": "0:1",
+     "sets": [
+      "4:11",
+      "3:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6xt3yl1xqo9",
+    "match_date": "2026-12-18T16:25:00.000000Z",
+    "teams": [
+     {
+      "id": "964963",
+      "slug": "jakub-dvorak",
+      "name": "Якуб Дворак",
+      "short_name": "Дворак",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_1l4rj0t8lp8q7vx",
+      "slug": "kral-adam-1",
+      "name": "Адам Крал",
+      "short_name": "Крал",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "4:11"
+     },
+     {
+      "type": "2",
+      "value": "3:5"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "18-12-2026-jakub-dvorak-adam-kral",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_dn1m1vtgy6xymoe": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Лукаш Доминик Рек - Алес Брандтл Жр",
+   "first_seen": "2026-12-18T16:31:19Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T16:31:19Z",
+     "score": "1:1",
+     "sets": [
+      "11:13",
+      "11:6",
+      "7:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dn1m1vtgy6xymoe",
+    "match_date": "2026-12-18T16:20:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_y39mppt3y142moj",
+      "slug": "rek-lukas-dominik",
+      "name": "Лукаш Доминик Рек",
+      "short_name": "Л. Доминик Рек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_k82reyt4evoqepz",
+      "slug": "brandtl-jr-ales",
+      "name": "Алес Брандтл Жр",
+      "short_name": "Брандтл Жр",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:13"
+     },
+     {
+      "type": "2",
+      "value": "11:6"
+     },
+     {
+      "type": "3",
+      "value": "7:5"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "18-12-2026-lukas-dominik-rek-ales-brandtl-jr",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_k82reebj1zedrep": {
+   "sport": "ice-hockey",
+   "league": "Суперэлит до 20",
+   "teams": "Регле до 20 - Седертелье до 20",
+   "first_seen": "2026-12-18T16:31:19Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T16:31:19Z",
+     "score": "0:0",
+     "sets": [
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_k82reebj1zedrep",
+    "match_date": "2026-12-18T16:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_8yomodb8op8q0j6",
+      "slug": "rogle-bk-u20",
+      "name": "Регле до 20",
+      "short_name": "Регле до 20",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://img.thesports.com/v2/team/3517e3f074e78878a3393c547d262955.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_1l4rj1bg90yr7vx",
+      "slug": "sodertalje-sk-u20-60",
+      "name": "Седертелье до 20",
+      "short_name": "Седертелье до 20",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://img.thesports.com/v2/team/0c31c3da09f94ccd5660bf37131e2c90.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "0:0"
+     }
+    ],
+    "slug": "18-12-2026-rogle-bk-u20-sodertalje-sk-u20",
+    "sport_slug": "ice-hockey",
+    "league_slug": "u20-nationell",
+    "unique_tournament_name": "Суперэлит до 20",
+    "unique_tournament": {
+     "name": "Суперэлит до 20",
+     "short_name": "Суперэлит до 20",
+     "slug": "u20-nationell",
+     "logo": "https://static.scores24.live/static/bk/froala/849/4dc/147f56882d00c776f9735c0656f0fe0adc.png",
+     "isActual": false,
+     "country": {
+      "slug": "sweden",
+      "name": "Швеция",
+      "name_gen_ru": "Швеции",
+      "iso": "SWE",
+      "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+     }
+    },
+    "country": {
+     "slug": "sweden",
+     "name": "Швеция",
+     "name_gen_ru": "Швеции",
+     "iso": "SWE",
+     "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "gs_5_2657525": {
+   "sport": "tennis",
+   "league": "ITF Доминикана W50 Пунта-Кана 3",
+   "teams": "Ксения Ефремова - Мари Меттро",
+   "first_seen": "2026-12-18T16:31:19Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T16:31:19Z",
+     "score": "1:0",
+     "sets": [
+      "6:4",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "gs_5_2657525",
+    "match_date": "2026-12-18T15:45:00.000000Z",
+    "teams": [
+     {
+      "id": "1080692",
+      "slug": "efremova-ksenia",
+      "name": "Ксения Ефремова",
+      "short_name": "Ефремова",
+      "country": {
+       "slug": "france",
+       "name": "Франция",
+       "name_gen_ru": "Франции",
+       "iso": "FRA",
+       "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/8fe/5d9/20174b97e3df396ef95d4826bb697d0932.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "245703",
+      "slug": "mettraux-marie",
+      "name": "Мари Меттро",
+      "short_name": "Меттро",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/337/732/0f466ee4fd02f6bc89749add8c0aed44c6.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:4"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "18-12-2026-k-efremova-m-mettraux",
+    "sport_slug": "tennis",
+    "league_slug": "itf-w50-punta-cana-3-dominican-republic-women-singles",
+    "unique_tournament_name": "ITF Доминикана W50 Пунта-Кана 3",
+    "unique_tournament": {
+     "name": "ITF Доминикана W50 Пунта-Кана 3",
+     "short_name": "ITF Доминикана W50 Пунта-Кана 3",
+     "slug": "itf-w50-punta-cana-3-dominican-republic-women-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/efa/18d/d4be97707a5402ec67b6de52ec7f2b9874.webp",
+     "surface": "red_clay",
+     "isActual": false,
+     "country": {
+      "slug": "itf-women-singles",
+      "name": "ITF женщины",
+      "iso": "T_ITWS"
+     }
+    },
+    "country": {
+     "slug": "itf-women-singles",
+     "name": "ITF женщины",
+     "iso": "T_ITWS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -78085,14 +78623,14 @@
  },
  "stats": {
   "alive": 4,
-  "dead": 784,
+  "dead": 788,
   "other": 16,
-  "fulfilled": 6,
+  "fulfilled": 7,
   "late": 90,
-  "ghost": 76,
+  "ghost": 77,
   "verify_ok": 0,
   "verify_fail": 19,
-  "cycles": 103,
+  "cycles": 104,
   "broken": 4,
   "tennis_dead": 0
  },
