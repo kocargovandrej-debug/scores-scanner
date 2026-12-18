@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797628447
+  "last": 1797630328
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -83871,109 +83871,6 @@
     }
    }
   },
-  "ts_965mk0t0dp9wq1g": {
-   "sport": "table-tennis",
-   "league": "Кубок TT",
-   "teams": "Жан Скврна - Ян Крупник",
-   "first_seen": "2026-12-18T21:14:07Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-18T21:14:07Z",
-     "score": "0:1",
-     "sets": [
-      "7:11"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ts_965mk0t0dp9wq1g",
-    "match_date": "2026-12-18T21:10:00.000000Z",
-    "teams": [
-     {
-      "id": "934463",
-      "slug": "jan-skvrna",
-      "name": "Жан Скврна",
-      "country": {
-       "slug": "czech-republic",
-       "name": "Чехия",
-       "name_gen_ru": "Чехии",
-       "iso": "CZE",
-       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "ts_l7oqd0t512xm510",
-      "slug": "krupnik-jan",
-      "name": "Ян Крупник",
-      "short_name": "Крупник",
-      "country": {
-       "slug": "czech-republic",
-       "name": "Чехия",
-       "name_gen_ru": "Чехии",
-       "iso": "CZE",
-       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "0:1",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "7:11"
-     },
-     {
-      "type": "FT",
-      "value": "0:1"
-     }
-    ],
-    "slug": "18-12-2026-jan-skvrna-jan-krupnik",
-    "sport_slug": "table-tennis",
-    "league_slug": "international-tt-cup",
-    "unique_tournament_name": "Кубок TT",
-    "unique_tournament": {
-     "name": "Кубок TT",
-     "short_name": "TT Cup",
-     "slug": "international-tt-cup",
-     "sport_slug": "table-tennis",
-     "isActual": false,
-     "country": {
-      "slug": "czech-republic",
-      "name": "Чехия",
-      "iso": "CZE"
-     }
-    },
-    "country": {
-     "slug": "czech-republic",
-     "name": "Чехия",
-     "iso": "CZE",
-     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
-    },
-    "status": {
-     "code": 30,
-     "name": "Перерыв"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "serving": "away",
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
-     "set1": []
-    }
-   }
-  },
   "ts_4jwq2ot5yljnr0v": {
    "sport": "table-tennis",
    "league": "Кубок TT",
@@ -84651,6 +84548,458 @@
      "set1": []
     }
    }
+  },
+  "ts_k82re8t05pjvrep": {
+   "sport": "basketball",
+   "league": "NCAA Женщины, Регулярный Сезон",
+   "teams": "Говард Байзон (Ж) - Калифорния Лансерс (Ж)",
+   "first_seen": "2026-12-18T21:45:28Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T21:45:28Z",
+     "score": "33:42",
+     "sets": [
+      "20:19",
+      "13:23"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_k82re8t05pjvrep",
+    "match_date": "2026-12-18T21:00:00.000000Z",
+    "teams": [
+     {
+      "id": "346022",
+      "slug": "howard-bison-1315",
+      "name": "Говард Байзон (Ж)",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c6f/e1d/31c1c8ac6bf436be76679ec129ae7b0173.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "760528",
+      "slug": "california-baptist-lancers-7",
+      "name": "Калифорния Лансерс (Ж)",
+      "short_name": "",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/d33/72a/494c36b37c9f16c020caab72ced16d479d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "33:42",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "20:19"
+     },
+     {
+      "type": "2",
+      "value": "13:23"
+     },
+     {
+      "type": "FT",
+      "value": "33:42"
+     }
+    ],
+    "slug": "18-12-2026-howard-women-california-baptist-women",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-women-1",
+    "unique_tournament_name": "NCAA Женщины, Регулярный Сезон",
+    "unique_tournament": {
+     "name": "NCAA Женщины, Регулярный Сезон",
+     "short_name": "NCAA Женщины, Регулярный Сезон",
+     "slug": "ncaa-women-1",
+     "logo": "https://static.scores24.live/upload/tournament/origin/28b/039/784c42dfa89e5361d154a26bf092c7f337.png",
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l7oqd0t9w7z7m51": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Mezlik Simon - Якуб Горький",
+   "first_seen": "2026-12-18T21:45:28Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T21:45:28Z",
+     "score": "1:1",
+     "sets": [
+      "11:9",
+      "3:11",
+      "8:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l7oqd0t9w7z7m51",
+    "match_date": "2026-12-18T21:35:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_318q6xtoj287qo9",
+      "slug": "mezlik-simon",
+      "name": "Mezlik Simon",
+      "short_name": "M.Simon",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l7oqd0tn009dm51",
+      "slug": "horky-jakub",
+      "name": "Якуб Горький",
+      "short_name": "Horky, Jakub",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "3:11"
+     },
+     {
+      "type": "3",
+      "value": "8:6"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "18-12-2026-mezlik-simon-jakub-horky",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_vjxm88t7d10lm6o": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Любор Сулава - Ярослав Стрнад",
+   "first_seen": "2026-12-18T21:45:28Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T21:45:28Z",
+     "score": "2:0",
+     "sets": [
+      "13:11",
+      "11:6",
+      "8:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm88t7d10lm6o",
+    "match_date": "2026-12-18T21:30:00.000000Z",
+    "teams": [
+     {
+      "id": "881785",
+      "slug": "lubor-sulava",
+      "name": "Любор Сулава",
+      "short_name": "Сулава",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_dn1m1vtd2zvmoep",
+      "slug": "strnad-jaroslav-1",
+      "name": "Ярослав Стрнад",
+      "short_name": "Стрнад",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "13:11"
+     },
+     {
+      "type": "2",
+      "value": "11:6"
+     },
+     {
+      "type": "3",
+      "value": "8:7"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "18-12-2026-lubor-sulava-jaroslav-strnad",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_8yomopt6lpy9q0j": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Роман Гуляк - Kowolowski, Miroslav",
+   "first_seen": "2026-12-18T21:45:28Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T21:45:28Z",
+     "score": "2:1",
+     "sets": [
+      "11:6",
+      "10:12",
+      "11:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomopt6lpy9q0j",
+    "match_date": "2026-12-18T21:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_l5erg0tovxjdq8k",
+      "slug": "guliak-roman",
+      "name": "Роман Гуляк",
+      "short_name": "Guliak, Roman",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_ednm97tkv588qyo",
+      "slug": "kowolowski-miroslav",
+      "name": "Kowolowski, Miroslav",
+      "short_name": "Kowolowski, Miroslav",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:6"
+     },
+     {
+      "type": "2",
+      "value": "10:12"
+     },
+     {
+      "type": "3",
+      "value": "11:5"
+     },
+     {
+      "type": "FT",
+      "value": "2:1"
+     }
+    ],
+    "slug": "18-12-2026-roman-guliak-miroslav-kowolowski-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -84689,14 +85038,14 @@
  },
  "stats": {
   "alive": 4,
-  "dead": 862,
+  "dead": 865,
   "other": 16,
   "fulfilled": 9,
   "late": 106,
   "ghost": 82,
   "verify_ok": 0,
   "verify_fail": 19,
-  "cycles": 111,
+  "cycles": 112,
   "broken": 4,
   "tennis_dead": 0
  },
