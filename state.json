@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797617407
+  "last": 1797619942
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -81514,6 +81514,939 @@
      "set1": []
     }
    }
+  },
+  "ts_6ypq3kt79zlymd7": {
+   "sport": "basketball",
+   "league": "Баскетлиган",
+   "teams": "Норрчёпинг Долфинз - Бурос Баскет",
+   "first_seen": "2026-12-18T18:52:22Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T18:52:22Z",
+     "score": "50:38",
+     "sets": [
+      "22:25",
+      "28:13"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3kt79zlymd7",
+    "match_date": "2026-12-18T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3603",
+      "slug": "norrkoping-dolphins",
+      "name": "Норрчёпинг Долфинз",
+      "short_name": "Norrkoping",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/5cf/236/4c59cb76844dab8d0e26e5d33e0c5f8267.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "7976",
+      "slug": "boraas-basket",
+      "name": "Бурос Баскет",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c80/7a0/d5ae4e349af53cce6d440258f89f401f8f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "50:38",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "22:25"
+     },
+     {
+      "type": "2",
+      "value": "28:13"
+     },
+     {
+      "type": "FT",
+      "value": "50:38"
+     }
+    ],
+    "slug": "18-12-2026-norrkoping-dolphins-boraas-basket",
+    "sport_slug": "basketball",
+    "league_slug": "sweden-ligan",
+    "unique_tournament_name": "Баскетлиган",
+    "unique_tournament": {
+     "name": "Баскетлиган",
+     "short_name": "ШБЛ",
+     "slug": "sweden-ligan",
+     "logo": "https://static.scores24.live/upload/tournament/origin/930/c04/aef6c7ad9188674f3a2e5755f2444d335c.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "sweden",
+      "name": "Швеция",
+      "name_gen_ru": "Швеции",
+      "iso": "SWE",
+      "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+     }
+    },
+    "country": {
+     "slug": "sweden",
+     "name": "Швеция",
+     "name_gen_ru": "Швеции",
+     "iso": "SWE",
+     "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 13
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ts_2y8m43b723wlrl0": {
+   "sport": "ice-hockey",
+   "league": "Австрийская хоккейная лига",
+   "teams": "Фехервар АВ19 - Пионирс Ворарлберг",
+   "first_seen": "2026-12-18T18:52:22Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T18:52:22Z",
+     "score": "3:0",
+     "sets": [
+      "3:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m43b723wlrl0",
+    "match_date": "2026-12-18T18:15:00.000000Z",
+    "teams": [
+     {
+      "id": "7847",
+      "slug": "sapa-fehervar",
+      "name": "Фехервар АВ19",
+      "short_name": "Фехервар",
+      "country": {
+       "slug": "austria",
+       "name": "Австрия",
+       "name_gen_ru": "Австрии",
+       "iso": "AUT",
+       "logo": "https://static.scores24.live/upload/country/origin/dec/1a0/21e64ae54e4ea29827ca052d097d75b036.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c36/239/bdcacea0af48d5c0ae237ea0329640b624.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "929175",
+      "slug": "pioneers-vorarlberg",
+      "name": "Пионирс Ворарлберг",
+      "short_name": "Форарльберг",
+      "country": {
+       "slug": "austria",
+       "name": "Австрия",
+       "name_gen_ru": "Австрии",
+       "iso": "AUT",
+       "logo": "https://static.scores24.live/upload/country/origin/dec/1a0/21e64ae54e4ea29827ca052d097d75b036.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/71b/744/35a8426fd7673e271f77f4d12b72fa7977.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "3:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "3:0"
+     },
+     {
+      "type": "FT",
+      "value": "3:0"
+     }
+    ],
+    "slug": "18-12-2026-sapa-fehervar-pioneers-vorarlberg",
+    "sport_slug": "ice-hockey",
+    "league_slug": "austria-ehl",
+    "unique_tournament_name": "Австрийская хоккейная лига",
+    "unique_tournament": {
+     "name": "Австрийская хоккейная лига",
+     "short_name": "Австрийская хоккейная лига",
+     "slug": "austria-ehl",
+     "logo": "https://static.scores24.live/static/bk/froala/bac/368/9a35d9b4828102aba7408cdeb5a8e8cc12.webp",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "austria",
+      "name": "Австрия",
+      "iso": "AUT"
+     }
+    },
+    "country": {
+     "slug": "austria",
+     "name": "Австрия",
+     "iso": "AUT"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 19,
+       "teamB": 3
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 19,
+       "teamB": 3
+      }
+     ]
+    }
+   }
+  },
+  "ts_dn1m15bxdjeoqoe": {
+   "sport": "ice-hockey",
+   "league": "Национальная лига",
+   "teams": "Лугано - Цуг",
+   "first_seen": "2026-12-18T18:52:22Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T18:52:22Z",
+     "score": "1:0",
+     "sets": [
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dn1m15bxdjeoqoe",
+    "match_date": "2026-12-18T18:45:00.000000Z",
+    "teams": [
+     {
+      "id": "3891",
+      "slug": "hc-lugano",
+      "name": "Лугано",
+      "short_name": "\tЛугано",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9b1/991/85cd74f718643a4737f2baed35a8dba6e6.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3893",
+      "slug": "ev-zug",
+      "name": "Цуг",
+      "short_name": "Цуг",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/95c/3fb/ba29882f0f39eec18badf9c28b95051a5b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "18-12-2026-lugano-zug",
+    "sport_slug": "ice-hockey",
+    "league_slug": "switzerland-national-league-a",
+    "unique_tournament_name": "Национальная лига",
+    "unique_tournament": {
+     "name": "Национальная лига",
+     "short_name": "Национальная лига",
+     "slug": "switzerland-national-league-a",
+     "logo": "https://static.scores24.live/upload/tournament/origin/990/3a6/dfe29c231760d589d056c0336d876ce0c6.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "switzerland",
+      "name": "Швейцария",
+      "name_gen_ru": "Швейцарии",
+      "iso": "CHE",
+      "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+     }
+    },
+    "country": {
+     "slug": "switzerland",
+     "name": "Швейцария",
+     "name_gen_ru": "Швейцарии",
+     "iso": "CHE",
+     "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "926",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 2,
+       "teamB": 0
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 2,
+       "teamB": 0
+      }
+     ]
+    }
+   }
+  },
+  "ts_dj2ry0bp3o43q1z": {
+   "sport": "ice-hockey",
+   "league": "Национальная лига",
+   "teams": "Биль - Амбри Пиотта",
+   "first_seen": "2026-12-18T18:52:22Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T18:52:22Z",
+     "score": "1:0",
+     "sets": [
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dj2ry0bp3o43q1z",
+    "match_date": "2026-12-18T18:45:00.000000Z",
+    "teams": [
+     {
+      "id": "3906",
+      "slug": "ehc-biel",
+      "name": "Биль",
+      "short_name": "Биль",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a4a/73e/9a86f6b244e0cda26de036a361b56d99ea.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3896",
+      "slug": "hc-ambri-piotta",
+      "name": "Амбри Пиотта",
+      "short_name": "Амбри Пиотта",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6d1/6f4/d60d1d5c4b727bbcbb11460d8a070395dd.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "18-12-2026-biel-ambri-piotta",
+    "sport_slug": "ice-hockey",
+    "league_slug": "switzerland-national-league-a",
+    "unique_tournament_name": "Национальная лига",
+    "unique_tournament": {
+     "name": "Национальная лига",
+     "short_name": "Национальная лига",
+     "slug": "switzerland-national-league-a",
+     "logo": "https://static.scores24.live/upload/tournament/origin/990/3a6/dfe29c231760d589d056c0336d876ce0c6.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "switzerland",
+      "name": "Швейцария",
+      "name_gen_ru": "Швейцарии",
+      "iso": "CHE",
+      "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+     }
+    },
+    "country": {
+     "slug": "switzerland",
+     "name": "Швейцария",
+     "name_gen_ru": "Швейцарии",
+     "iso": "CHE",
+     "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "963",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 1,
+       "teamB": 0
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 1,
+       "teamB": 0
+      }
+     ]
+    }
+   }
+  },
+  "ts_x7lm73t3ly89r2w": {
+   "sport": "basketball",
+   "league": "ФИБА Африканская лига, Женщины",
+   "teams": "Аль Ахли - 1 Де Агосто (Ж)",
+   "first_seen": "2026-12-18T18:52:22Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T18:52:22Z",
+     "score": "54:29",
+     "sets": [
+      "28:9",
+      "26:20"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_x7lm73t3ly89r2w",
+    "match_date": "2026-12-18T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "424973",
+      "slug": "al-ahli-jor--1",
+      "name": "Аль Ахли",
+      "short_name": "Аль Ахли",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/247/4d0/289b30353f18fb360204b7143b58e41792.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_318q6ntowokmo9j",
+      "slug": "1-de-agosto-women",
+      "name": "1 Де Агосто (Ж)",
+      "short_name": "1 de Agosto Women",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/9887304bdbdd4d0e9c334ba5eb6d81a8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "54:29",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "28:9"
+     },
+     {
+      "type": "2",
+      "value": "26:20"
+     },
+     {
+      "type": "FT",
+      "value": "54:29"
+     }
+    ],
+    "slug": "18-12-2026-al-ahli-1-de-agosto-women",
+    "sport_slug": "basketball",
+    "league_slug": "fiba-basketball-africa-women-league",
+    "unique_tournament_name": "ФИБА Африканская лига, Женщины",
+    "unique_tournament": {
+     "name": "ФИБА Африканская лига, Женщины",
+     "short_name": "FIBA Basketball Africa Women League",
+     "slug": "fiba-basketball-africa-women-league",
+     "logo": "https://static.scores24.live/static/bk/froala/83a/d71/a4e83c6f737fcfe1a368c14049729d7fbb.webp",
+     "isActual": false,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD",
+      "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l7oqd2bxzpn1r51": {
+   "sport": "ice-hockey",
+   "league": "Национальная лига",
+   "teams": "Лангнау Тайгерс - Лозанна",
+   "first_seen": "2026-12-18T18:52:22Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T18:52:22Z",
+     "score": "0:1",
+     "sets": [
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l7oqd2bxzpn1r51",
+    "match_date": "2026-12-18T18:45:00.000000Z",
+    "teams": [
+     {
+      "id": "3901",
+      "slug": "scl-tigers-langenau",
+      "name": "Лангнау Тайгерс",
+      "short_name": "Лангнау ",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a2f/25e/1d2f7f060b401b48db6d2d9f732e4b6ea9.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3900",
+      "slug": "lausanne-hc",
+      "name": "Лозанна",
+      "short_name": "Лозанна",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9fd/05c/f745e230b30b1f0597a1e50424d6695280.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "18-12-2026-tigers-langenau-lausanne",
+    "sport_slug": "ice-hockey",
+    "league_slug": "switzerland-national-league-a",
+    "unique_tournament_name": "Национальная лига",
+    "unique_tournament": {
+     "name": "Национальная лига",
+     "short_name": "Национальная лига",
+     "slug": "switzerland-national-league-a",
+     "logo": "https://static.scores24.live/upload/tournament/origin/990/3a6/dfe29c231760d589d056c0336d876ce0c6.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "switzerland",
+      "name": "Швейцария",
+      "name_gen_ru": "Швейцарии",
+      "iso": "CHE",
+      "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+     }
+    },
+    "country": {
+     "slug": "switzerland",
+     "name": "Швейцария",
+     "name_gen_ru": "Швейцарии",
+     "iso": "CHE",
+     "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "919",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 2,
+       "teamB": 4
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 2,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_y39mppteg7eemoj": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Якуб Травничек - Патрик Маршалек",
+   "first_seen": "2026-12-18T18:52:22Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T18:52:22Z",
+     "score": "0:1",
+     "sets": [
+      "6:11",
+      "8:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mppteg7eemoj",
+    "match_date": "2026-12-18T18:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_k82reytvoo27qep",
+      "slug": "jakub-travnicek",
+      "name": "Якуб Травничек",
+      "short_name": "J.Travnicek",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_23xmvetnvwvqg8n",
+      "slug": "marsalek-patrik",
+      "name": "Патрик Маршалек",
+      "short_name": "Маршалек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:11"
+     },
+     {
+      "type": "2",
+      "value": "8:6"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "18-12-2026-jakub-travnicek-patrik-marsalek",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4wyrn0t53zj7m86": {
+   "sport": "table-tennis",
+   "league": "Лига чемпионов",
+   "teams": "Владимир Сидоренко - Пэйвл Сирусек",
+   "first_seen": "2026-12-18T18:52:22Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T18:52:22Z",
+     "score": "1:0",
+     "sets": [
+      "11:4",
+      "8:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn0t53zj7m86",
+    "match_date": "2026-12-18T18:20:00.000000Z",
+    "teams": [
+     {
+      "id": "281977",
+      "slug": "vladimir-sidorenko-3",
+      "name": "Владимир Сидоренко",
+      "short_name": "",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/0c5/ca4/6a59d5a07c4de4b355489bd7a311de6815.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_318q6xtwn6kqo9j",
+      "slug": "pavel-sirucek-1",
+      "name": "Пэйвл Сирусек",
+      "short_name": "П.Сирусек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:4"
+     },
+     {
+      "type": "2",
+      "value": "8:3"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "18-12-2026-vladimir-sidorenko-pavel-sirucek",
+    "sport_slug": "table-tennis",
+    "league_slug": "champions-league-1",
+    "unique_tournament_name": "Лига чемпионов",
+    "unique_tournament": {
+     "name": "Лига чемпионов",
+     "short_name": "",
+     "slug": "champions-league-1",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -81552,14 +82485,14 @@
  },
  "stats": {
   "alive": 4,
-  "dead": 829,
+  "dead": 838,
   "other": 16,
   "fulfilled": 8,
-  "late": 95,
-  "ghost": 78,
+  "late": 99,
+  "ghost": 80,
   "verify_ok": 0,
   "verify_fail": 19,
-  "cycles": 107,
+  "cycles": 108,
   "broken": 4,
   "tennis_dead": 0
  },
