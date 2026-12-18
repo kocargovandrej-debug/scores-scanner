@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797596697
+  "last": 1797600158
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -74613,6 +74613,551 @@
      "set1": []
     }
    }
+  },
+  "ba_13618518": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Тадеас Берто - Роман Меркл",
+   "first_seen": "2026-12-18T13:22:38Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T13:22:38Z",
+     "score": "1:0",
+     "sets": [
+      "11:9",
+      "2:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13618518",
+    "match_date": "2026-12-18T13:13:48.000000Z",
+    "teams": [
+     {
+      "id": "ba_1010807",
+      "slug": "tadeas-bertho",
+      "name": "Тадеас Берто",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_704191",
+      "slug": "roman-merkl",
+      "name": "Роман Меркл",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "2:4"
+     }
+    ],
+    "slug": "18-12-2026-tadeas-bertho-roman-merkl",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_k82reytjp7dxqep": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Томаш Киндл - Далибор Велки мл.",
+   "first_seen": "2026-12-18T13:22:38Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T13:22:38Z",
+     "score": "0:1",
+     "sets": [
+      "9:11",
+      "7:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_k82reytjp7dxqep",
+    "match_date": "2026-12-18T13:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_dn1m1vtwvp9moep",
+      "slug": "kindl-tomas",
+      "name": "Томаш Киндл",
+      "short_name": "Киндл",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_688190",
+      "slug": "dalibor-velky-jnr",
+      "name": "Далибор Велки мл.",
+      "short_name": "Велки",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "7:6"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "18-12-2026-tomas-kindl-dalibor-velky-junior",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_vjxm8xt5nd98q6o": {
+   "sport": "basketball",
+   "league": "ФИБА Африканская лига, Женщины",
+   "teams": "АПР ББК (Ж) - FAP Yaounde Women",
+   "first_seen": "2026-12-18T13:22:38Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T13:22:38Z",
+     "score": "20:21",
+     "sets": [
+      "20:19",
+      "0:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm8xt5nd98q6o",
+    "match_date": "2026-12-18T13:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_l5ergyt34lkr8k0",
+      "slug": "apr-bbc-women",
+      "name": "АПР ББК (Ж)",
+      "short_name": "",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/666c55c961a97b4298be3a2b1e19dde4.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ts_3glrwyt1162qdyj",
+      "slug": "fap-yaounde-women",
+      "name": "FAP Yaounde Women",
+      "short_name": "FAP Yaounde Women",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/55facc87d0aeed21a2736e6160f330a8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "20:21",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "20:19"
+     },
+     {
+      "type": "2",
+      "value": "0:2"
+     },
+     {
+      "type": "FT",
+      "value": "20:21"
+     }
+    ],
+    "slug": "18-12-2026-apr-bbc-women-fap-yaounde-women",
+    "sport_slug": "basketball",
+    "league_slug": "fiba-basketball-africa-women-league",
+    "unique_tournament_name": "ФИБА Африканская лига, Женщины",
+    "unique_tournament": {
+     "name": "ФИБА Африканская лига, Женщины",
+     "short_name": "FIBA Basketball Africa Women League",
+     "slug": "fiba-basketball-africa-women-league",
+     "logo": "https://static.scores24.live/static/bk/froala/83a/d71/a4e83c6f737fcfe1a368c14049729d7fbb.webp",
+     "isActual": false,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD",
+      "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "09:50",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 5
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ba_13615410": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Назар Ковальчук - Серхии Рак",
+   "first_seen": "2026-12-18T13:22:38Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T13:22:38Z",
+     "score": "2:0",
+     "sets": [
+      "11:6",
+      "11:9",
+      "6:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13615410",
+    "match_date": "2026-12-18T13:05:00.000000Z",
+    "teams": [
+     {
+      "id": "690363",
+      "slug": "nazar-kovalchuk",
+      "name": "Назар Ковальчук",
+      "short_name": "Ковальчук",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_376783",
+      "slug": "serhii-rak",
+      "name": "Серхии Рак",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:6"
+     },
+     {
+      "type": "2",
+      "value": "11:9"
+     },
+     {
+      "type": "3",
+      "value": "6:4"
+     }
+    ],
+    "slug": "18-12-2026-nazar-kovalchuk-serhii-rak-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_zp5rz4tdvld8q82": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Jakub Hitzger - Олдрич Стехлик",
+   "first_seen": "2026-12-18T13:22:38Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T13:22:38Z",
+     "score": "0:3",
+     "sets": [
+      "8:11",
+      "9:11",
+      "9:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_zp5rz4tdvld8q82",
+    "match_date": "2026-12-18T13:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_dj2ry4tkggpgr1z",
+      "slug": "jakub-hitzger",
+      "name": "Jakub Hitzger",
+      "short_name": "J.Hitzger",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_680901",
+      "slug": "oldrich-stehlik",
+      "name": "Олдрич Стехлик",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:3",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "9:11"
+     },
+     {
+      "type": "FT",
+      "value": "0:3"
+     }
+    ],
+    "slug": "18-12-2026-jakub-hitzger-oldrich-stehlik",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -74649,14 +75194,14 @@
  },
  "stats": {
   "alive": 3,
-  "dead": 740,
+  "dead": 746,
   "other": 16,
   "fulfilled": 6,
   "late": 85,
   "ghost": 72,
   "verify_ok": 0,
   "verify_fail": 18,
-  "cycles": 98,
+  "cycles": 99,
   "broken": 4,
   "tennis_dead": 0
  },
