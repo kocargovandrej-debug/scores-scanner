@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797622248
+  "last": 1797626447
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -83322,6 +83322,554 @@
      "set1": []
     }
    }
+  },
+  "ts_l5ergytlzxpxr8k": {
+   "sport": "basketball",
+   "league": "Второй дивизион",
+   "teams": "Хортикулт Контих Вулвз ХСЕ - Аванти Брюгге",
+   "first_seen": "2026-12-18T20:40:47Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T20:40:47Z",
+     "score": "54:43",
+     "sets": [
+      "28:18",
+      "26:25"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5ergytlzxpxr8k",
+    "match_date": "2026-12-18T20:00:00.000000Z",
+    "teams": [
+     {
+      "id": "748951",
+      "slug": "horticult-kontich-wolves-hse-a",
+      "name": "Хортикулт Контих Вулвз ХСЕ",
+      "country": {
+       "slug": "belgium",
+       "name": "Бельгия",
+       "name_gen_ru": "Бельгии",
+       "iso": "BEL",
+       "logo": "https://static.scores24.live/upload/country/origin/569/c63/d9c55be2cd6ed0fb0c441c7f2728e3d1c7.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/357/a2d/31068466588978748db510e1adeabd40e3.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1175579",
+      "slug": "avanti-brugge-2015-",
+      "name": "Аванти Брюгге",
+      "country": {
+       "slug": "belgium",
+       "name": "Бельгия",
+       "iso": "BEL"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/8c4/098/38f1f9e83c0122a4a917ccab546a9ecc31.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "54:43",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "28:18"
+     },
+     {
+      "type": "2",
+      "value": "26:25"
+     },
+     {
+      "type": "FT",
+      "value": "54:43"
+     }
+    ],
+    "slug": "18-12-2026-horticult-kontich-wolves-avanti-brugge-knights",
+    "sport_slug": "basketball",
+    "league_slug": "belgium-2nd-division",
+    "unique_tournament_name": "Второй дивизион",
+    "unique_tournament": {
+     "name": "Второй дивизион",
+     "short_name": "БЛБ 2 див.",
+     "slug": "belgium-2nd-division",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a3/6c6/b5359067bc8b2d64f2f3050f3e54a69bc8.png",
+     "country": {
+      "slug": "belgium",
+      "name": "Бельгия",
+      "iso": "BEL"
+     }
+    },
+    "country": {
+     "slug": "belgium",
+     "name": "Бельгия",
+     "iso": "BEL"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 8
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ba_13615675": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Марек Выскочил - Степан Режент",
+   "first_seen": "2026-12-18T20:40:47Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T20:40:47Z",
+     "score": "0:1",
+     "sets": [
+      "8:11",
+      "14:13"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13615675",
+    "match_date": "2026-12-18T20:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_997416",
+      "slug": "marek-vyskocil",
+      "name": "Марек Выскочил",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_423031",
+      "slug": "stepan-rejent-2",
+      "name": "Степан Режент",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "14:13"
+     }
+    ],
+    "slug": "18-12-2026-marek-vyskocil-stepan-rejent",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_8yomopt6lp19q0j": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Ярослав Стрнад - Юлиус Диди",
+   "first_seen": "2026-12-18T20:40:47Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T20:40:47Z",
+     "score": "1:1",
+     "sets": [
+      "12:10",
+      "6:11",
+      "3:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomopt6lp19q0j",
+    "match_date": "2026-12-18T20:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_dn1m1vtd2zvmoep",
+      "slug": "strnad-jaroslav-1",
+      "name": "Ярослав Стрнад",
+      "short_name": "Стрнад",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_318q6xto0kyxqo9",
+      "slug": "didi-julius",
+      "name": "Юлиус Диди",
+      "short_name": "Диди",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:10"
+     },
+     {
+      "type": "2",
+      "value": "6:11"
+     },
+     {
+      "type": "3",
+      "value": "3:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "18-12-2026-jaroslav-strnad-julius-didi",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_x7lm7wt2y4d5q2w": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Дамиан Буко - Кароль Гузи",
+   "first_seen": "2026-12-18T20:40:47Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T20:40:47Z",
+     "score": "0:2",
+     "sets": [
+      "7:11",
+      "9:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_x7lm7wt2y4d5q2w",
+    "match_date": "2026-12-18T20:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_8yomoptooowq0j6",
+      "slug": "damian-bucko-4",
+      "name": "Дамиан Буко",
+      "short_name": "Буко",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_6ypq3jty132rd7o",
+      "slug": "guzy-karol-3",
+      "name": "Кароль Гузи",
+      "short_name": "Гузи",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "FT",
+      "value": "0:2"
+     }
+    ],
+    "slug": "18-12-2026-damian-bucko-guzy-karol",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_318q6xt3ye3jqo9": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Збынек Пагач - Михал Халупа",
+   "first_seen": "2026-12-18T20:40:47Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T20:40:47Z",
+     "score": "0:2",
+     "sets": [
+      "8:11",
+      "9:11",
+      "3:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6xt3ye3jqo9",
+    "match_date": "2026-12-18T20:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_6ypq3jt92glrd7o",
+      "slug": "pagac-zbynek",
+      "name": "Збынек Пагач",
+      "short_name": "Пагач",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_x7lm7wtk0v13q2w",
+      "slug": "chalupa-michal",
+      "name": "Михал Халупа",
+      "short_name": "Халупа",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "3:3"
+     },
+     {
+      "type": "FT",
+      "value": "0:2"
+     }
+    ],
+    "slug": "18-12-2026-zbynek-pagac-michal-chalupa",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -83360,14 +83908,14 @@
  },
  "stats": {
   "alive": 4,
-  "dead": 845,
+  "dead": 860,
   "other": 16,
   "fulfilled": 9,
-  "late": 101,
-  "ghost": 80,
+  "late": 104,
+  "ghost": 81,
   "verify_ok": 0,
   "verify_fail": 19,
-  "cycles": 109,
+  "cycles": 110,
   "broken": 4,
   "tennis_dead": 0
  },
