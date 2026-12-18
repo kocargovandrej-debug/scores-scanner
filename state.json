@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797570944
+  "last": 1797573268
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -67350,201 +67350,80 @@
     }
    }
   },
-  "gs_5_2657435": {
-   "sport": "tennis",
-   "league": "ITF Новая Зеландия W50 Тауранга",
-   "teams": "Юки Наито - Астра Шарма ",
-   "first_seen": "2026-12-18T04:31:47Z",
+  "ba_13615104": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Oleksandr Pohonov - Виталий Крохмаль",
+   "first_seen": "2026-12-18T05:54:28Z",
    "snapshots": [
     {
-     "ts": "2026-12-18T04:31:47Z",
-     "score": "1:1",
+     "ts": "2026-12-18T05:54:28Z",
+     "score": "2:1",
      "sets": [
-      "6:4",
-      "0:6",
-      "0:0"
-     ],
-     "live": true
-    },
-    {
-     "ts": "2026-12-18T05:15:44Z",
-     "score": "1:1",
-     "sets": [
-      "6:4",
-      "0:6",
-      "5:3"
+      "14:12",
+      "11:6",
+      "7:11",
+      "13:11"
      ],
      "live": true
     }
    ],
    "last": {
-    "id": "gs_5_2657435",
-    "match_date": "2026-12-18T03:20:00.000000Z",
+    "id": "ba_13615104",
+    "match_date": "2026-12-18T05:35:00.000000Z",
     "teams": [
      {
-      "id": "265553",
-      "slug": "naito-yuki",
-      "name": "Юки Наито",
-      "short_name": "Наито",
+      "id": "ba_836252",
+      "slug": "oleksandr-pohonov",
+      "name": "Oleksandr Pohonov",
       "country": {
-       "slug": "japan",
-       "name": "Япония",
-       "name_gen_ru": "Японии",
-       "iso": "JPN",
-       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
       },
-      "logo": "https://static.scores24.live/upload/team/origin/9f3/e6f/62ff76a12817bc01fdec4461d4014c35fa.png",
       "temporarily_qualified": false,
       "national_team": false,
-      "gender": "F"
+      "gender": "M"
      },
      {
-      "id": "58053",
-      "slug": "sharma-astra",
-      "name": "Астра Шарма ",
-      "short_name": "Шарма ",
+      "id": "ba_1278109",
+      "slug": "vitalii-krokhmal",
+      "name": "Виталий Крохмаль",
+      "short_name": "Крохмаль",
       "country": {
-       "slug": "australia",
-       "name": "Австралия",
-       "name_gen_ru": "Австралии",
-       "iso": "AUS",
-       "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
       },
-      "logo": "https://static.scores24.live/upload/team/origin/bb5/6e1/688f3f848f2720e2789543d581bffaf965.png",
       "temporarily_qualified": false,
       "national_team": false,
-      "gender": "F"
+      "gender": "M"
      }
     ],
-    "result_score": "1:1",
+    "result_score": "2:1",
     "result_scores": [
      {
       "type": "1",
-      "value": "6:4"
+      "value": "14:12"
      },
      {
       "type": "2",
-      "value": "0:6"
+      "value": "11:6"
      },
      {
       "type": "3",
-      "value": "5:3"
-     }
-    ],
-    "slug": "18-12-2026-y-naito-a-sharma",
-    "sport_slug": "tennis",
-    "league_slug": "itf-w50-tauranga-new-zealand-women-singles",
-    "unique_tournament_name": "ITF Новая Зеландия W50 Тауранга",
-    "unique_tournament": {
-     "name": "ITF Новая Зеландия W50 Тауранга",
-     "short_name": "ITF Новая Зеландия W50 Тауранга",
-     "slug": "itf-w50-tauranga-new-zealand-women-singles",
-     "logo": "https://static.scores24.live/static/bk/froala/efa/18d/d4be97707a5402ec67b6de52ec7f2b9874.webp",
-     "surface": "hardcourt_outdoor",
-     "isActual": false,
-     "country": {
-      "slug": "itf-women-singles",
-      "name": "ITF женщины",
-      "iso": "T_ITWS"
-     }
-    },
-    "country": {
-     "slug": "itf-women-singles",
-     "name": "ITF женщины",
-     "iso": "T_ITWS"
-    },
-    "status": {
-     "code": 10,
-     "name": "3-ий сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "serving": "away",
-    "lang_slug": "ru",
-    "batting_team": null,
-    "game_state": {
-     "home_score": "40",
-     "away_score": "A"
-    },
-    "type": "singles",
-    "statistic": {
-     "total": [],
-     "set1": []
-    }
-   }
-  },
-  "ba_13610543": {
-   "sport": "table-tennis",
-   "league": "Сетка Кап",
-   "teams": "Андрии Перетиатко - Mykhailo Skliar",
-   "first_seen": "2026-12-18T05:15:44Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-18T05:15:44Z",
-     "score": "1:1",
-     "sets": [
-      "7:11",
-      "11:3",
-      "11:7"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ba_13610543",
-    "match_date": "2026-12-18T05:05:00.000000Z",
-    "teams": [
-     {
-      "id": "ba_329042",
-      "slug": "andrii-peretiatko-4",
-      "name": "Андрии Перетиатко",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "ba_1290301",
-      "slug": "mykhailo-skliar",
-      "name": "Mykhailo Skliar",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "1:1",
-    "result_scores": [
-     {
-      "type": "1",
       "value": "7:11"
      },
      {
-      "type": "2",
-      "value": "11:3"
-     },
-     {
-      "type": "3",
-      "value": "11:7"
+      "type": "4",
+      "value": "13:11"
      }
     ],
-    "slug": "18-12-2026-andrii-peretiatko-mykhailo-skliar",
+    "slug": "18-12-2026-oleksandr-pohonov-vitalii-krokhmal",
     "sport_slug": "table-tennis",
     "league_slug": "setka-cup-0",
     "unique_tournament_name": "Сетка Кап",
@@ -67566,8 +67445,8 @@
      "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
     },
     "status": {
-     "code": 10,
-     "name": "3-ий сет"
+     "code": 11,
+     "name": "4-ый сет"
     },
     "is_live": true,
     "is_finished": false,
@@ -67583,94 +67462,209 @@
     }
    }
   },
-  "77653302": {
-   "sport": "tennis",
-   "league": "Челленджер Нонтхабури 4",
-   "teams": "Хаято Мацуока - Хироки Мория",
-   "first_seen": "2026-12-18T05:15:44Z",
+  "ba_13615078": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Юрий Волков - Ярослав Ковшун",
+   "first_seen": "2026-12-18T05:54:28Z",
    "snapshots": [
     {
-     "ts": "2026-12-18T05:15:44Z",
-     "score": "0:1",
+     "ts": "2026-12-18T05:54:28Z",
+     "score": "2:2",
      "sets": [
-      "2:6",
-      "1:1"
+      "7:11",
+      "8:11",
+      "14:12",
+      "11:8",
+      "5:4"
      ],
      "live": true
     }
    ],
    "last": {
-    "id": "77653302",
-    "match_date": "2026-12-18T04:10:00.000000Z",
+    "id": "ba_13615078",
+    "match_date": "2026-12-18T05:30:00.000000Z",
     "teams": [
      {
-      "id": "915433",
-      "slug": "hayato-matsuoka",
-      "name": "Хаято Мацуока",
-      "short_name": "Мацуока",
+      "id": "ba_352745",
+      "slug": "yurii-volkov-3",
+      "name": "Юрий Волков",
+      "short_name": "Волков",
       "country": {
-       "slug": "japan",
-       "name": "Япония",
-       "name_gen_ru": "Японии",
-       "iso": "JPN",
-       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
       },
-      "logo": "https://static.scores24.live/upload/team/origin/8bf/a8b/109fe1204be941e85cb95e4792b7b7d4ee.png",
       "temporarily_qualified": false,
       "national_team": false,
       "gender": "M"
      },
      {
-      "id": "32466",
-      "slug": "moriya-hiroki",
-      "name": "Хироки Мория",
-      "short_name": "Мория",
+      "id": "ba_573427",
+      "slug": "yaroslav-kovshun",
+      "name": "Ярослав Ковшун",
       "country": {
-       "slug": "japan",
-       "name": "Япония",
-       "name_gen_ru": "Японии",
-       "iso": "JPN",
-       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
       },
-      "logo": "https://static.scores24.live/upload/team/origin/796/30c/c9838621cc2ecd0ba058fe4834c9cddb19.png",
       "temporarily_qualified": false,
       "national_team": false,
       "gender": "M"
      }
     ],
-    "result_score": "0:1",
+    "result_score": "2:2",
     "result_scores": [
      {
       "type": "1",
-      "value": "2:6"
+      "value": "7:11"
      },
      {
       "type": "2",
-      "value": "1:1"
+      "value": "8:11"
+     },
+     {
+      "type": "3",
+      "value": "14:12"
+     },
+     {
+      "type": "4",
+      "value": "11:8"
+     },
+     {
+      "type": "5",
+      "value": "5:4"
      }
     ],
-    "slug": "18-12-2026-matsuoka-hayato-moriya-hiroki",
-    "sport_slug": "tennis",
-    "league_slug": "atp-challenger-nonthaburi-4-thailand-men-singles",
-    "unique_tournament_name": "Челленджер Нонтхабури 4",
+    "slug": "18-12-2026-yurii-volkov-yaroslav-kovshun",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
     "unique_tournament": {
-     "name": "Челленджер Нонтхабури 4",
-     "short_name": "Челленджер Нонтхабури 4",
-     "slug": "atp-challenger-nonthaburi-4-thailand-men-singles",
-     "logo": "https://static.scores24.live/static/bk/froala/e77/202/dbc5a82cf4c2ecf6c375416222d73fea88.webp",
-     "sport_slug": "tennis",
-     "surface": "hardcourt_outdoor",
-     "isActual": false,
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
      "country": {
-      "slug": "challenger_singles",
-      "name": "Челленджер",
-      "iso": "T_CHLS"
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
      }
     },
     "country": {
-     "slug": "challenger_singles",
-     "name": "Челленджер",
-     "iso": "T_CHLS"
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "77727710": {
+   "sport": "tennis",
+   "league": "UTR PTT Phan Thiet Women 02",
+   "teams": "Арина Габриэла Василеску - Аяка Озеки",
+   "first_seen": "2026-12-18T05:54:28Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-18T05:54:28Z",
+     "score": "1:0",
+     "sets": [
+      "6:2",
+      "2:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77727710",
+    "match_date": "2026-12-18T04:50:00.000000Z",
+    "teams": [
+     {
+      "id": "158690",
+      "slug": "vasilescu-arina-gabriela",
+      "name": "Арина Габриэла Василеску",
+      "short_name": "Василеску",
+      "country": {
+       "slug": "romania",
+       "name": "Румыния",
+       "name_gen_ru": "Румынии",
+       "iso": "ROU",
+       "logo": "https://static.scores24.live/upload/country/origin/98d/199/8c52166f7c48812779a0bece12ba230289.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "292522",
+      "slug": "ozeki-ayaka",
+      "name": "Аяка Озеки",
+      "short_name": "Озеки",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:2"
+     },
+     {
+      "type": "2",
+      "value": "2:2"
+     }
+    ],
+    "slug": "14-12-2026-vasilescu-arina-gabriela-ozeki-ayaka",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-phan-thiet-women-02-",
+    "unique_tournament_name": "UTR PTT Phan Thiet Women 02",
+    "unique_tournament": {
+     "name": "UTR PTT Phan Thiet Women 02",
+     "short_name": "",
+     "slug": "utr-ptt-phan-thiet-women-02-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
     },
     "status": {
      "code": 9,
@@ -67686,7 +67680,7 @@
     "lang_slug": "ru",
     "batting_team": null,
     "game_state": {
-     "home_score": "15",
+     "home_score": "0",
      "away_score": "0"
     },
     "type": "singles",
@@ -67735,10 +67729,10 @@
   "other": 16,
   "fulfilled": 6,
   "late": 80,
-  "ghost": 70,
+  "ghost": 71,
   "verify_ok": 0,
   "verify_fail": 18,
-  "cycles": 88,
+  "cycles": 89,
   "broken": 4,
   "tennis_dead": 0
  },
