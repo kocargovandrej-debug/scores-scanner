@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797678809
+  "last": 1797680536
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -101289,6 +101289,14 @@
       "0:1"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-19T11:42:16Z",
+     "score": "0:1",
+     "sets": [
+      "0:1"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -101368,12 +101376,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
     },
     "status": {
-     "code": 1,
-     "name": "1-ый период"
+     "code": 30,
+     "name": "Перерыв"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "747",
+    "minute": null,
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": false,
@@ -101383,14 +101391,14 @@
      "total": [
       {
        "type": "shots_on_target",
-       "teamA": 6,
+       "teamA": 21,
        "teamB": 8
       }
      ],
      "set1": [
       {
        "type": "shots_on_target",
-       "teamA": 6,
+       "teamA": 21,
        "teamB": 8
       }
      ]
@@ -102046,6 +102054,909 @@
      "set1": []
     }
    }
+  },
+  "ts_1l4rjztj80pom7v": {
+   "sport": "basketball",
+   "league": "Суперлига, женщины",
+   "teams": "Стамбул ГСК (Ж) - Орманспор Генчжлик (Ж)",
+   "first_seen": "2026-12-19T11:42:16Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T11:42:16Z",
+     "score": "41:51",
+     "sets": [
+      "22:22",
+      "19:29"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_1l4rjztj80pom7v",
+    "match_date": "2026-12-19T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_4jwq25tv4p9q0ve",
+      "slug": "istanbul-gsk-women",
+      "name": "Стамбул ГСК (Ж)",
+      "short_name": "Istanbul GSK Women",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/69ab3734a1071f5ec7f76f283410cd9e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "174722",
+      "slug": "ormanspor-genclik",
+      "name": "Орманспор Генчжлик (Ж)",
+      "short_name": "Орманспор Генчжлик",
+      "country": {
+       "slug": "turkey",
+       "name": "Турция",
+       "name_gen_ru": "Турции",
+       "iso": "TUR",
+       "logo": "https://static.scores24.live/upload/country/origin/124/31c/ad073acb732f71f8ec8c531dd3fd4e7e4e.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/7d8/5e5/5674c8f1be40da8bfd059bf1f53b08676f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "41:51",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "22:22"
+     },
+     {
+      "type": "2",
+      "value": "19:29"
+     },
+     {
+      "type": "FT",
+      "value": "41:51"
+     }
+    ],
+    "slug": "19-12-2026-istanbul-gsk-women-ogm-ormanspor-women",
+    "sport_slug": "basketball",
+    "league_slug": "turkey-tkbl",
+    "unique_tournament_name": "Суперлига, женщины",
+    "unique_tournament": {
+     "name": "Суперлига, женщины",
+     "short_name": "ТКБЛ",
+     "slug": "turkey-tkbl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b09/d24/ed134c6ad263765dc8d00a3134cc9f29da.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "turkey",
+      "name": "Турция",
+      "name_gen_ru": "Турции",
+      "iso": "TUR",
+      "logo": "https://static.scores24.live/upload/country/origin/124/31c/ad073acb732f71f8ec8c531dd3fd4e7e4e.png"
+     }
+    },
+    "country": {
+     "slug": "turkey",
+     "name": "Турция",
+     "name_gen_ru": "Турции",
+     "iso": "TUR",
+     "logo": "https://static.scores24.live/upload/country/origin/124/31c/ad073acb732f71f8ec8c531dd3fd4e7e4e.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 2,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_dj2ry4t9ok2zr1z": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Скварский Дмитро - Сильвестр Влошек",
+   "first_seen": "2026-12-19T11:42:16Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T11:42:16Z",
+     "score": "0:1",
+     "sets": [
+      "11:13",
+      "2:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dj2ry4t9ok2zr1z",
+    "match_date": "2026-12-19T11:35:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_4jwq2ot4xe8dr0v",
+      "slug": "skvarskyi-dmytro",
+      "name": "Скварский Дмитро",
+      "short_name": "Skvarskyi Dmytro",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_318q6xtd3z9qo9j",
+      "slug": "wloszek-sylwester",
+      "name": "Сильвестр Влошек",
+      "short_name": "Влошек",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:13"
+     },
+     {
+      "type": "2",
+      "value": "2:2"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "19-12-2026-skvarskyi-dmytro-sylwester-wloszek",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13620011": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Олег Пономаренко - Volodymyr Varchenko",
+   "first_seen": "2026-12-19T11:42:16Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T11:42:16Z",
+     "score": "1:1",
+     "sets": [
+      "8:11",
+      "11:7",
+      "5:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13620011",
+    "match_date": "2026-12-19T11:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_326857",
+      "slug": "oleh-ponomarenko",
+      "name": "Олег Пономаренко",
+      "short_name": "Пономаренко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_326143",
+      "slug": "volodymyr-varchenko",
+      "name": "Volodymyr Varchenko",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     },
+     {
+      "type": "3",
+      "value": "5:6"
+     }
+    ],
+    "slug": "19-12-2026-oleh-ponomarenko-volodymyr-varchenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13620254": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Карел Йироусек - Жакуб Масловски",
+   "first_seen": "2026-12-19T11:42:16Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T11:42:16Z",
+     "score": "1:1",
+     "sets": [
+      "11:6",
+      "4:11",
+      "4:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13620254",
+    "match_date": "2026-12-19T11:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1107826",
+      "slug": "karel-jirousek",
+      "name": "Карел Йироусек",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "883353",
+      "slug": "jakub-maslowski",
+      "name": "Жакуб Масловски",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:6"
+     },
+     {
+      "type": "2",
+      "value": "4:11"
+     },
+     {
+      "type": "3",
+      "value": "4:10"
+     }
+    ],
+    "slug": "19-12-2026-karel-jirousek-jakub-mejzlik",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_vjxm87b7p175r6o": {
+   "sport": "ice-hockey",
+   "league": "Олимпбет МХЛ",
+   "teams": "МХК Спартак - МХК Динамо Москва",
+   "first_seen": "2026-12-19T11:42:16Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T11:42:16Z",
+     "score": "0:1",
+     "sets": [
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm87b7p175r6o",
+    "match_date": "2026-12-19T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "79753",
+      "slug": "jhc-spartak-moskow-3",
+      "name": "МХК Спартак",
+      "short_name": "Спартак",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9e8/394/79067d3902eba09a2467e168e41f623631.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "79787",
+      "slug": "mhc-dynamo-moscow-4",
+      "name": "МХК Динамо Москва",
+      "short_name": "Динамо",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6bb/ee9/46f20b5124851ed012da1655e0ec3c912c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "19-12-2026-spartak-mhc-dinamo-moskva",
+    "sport_slug": "ice-hockey",
+    "league_slug": "russia-mhl",
+    "unique_tournament_name": "Олимпбет МХЛ",
+    "unique_tournament": {
+     "name": "Олимпбет МХЛ",
+     "short_name": "МХЛ",
+     "slug": "russia-mhl",
+     "logo": "https://static.scores24.live/static/bk/froala/611/91e/081f3f599ab91904ab7ca509f3817fdf0b.png",
+     "level": 3,
+     "isActual": true,
+     "country": {
+      "slug": "russia",
+      "name": "Россия",
+      "name_gen_ru": "России",
+      "iso": "RUS",
+      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+     }
+    },
+    "country": {
+     "slug": "russia",
+     "name": "Россия",
+     "name_gen_ru": "России",
+     "iso": "RUS",
+     "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 6,
+       "teamB": 14
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 6,
+       "teamB": 14
+      }
+     ]
+    }
+   }
+  },
+  "ts_y39mppteg7d0moj": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Матяс Нэйвдла - Ондрей Парил",
+   "first_seen": "2026-12-19T11:42:16Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T11:42:16Z",
+     "score": "1:1",
+     "sets": [
+      "11:4",
+      "9:11",
+      "10:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mppteg7d0moj",
+    "match_date": "2026-12-19T11:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_687678",
+      "slug": "matyas-navedla",
+      "name": "Матяс Нэйвдла",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l7oqd0tp73om510",
+      "slug": "paril-ondrej",
+      "name": "Ондрей Парил",
+      "short_name": "Парил",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:4"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "10:6"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "19-12-2026-matyas-navedla-paril-ondrej",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_n54qlgtwgv48rvy": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Мартин Сихра - Штепан Немец",
+   "first_seen": "2026-12-19T11:42:16Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T11:42:16Z",
+     "score": "1:1",
+     "sets": [
+      "11:7",
+      "5:11",
+      "9:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54qlgtwgv48rvy",
+    "match_date": "2026-12-19T11:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_8yomoptn213q0j6",
+      "slug": "sychra-martin",
+      "name": "Мартин Сихра",
+      "short_name": "Сихра",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_1l4rj0t6k4oyq7v",
+      "slug": "nemec-stepan",
+      "name": "Штепан Немец",
+      "short_name": "Немец",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "5:11"
+     },
+     {
+      "type": "3",
+      "value": "9:9"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "19-12-2026-martin-sychra-stepan-nemec",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_965mk0t0dppvq1g": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Дэвид Хечко - Далимил Мачандер",
+   "first_seen": "2026-12-19T11:42:16Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T11:42:16Z",
+     "score": "2:0",
+     "sets": [
+      "11:3",
+      "11:7",
+      "8:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mk0t0dppvq1g",
+    "match_date": "2026-12-19T11:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_23xmvet3d2o6qg8",
+      "slug": "heczko-david",
+      "name": "Дэвид Хечко",
+      "short_name": "Heczko, David",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_vjxm88tz8l1m6od",
+      "slug": "machander-dalimil",
+      "name": "Далимил Мачандер",
+      "short_name": "Мачандер",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:3"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     },
+     {
+      "type": "3",
+      "value": "8:6"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "19-12-2026-david-heczko-dalimil-machander",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -102105,14 +103016,14 @@
  },
  "stats": {
   "alive": 6,
-  "dead": 1028,
+  "dead": 1038,
   "other": 30,
   "fulfilled": 14,
-  "late": 139,
+  "late": 140,
   "ghost": 87,
   "verify_ok": 0,
   "verify_fail": 28,
-  "cycles": 134,
+  "cycles": 135,
   "broken": 5,
   "tennis_dead": 0
  },
