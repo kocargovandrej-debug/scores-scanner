@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797707991
+  "last": 1797709794
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -111539,6 +111539,697 @@
      "set1": []
     }
    }
+  },
+  "ts_jw2r02t6oepzqz8": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Флорида Галф Коаст Иглз - Тарлтон Стэйт Тексанс",
+   "first_seen": "2026-12-19T19:49:54Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T19:49:54Z",
+     "score": "45:37",
+     "sets": [
+      "45:37"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_jw2r02t6oepzqz8",
+    "match_date": "2026-12-19T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "101893",
+      "slug": "florida-gulf-coast-eagles",
+      "name": "Флорида Галф Коаст Иглз",
+      "short_name": "Флорида Галф Коаст",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/d99/f3b/36bdb1e0d9412744972cb20a6bba2e2035.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "470343",
+      "slug": "tarleton-state-texans",
+      "name": "Тарлтон Стэйт Тексанс",
+      "short_name": "Тарлтон Стэйт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c55/b48/0a2526f6ba4b433e5b8efcb1266a2a6d09.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "45:37",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "45:37"
+     },
+     {
+      "type": "FT",
+      "value": "45:37"
+     }
+    ],
+    "slug": "19-12-2026-florida-gulf-coast-eagles-tarleton-state-texans",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_6ypq3kt7jo37md7": {
+   "sport": "basketball",
+   "league": "Серия А",
+   "teams": "Удине - Рома",
+   "first_seen": "2026-12-19T19:49:54Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T19:49:54Z",
+     "score": "43:31",
+     "sets": [
+      "14:17",
+      "29:14"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3kt7jo37md7",
+    "match_date": "2026-12-19T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "286051",
+      "slug": "apu-udine-1",
+      "name": "Удине",
+      "short_name": "Удине",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/63e/921/18087b1c139e32cf75a129b9a1690714d1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_3glrwytjzv7qdyj",
+      "slug": "bc-roma-spqr",
+      "name": "Рома",
+      "short_name": "Рома",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e6a/471/d2c050c291dba27e5b833a2f0bbd1e4606.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "43:31",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "14:17"
+     },
+     {
+      "type": "2",
+      "value": "29:14"
+     },
+     {
+      "type": "FT",
+      "value": "43:31"
+     }
+    ],
+    "slug": "19-12-2026-udine-bc-roma",
+    "sport_slug": "basketball",
+    "league_slug": "basketball-italy-serie-a",
+    "unique_tournament_name": "Серия А",
+    "unique_tournament": {
+     "name": "Серия А",
+     "short_name": "Серия А",
+     "slug": "basketball-italy-serie-a",
+     "logo": "https://static.scores24.live/upload/tournament/origin/39a/4c2/1a8154e63ceb3f3a0d429132e9af4c743c.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "italy",
+      "name": "Италия",
+      "name_gen_ru": "Италии",
+      "iso": "ITA",
+      "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+     }
+    },
+    "country": {
+     "slug": "italy",
+     "name": "Италия",
+     "name_gen_ru": "Италии",
+     "iso": "ITA",
+     "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 13,
+       "teamB": 7
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 3
+      }
+     ]
+    }
+   }
+  },
+  "ts_jw2r0ltgzl24rz8": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Иван Хеуман - Adam Kanak",
+   "first_seen": "2026-12-19T19:49:54Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T19:49:54Z",
+     "score": "0:1",
+     "sets": [
+      "7:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_jw2r0ltgzl24rz8",
+    "match_date": "2026-12-19T19:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_y39mppt3yydlmoj",
+      "slug": "ivan-heuman",
+      "name": "Иван Хеуман",
+      "short_name": "I.Heuman",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l5erg0ton30lq8k",
+      "slug": "adam-kanak",
+      "name": "Adam Kanak",
+      "short_name": "A.Kanak",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "19-12-2026-ivan-heuman-adam-kanak",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_x7lm73t314e1r2w": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Хэмптон Пайретс - Истерн Шор Хокс",
+   "first_seen": "2026-12-19T19:49:54Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T19:49:54Z",
+     "score": "23:23",
+     "sets": [
+      "23:23"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_x7lm73t314e1r2w",
+    "match_date": "2026-12-19T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "49854",
+      "slug": "hampton-pirates-606",
+      "name": "Хэмптон Пайретс",
+      "short_name": "Хэмптон",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/68c/d59/0b4d63fa816f954c1004c12c59889d9600.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "101909",
+      "slug": "maryland-eastern-s-h",
+      "name": "Истерн Шор Хокс",
+      "short_name": "Истерн Шор",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b35/d71/a96575abc4057577f7d965bb447a72e953.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "23:23",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "23:23"
+     },
+     {
+      "type": "FT",
+      "value": "23:23"
+     }
+    ],
+    "slug": "19-12-2026-hampton-pirates-maryland-eastern-shore-hawks",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_y39mp4t0xvvemoj": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Темпл Оулс - Райт Стэйт Рейдерс",
+   "first_seen": "2026-12-19T19:49:54Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T19:49:54Z",
+     "score": "38:33",
+     "sets": [
+      "38:33"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mp4t0xvvemoj",
+    "match_date": "2026-12-19T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "34655",
+      "slug": "temple-owls-33701",
+      "name": "Темпл Оулс",
+      "short_name": "Темпл",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/4fe/2f5/faf091cff8c8302f5cbbc9ec9dd0fecef8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "86798",
+      "slug": "wright-state-raiders",
+      "name": "Райт Стэйт Рейдерс",
+      "short_name": "Райт Стэйт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/cec/aa3/b37c4e315383617e2d21468466312e2af7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "38:33",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "38:33"
+     },
+     {
+      "type": "FT",
+      "value": "38:33"
+     }
+    ],
+    "slug": "19-12-2026-temple-owls-wright-state-raiders",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 9
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_dn1m17tp5ywkmoe": {
+   "sport": "basketball",
+   "league": "ЛФ Челлендж Женщины",
+   "teams": "КД Замарат (Ж) - Уникаха Малага (Ж)",
+   "first_seen": "2026-12-19T19:49:54Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T19:49:54Z",
+     "score": "38:31",
+     "sets": [
+      "21:16",
+      "17:15"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dn1m17tp5ywkmoe",
+    "match_date": "2026-12-19T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "125908",
+      "slug": "cd-zamarat",
+      "name": "КД Замарат (Ж)",
+      "country": {
+       "slug": "spain",
+       "name": "Испания",
+       "name_gen_ru": "Испании",
+       "iso": "ESP",
+       "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/455/c70/f92e7326129191befd18b53d36664fa509.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ts_jw2r02tn12pqz84",
+      "slug": "unicaja-malaga-women-45",
+      "name": "Уникаха Малага (Ж)",
+      "short_name": "Unicaja Malaga(w)",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/1393f1edb4e3d8fb334d2d462d6e8ab2.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "38:31",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "21:16"
+     },
+     {
+      "type": "2",
+      "value": "17:15"
+     },
+     {
+      "type": "FT",
+      "value": "38:31"
+     }
+    ],
+    "slug": "19-12-2026-cd-zamarat-women-unicaja-malaga-women",
+    "sport_slug": "basketball",
+    "league_slug": "spain-lf-challenge-women-45",
+    "unique_tournament_name": "ЛФ Челлендж Женщины",
+    "unique_tournament": {
+     "name": "ЛФ Челлендж Женщины",
+     "short_name": "Spain LF Challenge (w)",
+     "slug": "spain-lf-challenge-women-45",
+     "logo": "https://static.scores24.live/static/bk/froala/737/9db/420ee45fbfd8fb0d5749bd367c3e7a2a5a.webp",
+     "isActual": false,
+     "country": {
+      "slug": "spain",
+      "name": "Испания",
+      "name_gen_ru": "Испании",
+      "iso": "ESP",
+      "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+     }
+    },
+    "country": {
+     "slug": "spain",
+     "name": "Испания",
+     "name_gen_ru": "Испании",
+     "iso": "ESP",
+     "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 6
+      }
+     ],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -111557,7 +112248,8 @@
   "ts_vjxm8xt5zy71q6o|05aa61afe8b155f6992c76157aebf3a2": 1797651776,
   "ts_6ypq3nhvd336md7|12574ad493ed507b125d1eca2ab771ed": 1797662149,
   "ts_2y8m4zh5d6w2ql0|153ba1034f5c0bb1233c5e597d9cf4b5": 1797667598,
-  "ts_318q6wb3jl8wmo9|aae1faf5a3a1a75e425c803b66c5e20d": 1797693766
+  "ts_318q6wb3jl8wmo9|aae1faf5a3a1a75e425c803b66c5e20d": 1797693766,
+  "ts_jw2r02t6oepzqz8|a2f895c7233fbe723e17c41757ceb609": 1797709796
  },
  "prev_odd": {
   "ts_23xmv1tpn749mg8|7b7fbc4060d11a2ddb1c0415e5b6eaf4": 1.64,
@@ -111596,18 +112288,20 @@
   "ts_6ypq3nhvd336md7|12574ad493ed507b125d1eca2ab771ed": 1.89,
   "ts_2y8m4zh5d6w2ql0|153ba1034f5c0bb1233c5e597d9cf4b5": 1.94,
   "ts_2y8m4zh5d6w2ql0|d13ec50332955c60cd9143519844bfee": 1.63,
-  "ts_318q6wb3jl8wmo9|aae1faf5a3a1a75e425c803b66c5e20d": 1.87
+  "ts_318q6wb3jl8wmo9|aae1faf5a3a1a75e425c803b66c5e20d": 1.87,
+  "ts_jw2r02t6oepzqz8|a2f895c7233fbe723e17c41757ceb609": 1.87,
+  "ts_x7lm73t314e1r2w|3c29705bf879126ac11e334ebc8fd2f5": 1.87
  },
  "stats": {
   "alive": 7,
-  "dead": 1302,
-  "other": 30,
+  "dead": 1330,
+  "other": 32,
   "fulfilled": 22,
   "late": 167,
   "ghost": 89,
   "verify_ok": 0,
-  "verify_fail": 29,
-  "cycles": 150,
+  "verify_fail": 31,
+  "cycles": 151,
   "broken": 7,
   "tennis_dead": 0
  },
@@ -111702,6 +112396,14 @@
   },
   "ts_318q6wb3jl8wmo9": {
    "ts": 1797693765,
+   "facts": null
+  },
+  "ts_jw2r02t6oepzqz8": {
+   "ts": 1797709794,
+   "facts": null
+  },
+  "ts_x7lm73t314e1r2w": {
+   "ts": 1797709794,
    "facts": null
   }
  }
