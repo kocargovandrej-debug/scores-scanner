@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797690335
+  "last": 1797692178
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -104883,6 +104883,590 @@
      "set1": []
     }
    }
+  },
+  "ts_2y8m4ptwk834ml0": {
+   "sport": "basketball",
+   "league": "Лига А1",
+   "teams": "Миконос - Кардицас",
+   "first_seen": "2026-12-19T14:56:18Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T14:56:18Z",
+     "score": "39:34",
+     "sets": [
+      "19:14",
+      "20:20"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m4ptwk834ml0",
+    "match_date": "2026-12-19T14:00:00.000000Z",
+    "teams": [
+     {
+      "id": "932473",
+      "slug": "ao-mykonoy",
+      "name": "Миконос",
+      "short_name": "Миконос",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/8f1/ba0/3feb07d319f369ad4fefb979034edb7c75.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "363874",
+      "slug": "as-karditsas",
+      "name": "Кардицас",
+      "short_name": "Кардица",
+      "country": {
+       "slug": "greece",
+       "name": "Греция",
+       "name_gen_ru": "Греции",
+       "iso": "GRC",
+       "logo": "https://static.scores24.live/upload/country/origin/e5d/4de/fa334ecb4bfbe3dcb5d4c23383c227789f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/211/518/bf98564bcb418ba01a5e2622cfeb089331.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "39:34",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "19:14"
+     },
+     {
+      "type": "2",
+      "value": "20:20"
+     },
+     {
+      "type": "FT",
+      "value": "39:34"
+     }
+    ],
+    "slug": "19-12-2026-mykonos-karditsas",
+    "sport_slug": "basketball",
+    "league_slug": "greece-a1",
+    "unique_tournament_name": "Лига А1",
+    "unique_tournament": {
+     "name": "Лига А1",
+     "short_name": "Лига А1",
+     "slug": "greece-a1",
+     "logo": "https://static.scores24.live/static/bk/froala/a69/d4e/55a0c4efe95a60d8b4f91f21f3391e5be5.webp",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "greece",
+      "name": "Греция",
+      "name_gen_ru": "Греции",
+      "iso": "GRC",
+      "logo": "https://static.scores24.live/upload/country/origin/e5d/4de/fa334ecb4bfbe3dcb5d4c23383c227789f.png"
+     }
+    },
+    "country": {
+     "slug": "greece",
+     "name": "Греция",
+     "name_gen_ru": "Греции",
+     "iso": "GRC",
+     "logo": "https://static.scores24.live/upload/country/origin/e5d/4de/fa334ecb4bfbe3dcb5d4c23383c227789f.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 12
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 7
+      }
+     ]
+    }
+   }
+  },
+  "gs_5_2657627": {
+   "sport": "tennis",
+   "league": "ITF Доминикана M25 Пунта-Кана 3",
+   "teams": "Артур Нагель - Иван Гахов",
+   "first_seen": "2026-12-19T14:56:18Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T14:56:18Z",
+     "score": "0:1",
+     "sets": [
+      "5:7",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "gs_5_2657627",
+    "match_date": "2026-12-19T13:50:00.000000Z",
+    "teams": [
+     {
+      "id": "840614",
+      "slug": "arthur-nagel",
+      "name": "Артур Нагель",
+      "short_name": "Нагель",
+      "country": {
+       "slug": "france",
+       "name": "Франция",
+       "name_gen_ru": "Франции",
+       "iso": "FRA",
+       "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/7d4/bd4/ca7c9a15d02489f984a4704e36fa4b2363.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "76515",
+      "slug": "gakhov-ivan",
+      "name": "Иван Гахов",
+      "short_name": "Гахов",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e84/c16/4fcd1850a54d87b465095568e3f5107e67.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "5:7"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "19-12-2026-a-nagel-i-gakhov",
+    "sport_slug": "tennis",
+    "league_slug": "itf-m25-punta-cana-3-dominican-republic-men-singles",
+    "unique_tournament_name": "ITF Доминикана M25 Пунта-Кана 3",
+    "unique_tournament": {
+     "name": "ITF Доминикана M25 Пунта-Кана 3",
+     "short_name": "ITF Доминикана M25 Пунта-Кана 3",
+     "slug": "itf-m25-punta-cana-3-dominican-republic-men-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/efa/18d/d4be97707a5402ec67b6de52ec7f2b9874.webp",
+     "surface": "red_clay",
+     "isActual": false,
+     "country": {
+      "slug": "itf-men-singles",
+      "name": "ITF мужчины",
+      "iso": "T_ITMS"
+     }
+    },
+    "country": {
+     "slug": "itf-men-singles",
+     "name": "ITF мужчины",
+     "iso": "T_ITMS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_8yomovtgdv79q0j": {
+   "sport": "basketball",
+   "league": "Лига А1",
+   "teams": "Ираклис 2022 - Колоссос Родос",
+   "first_seen": "2026-12-19T14:56:18Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T14:56:18Z",
+     "score": "42:45",
+     "sets": [
+      "21:23",
+      "21:22"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomovtgdv79q0j",
+    "match_date": "2026-12-19T14:00:00.000000Z",
+    "teams": [
+     {
+      "id": "953649",
+      "slug": "iraklis-2022-",
+      "name": "Ираклис 2022",
+      "short_name": "Ираклис",
+      "country": {
+       "slug": "greece",
+       "name": "Греция",
+       "name_gen_ru": "Греции",
+       "iso": "GRC",
+       "logo": "https://static.scores24.live/upload/country/origin/e5d/4de/fa334ecb4bfbe3dcb5d4c23383c227789f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/4f1/9f9/fc2ac570c10fc653a7305a65579938f500.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "5618",
+      "slug": "bc-kolossos-rhodes",
+      "name": "Колоссос Родос",
+      "short_name": "Колоссос",
+      "country": {
+       "slug": "greece",
+       "name": "Греция",
+       "name_gen_ru": "Греции",
+       "iso": "GRC",
+       "logo": "https://static.scores24.live/upload/country/origin/e5d/4de/fa334ecb4bfbe3dcb5d4c23383c227789f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e42/83e/3db92ffec5c0a48aa69cef80f059e12261.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "42:45",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "21:23"
+     },
+     {
+      "type": "2",
+      "value": "21:22"
+     },
+     {
+      "type": "FT",
+      "value": "42:45"
+     }
+    ],
+    "slug": "19-12-2026-iraklis-2022-kolossos-rhodes",
+    "sport_slug": "basketball",
+    "league_slug": "greece-a1",
+    "unique_tournament_name": "Лига А1",
+    "unique_tournament": {
+     "name": "Лига А1",
+     "short_name": "Лига А1",
+     "slug": "greece-a1",
+     "logo": "https://static.scores24.live/static/bk/froala/a69/d4e/55a0c4efe95a60d8b4f91f21f3391e5be5.webp",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "greece",
+      "name": "Греция",
+      "name_gen_ru": "Греции",
+      "iso": "GRC",
+      "logo": "https://static.scores24.live/upload/country/origin/e5d/4de/fa334ecb4bfbe3dcb5d4c23383c227789f.png"
+     }
+    },
+    "country": {
+     "slug": "greece",
+     "name": "Греция",
+     "name_gen_ru": "Греции",
+     "iso": "GRC",
+     "logo": "https://static.scores24.live/upload/country/origin/e5d/4de/fa334ecb4bfbe3dcb5d4c23383c227789f.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 14
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "ba_13620248": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Владислав Доценко - Мичал Макара",
+   "first_seen": "2026-12-19T14:56:18Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T14:56:18Z",
+     "score": "0:1",
+     "sets": [
+      "8:11",
+      "8:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13620248",
+    "match_date": "2026-12-19T14:45:00.000000Z",
+    "teams": [
+     {
+      "id": "700819",
+      "slug": "vladislav-dotsenko",
+      "name": "Владислав Доценко",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_863815",
+      "slug": "michal-makara",
+      "name": "Мичал Макара",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "8:9"
+     }
+    ],
+    "slug": "19-12-2026-ladislav-dobias-michal-makara",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_n54ql0b3302gqvy": {
+   "sport": "ice-hockey",
+   "league": "Элитсериен",
+   "teams": "Юргорден - Регле",
+   "first_seen": "2026-12-19T14:56:18Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T14:56:18Z",
+     "score": "1:0",
+     "sets": [
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54ql0b3302gqvy",
+    "match_date": "2026-12-19T14:15:00.000000Z",
+    "teams": [
+     {
+      "id": "3733",
+      "slug": "djurgaardens-if",
+      "name": "Юргорден",
+      "short_name": "Юргорден",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/884/196/bfddc62aafcc5ec06d9b5d1c1f7fe0487f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3758",
+      "slug": "rogle-bk",
+      "name": "Регле",
+      "short_name": "Регле",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/17a/b81/4cb4f9f0c11707d3c0418a0887d7876039.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "19-12-2026-djurgaardens-rogle",
+    "sport_slug": "ice-hockey",
+    "league_slug": "sweden-shl",
+    "unique_tournament_name": "Элитсериен",
+    "unique_tournament": {
+     "name": "Элитсериен",
+     "short_name": "СХЛ (Швеция)",
+     "slug": "sweden-shl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/62b/94e/43454e8a3a1345590f86c6776c4e6ed5ba.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "sweden",
+      "name": "Швеция",
+      "name_gen_ru": "Швеции",
+      "iso": "SWE",
+      "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+     }
+    },
+    "country": {
+     "slug": "sweden",
+     "name": "Швеция",
+     "name_gen_ru": "Швеции",
+     "iso": "SWE",
+     "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 15,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 15,
+       "teamB": 10
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -104942,14 +105526,14 @@
  },
  "stats": {
   "alive": 6,
-  "dead": 1115,
+  "dead": 1137,
   "other": 30,
-  "fulfilled": 14,
-  "late": 154,
-  "ghost": 88,
+  "fulfilled": 15,
+  "late": 157,
+  "ghost": 89,
   "verify_ok": 0,
   "verify_fail": 28,
-  "cycles": 140,
+  "cycles": 141,
   "broken": 6,
   "tennis_dead": 0
  },
