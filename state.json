@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797703655
+  "last": 1797705746
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -109550,6 +109550,817 @@
      "set1": []
     }
    }
+  },
+  "ts_dn1m17tpjgwdmoe": {
+   "sport": "basketball",
+   "league": "Премьер Лига",
+   "teams": "Сплит - БК Дубровник",
+   "first_seen": "2026-12-19T18:42:26Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T18:42:26Z",
+     "score": "33:43",
+     "sets": [
+      "20:27",
+      "13:16"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dn1m17tpjgwdmoe",
+    "match_date": "2026-12-19T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "6646",
+      "slug": "kk-split",
+      "name": "Сплит",
+      "short_name": "Сплит",
+      "country": {
+       "slug": "croatia",
+       "name": "Хорватия",
+       "name_gen_ru": "Хорватии",
+       "iso": "HRV",
+       "logo": "https://static.scores24.live/upload/country/origin/b56/df6/03afaaae501f775f7612707e97a602dc12.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/88c/553/e9dd3e78dc8419b19258dfb83062198e6e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "25750",
+      "slug": "kk-dubrovnik",
+      "name": "БК Дубровник",
+      "country": {
+       "slug": "croatia",
+       "name": "Хорватия",
+       "name_gen_ru": "Хорватии",
+       "iso": "HRV",
+       "logo": "https://static.scores24.live/upload/country/origin/b56/df6/03afaaae501f775f7612707e97a602dc12.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/fd9/cb7/bd667494780505bf6a0b847225920eb781.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "33:43",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "20:27"
+     },
+     {
+      "type": "2",
+      "value": "13:16"
+     },
+     {
+      "type": "FT",
+      "value": "33:43"
+     }
+    ],
+    "slug": "19-12-2026-split-dubrovnik",
+    "sport_slug": "basketball",
+    "league_slug": "croatia-a1-liga",
+    "unique_tournament_name": "Премьер Лига",
+    "unique_tournament": {
+     "name": "Премьер Лига",
+     "short_name": "ЛА1",
+     "slug": "croatia-a1-liga",
+     "logo": "https://static.scores24.live/upload/tournament/origin/9a9/e62/92be0ef148d9ee1197737bf9b03460822c.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "croatia",
+      "name": "Хорватия",
+      "iso": "HRV"
+     }
+    },
+    "country": {
+     "slug": "croatia",
+     "name": "Хорватия",
+     "iso": "HRV"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 2,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ba_13620010": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап, Женщины",
+   "teams": "Anastasiia Avdieieva - Маргарита Гордиец",
+   "first_seen": "2026-12-19T18:42:26Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T18:42:26Z",
+     "score": "0:1",
+     "sets": [
+      "4:11",
+      "6:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13620010",
+    "match_date": "2026-12-19T18:35:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1349116",
+      "slug": "anastasiia-avdieieva",
+      "name": "Anastasiia Avdieieva",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ba_993950",
+      "slug": "margarita-gordeets",
+      "name": "Маргарита Гордиец",
+      "short_name": "Гордиец",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "4:11"
+     },
+     {
+      "type": "2",
+      "value": "6:7"
+     }
+    ],
+    "slug": "19-12-2026-anastasiia-avdieieva-margarita-gordeets",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-women-3",
+    "unique_tournament_name": "Сетка Кап, Женщины",
+    "unique_tournament": {
+     "name": "Сетка Кап, Женщины",
+     "short_name": "",
+     "slug": "setka-cup-women-3",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l7oqd2bxp6epr51": {
+   "sport": "ice-hockey",
+   "league": "Экстралига",
+   "teams": "Спишска Нова Вес - Липтовски ",
+   "first_seen": "2026-12-19T18:42:26Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T18:42:26Z",
+     "score": "1:0",
+     "sets": [
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l7oqd2bxp6epr51",
+    "match_date": "2026-12-19T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3925",
+      "slug": "spisska-nova-ves",
+      "name": "Спишска Нова Вес",
+      "short_name": "Спишска",
+      "country": {
+       "slug": "slovakia",
+       "name": "Словакия",
+       "name_gen_ru": "Словакии",
+       "iso": "SVK",
+       "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ad8/633/e7267f58f2f79f8572e4a558c61912e7b7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3926",
+      "slug": "liptovsky-mikulas",
+      "name": "Липтовски ",
+      "short_name": "Липтовски ",
+      "country": {
+       "slug": "slovakia",
+       "name": "Словакия",
+       "name_gen_ru": "Словакии",
+       "iso": "SVK",
+       "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f1d/b10/172fb89c4222892c23c25f7da9f67187e9.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "20-12-2026-spisska-nova-ves-liptovsky-mikulas",
+    "sport_slug": "ice-hockey",
+    "league_slug": "slovakia-extraliga",
+    "unique_tournament_name": "Экстралига",
+    "unique_tournament": {
+     "name": "Экстралига",
+     "short_name": "Экстралига",
+     "slug": "slovakia-extraliga",
+     "logo": "https://static.scores24.live/static/bk/froala/ecc/771/02875c94e0850145e8daedf7b815762b72.webp",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "slovakia",
+      "name": "Словакия",
+      "name_gen_ru": "Словакии",
+      "iso": "SVK",
+      "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+     }
+    },
+    "country": {
+     "slug": "slovakia",
+     "name": "Словакия",
+     "name_gen_ru": "Словакии",
+     "iso": "SVK",
+     "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 10,
+       "teamB": 6
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 10,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "ts_vjxm8xt517oyq6o": {
+   "sport": "basketball",
+   "league": "Премьер Лига",
+   "teams": "Забок - Динамо Загреб",
+   "first_seen": "2026-12-19T18:42:26Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T18:42:26Z",
+     "score": "47:25",
+     "sets": [
+      "19:9",
+      "28:16"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm8xt517oyq6o",
+    "match_date": "2026-12-19T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "25752",
+      "slug": "kk-zabok-2",
+      "name": "Забок",
+      "country": {
+       "slug": "croatia",
+       "name": "Хорватия",
+       "name_gen_ru": "Хорватии",
+       "iso": "HRV",
+       "logo": "https://static.scores24.live/upload/country/origin/b56/df6/03afaaae501f775f7612707e97a602dc12.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/2c9/813/b47c4e01300c81cbc74c2cf391344f6f45.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "520582",
+      "slug": "kk-rudes",
+      "name": "Динамо Загреб",
+      "country": {
+       "slug": "croatia",
+       "name": "Хорватия",
+       "name_gen_ru": "Хорватии",
+       "iso": "HRV",
+       "logo": "https://static.scores24.live/upload/country/origin/b56/df6/03afaaae501f775f7612707e97a602dc12.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/fee/959/33fcd3478fe81c671b90a06f44a92bd38e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "47:25",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "19:9"
+     },
+     {
+      "type": "2",
+      "value": "28:16"
+     },
+     {
+      "type": "FT",
+      "value": "47:25"
+     }
+    ],
+    "slug": "19-12-2026-zabok-dinamo-zagreb",
+    "sport_slug": "basketball",
+    "league_slug": "croatia-a1-liga",
+    "unique_tournament_name": "Премьер Лига",
+    "unique_tournament": {
+     "name": "Премьер Лига",
+     "short_name": "ЛА1",
+     "slug": "croatia-a1-liga",
+     "logo": "https://static.scores24.live/upload/tournament/origin/9a9/e62/92be0ef148d9ee1197737bf9b03460822c.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "croatia",
+      "name": "Хорватия",
+      "iso": "HRV"
+     }
+    },
+    "country": {
+     "slug": "croatia",
+     "name": "Хорватия",
+     "iso": "HRV"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 6
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 2
+      }
+     ]
+    }
+   }
+  },
+  "ts_2y8m4ptwkxo8ml0": {
+   "sport": "basketball",
+   "league": "Национальный чемпионат - Женщины",
+   "teams": "Мадейра (Ж) - Терсо (Ж)",
+   "first_seen": "2026-12-19T18:42:26Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T18:42:26Z",
+     "score": "52:32",
+     "sets": [
+      "21:16",
+      "31:16"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m4ptwkxo8ml0",
+    "match_date": "2026-12-19T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "300736",
+      "slug": "cab-madeira-43131",
+      "name": "Мадейра (Ж)",
+      "country": {
+       "slug": "portugal",
+       "name": "Португалия",
+       "name_gen_ru": "Португалии",
+       "iso": "PRT",
+       "logo": "https://static.scores24.live/upload/country/origin/add/e51/d9905872c723fc8eb7e49462bc833eefab.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ad5/b6e/3257a08ac21f528f43c556789eb6f74fa9.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "842928",
+      "slug": "basquete-c-barcelos",
+      "name": "Терсо (Ж)",
+      "country": {
+       "slug": "portugal",
+       "name": "Португалия",
+       "name_gen_ru": "Португалии",
+       "iso": "PRT",
+       "logo": "https://static.scores24.live/upload/country/origin/add/e51/d9905872c723fc8eb7e49462bc833eefab.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/d83/9db/b57c44a139cf24ff6f14d280c66c7751f1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "52:32",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "21:16"
+     },
+     {
+      "type": "2",
+      "value": "31:16"
+     },
+     {
+      "type": "FT",
+      "value": "52:32"
+     }
+    ],
+    "slug": "19-12-2026-madeira-w-basquete-c-barcelos-w-",
+    "sport_slug": "basketball",
+    "league_slug": "campeonato-nacional-liga-feminina-1",
+    "unique_tournament_name": "Национальный чемпионат - Женщины",
+    "unique_tournament": {
+     "name": "Национальный чемпионат - Женщины",
+     "short_name": "",
+     "slug": "campeonato-nacional-liga-feminina-1",
+     "logo": "https://static.scores24.live/static/bk/froala/3f2/f15/249be6939922647e2dd6824990305027c6.png",
+     "isActual": true,
+     "country": {
+      "slug": "portugal",
+      "name": "Португалия",
+      "iso": "PRT"
+     }
+    },
+    "country": {
+     "slug": "portugal",
+     "name": "Португалия",
+     "iso": "PRT"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 6
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 3,
+       "teamB": 2
+      }
+     ]
+    }
+   }
+  },
+  "ts_y39mpptel30nmoj": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Виекиера Аркадиусз - Марцин Забински",
+   "first_seen": "2026-12-19T18:42:26Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T18:42:26Z",
+     "score": "1:0",
+     "sets": [
+      "11:9",
+      "8:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mpptel30nmoj",
+    "match_date": "2026-12-19T18:35:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_822496",
+      "slug": "wiekiera-arkadiusz",
+      "name": "Виекиера Аркадиусз",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "888843",
+      "slug": "marcin-zabinski",
+      "name": "Марцин Забински",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "8:3"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "19-12-2026-wiekiera-arkadiusz-marcin-zabinski-",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_n54ql7tpo8wdrvy": {
+   "sport": "basketball",
+   "league": "Чемпионат Словении",
+   "teams": "Шентюр - Златорог Ласко",
+   "first_seen": "2026-12-19T18:42:26Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T18:42:26Z",
+     "score": "44:27",
+     "sets": [
+      "23:17",
+      "21:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54ql7tpo8wdrvy",
+    "match_date": "2026-12-19T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "38222",
+      "slug": "sentjur",
+      "name": "Шентюр",
+      "short_name": "Шентюр",
+      "country": {
+       "slug": "slovenia",
+       "name": "Словения",
+       "name_gen_ru": "Словении",
+       "iso": "SVN",
+       "logo": "https://static.scores24.live/upload/country/origin/962/547/4448c669607cbe66b2224800061126503f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e61/291/5b481c6db50f8eca5da4fab59d02ec43ee.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "34814",
+      "slug": "zlatorog-lasko",
+      "name": "Златорог Ласко",
+      "country": {
+       "slug": "slovenia",
+       "name": "Словения",
+       "name_gen_ru": "Словении",
+       "iso": "SVN",
+       "logo": "https://static.scores24.live/upload/country/origin/962/547/4448c669607cbe66b2224800061126503f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/74a/761/1a8651054b80122b9bc5a766fdc79bcd79.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "44:27",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "23:17"
+     },
+     {
+      "type": "2",
+      "value": "21:10"
+     },
+     {
+      "type": "FT",
+      "value": "44:27"
+     }
+    ],
+    "slug": "19-12-2026-entjur-zlatorog-lasko",
+    "sport_slug": "basketball",
+    "league_slug": "slovenia-1-a-skl",
+    "unique_tournament_name": "Чемпионат Словении",
+    "unique_tournament": {
+     "name": "Чемпионат Словении",
+     "short_name": "Чемпионат Словении",
+     "slug": "slovenia-1-a-skl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/f46/8be/9cb1a1390cd1bfc7fbe255b6bab840d8e5.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "slovenia",
+      "name": "Словения",
+      "iso": "SVN"
+     }
+    },
+    "country": {
+     "slug": "slovenia",
+     "name": "Словения",
+     "iso": "SVN"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 6
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 3
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -109611,14 +110422,14 @@
  },
  "stats": {
   "alive": 7,
-  "dead": 1248,
+  "dead": 1273,
   "other": 30,
   "fulfilled": 22,
-  "late": 164,
+  "late": 165,
   "ghost": 89,
   "verify_ok": 0,
   "verify_fail": 29,
-  "cycles": 148,
+  "cycles": 149,
   "broken": 7,
   "tennis_dead": 0
  },
