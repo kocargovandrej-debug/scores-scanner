@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797700585
+  "last": 1797702217
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -107174,134 +107174,6 @@
     }
    }
   },
-  "ts_vjxm8xt51p64q6o": {
-   "sport": "basketball",
-   "league": "СБЛ",
-   "teams": "Би-би-си Монтей - Массаньо",
-   "first_seen": "2026-12-19T16:54:33Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-19T16:54:33Z",
-     "score": "19:18",
-     "sets": [
-      "14:18",
-      "5:0"
-     ],
-     "live": true
-    },
-    {
-     "ts": "2026-12-19T17:16:25Z",
-     "score": "32:48",
-     "sets": [
-      "14:18",
-      "18:30"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ts_vjxm8xt51p64q6o",
-    "match_date": "2026-12-19T16:30:00.000000Z",
-    "teams": [
-     {
-      "id": "177648",
-      "slug": "bbc-monthey",
-      "name": "Би-би-си Монтей",
-      "country": {
-       "slug": "switzerland",
-       "name": "Швейцария",
-       "name_gen_ru": "Швейцарии",
-       "iso": "CHE",
-       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/de1/5fd/9a489b026c0f1618b0aa4542d16369bf23.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "177654",
-      "slug": "sam-basket-massagno-1",
-      "name": "Массаньо",
-      "short_name": "Массаньо",
-      "country": {
-       "slug": "switzerland",
-       "name": "Швейцария",
-       "name_gen_ru": "Швейцарии",
-       "iso": "CHE",
-       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/455/fef/7774b0deb210368b539147a6f71e11297a.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "32:48",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "14:18"
-     },
-     {
-      "type": "2",
-      "value": "18:30"
-     },
-     {
-      "type": "FT",
-      "value": "32:48"
-     }
-    ],
-    "slug": "19-12-2026-bbc-monthey-chablais-sam-basket-massagno",
-    "sport_slug": "basketball",
-    "league_slug": "switzerland-lna",
-    "unique_tournament_name": "СБЛ",
-    "unique_tournament": {
-     "name": "СБЛ",
-     "short_name": "ЛНА",
-     "slug": "switzerland-lna",
-     "logo": "https://static.scores24.live/upload/tournament/origin/d66/d22/48be58ef14a7cbb8cd79426356d2651194.png",
-     "country": {
-      "slug": "switzerland",
-      "name": "Швейцария",
-      "iso": "CHE"
-     }
-    },
-    "country": {
-     "slug": "switzerland",
-     "name": "Швейцария",
-     "iso": "CHE"
-    },
-    "status": {
-     "code": 30,
-     "name": "Перерыв"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": "10:00",
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [
-      {
-       "type": "fouls",
-       "teamA": 8,
-       "teamB": 6
-      }
-     ],
-     "set1": [
-      {
-       "type": "fouls",
-       "teamA": 2,
-       "teamB": 4
-      }
-     ]
-    }
-   }
-  },
   "ts_318q6nt657x4mo9": {
    "sport": "basketball",
    "league": "Национальная лига",
@@ -108448,6 +108320,679 @@
      "set1": []
     }
    }
+  },
+  "ba_13620382": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап, Женщины",
+   "teams": "Anastasiia Avdieieva - Олександра Ивченко",
+   "first_seen": "2026-12-19T17:43:37Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T17:43:37Z",
+     "score": "0:1",
+     "sets": [
+      "8:11",
+      "3:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13620382",
+    "match_date": "2026-12-19T17:35:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1349116",
+      "slug": "anastasiia-avdieieva",
+      "name": "Anastasiia Avdieieva",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ba_905485",
+      "slug": "oleksandra-ivchenko",
+      "name": "Олександра Ивченко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "3:6"
+     }
+    ],
+    "slug": "19-12-2026-anastasiia-avdieieva-oleksandra-ivchenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-women-3",
+    "unique_tournament_name": "Сетка Кап, Женщины",
+    "unique_tournament": {
+     "name": "Сетка Кап, Женщины",
+     "short_name": "",
+     "slug": "setka-cup-women-3",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4jwq25tz8y8kq0v": {
+   "sport": "basketball",
+   "league": "Серия B",
+   "teams": "АСД Лорето Баскет - Del.Fes Avellino",
+   "first_seen": "2026-12-19T17:43:37Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T17:43:37Z",
+     "score": "37:32",
+     "sets": [
+      "21:19",
+      "16:13"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq25tz8y8kq0v",
+    "match_date": "2026-12-19T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_4jwq25tvvj6q0ve",
+      "slug": "asd-loreto-basket",
+      "name": "АСД Лорето Баскет",
+      "short_name": "Asd Loreto Basket",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/a56e553034b5492be53a055e932d3da0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_ednm9kt9o9vryox",
+      "slug": "del-fes-avellino",
+      "name": "Del.Fes Avellino",
+      "short_name": "Del.Fes Avellino",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/d8fc465e9cf730af27df9c95dc55c5e2.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "37:32",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "21:19"
+     },
+     {
+      "type": "2",
+      "value": "16:13"
+     },
+     {
+      "type": "FT",
+      "value": "37:32"
+     }
+    ],
+    "slug": "19-12-2026-asd-loreto-basket-del-fes-avellino",
+    "sport_slug": "basketball",
+    "league_slug": "serie-b-basket-125",
+    "unique_tournament_name": "Серия B",
+    "unique_tournament": {
+     "name": "Серия B",
+     "short_name": "Serie B Basket",
+     "slug": "serie-b-basket-125",
+     "logo": "https://static.scores24.live/static/bk/froala/7b2/967/28cabd04f99ae9096a2a25b5c20304e693.png",
+     "isActual": false,
+     "country": {
+      "slug": "italy",
+      "name": "Италия",
+      "name_gen_ru": "Италии",
+      "iso": "ITA",
+      "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+     }
+    },
+    "country": {
+     "slug": "italy",
+     "name": "Италия",
+     "name_gen_ru": "Италии",
+     "iso": "ITA",
+     "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13620162": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Орест Хура - Денис Пестерников",
+   "first_seen": "2026-12-19T17:43:37Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T17:43:37Z",
+     "score": "1:0",
+     "sets": [
+      "14:12",
+      "3:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13620162",
+    "match_date": "2026-12-19T17:35:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_807874",
+      "slug": "orest-hura",
+      "name": "Орест Хура",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_330959",
+      "slug": "denys-pesternikov-4",
+      "name": "Денис Пестерников",
+      "short_name": "Пестерников",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "14:12"
+     },
+     {
+      "type": "2",
+      "value": "3:2"
+     }
+    ],
+    "slug": "19-12-2026-orest-hura-denys-pesternikov",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_n54ql7tpo84drvy": {
+   "sport": "basketball",
+   "league": "Чемпионат Словении",
+   "teams": "Нова Горица Млади - Рогашка",
+   "first_seen": "2026-12-19T17:43:37Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T17:43:37Z",
+     "score": "44:39",
+     "sets": [
+      "28:20",
+      "16:19"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54ql7tpo84drvy",
+    "match_date": "2026-12-19T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "388212",
+      "slug": "nova-gorica-mladi",
+      "name": "Нова Горица Млади",
+      "country": {
+       "slug": "slovenia",
+       "name": "Словения",
+       "name_gen_ru": "Словении",
+       "iso": "SVN",
+       "logo": "https://static.scores24.live/upload/country/origin/962/547/4448c669607cbe66b2224800061126503f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c1e/0a4/64e630e7ea9a28d23c94f5d69e22f8bcb1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "41826",
+      "slug": "kk-rogaska",
+      "name": "Рогашка",
+      "short_name": "Рогашка",
+      "country": {
+       "slug": "slovenia",
+       "name": "Словения",
+       "name_gen_ru": "Словении",
+       "iso": "SVN",
+       "logo": "https://static.scores24.live/upload/country/origin/962/547/4448c669607cbe66b2224800061126503f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/125/56c/41e0de333060d0bdf5c7248923519fa4b1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "44:39",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "28:20"
+     },
+     {
+      "type": "2",
+      "value": "16:19"
+     },
+     {
+      "type": "FT",
+      "value": "44:39"
+     }
+    ],
+    "slug": "19-12-2026-nova-gorica-mladi-rogaska",
+    "sport_slug": "basketball",
+    "league_slug": "slovenia-1-a-skl",
+    "unique_tournament_name": "Чемпионат Словении",
+    "unique_tournament": {
+     "name": "Чемпионат Словении",
+     "short_name": "Чемпионат Словении",
+     "slug": "slovenia-1-a-skl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/f46/8be/9cb1a1390cd1bfc7fbe255b6bab840d8e5.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "slovenia",
+      "name": "Словения",
+      "iso": "SVN"
+     }
+    },
+    "country": {
+     "slug": "slovenia",
+     "name": "Словения",
+     "iso": "SVN"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ts_n54ql7tp0xywrvy": {
+   "sport": "basketball",
+   "league": "Вторая лига",
+   "teams": "Гюссинг-Йеннерсдорф - БК Рапид Вена",
+   "first_seen": "2026-12-19T17:43:37Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T17:43:37Z",
+     "score": "45:49",
+     "sets": [
+      "20:24",
+      "25:25"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54ql7tp0xywrvy",
+    "match_date": "2026-12-19T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_jw2r02tn0poqz84",
+      "slug": "gussing-jennersdorf",
+      "name": "Гюссинг-Йеннерсдорф",
+      "short_name": "Гюссинг-Йеннерсдорф",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/2d48c19f869e340840d6599bce909fc2.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_3glrwytjj64qdyj",
+      "slug": "bk-rapid-wien",
+      "name": "БК Рапид Вена",
+      "short_name": "",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/369/d26/fb221d37a689777b6f3a9131949f722b19.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "45:49",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "20:24"
+     },
+     {
+      "type": "2",
+      "value": "25:25"
+     },
+     {
+      "type": "FT",
+      "value": "45:49"
+     }
+    ],
+    "slug": "19-12-2026-gussing-jennersdorf-bk-rapid-wien",
+    "sport_slug": "basketball",
+    "league_slug": "zweite-liga",
+    "unique_tournament_name": "Вторая лига",
+    "unique_tournament": {
+     "name": "Вторая лига",
+     "short_name": "",
+     "slug": "zweite-liga",
+     "logo": "https://static.scores24.live/static/bk/froala/10d/2e9/abe46ec7e5a55b22ccbbe9ccf0a3807f0c.png",
+     "isActual": true,
+     "country": {
+      "slug": "austria",
+      "name": "Австрия",
+      "name_gen_ru": "Австрии",
+      "iso": "AUT",
+      "logo": "https://static.scores24.live/upload/country/origin/dec/1a0/21e64ae54e4ea29827ca052d097d75b036.png"
+     }
+    },
+    "country": {
+     "slug": "austria",
+     "name": "Австрия",
+     "name_gen_ru": "Австрии",
+     "iso": "AUT",
+     "logo": "https://static.scores24.live/upload/country/origin/dec/1a0/21e64ae54e4ea29827ca052d097d75b036.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 3,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_965mk8t2jddem1g": {
+   "sport": "basketball",
+   "league": "Серия А2, Женщины",
+   "teams": "Триесте (Ж) - Сан-Сальваторе (Ж)",
+   "first_seen": "2026-12-19T17:43:37Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T17:43:37Z",
+     "score": "30:32",
+     "sets": [
+      "17:12",
+      "13:20"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mk8t2jddem1g",
+    "match_date": "2026-12-19T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "961617",
+      "slug": "futurosa-basket-trieste",
+      "name": "Триесте (Ж)",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "iso": "ITA"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/afa/dd5/ed2389706bf3f86d9060381166192128b5.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "435870",
+      "slug": "gsd-basket-san-salvatore",
+      "name": "Сан-Сальваторе (Ж)",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "iso": "ITA"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ba5/b8d/1fc846bd33d0015a9c32fdf407538ef00e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "30:32",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "17:12"
+     },
+     {
+      "type": "2",
+      "value": "13:20"
+     },
+     {
+      "type": "FT",
+      "value": "30:32"
+     }
+    ],
+    "slug": "19-12-2026-futurosa-trieste-women-g-s-dil-basket-san-salvatore-women",
+    "sport_slug": "basketball",
+    "league_slug": "serie-a2-women-3",
+    "unique_tournament_name": "Серия А2, Женщины",
+    "unique_tournament": {
+     "name": "Серия А2, Женщины",
+     "short_name": "",
+     "slug": "serie-a2-women-3",
+     "logo": "https://static.scores24.live/static/bk/froala/d25/2b3/d444b41a65a77a211046f775cd79b43001.webp",
+     "isActual": true,
+     "country": {
+      "slug": "italy",
+      "name": "Италия",
+      "iso": "ITA"
+     }
+    },
+    "country": {
+     "slug": "italy",
+     "name": "Италия",
+     "iso": "ITA"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 3
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -108509,14 +109054,14 @@
  },
  "stats": {
   "alive": 7,
-  "dead": 1215,
+  "dead": 1234,
   "other": 30,
   "fulfilled": 20,
   "late": 164,
   "ghost": 89,
   "verify_ok": 0,
   "verify_fail": 29,
-  "cycles": 146,
+  "cycles": 147,
   "broken": 7,
   "tennis_dead": 0
  },
