@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797702217
+  "last": 1797703655
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -108993,6 +108993,563 @@
      ]
     }
    }
+  },
+  "ts_x7lm73t319kyr2w": {
+   "sport": "basketball",
+   "league": "Лига АБА",
+   "teams": "Широки Ввин - Игокеа Александровац",
+   "first_seen": "2026-12-19T18:07:35Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T18:07:35Z",
+     "score": "46:46",
+     "sets": [
+      "25:24",
+      "21:22"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_x7lm73t319kyr2w",
+    "match_date": "2026-12-19T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "6661",
+      "slug": "kk-siroki-2",
+      "name": "Широки Ввин",
+      "country": {
+       "slug": "bosnia-herzegovina",
+       "name": "Босния и Герцеговина",
+       "name_gen_ru": "Боснии и Герцеговины",
+       "iso": "BIH",
+       "logo": "https://static.scores24.live/upload/country/origin/5fb/f33/fdc34368dcb550ea45f88fc71a5b870ad2.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c29/f27/1b9ea06e1276bf3810ada47f4b7b2115a0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "44467",
+      "slug": "igokea-aleksandrovac",
+      "name": "Игокеа Александровац",
+      "short_name": "Игокеа",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/57f/22a/7bdbe022d03a87cc5d2b186cd49f3a0eb8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "46:46",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "25:24"
+     },
+     {
+      "type": "2",
+      "value": "21:22"
+     },
+     {
+      "type": "FT",
+      "value": "46:46"
+     }
+    ],
+    "slug": "19-12-2026-siroki-igokea-aleksandrovac",
+    "sport_slug": "basketball",
+    "league_slug": "international-liga-aba",
+    "unique_tournament_name": "Лига АБА",
+    "unique_tournament": {
+     "name": "Лига АБА",
+     "short_name": "Лига АБА",
+     "slug": "international-liga-aba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b1d/729/a5e0f36252f03944240a0eb94cc4aa90e2.png",
+     "isActual": false,
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 12
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ts_4wyrn9bw1pw1m86": {
+   "sport": "ice-hockey",
+   "league": "Элитсерия",
+   "teams": "Фриск Аскер - Волеренга",
+   "first_seen": "2026-12-19T18:07:35Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T18:07:35Z",
+     "score": "0:1",
+     "sets": [
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn9bw1pw1m86",
+    "match_date": "2026-12-19T17:30:00.000000Z",
+    "teams": [
+     {
+      "id": "3707",
+      "slug": "frisk-asker",
+      "name": "Фриск Аскер",
+      "short_name": "Фриск Аскер",
+      "country": {
+       "slug": "norway",
+       "name": "Норвегия",
+       "name_gen_ru": "Норвегии",
+       "iso": "NOR",
+       "logo": "https://static.scores24.live/upload/country/origin/714/d64/b0a3179f5cd4763c8c780c2d05d5f6cabb.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/49f/318/5fe2d03a634bfdbeab322355dea9d6461f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3716",
+      "slug": "valerenga-if",
+      "name": "Волеренга",
+      "short_name": "Волеренга",
+      "country": {
+       "slug": "norway",
+       "name": "Норвегия",
+       "name_gen_ru": "Норвегии",
+       "iso": "NOR",
+       "logo": "https://static.scores24.live/upload/country/origin/714/d64/b0a3179f5cd4763c8c780c2d05d5f6cabb.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/eb0/dfa/2b52742d2844967c8f0e01230258924bed.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "19-12-2026-frisk-asker-valerenga",
+    "sport_slug": "ice-hockey",
+    "league_slug": "norway-eliteserien",
+    "unique_tournament_name": "Элитсерия",
+    "unique_tournament": {
+     "name": "Элитсерия",
+     "short_name": "Элитсерия",
+     "slug": "norway-eliteserien",
+     "logo": "https://static.scores24.live/static/bk/froala/563/060/6d0ed4c53e494fb58f7cfeb6fedce6b3c8.webp",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "norway",
+      "name": "Норвегия",
+      "name_gen_ru": "Норвегии",
+      "iso": "NOR",
+      "logo": "https://static.scores24.live/upload/country/origin/714/d64/b0a3179f5cd4763c8c780c2d05d5f6cabb.png"
+     }
+    },
+    "country": {
+     "slug": "norway",
+     "name": "Норвегия",
+     "name_gen_ru": "Норвегии",
+     "iso": "NOR",
+     "logo": "https://static.scores24.live/upload/country/origin/714/d64/b0a3179f5cd4763c8c780c2d05d5f6cabb.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 4,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 4,
+       "teamB": 8
+      }
+     ]
+    }
+   }
+  },
+  "ts_ednm95bpd846ryo": {
+   "sport": "ice-hockey",
+   "league": "Альпийская хоккейная лига",
+   "teams": "Унтерланд - КЭК",
+   "first_seen": "2026-12-19T18:07:35Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T18:07:35Z",
+     "score": "0:0",
+     "sets": [
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm95bpd846ryo",
+    "match_date": "2026-12-19T17:30:00.000000Z",
+    "teams": [
+     {
+      "id": "632554",
+      "slug": "hockey-unterland-cavaliers-1",
+      "name": "Унтерланд",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6d0/4e8/df40762c3f2c3dc735caf4088cc4a90827.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "54709",
+      "slug": "ec-kac-ii",
+      "name": "КЭК",
+      "country": {
+       "slug": "austria",
+       "name": "Австрия",
+       "name_gen_ru": "Австрии",
+       "iso": "AUT",
+       "logo": "https://static.scores24.live/upload/country/origin/dec/1a0/21e64ae54e4ea29827ca052d097d75b036.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/81e/ec7/81a2466a02c58b40799c4f8f042e62d63e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "0:0"
+     }
+    ],
+    "slug": "19-12-2026-hockey-unterland-cavaliers-kac-ii",
+    "sport_slug": "ice-hockey",
+    "league_slug": "international-alps-hockey-league",
+    "unique_tournament_name": "Альпийская хоккейная лига",
+    "unique_tournament": {
+     "name": "Альпийская хоккейная лига",
+     "short_name": "Альпийская хоккейная лига",
+     "slug": "international-alps-hockey-league",
+     "logo": "https://static.scores24.live/upload/tournament/origin/66a/f3b/8efee265eb3af8a8cacf8f2b427f1f9bbb.png",
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "74512752": {
+   "sport": "volleyball",
+   "league": "Лига А1",
+   "teams": "Олимпиакос - Кифисиас",
+   "first_seen": "2026-12-19T18:07:35Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T18:07:35Z",
+     "score": "1:0",
+     "sets": [
+      "25:23"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "74512752",
+    "match_date": "2026-12-19T17:30:00.000000Z",
+    "teams": [
+     {
+      "id": "32395",
+      "slug": "olympiakos",
+      "name": "Олимпиакос",
+      "country": {
+       "slug": "greece",
+       "name": "Греция",
+       "name_gen_ru": "Греции",
+       "iso": "GRC",
+       "logo": "https://static.scores24.live/upload/country/origin/e5d/4de/fa334ecb4bfbe3dcb5d4c23383c227789f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/785/4ff/5a6fe3a94e005f023742a3347f82d11155.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "32394",
+      "slug": "ao-kifisias",
+      "name": "Кифисиас",
+      "short_name": "Кифисиас",
+      "country": {
+       "slug": "greece",
+       "name": "Греция",
+       "name_gen_ru": "Греции",
+       "iso": "GRC",
+       "logo": "https://static.scores24.live/upload/country/origin/e5d/4de/fa334ecb4bfbe3dcb5d4c23383c227789f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f5f/09a/8e7f987543a428a10c088553a366f0592e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "25:23"
+     }
+    ],
+    "slug": "19-12-2026-olympiacos-piraeus-aop-kifisias",
+    "sport_slug": "volleyball",
+    "league_slug": "greece-a1",
+    "unique_tournament_name": "Лига А1",
+    "unique_tournament": {
+     "name": "Лига А1",
+     "short_name": "Лига А1, мужчины",
+     "slug": "greece-a1",
+     "sport_slug": "volleyball",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "greece",
+      "name": "Греция",
+      "iso": "GRC"
+     }
+    },
+    "country": {
+     "slug": "greece",
+     "name": "Греция",
+     "iso": "GRC",
+     "logo": "https://static.scores24.live/upload/country/origin/e5d/4de/fa334ecb4bfbe3dcb5d4c23383c227789f.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": [],
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13620191": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Роман Черевко - Иевхен Маско",
+   "first_seen": "2026-12-19T18:07:35Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T18:07:35Z",
+     "score": "2:0",
+     "sets": [
+      "11:7",
+      "11:6",
+      "3:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13620191",
+    "match_date": "2026-12-19T17:55:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_324248",
+      "slug": "roman-cherevko-3",
+      "name": "Роман Черевко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_338246",
+      "slug": "yevhen-masko-3",
+      "name": "Иевхен Маско",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "11:6"
+     },
+     {
+      "type": "3",
+      "value": "3:2"
+     }
+    ],
+    "slug": "19-12-2026-roman-cherevko-yevhen-masko-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -109054,14 +109611,14 @@
  },
  "stats": {
   "alive": 7,
-  "dead": 1234,
+  "dead": 1248,
   "other": 30,
-  "fulfilled": 20,
+  "fulfilled": 22,
   "late": 164,
   "ghost": 89,
   "verify_ok": 0,
   "verify_fail": 29,
-  "cycles": 147,
+  "cycles": 148,
   "broken": 7,
   "tennis_dead": 0
  },
