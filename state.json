@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797709794
+  "last": 1797711206
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -112230,6 +112230,884 @@
      "set1": []
     }
    }
+  },
+  "ts_2y8m4ptwoypjml0": {
+   "sport": "basketball",
+   "league": "Серия A2",
+   "teams": "Урания Милано - Элахем Виджевано",
+   "first_seen": "2026-12-19T20:13:26Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T20:13:26Z",
+     "score": "39:37",
+     "sets": [
+      "24:23",
+      "15:14"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m4ptwoypjml0",
+    "match_date": "2026-12-19T19:30:00.000000Z",
+    "teams": [
+     {
+      "id": "497940",
+      "slug": "super-flavor-milano",
+      "name": "Урания Милано",
+      "short_name": "Урания",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/787/e9f/1081a815ccb4b0140373edd23b6a96184f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "521180",
+      "slug": "elachem-vigevano-1955-",
+      "name": "Элахем Виджевано",
+      "short_name": "Виджевано",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9f2/bac/b1ec83c4dbf0d46ad2a5e1e8bd80b513df.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "39:37",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "24:23"
+     },
+     {
+      "type": "2",
+      "value": "15:14"
+     },
+     {
+      "type": "FT",
+      "value": "39:37"
+     }
+    ],
+    "slug": "19-12-2026-super-flavor-milano-elachem-vigevano-1955-",
+    "sport_slug": "basketball",
+    "league_slug": "italy-serie-a2-gold",
+    "unique_tournament_name": "Серия A2",
+    "unique_tournament": {
+     "name": "Серия A2",
+     "short_name": "Серия A2",
+     "slug": "italy-serie-a2-gold",
+     "logo": "https://static.scores24.live/upload/tournament/origin/19f/739/a8d63025d3abea15d2839a1122bce893b3.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "italy",
+      "name": "Италия",
+      "name_gen_ru": "Италии",
+      "iso": "ITA",
+      "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+     }
+    },
+    "country": {
+     "slug": "italy",
+     "name": "Италия",
+     "name_gen_ru": "Италии",
+     "iso": "ITA",
+     "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 10
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_3glrwyt382e3qdy": {
+   "sport": "basketball",
+   "league": "Серия A2",
+   "teams": "Джемини Местре - Пистойя 2000",
+   "first_seen": "2026-12-19T20:13:26Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T20:13:26Z",
+     "score": "37:31",
+     "sets": [
+      "16:18",
+      "21:13"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwyt382e3qdy",
+    "match_date": "2026-12-19T19:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_6ypq3kt5d06md7o",
+      "slug": "gemini-mestre",
+      "name": "Джемини Местре",
+      "short_name": "Gemini Mestre",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/073f0c9a2f6c7c66ad989d012cd64615.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "24500",
+      "slug": "giorgio-tesi-group-pistoia",
+      "name": "Пистойя 2000",
+      "short_name": "Пистойя 2000",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/17b/f0a/a1db1dbf1d1cf20b65da3954cd6676b87f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "37:31",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "16:18"
+     },
+     {
+      "type": "2",
+      "value": "21:13"
+     },
+     {
+      "type": "FT",
+      "value": "37:31"
+     }
+    ],
+    "slug": "19-12-2026-gemini-mestre-pistoia-basket-2000-",
+    "sport_slug": "basketball",
+    "league_slug": "italy-serie-a2-gold",
+    "unique_tournament_name": "Серия A2",
+    "unique_tournament": {
+     "name": "Серия A2",
+     "short_name": "Серия A2",
+     "slug": "italy-serie-a2-gold",
+     "logo": "https://static.scores24.live/upload/tournament/origin/19f/739/a8d63025d3abea15d2839a1122bce893b3.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "italy",
+      "name": "Италия",
+      "name_gen_ru": "Италии",
+      "iso": "ITA",
+      "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+     }
+    },
+    "country": {
+     "slug": "italy",
+     "name": "Италия",
+     "name_gen_ru": "Италии",
+     "iso": "ITA",
+     "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ba_13620377": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап, Женщины",
+   "teams": "Анастасия Волгина - Олександра Ивченко",
+   "first_seen": "2026-12-19T20:13:26Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T20:13:26Z",
+     "score": "0:1",
+     "sets": [
+      "11:13",
+      "4:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13620377",
+    "match_date": "2026-12-19T20:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_831999",
+      "slug": "anastasiia-volgina",
+      "name": "Анастасия Волгина",
+      "short_name": "Волгина",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ba_905485",
+      "slug": "oleksandra-ivchenko",
+      "name": "Олександра Ивченко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:13"
+     },
+     {
+      "type": "2",
+      "value": "4:2"
+     }
+    ],
+    "slug": "19-12-2026-anastasiia-volgina-oleksandra-ivchenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-women-3",
+    "unique_tournament_name": "Сетка Кап, Женщины",
+    "unique_tournament": {
+     "name": "Сетка Кап, Женщины",
+     "short_name": "",
+     "slug": "setka-cup-women-3",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13620125": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Микита Зинов - Александр Селюченко",
+   "first_seen": "2026-12-19T20:13:26Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T20:13:26Z",
+     "score": "1:0",
+     "sets": [
+      "11:7",
+      "7:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13620125",
+    "match_date": "2026-12-19T20:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1090035",
+      "slug": "mykyta-zinov",
+      "name": "Микита Зинов",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_735936",
+      "slug": "oleksandr-seliuchenko",
+      "name": "Александр Селюченко",
+      "short_name": "Селюченко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "7:3"
+     }
+    ],
+    "slug": "19-12-2026-mykyta-zinov-oleksandr-seliuchenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_dj2ry7tew6p5r1z": {
+   "sport": "basketball",
+   "league": "Второй дивизион",
+   "teams": "Крунен Ломмел - Гуко Лайер",
+   "first_seen": "2026-12-19T20:13:26Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T20:13:26Z",
+     "score": "43:37",
+     "sets": [
+      "24:15",
+      "19:22"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dj2ry7tew6p5r1z",
+    "match_date": "2026-12-19T19:30:00.000000Z",
+    "teams": [
+     {
+      "id": "466403",
+      "slug": "bbc-croonen-lommel",
+      "name": "Крунен Ломмел",
+      "short_name": "",
+      "country": {
+       "slug": "belgium",
+       "name": "Бельгия",
+       "name_gen_ru": "Бельгии",
+       "iso": "BEL",
+       "logo": "https://static.scores24.live/upload/country/origin/569/c63/d9c55be2cd6ed0fb0c441c7f2728e3d1c7.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/611/7df/029204660fd8cd01bb86511cc7d2fd203b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "626188",
+      "slug": "bc-guco-lier",
+      "name": "Гуко Лайер",
+      "short_name": "",
+      "country": {
+       "slug": "belgium",
+       "name": "Бельгия",
+       "name_gen_ru": "Бельгии",
+       "iso": "BEL",
+       "logo": "https://static.scores24.live/upload/country/origin/569/c63/d9c55be2cd6ed0fb0c441c7f2728e3d1c7.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/eb1/226/f06291083489d5d2e5bafcb7005487f1a4.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "43:37",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "24:15"
+     },
+     {
+      "type": "2",
+      "value": "19:22"
+     },
+     {
+      "type": "FT",
+      "value": "43:37"
+     }
+    ],
+    "slug": "19-12-2026-bbc-croonen-lommel-bc-guco-lier",
+    "sport_slug": "basketball",
+    "league_slug": "belgium-2nd-division",
+    "unique_tournament_name": "Второй дивизион",
+    "unique_tournament": {
+     "name": "Второй дивизион",
+     "short_name": "БЛБ 2 див.",
+     "slug": "belgium-2nd-division",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a3/6c6/b5359067bc8b2d64f2f3050f3e54a69bc8.png",
+     "country": {
+      "slug": "belgium",
+      "name": "Бельгия",
+      "iso": "BEL"
+     }
+    },
+    "country": {
+     "slug": "belgium",
+     "name": "Бельгия",
+     "iso": "BEL"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 9
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_l7oqd0t9pnonm51": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Виекиера Аркадиусз - Камиль Пасек",
+   "first_seen": "2026-12-19T20:13:26Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T20:13:26Z",
+     "score": "1:0",
+     "sets": [
+      "12:10",
+      "6:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l7oqd0t9pnonm51",
+    "match_date": "2026-12-19T20:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_822496",
+      "slug": "wiekiera-arkadiusz",
+      "name": "Виекиера Аркадиусз",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_1l4rj0t6xoooq7v",
+      "slug": "pasek-kamil",
+      "name": "Камиль Пасек",
+      "short_name": "К. Пасек",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:10"
+     },
+     {
+      "type": "2",
+      "value": "6:7"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "19-12-2026-wiekiera-arkadiusz-pasek-kamil-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13620161": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Олександр Лайпико - Серхии Соломко",
+   "first_seen": "2026-12-19T20:13:26Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T20:13:26Z",
+     "score": "1:0",
+     "sets": [
+      "11:7",
+      "11:12"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13620161",
+    "match_date": "2026-12-19T20:00:00.000000Z",
+    "teams": [
+     {
+      "id": "878965",
+      "slug": "oleksandr-lipeiko",
+      "name": "Олександр Лайпико",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_326136",
+      "slug": "serhii-solomko-3",
+      "name": "Серхии Соломко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "11:12"
+     }
+    ],
+    "slug": "19-12-2026-oleksandr-lipeiko-serhii-solomko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_zp5rz4tdv8v6q82": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Иржи Грохсготт - Иржи Хиршл",
+   "first_seen": "2026-12-19T20:13:26Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T20:13:26Z",
+     "score": "1:2",
+     "sets": [
+      "7:11",
+      "6:11",
+      "11:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_zp5rz4tdv8v6q82",
+    "match_date": "2026-12-19T20:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_pxwrxetggjj2qyk",
+      "slug": "grohsgott-jiri",
+      "name": "Иржи Грохсготт",
+      "short_name": "Grohsgott, Jiri",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_dj2ry4t9wnwr1zp",
+      "slug": "jiri-hyrsl-3",
+      "name": "Иржи Хиршл",
+      "short_name": "Хиршл",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "6:11"
+     },
+     {
+      "type": "3",
+      "value": "11:6"
+     },
+     {
+      "type": "FT",
+      "value": "1:2"
+     }
+    ],
+    "slug": "19-12-2026-jiri-grohsgott-jiri-hyrsl",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -112294,14 +113172,14 @@
  },
  "stats": {
   "alive": 7,
-  "dead": 1330,
+  "dead": 1343,
   "other": 32,
   "fulfilled": 22,
   "late": 167,
   "ghost": 89,
   "verify_ok": 0,
   "verify_fail": 31,
-  "cycles": 151,
+  "cycles": 152,
   "broken": 7,
   "tennis_dead": 0
  },
