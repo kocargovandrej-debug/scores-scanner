@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797684699
+  "last": 1797686859
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -103914,6 +103914,443 @@
      "set1": []
     }
    }
+  },
+  "76390212": {
+   "sport": "volleyball",
+   "league": "Эфелер-лига",
+   "teams": "Аланья Беледие - Халкбанк Анкара",
+   "first_seen": "2026-12-19T13:27:39Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T13:27:39Z",
+     "score": "0:1",
+     "sets": [
+      "19:25"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "76390212",
+    "match_date": "2026-12-19T13:00:00.000000Z",
+    "teams": [
+     {
+      "id": "381888",
+      "slug": "alanya-belediye",
+      "name": "Аланья Беледие",
+      "short_name": "Аланья",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ac2/2db/d77006b512c26d1ccac3ed546a83895e62.png",
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "52452",
+      "slug": "halkbank-ankara-1",
+      "name": "Халкбанк Анкара",
+      "short_name": "Халкбанк",
+      "country": {
+       "slug": "turkey",
+       "name": "Турция",
+       "name_gen_ru": "Турции",
+       "iso": "TUR",
+       "logo": "https://static.scores24.live/upload/country/origin/124/31c/ad073acb732f71f8ec8c531dd3fd4e7e4e.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/070/767/68a16a98d6c2700d9dfb56bffc5b08fb0b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "19:25"
+     }
+    ],
+    "slug": "19-12-2026-alanya-belediye-halkbank-ankara",
+    "sport_slug": "volleyball",
+    "league_slug": "turkey-1-lig",
+    "unique_tournament_name": "Эфелер-лига",
+    "unique_tournament": {
+     "name": "Эфелер-лига",
+     "short_name": "Эфелер-лига",
+     "slug": "turkey-1-lig",
+     "sport_slug": "volleyball",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "turkey",
+      "name": "Турция",
+      "iso": "TUR"
+     }
+    },
+    "country": {
+     "slug": "turkey",
+     "name": "Турция",
+     "iso": "TUR",
+     "logo": "https://static.scores24.live/upload/country/origin/124/31c/ad073acb732f71f8ec8c531dd3fd4e7e4e.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": [],
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "73072906": {
+   "sport": "volleyball",
+   "league": "А1, женщины",
+   "teams": "Олимпиакос (Ж) - АО Маркополо (Ж)",
+   "first_seen": "2026-12-19T13:27:39Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T13:27:39Z",
+     "score": "1:0",
+     "sets": [
+      "25:16"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "73072906",
+    "match_date": "2026-12-19T13:00:00.000000Z",
+    "teams": [
+     {
+      "id": "43519",
+      "slug": "olympiacos-piraeus",
+      "name": "Олимпиакос (Ж)",
+      "short_name": "Олимпиакос ",
+      "country": {
+       "slug": "greece",
+       "name": "Греция",
+       "name_gen_ru": "Греции",
+       "iso": "GRC",
+       "logo": "https://static.scores24.live/upload/country/origin/e5d/4de/fa334ecb4bfbe3dcb5d4c23383c227789f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/18d/a1d/095a59f0ffe9fb641282c28f0500ee5e57.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "45682",
+      "slug": "ao-markopoulou",
+      "name": "АО Маркополо (Ж)",
+      "short_name": "АО Маркополо",
+      "country": {
+       "slug": "greece",
+       "name": "Греция",
+       "name_gen_ru": "Греции",
+       "iso": "GRC",
+       "logo": "https://static.scores24.live/upload/country/origin/e5d/4de/fa334ecb4bfbe3dcb5d4c23383c227789f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/4cb/cad/12daa8f8a33fe57eedaa71885969f56db3.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "25:16"
+     }
+    ],
+    "slug": "19-12-2026-olympiacos-piraeus-ao-markopoulou",
+    "sport_slug": "volleyball",
+    "league_slug": "greece-a1-women",
+    "unique_tournament_name": "А1, женщины",
+    "unique_tournament": {
+     "name": "А1, женщины",
+     "short_name": "А1, женщины",
+     "slug": "greece-a1-women",
+     "sport_slug": "volleyball",
+     "level": 1,
+     "country": {
+      "slug": "greece",
+      "name": "Греция",
+      "iso": "GRC"
+     }
+    },
+    "country": {
+     "slug": "greece",
+     "name": "Греция",
+     "iso": "GRC",
+     "logo": "https://static.scores24.live/upload/country/origin/e5d/4de/fa334ecb4bfbe3dcb5d4c23383c227789f.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": [],
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "77949436": {
+   "sport": "tennis",
+   "league": "UTR Лафборо W01",
+   "teams": "Widdowson, Amalia - Теодора Присадникова",
+   "first_seen": "2026-12-19T13:27:39Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T13:27:39Z",
+     "score": "1:0",
+     "sets": [
+      "6:3",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77949436",
+    "match_date": "2026-12-19T12:35:00.000000Z",
+    "teams": [
+     {
+      "id": "1311278",
+      "slug": "widdowson-amalia",
+      "name": "Widdowson, Amalia",
+      "country": {
+       "slug": "great-britain",
+       "name": "Великобритания",
+       "iso": "GBR"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "984219",
+      "slug": "prisadnikova-teodora",
+      "name": "Теодора Присадникова",
+      "short_name": "Присадникова",
+      "country": {
+       "slug": "england",
+       "name": "Великобритания",
+       "name_gen_ru": "Великобритании",
+       "iso": "GBR",
+       "logo": "https://static.scores24.live/upload/country/origin/6b5/17b/7b8dd37dab1edf459b7a31c8df0bd4cb7f.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:3"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "19-12-2026-widdowson-amalia-prisadnikova-teodora",
+    "sport_slug": "tennis",
+    "league_slug": "utr-loughborough-w01",
+    "unique_tournament_name": "UTR Лафборо W01",
+    "unique_tournament": {
+     "name": "UTR Лафборо W01",
+     "short_name": "",
+     "slug": "utr-loughborough-w01",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4wyrn1to3955q86": {
+   "sport": "basketball",
+   "league": "Суперлига",
+   "teams": "Сокар Петким Спор - Пинар Каршияка",
+   "first_seen": "2026-12-19T13:27:39Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T13:27:39Z",
+     "score": "34:39",
+     "sets": [
+      "13:24",
+      "21:15"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn1to3955q86",
+    "match_date": "2026-12-19T12:30:00.000000Z",
+    "teams": [
+     {
+      "id": "290562",
+      "slug": "socar-petkim-spor-599",
+      "name": "Сокар Петким Спор",
+      "short_name": "Петким Спор",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/8fa/5e4/0f60a466cb95dd70322fe3eea4993e75b9.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "25430",
+      "slug": "pinar-karsiyaka",
+      "name": "Пинар Каршияка",
+      "short_name": "Пинар",
+      "country": {
+       "slug": "turkey",
+       "name": "Турция",
+       "name_gen_ru": "Турции",
+       "iso": "TUR",
+       "logo": "https://static.scores24.live/upload/country/origin/124/31c/ad073acb732f71f8ec8c531dd3fd4e7e4e.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/655/42a/c0ddb605e2d81690b730b6e83a7345c7c1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "34:39",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "13:24"
+     },
+     {
+      "type": "2",
+      "value": "21:15"
+     },
+     {
+      "type": "FT",
+      "value": "34:39"
+     }
+    ],
+    "slug": "18-12-2026-socar-petkim-spor-pinar-karsiyaka",
+    "sport_slug": "basketball",
+    "league_slug": "turkey-tbsl",
+    "unique_tournament_name": "Суперлига",
+    "unique_tournament": {
+     "name": "Суперлига",
+     "short_name": "Суперлига",
+     "slug": "turkey-tbsl",
+     "logo": "https://static.scores24.live/static/bk/froala/361/4d8/8971ad3e9f1cdab38939db6f37b4d172e2.webp",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "turkey",
+      "name": "Турция",
+      "name_gen_ru": "Турции",
+      "iso": "TUR",
+      "logo": "https://static.scores24.live/upload/country/origin/124/31c/ad073acb732f71f8ec8c531dd3fd4e7e4e.png"
+     }
+    },
+    "country": {
+     "slug": "turkey",
+     "name": "Турция",
+     "name_gen_ru": "Турции",
+     "iso": "TUR",
+     "logo": "https://static.scores24.live/upload/country/origin/124/31c/ad073acb732f71f8ec8c531dd3fd4e7e4e.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 7
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 3,
+       "teamB": 1
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -103973,14 +104410,14 @@
  },
  "stats": {
   "alive": 6,
-  "dead": 1073,
+  "dead": 1091,
   "other": 30,
   "fulfilled": 14,
-  "late": 146,
+  "late": 148,
   "ghost": 87,
   "verify_ok": 0,
   "verify_fail": 28,
-  "cycles": 137,
+  "cycles": 138,
   "broken": 6,
   "tennis_dead": 0
  },
