@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797659892
+  "last": 1797662147
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -95376,6 +95376,365 @@
      "set1": []
     }
    }
+  },
+  "ba_13620164": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Михаил Таранко - Карел Полак",
+   "first_seen": "2026-12-19T06:35:47Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T06:35:47Z",
+     "score": "2:1",
+     "sets": [
+      "11:2",
+      "9:11",
+      "11:7",
+      "8:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13620164",
+    "match_date": "2026-12-19T06:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_660054",
+      "slug": "mikhail-taranko-3",
+      "name": "Михаил Таранко",
+      "short_name": "Таранко",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_717899",
+      "slug": "karel-polak",
+      "name": "Карел Полак",
+      "short_name": "Полак",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:2"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "11:7"
+     },
+     {
+      "type": "4",
+      "value": "8:6"
+     }
+    ],
+    "slug": "19-12-2026-mikhail-taranko-karel-polak",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4jwq2lb5734pr0v": {
+   "sport": "ice-hockey",
+   "league": "Олимпбет МХЛ",
+   "teams": "Кузнецкие Медведи - Крылья Советов",
+   "first_seen": "2026-12-19T06:35:47Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T06:35:47Z",
+     "score": "0:1",
+     "sets": [
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq2lb5734pr0v",
+    "match_date": "2026-12-19T06:00:00.000000Z",
+    "teams": [
+     {
+      "id": "79747",
+      "slug": "kuznetskie-medvedi-34859",
+      "name": "Кузнецкие Медведи",
+      "short_name": "Кузнецкие Медведи",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/68d/53e/28061e49b0fa169df058b407b424ef3757.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "283221",
+      "slug": "krylya-sovetov-moscow-2",
+      "name": "Крылья Советов",
+      "short_name": "Крылья Советов",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ba3/172/bb4a08924b2516d53380e41ddc1de22644.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "19-12-2026-kuznetskie-medvedi-krylia-sovetov",
+    "sport_slug": "ice-hockey",
+    "league_slug": "russia-mhl",
+    "unique_tournament_name": "Олимпбет МХЛ",
+    "unique_tournament": {
+     "name": "Олимпбет МХЛ",
+     "short_name": "МХЛ",
+     "slug": "russia-mhl",
+     "logo": "https://static.scores24.live/static/bk/froala/611/91e/081f3f599ab91904ab7ca509f3817fdf0b.png",
+     "level": 3,
+     "isActual": true,
+     "country": {
+      "slug": "russia",
+      "name": "Россия",
+      "name_gen_ru": "России",
+      "iso": "RUS",
+      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+     }
+    },
+    "country": {
+     "slug": "russia",
+     "name": "Россия",
+     "name_gen_ru": "России",
+     "iso": "RUS",
+     "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 9,
+       "teamB": 11
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 9,
+       "teamB": 11
+      }
+     ]
+    }
+   }
+  },
+  "ts_4jwq25tz2g2xq0v": {
+   "sport": "basketball",
+   "league": "Б-Лига",
+   "teams": "Алтири Чиба - Шига Лэйк Старс",
+   "first_seen": "2026-12-19T06:35:47Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T06:35:47Z",
+     "score": "46:64",
+     "sets": [
+      "19:29",
+      "20:28",
+      "7:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq25tz2g2xq0v",
+    "match_date": "2026-12-19T05:05:00.000000Z",
+    "teams": [
+     {
+      "id": "845966",
+      "slug": "altiri-chiba",
+      "name": "Алтири Чиба",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/25a/3e6/b24792c1ee39be8868d372b5f3ab6bb0c2.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "124592",
+      "slug": "shiga-lake-stars",
+      "name": "Шига Лэйк Старс",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/37a/b53/c5743c258f5d854670fb39956271f4892e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "46:64",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "19:29"
+     },
+     {
+      "type": "2",
+      "value": "20:28"
+     },
+     {
+      "type": "3",
+      "value": "7:7"
+     },
+     {
+      "type": "FT",
+      "value": "46:64"
+     }
+    ],
+    "slug": "19-12-2026-altiri-chiba-shiga-lakestars",
+    "sport_slug": "basketball",
+    "league_slug": "japan-b-league-",
+    "unique_tournament_name": "Б-Лига",
+    "unique_tournament": {
+     "name": "Б-Лига",
+     "short_name": "Б-Лига",
+     "slug": "japan-b-league-",
+     "logo": "https://static.scores24.live/upload/tournament/origin/624/1f3/a205516f86feeaee7f83300c5843c9d07d.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "japan",
+      "name": "Япония",
+      "iso": "JPN"
+     }
+    },
+    "country": {
+     "slug": "japan",
+     "name": "Япония",
+     "iso": "JPN"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "05:28",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 13,
+       "teamB": 14
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 4
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -95391,7 +95750,8 @@
   "ts_8yomodb6zlgxq0j|cf69ee382e545b7ad8a247abaf81f728": 1797603019,
   "ts_x7lm73t316plr2w|49cb9cf7881f684ee3577e7b2080b96b": 1797641944,
   "ts_dj2ry7tezzpyr1z|82ff2ef3567f0aa96a3e58e42ebf2674": 1797641946,
-  "ts_vjxm8xt5zy71q6o|05aa61afe8b155f6992c76157aebf3a2": 1797651776
+  "ts_vjxm8xt5zy71q6o|05aa61afe8b155f6992c76157aebf3a2": 1797651776,
+  "ts_6ypq3nhvd336md7|12574ad493ed507b125d1eca2ab771ed": 1797662149
  },
  "prev_odd": {
   "ts_23xmv1tpn749mg8|7b7fbc4060d11a2ddb1c0415e5b6eaf4": 1.64,
@@ -95426,19 +95786,20 @@
   "ts_x7lm73t316plr2w|49cb9cf7881f684ee3577e7b2080b96b": 1.8,
   "ts_n54ql7tpook2rvy|01797a45755e2b816d20f38a4880ebd2": 2,
   "ts_n54ql7tpook2rvy|e3d868c56ada94ed575dbe87f57b9099": 1.78,
-  "ts_vjxm8xt5zy71q6o|05aa61afe8b155f6992c76157aebf3a2": 1.99
+  "ts_vjxm8xt5zy71q6o|05aa61afe8b155f6992c76157aebf3a2": 1.99,
+  "ts_6ypq3nhvd336md7|12574ad493ed507b125d1eca2ab771ed": 1.89
  },
  "stats": {
   "alive": 6,
   "dead": 987,
-  "other": 27,
+  "other": 28,
   "fulfilled": 11,
-  "late": 136,
+  "late": 138,
   "ghost": 87,
   "verify_ok": 0,
-  "verify_fail": 25,
-  "cycles": 126,
-  "broken": 4,
+  "verify_fail": 26,
+  "cycles": 127,
+  "broken": 5,
   "tennis_dead": 0
  },
  "sf_cache": {
@@ -95520,6 +95881,10 @@
   },
   "ts_vjxm8xt5zy71q6o": {
    "ts": 1797651774,
+   "facts": null
+  },
+  "ts_6ypq3nhvd336md7": {
+   "ts": 1797662147,
    "facts": null
   }
  }
