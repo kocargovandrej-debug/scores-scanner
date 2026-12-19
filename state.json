@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797705746
+  "last": 1797707991
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -110361,6 +110361,1184 @@
      ]
     }
    }
+  },
+  "ts_6ypq3vb8d90nrd7": {
+   "sport": "ice-hockey",
+   "league": "Национальная лига",
+   "teams": "Давос - Рапперсвиль Йона",
+   "first_seen": "2026-12-19T19:19:51Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T19:19:51Z",
+     "score": "1:1",
+     "sets": [
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3vb8d90nrd7",
+    "match_date": "2026-12-19T18:45:00.000000Z",
+    "teams": [
+     {
+      "id": "3895",
+      "slug": "hc-davos",
+      "name": "Давос",
+      "short_name": "Давос",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/18d/092/48f79fe46b974c9278f544225940967631.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3897",
+      "slug": "rapperswil-jona-lakers",
+      "name": "Рапперсвиль Йона",
+      "short_name": "Рапперсвиль ",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/75e/6e0/d800670ad36ae1d1d19fa31a9d4a1c5502.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "19-12-2026-davos-rapperswil-jona-lakers",
+    "sport_slug": "ice-hockey",
+    "league_slug": "switzerland-national-league-a",
+    "unique_tournament_name": "Национальная лига",
+    "unique_tournament": {
+     "name": "Национальная лига",
+     "short_name": "Национальная лига",
+     "slug": "switzerland-national-league-a",
+     "logo": "https://static.scores24.live/upload/tournament/origin/990/3a6/dfe29c231760d589d056c0336d876ce0c6.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "switzerland",
+      "name": "Швейцария",
+      "name_gen_ru": "Швейцарии",
+      "iso": "CHE",
+      "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+     }
+    },
+    "country": {
+     "slug": "switzerland",
+     "name": "Швейцария",
+     "name_gen_ru": "Швейцарии",
+     "iso": "CHE",
+     "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 14,
+       "teamB": 6
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 14,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "ts_8yomovtgd72lq0j": {
+   "sport": "basketball",
+   "league": "Суперлига",
+   "teams": "Велазними - Ораховац",
+   "first_seen": "2026-12-19T19:19:51Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T19:19:51Z",
+     "score": "62:32",
+     "sets": [
+      "35:10",
+      "27:22"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomovtgd72lq0j",
+    "match_date": "2026-12-19T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_965mk8t73x1m1ge",
+      "slug": "vellaznimi-8755",
+      "name": "Велазними",
+      "short_name": "Vellaznimi",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/d7202c052a71698b971c053ef201b257.jfif",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "618428",
+      "slug": "bc-rahoveci",
+      "name": "Ораховац",
+      "short_name": "",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/7b8/e79/0f8c08186c44dfa4e576cf8c10b18766fa.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "62:32",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "35:10"
+     },
+     {
+      "type": "2",
+      "value": "27:22"
+     },
+     {
+      "type": "FT",
+      "value": "62:32"
+     }
+    ],
+    "slug": "19-12-2026-vellaznimi-rahoveci",
+    "sport_slug": "basketball",
+    "league_slug": "superliga-186",
+    "unique_tournament_name": "Суперлига",
+    "unique_tournament": {
+     "name": "Суперлига",
+     "short_name": "KSL",
+     "slug": "superliga-186",
+     "logo": "https://static.scores24.live/static/bk/froala/db6/adf/695430410d042866ea7def9ea42faf4b67.webp",
+     "isActual": false,
+     "country": {
+      "slug": "kosovo",
+      "name": "Косово",
+      "name_gen_ru": "Косово",
+      "iso": "KOS",
+      "logo": "https://static.scores24.live/upload/country/origin/1ae/90e/64bf514a3d6e08412d24f69000cac94d16.png"
+     }
+    },
+    "country": {
+     "slug": "kosovo",
+     "name": "Косово",
+     "name_gen_ru": "Косово",
+     "iso": "KOS",
+     "logo": "https://static.scores24.live/upload/country/origin/1ae/90e/64bf514a3d6e08412d24f69000cac94d16.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 12
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "ts_y0or5gtzvyp2qwz": {
+   "sport": "basketball",
+   "league": "Сегунда ФЕБ",
+   "teams": "Беникарло - Прат",
+   "first_seen": "2026-12-19T19:19:51Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T19:19:51Z",
+     "score": "38:43",
+     "sets": [
+      "24:16",
+      "14:27"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or5gtzvyp2qwz",
+    "match_date": "2026-12-19T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_2y8m4ptjp40ml07",
+      "slug": "cb-benicarlo-1",
+      "name": "Беникарло",
+      "short_name": "Беникарло",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/9df76847ce08aa6fe15b087e511dfa1b.jpg",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "177464",
+      "slug": "prat-joventut",
+      "name": "Прат",
+      "country": {
+       "slug": "spain",
+       "name": "Испания",
+       "name_gen_ru": "Испании",
+       "iso": "ESP",
+       "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c22/1d3/0f3505d9d97bc88a05aec83cd104c4d447.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "38:43",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "24:16"
+     },
+     {
+      "type": "2",
+      "value": "14:27"
+     },
+     {
+      "type": "FT",
+      "value": "38:43"
+     }
+    ],
+    "slug": "19-12-2026-cb-benicarlo-cb-prat-joventut",
+    "sport_slug": "basketball",
+    "league_slug": "segunda-feb",
+    "unique_tournament_name": "Сегунда ФЕБ",
+    "unique_tournament": {
+     "name": "Сегунда ФЕБ",
+     "short_name": "",
+     "slug": "segunda-feb",
+     "isActual": true,
+     "country": {
+      "slug": "spain",
+      "name": "Испания",
+      "iso": "ESP"
+     }
+    },
+    "country": {
+     "slug": "spain",
+     "name": "Испания",
+     "iso": "ESP"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_k82reytjkv0pqep": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Якуб Травничек - Adam Kanak",
+   "first_seen": "2026-12-19T19:19:51Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T19:19:51Z",
+     "score": "1:0",
+     "sets": [
+      "11:5",
+      "2:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_k82reytjkv0pqep",
+    "match_date": "2026-12-19T19:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_k82reytvoo27qep",
+      "slug": "jakub-travnicek",
+      "name": "Якуб Травничек",
+      "short_name": "J.Travnicek",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l5erg0ton30lq8k",
+      "slug": "adam-kanak",
+      "name": "Adam Kanak",
+      "short_name": "A.Kanak",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:5"
+     },
+     {
+      "type": "2",
+      "value": "2:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "19-12-2026-jakub-travnicek-adam-kanak",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_318q6nt69y57mo9": {
+   "sport": "basketball",
+   "league": "ЛФ Челлендж Женщины",
+   "teams": "Мелилья Ла Салле (Ж) - Тенерифе (Ж)",
+   "first_seen": "2026-12-19T19:19:51Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T19:19:51Z",
+     "score": "20:20",
+     "sets": [
+      "20:20",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6nt69y57mo9",
+    "match_date": "2026-12-19T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_2y8m4ptj7n3ml07",
+      "slug": "melilla-la-salle-women",
+      "name": "Мелилья Ла Салле (Ж)",
+      "short_name": "Melilla La Salle Women",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/a41f7a4e0f59ded0b0705b4749d4896f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ts_318q6nto29pmo9j",
+      "slug": "cb-adareva-tenerife-women-45",
+      "name": "Тенерифе (Ж)",
+      "short_name": "CB Adareva Tenerife(w)",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/ac41e40fc5996680c3cecff2038a5ac2.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "20:20",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "20:20"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "20:20"
+     }
+    ],
+    "slug": "19-12-2026-melilla-la-salle-women-cb-adareva-tenerife-women",
+    "sport_slug": "basketball",
+    "league_slug": "spain-lf-challenge-women-45",
+    "unique_tournament_name": "ЛФ Челлендж Женщины",
+    "unique_tournament": {
+     "name": "ЛФ Челлендж Женщины",
+     "short_name": "Spain LF Challenge (w)",
+     "slug": "spain-lf-challenge-women-45",
+     "logo": "https://static.scores24.live/static/bk/froala/737/9db/420ee45fbfd8fb0d5749bd367c3e7a2a5a.webp",
+     "isActual": false,
+     "country": {
+      "slug": "spain",
+      "name": "Испания",
+      "name_gen_ru": "Испании",
+      "iso": "ESP",
+      "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+     }
+    },
+    "country": {
+     "slug": "spain",
+     "name": "Испания",
+     "name_gen_ru": "Испании",
+     "iso": "ESP",
+     "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 7
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_3glrwdb9e8w7qdy": {
+   "sport": "ice-hockey",
+   "league": "Национальная лига",
+   "teams": "Серветт Женева - Фрибург Готтерон",
+   "first_seen": "2026-12-19T19:19:51Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T19:19:51Z",
+     "score": "1:1",
+     "sets": [
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwdb9e8w7qdy",
+    "match_date": "2026-12-19T18:45:00.000000Z",
+    "teams": [
+     {
+      "id": "3903",
+      "slug": "geneva-servette",
+      "name": "Серветт Женева",
+      "short_name": "Серветт ",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/914/9f1/f1de37f3bc46278bcdffebc56687f13044.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3894",
+      "slug": "fribourg-gotteron",
+      "name": "Фрибург Готтерон",
+      "short_name": "Фрибург",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/05f/223/5320bc41df4c34321a2fd4ffed00af8aa1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "19-12-2026-geneva-servette-fribourg-gotteron",
+    "sport_slug": "ice-hockey",
+    "league_slug": "switzerland-national-league-a",
+    "unique_tournament_name": "Национальная лига",
+    "unique_tournament": {
+     "name": "Национальная лига",
+     "short_name": "Национальная лига",
+     "slug": "switzerland-national-league-a",
+     "logo": "https://static.scores24.live/upload/tournament/origin/990/3a6/dfe29c231760d589d056c0336d876ce0c6.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "switzerland",
+      "name": "Швейцария",
+      "name_gen_ru": "Швейцарии",
+      "iso": "CHE",
+      "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+     }
+    },
+    "country": {
+     "slug": "switzerland",
+     "name": "Швейцария",
+     "name_gen_ru": "Швейцарии",
+     "iso": "CHE",
+     "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 8,
+       "teamB": 11
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 8,
+       "teamB": 11
+      }
+     ]
+    }
+   }
+  },
+  "ts_vjxm8xt51n8wq6o": {
+   "sport": "basketball",
+   "league": "Бундеслига 2",
+   "teams": "Артланд Драгонс - Крайльсхайм Мерлинс",
+   "first_seen": "2026-12-19T19:19:51Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T19:19:51Z",
+     "score": "31:30",
+     "sets": [
+      "15:17",
+      "16:13"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm8xt51n8wq6o",
+    "match_date": "2026-12-19T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "5030",
+      "slug": "artland-dragons-3",
+      "name": "Артланд Драгонс",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/5a3/270/ee57a8814c0558376d85bafcce5eb01c3d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "80761",
+      "slug": "crailsheim-merlins",
+      "name": "Крайльсхайм Мерлинс",
+      "short_name": "Крайльсхайм",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/52e/fd1/253b836a976a6582192c13304296105902.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "31:30",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "15:17"
+     },
+     {
+      "type": "2",
+      "value": "16:13"
+     },
+     {
+      "type": "FT",
+      "value": "31:30"
+     }
+    ],
+    "slug": "19-12-2026-artland-dragons-crailsheim-merlins",
+    "sport_slug": "basketball",
+    "league_slug": "germany-pro-a",
+    "unique_tournament_name": "Бундеслига 2",
+    "unique_tournament": {
+     "name": "Бундеслига 2",
+     "short_name": "Бундеслига 2",
+     "slug": "germany-pro-a",
+     "logo": "https://static.scores24.live/upload/tournament/origin/3ae/adf/af7fdae0f28306d37b948adf4c69e1316a.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "germany",
+      "name": "Германия",
+      "name_gen_ru": "Германии",
+      "iso": "DEU",
+      "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+     }
+    },
+    "country": {
+     "slug": "germany",
+     "name": "Германия",
+     "name_gen_ru": "Германии",
+     "iso": "DEU",
+     "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 7
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_vjxm87b0o14er6o": {
+   "sport": "ice-hockey",
+   "league": "Национальная лига",
+   "teams": "Клотен - Биль",
+   "first_seen": "2026-12-19T19:19:51Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T19:19:51Z",
+     "score": "2:0",
+     "sets": [
+      "2:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm87b0o14er6o",
+    "match_date": "2026-12-19T18:45:00.000000Z",
+    "teams": [
+     {
+      "id": "3898",
+      "slug": "ehc-kloten",
+      "name": "Клотен",
+      "short_name": "Клотен",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/5c7/4df/77d8eca2e30437dc3d79de5f710fa2c3c6.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3906",
+      "slug": "ehc-biel",
+      "name": "Биль",
+      "short_name": "Биль",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a4a/73e/9a86f6b244e0cda26de036a361b56d99ea.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:0"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "19-12-2026-kloten-biel",
+    "sport_slug": "ice-hockey",
+    "league_slug": "switzerland-national-league-a",
+    "unique_tournament_name": "Национальная лига",
+    "unique_tournament": {
+     "name": "Национальная лига",
+     "short_name": "Национальная лига",
+     "slug": "switzerland-national-league-a",
+     "logo": "https://static.scores24.live/upload/tournament/origin/990/3a6/dfe29c231760d589d056c0336d876ce0c6.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "switzerland",
+      "name": "Швейцария",
+      "name_gen_ru": "Швейцарии",
+      "iso": "CHE",
+      "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+     }
+    },
+    "country": {
+     "slug": "switzerland",
+     "name": "Швейцария",
+     "name_gen_ru": "Швейцарии",
+     "iso": "CHE",
+     "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 14,
+       "teamB": 3
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 14,
+       "teamB": 3
+      }
+     ]
+    }
+   }
+  },
+  "ts_3glrwyt3x285qdy": {
+   "sport": "basketball",
+   "league": "Баскетбольная Бундеслига 2 Про Б",
+   "teams": "ТВ 1862 Ланген - Сити Веймар",
+   "first_seen": "2026-12-19T19:19:51Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T19:19:51Z",
+     "score": "49:40",
+     "sets": [
+      "25:19",
+      "24:21"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwyt3x285qdy",
+    "match_date": "2026-12-19T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_6ypq3ktzzpdmd7o",
+      "slug": "tv-1862-langen",
+      "name": "ТВ 1862 Ланген",
+      "short_name": "",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/074106b0158c3fcb1d9aa98552438e03.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_pxwrx5t9vvkqyk0",
+      "slug": "culture-city-weimar",
+      "name": "Сити Веймар",
+      "short_name": "Сити Веймар",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/8eb63cca4c57fe094f758d90d895f962.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "49:40",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "25:19"
+     },
+     {
+      "type": "2",
+      "value": "24:21"
+     },
+     {
+      "type": "FT",
+      "value": "49:40"
+     }
+    ],
+    "slug": "19-12-2026-tv-1862-langen-culture-city-weimar",
+    "sport_slug": "basketball",
+    "league_slug": "2-basketball-bundesliga-prob",
+    "unique_tournament_name": "Баскетбольная Бундеслига 2 Про Б",
+    "unique_tournament": {
+     "name": "Баскетбольная Бундеслига 2 Про Б",
+     "short_name": "ProB",
+     "slug": "2-basketball-bundesliga-prob",
+     "logo": "https://static.scores24.live/static/bk/froala/cb4/e6d/0b85395601ddad427897b3d4167ced5480.jpeg",
+     "isActual": false,
+     "country": {
+      "slug": "germany",
+      "name": "Германия",
+      "name_gen_ru": "Германии",
+      "iso": "DEU",
+      "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+     }
+    },
+    "country": {
+     "slug": "germany",
+     "name": "Германия",
+     "name_gen_ru": "Германии",
+     "iso": "DEU",
+     "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 12
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_pxwrx5tx4ko6qyk": {
+   "sport": "basketball",
+   "league": "Бундеслига 2",
+   "teams": "Кобленц - ЕТБ Майнерс Эссен",
+   "first_seen": "2026-12-19T19:19:51Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T19:19:51Z",
+     "score": "40:49",
+     "sets": [
+      "18:24",
+      "22:25"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrx5tx4ko6qyk",
+    "match_date": "2026-12-19T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "750867",
+      "slug": "epg-baskets-koblenz",
+      "name": "Кобленц",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e28/194/7953860d7899e7c8dd2691cdbf5e2701e4.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1166223",
+      "slug": "etb-miners-essen",
+      "name": "ЕТБ Майнерс Эссен",
+      "short_name": "ЕТБ Майнерс Эссен",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/161/e6f/12df3009698b06003321c6697f3bb1f338.jpeg",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "40:49",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "18:24"
+     },
+     {
+      "type": "2",
+      "value": "22:25"
+     },
+     {
+      "type": "FT",
+      "value": "40:49"
+     }
+    ],
+    "slug": "19-12-2026-epg-baskets-koblenz-etb-miners",
+    "sport_slug": "basketball",
+    "league_slug": "germany-pro-a",
+    "unique_tournament_name": "Бундеслига 2",
+    "unique_tournament": {
+     "name": "Бундеслига 2",
+     "short_name": "Бундеслига 2",
+     "slug": "germany-pro-a",
+     "logo": "https://static.scores24.live/upload/tournament/origin/3ae/adf/af7fdae0f28306d37b948adf4c69e1316a.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "germany",
+      "name": "Германия",
+      "name_gen_ru": "Германии",
+      "iso": "DEU",
+      "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+     }
+    },
+    "country": {
+     "slug": "germany",
+     "name": "Германия",
+     "name_gen_ru": "Германии",
+     "iso": "DEU",
+     "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 6
+      }
+     ],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -110422,14 +111600,14 @@
  },
  "stats": {
   "alive": 7,
-  "dead": 1273,
+  "dead": 1302,
   "other": 30,
   "fulfilled": 22,
-  "late": 165,
+  "late": 167,
   "ghost": 89,
   "verify_ok": 0,
   "verify_fail": 29,
-  "cycles": 149,
+  "cycles": 150,
   "broken": 7,
   "tennis_dead": 0
  },
