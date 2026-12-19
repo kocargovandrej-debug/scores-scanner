@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797677237
+  "last": 1797678809
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -101164,6 +101164,888 @@
      "set1": []
     }
    }
+  },
+  "77974526": {
+   "sport": "tennis",
+   "league": "UTR Оломоуц W03",
+   "teams": "Люси Петружелова - Клара Каябова",
+   "first_seen": "2026-12-19T11:13:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T11:13:29Z",
+     "score": "1:0",
+     "sets": [
+      "6:3",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77974526",
+    "match_date": "2026-12-19T10:25:00.000000Z",
+    "teams": [
+     {
+      "id": "443726",
+      "slug": "lucie-petruzelova",
+      "name": "Люси Петружелова",
+      "short_name": "Петрузелова",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "938605",
+      "slug": "kajabova-klara-1",
+      "name": "Клара Каябова",
+      "short_name": "Каябова",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:3"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "19-12-2026-petruzelova-lucie-kajabova-klara",
+    "sport_slug": "tennis",
+    "league_slug": "utr-olomouc-w03",
+    "unique_tournament_name": "UTR Оломоуц W03",
+    "unique_tournament": {
+     "name": "UTR Оломоуц W03",
+     "short_name": "",
+     "slug": "utr-olomouc-w03",
+     "sport_slug": "tennis",
+     "surface": "carpet_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_6ypq3vb8o58grd7": {
+   "sport": "ice-hockey",
+   "league": "КХЛ",
+   "teams": "Авангард - Трактор",
+   "first_seen": "2026-12-19T11:13:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T11:13:29Z",
+     "score": "0:1",
+     "sets": [
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3vb8o58grd7",
+    "match_date": "2026-12-19T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3945",
+      "slug": "hk-avangard-omsk",
+      "name": "Авангард",
+      "short_name": "Авангард",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/3de/465/25b69be718c89402a8b0fe5c7c2a53f16a.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "6333",
+      "slug": "hc-traktor-chelyabinsk",
+      "name": "Трактор",
+      "short_name": "Трактор",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e6d/d33/8ad99ed83d97666aef74c1f057c172d5b6.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "19-12-2026-avangard-omsk-traktor-chelyabinsk",
+    "sport_slug": "ice-hockey",
+    "league_slug": "russia-khl",
+    "unique_tournament_name": "КХЛ",
+    "unique_tournament": {
+     "name": "КХЛ",
+     "short_name": "КХЛ",
+     "slug": "russia-khl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/38f/8be/c990c54c92189e34541dcf903b5f6d8e7d.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "russia",
+      "name": "Россия",
+      "name_gen_ru": "России",
+      "iso": "RUS",
+      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+     }
+    },
+    "country": {
+     "slug": "russia",
+     "name": "Россия",
+     "name_gen_ru": "России",
+     "iso": "RUS",
+     "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "747",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 6,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 6,
+       "teamB": 8
+      }
+     ]
+    }
+   }
+  },
+  "ba_13620136": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Йозеф Ганачек - Жакуб Масловски",
+   "first_seen": "2026-12-19T11:13:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T11:13:29Z",
+     "score": "2:0",
+     "sets": [
+      "11:9",
+      "11:9",
+      "2:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13620136",
+    "match_date": "2026-12-19T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1122807",
+      "slug": "josef-hanacek",
+      "name": "Йозеф Ганачек",
+      "short_name": "Ганачек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "883353",
+      "slug": "jakub-maslowski",
+      "name": "Жакуб Масловски",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "11:9"
+     },
+     {
+      "type": "3",
+      "value": "2:3"
+     }
+    ],
+    "slug": "19-12-2026-josef-hanacek-jakub-mejzlik",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13622898": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Игорь Шындель - Сергей Кушниренко",
+   "first_seen": "2026-12-19T11:13:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T11:13:29Z",
+     "score": "0:2",
+     "sets": [
+      "6:11",
+      "11:13",
+      "10:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13622898",
+    "match_date": "2026-12-19T10:58:49.000000Z",
+    "teams": [
+     {
+      "id": "ba_327794",
+      "slug": "igor-shyndel-3",
+      "name": "Игорь Шындель",
+      "short_name": "Шындель",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1164487",
+      "slug": "serhii-kushnirenko",
+      "name": "Сергей Кушниренко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:11"
+     },
+     {
+      "type": "2",
+      "value": "11:13"
+     },
+     {
+      "type": "3",
+      "value": "10:6"
+     }
+    ],
+    "slug": "19-12-2026-igor-shyndel-serhii-kushnirenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13619984": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Денис Ковтанюк - Виктор Зиакун",
+   "first_seen": "2026-12-19T11:13:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T11:13:29Z",
+     "score": "1:1",
+     "sets": [
+      "7:11",
+      "11:7",
+      "11:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13619984",
+    "match_date": "2026-12-19T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "946035",
+      "slug": "denys-kovtanyuk",
+      "name": "Денис Ковтанюк",
+      "short_name": "Ковтанюк",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_697471",
+      "slug": "viktor-ziakun",
+      "name": "Виктор Зиакун",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     },
+     {
+      "type": "3",
+      "value": "11:4"
+     }
+    ],
+    "slug": "19-12-2026-denis-aldayev-viktor-ziakun",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y0or5xb5dye9mwz": {
+   "sport": "ice-hockey",
+   "league": "СДХЛ, женщины",
+   "teams": "Брюнес (Ж) - Ферьестад (Ж)",
+   "first_seen": "2026-12-19T11:13:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T11:13:29Z",
+     "score": "1:1",
+     "sets": [
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or5xb5dye9mwz",
+    "match_date": "2026-12-19T10:30:00.000000Z",
+    "teams": [
+     {
+      "id": "172260",
+      "slug": "brynas-if-1",
+      "name": "Брюнес (Ж)",
+      "short_name": "Брюнес",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9b9/b3f/a07273a79163d6ff6eb0dc073b5049e295.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ts_4wyrn9bxzg1m86p",
+      "slug": "farjestad-karlstad-women",
+      "name": "Ферьестад (Ж)",
+      "short_name": "Ферьестад (Ж)",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://img.thesports.com/v2/team/7f480e2f99683d4c38a58fb2ddafd9c0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "19-12-2026-brynas-w-farjestad-karlstad-women",
+    "sport_slug": "ice-hockey",
+    "league_slug": "sweden-sdhl-women",
+    "unique_tournament_name": "СДХЛ, женщины",
+    "unique_tournament": {
+     "name": "СДХЛ, женщины",
+     "short_name": "",
+     "slug": "sweden-sdhl-women",
+     "logo": "https://static.scores24.live/static/bk/froala/06c/7a2/08853e49548857fa15c15659b835be084a.png",
+     "isActual": false,
+     "country": {
+      "slug": "sweden",
+      "name": "Швеция",
+      "iso": "SWE"
+     }
+    },
+    "country": {
+     "slug": "sweden",
+     "name": "Швеция",
+     "iso": "SWE"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13620206": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Владислав Стукалов - Виталий Корнийчук",
+   "first_seen": "2026-12-19T11:13:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T11:13:29Z",
+     "score": "0:2",
+     "sets": [
+      "10:12",
+      "4:11",
+      "3:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13620206",
+    "match_date": "2026-12-19T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_360544",
+      "slug": "vladyslav-stukalov-3",
+      "name": "Владислав Стукалов",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1190528",
+      "slug": "vitalii-korniichuk",
+      "name": "Виталий Корнийчук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "10:12"
+     },
+     {
+      "type": "2",
+      "value": "4:11"
+     },
+     {
+      "type": "3",
+      "value": "3:11"
+     }
+    ],
+    "slug": "19-12-2026-vladyslav-stukalov-vitalii-korniichuk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_ednm97tpy1jyqyo": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Томас Яната - Якуб Штолфа",
+   "first_seen": "2026-12-19T11:13:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T11:13:29Z",
+     "score": "1:2",
+     "sets": [
+      "11:7",
+      "9:11",
+      "3:11",
+      "4:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm97tpy1jyqyo",
+    "match_date": "2026-12-19T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_8yomoptd08wq0j6",
+      "slug": "janata-tomas",
+      "name": "Томас Яната",
+      "short_name": "Яната",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_jw2r0ltv4knrz84",
+      "slug": "stolfa-jakub",
+      "name": "Якуб Штолфа",
+      "short_name": "Штолфа",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "3:11"
+     },
+     {
+      "type": "4",
+      "value": "4:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:2"
+     }
+    ],
+    "slug": "19-12-2026-tomas-janata-stolfa-jakub",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -101223,14 +102105,14 @@
  },
  "stats": {
   "alive": 6,
-  "dead": 1024,
+  "dead": 1028,
   "other": 30,
-  "fulfilled": 13,
+  "fulfilled": 14,
   "late": 139,
   "ghost": 87,
   "verify_ok": 0,
   "verify_fail": 28,
-  "cycles": 133,
+  "cycles": 134,
   "broken": 5,
   "tennis_dead": 0
  },
