@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797637201
+  "last": 1797638886
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -87213,6 +87213,940 @@
      ]
     }
    }
+  },
+  "ts_pxwrx0bnwdl4ryk": {
+   "sport": "ice-hockey",
+   "league": "Хоккейная лига Восточного побережья",
+   "teams": "Каламазу Уингс - Форт Уэйн Кометс",
+   "first_seen": "2026-12-19T00:08:06Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T00:08:06Z",
+     "score": "1:0",
+     "sets": [
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrx0bnwdl4ryk",
+    "match_date": "2026-12-19T00:00:00.000000Z",
+    "teams": [
+     {
+      "id": "383056",
+      "slug": "kalamazoo-wings-30341",
+      "name": "Каламазу Уингс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/3e4/a04/233e1f97f85ac102141b887a4c51ae16a7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "383048",
+      "slug": "fort-wayne-komets-55742",
+      "name": "Форт Уэйн Кометс",
+      "short_name": "Форт Уэйн",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/46b/8b2/ff5a32e1efe36b24efb0739f46f733fdf3.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "19-12-2026-kalamazoo-wings-fort-wayne-komets",
+    "sport_slug": "ice-hockey",
+    "league_slug": "echl-1",
+    "unique_tournament_name": "Хоккейная лига Восточного побережья",
+    "unique_tournament": {
+     "name": "Хоккейная лига Восточного побережья",
+     "short_name": "ECHL",
+     "slug": "echl-1",
+     "logo": "https://static.scores24.live/static/bk/froala/6cd/50f/4bd2e3485340af5921a3885315cbb796f1.png",
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "840",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_8yomopt6lp42q0j": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Марек Седлак - Иржи Зузанек",
+   "first_seen": "2026-12-19T00:08:06Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T00:08:06Z",
+     "score": "2:0",
+     "sets": [
+      "14:12",
+      "11:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomopt6lp42q0j",
+    "match_date": "2026-12-19T00:00:00.000000Z",
+    "teams": [
+     {
+      "id": "886095",
+      "slug": "marek-sedlak",
+      "name": "Марек Седлак",
+      "short_name": "Седлак",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_y0or53tyw75mwzv",
+      "slug": "jiri-zuzanek-5",
+      "name": "Иржи Зузанек",
+      "short_name": "Зузанек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "14:12"
+     },
+     {
+      "type": "2",
+      "value": "11:4"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "19-12-2026-marek-sedlak-jiri-zuzanek",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13615738": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Роман Черевко - Евгений Письменный",
+   "first_seen": "2026-12-19T00:08:06Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T00:08:06Z",
+     "score": "1:1",
+     "sets": [
+      "11:9",
+      "6:11",
+      "11:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13615738",
+    "match_date": "2026-12-18T23:55:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_324248",
+      "slug": "roman-cherevko-3",
+      "name": "Роман Черевко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_341318",
+      "slug": "evgeniy-pismenniy-3",
+      "name": "Евгений Письменный",
+      "short_name": "Письменный",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "6:11"
+     },
+     {
+      "type": "3",
+      "value": "11:4"
+     }
+    ],
+    "slug": "18-12-2026-roman-cherevko-evgeniy-pismenniy",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_zp5rzkt6k89er82": {
+   "sport": "basketball",
+   "league": "Чемпионат Бразилии",
+   "teams": "Бразилиа - Пинейрос",
+   "first_seen": "2026-12-19T00:08:06Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T00:08:06Z",
+     "score": "37:37",
+     "sets": [
+      "18:18",
+      "19:19"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_zp5rzkt6k89er82",
+    "match_date": "2026-12-18T23:15:00.000000Z",
+    "teams": [
+     {
+      "id": "509496",
+      "slug": "bc-bras-lia",
+      "name": "Бразилиа",
+      "short_name": "Бразилиа",
+      "country": {
+       "slug": "brazil",
+       "name": "Бразилия",
+       "name_gen_ru": "Бразилии",
+       "iso": "BRA",
+       "logo": "https://static.scores24.live/upload/country/origin/86e/91c/029e53ed160ad0205f4b15b87a4d89f208.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9e7/55d/4a938926848387596bdf34ce4a6f887664.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "89916",
+      "slug": "pinheiros-sao-paulo",
+      "name": "Пинейрос",
+      "short_name": "Пинейрос",
+      "country": {
+       "slug": "brazil",
+       "name": "Бразилия",
+       "name_gen_ru": "Бразилии",
+       "iso": "BRA",
+       "logo": "https://static.scores24.live/upload/country/origin/86e/91c/029e53ed160ad0205f4b15b87a4d89f208.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/169/d3d/36d92b4279105eb4b2b6ef52d190d246d7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "37:37",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "18:18"
+     },
+     {
+      "type": "2",
+      "value": "19:19"
+     },
+     {
+      "type": "FT",
+      "value": "37:37"
+     }
+    ],
+    "slug": "18-12-2026-bras-lia-ec-pinheiros",
+    "sport_slug": "basketball",
+    "league_slug": "brazil-nbb",
+    "unique_tournament_name": "Чемпионат Бразилии",
+    "unique_tournament": {
+     "name": "Чемпионат Бразилии",
+     "short_name": "Чемпионат Бразилии",
+     "slug": "brazil-nbb",
+     "logo": "https://static.scores24.live/static/bk/froala/409/74c/128231323ffb9ae72be49d30b5202023f5.webp",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "brazil",
+      "name": "Бразилия",
+      "name_gen_ru": "Бразилии",
+      "iso": "BRA",
+      "logo": "https://static.scores24.live/upload/country/origin/86e/91c/029e53ed160ad0205f4b15b87a4d89f208.png"
+     }
+    },
+    "country": {
+     "slug": "brazil",
+     "name": "Бразилия",
+     "name_gen_ru": "Бразилии",
+     "iso": "BRA",
+     "logo": "https://static.scores24.live/upload/country/origin/86e/91c/029e53ed160ad0205f4b15b87a4d89f208.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 7
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 2,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_318q6nt65e3ymo9": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Флорида Гейторс - Гранд-Каньон Антилоупс",
+   "first_seen": "2026-12-19T00:08:06Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T00:08:06Z",
+     "score": "37:39",
+     "sets": [
+      "37:39"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6nt65e3ymo9",
+    "match_date": "2026-12-18T23:00:00.000000Z",
+    "teams": [
+     {
+      "id": "41197",
+      "slug": "florida-21413",
+      "name": "Флорида Гейторс",
+      "short_name": "Флорида Гейторс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/4f7/0d0/0e52d567c94f5923166894937b01a10694.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "183677",
+      "slug": "grand-canyon-lopes-888",
+      "name": "Гранд-Каньон Антилоупс",
+      "short_name": "Гранд-Каньон",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/efb/7fd/4f381812ff6647a8c39714c8e3063dcb3e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "37:39",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "37:39"
+     },
+     {
+      "type": "FT",
+      "value": "37:39"
+     }
+    ],
+    "slug": "17-12-2026-florida-gators-grand-canyon-antelopes",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 5
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_zp5rzkt6nd7or82": {
+   "sport": "basketball",
+   "league": "Чемпионат Аргентины",
+   "teams": "Инстутито де Кордоба - Платенсе",
+   "first_seen": "2026-12-19T00:08:06Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T00:08:06Z",
+     "score": "42:37",
+     "sets": [
+      "24:19",
+      "18:16",
+      "0:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_zp5rzkt6nd7or82",
+    "match_date": "2026-12-18T23:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_kn54ql7to05rvy9",
+      "slug": "instituto-de-cordoba-63311",
+      "name": "Инстутито де Кордоба",
+      "short_name": "Инстутито де Кордоба",
+      "country": {
+       "slug": "argentina",
+       "name": "Аргентина",
+       "name_gen_ru": "Аргентины",
+       "iso": "ARG",
+       "logo": "https://static.scores24.live/upload/country/origin/4ac/ae2/17ea234edc2be2ce84e9d0caf2ce542968.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b21/850/103ebb254f24c857e1324752e3a89b88dd.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "390432",
+      "slug": "platense-990",
+      "name": "Платенсе",
+      "short_name": "Платенсе",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/208/e63/01b41c57245cac9e868e9df050d3d31187.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "42:37",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "24:19"
+     },
+     {
+      "type": "2",
+      "value": "18:16"
+     },
+     {
+      "type": "3",
+      "value": "0:2"
+     },
+     {
+      "type": "FT",
+      "value": "42:37"
+     }
+    ],
+    "slug": "18-12-2026-instituto-de-cordoba-ca-platense",
+    "sport_slug": "basketball",
+    "league_slug": "argentina-lnb",
+    "unique_tournament_name": "Чемпионат Аргентины",
+    "unique_tournament": {
+     "name": "Чемпионат Аргентины",
+     "short_name": "Чемпионат Аргентины",
+     "slug": "argentina-lnb",
+     "logo": "https://static.scores24.live/upload/tournament/origin/24c/c5b/db44a24515b013b48468dcdae6564503d6.png",
+     "isActual": false,
+     "country": {
+      "slug": "argentina",
+      "name": "Аргентина",
+      "name_gen_ru": "Аргентины",
+      "iso": "ARG",
+      "logo": "https://static.scores24.live/upload/country/origin/4ac/ae2/17ea234edc2be2ce84e9d0caf2ce542968.png"
+     }
+    },
+    "country": {
+     "slug": "argentina",
+     "name": "Аргентина",
+     "name_gen_ru": "Аргентины",
+     "iso": "ARG",
+     "logo": "https://static.scores24.live/upload/country/origin/4ac/ae2/17ea234edc2be2ce84e9d0caf2ce542968.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "09:29",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_318q6nt69y30mo9": {
+   "sport": "basketball",
+   "league": "NCAA Женщины, Регулярный Сезон",
+   "teams": "Мюррей Стэйт Рэсерс (Ж) - Индиана Саус Бенд (Ж)",
+   "first_seen": "2026-12-19T00:08:06Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T00:08:06Z",
+     "score": "62:53",
+     "sets": [
+      "27:30",
+      "26:19",
+      "9:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6nt69y30mo9",
+    "match_date": "2026-12-18T23:00:00.000000Z",
+    "teams": [
+     {
+      "id": "353004",
+      "slug": "murray-state-racers-1",
+      "name": "Мюррей Стэйт Рэсерс (Ж)",
+      "short_name": "",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/2a4/a13/115007f82a50978e0b16b319d333722f97.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ts_1l4rjzt1jdzm7vx",
+      "slug": "indiana-south-bend-women-33",
+      "name": "Индиана Саус Бенд (Ж)",
+      "short_name": "Индиана Саус Бенд (Ж)",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/18a693a3f466f2c566908ae2296578fa.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "62:53",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "27:30"
+     },
+     {
+      "type": "2",
+      "value": "26:19"
+     },
+     {
+      "type": "3",
+      "value": "9:4"
+     },
+     {
+      "type": "FT",
+      "value": "62:53"
+     }
+    ],
+    "slug": "18-12-2026-murray-state-women-indiana-south-bend-women",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-women-1",
+    "unique_tournament_name": "NCAA Женщины, Регулярный Сезон",
+    "unique_tournament": {
+     "name": "NCAA Женщины, Регулярный Сезон",
+     "short_name": "NCAA Женщины, Регулярный Сезон",
+     "slug": "ncaa-women-1",
+     "logo": "https://static.scores24.live/upload/tournament/origin/28b/039/784c42dfa89e5361d154a26bf092c7f337.png",
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "06:49",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_zp5rzkt6nvw3r82": {
+   "sport": "basketball",
+   "league": "Лига Насиональ Женщины",
+   "teams": "Леонес Кильпе (Ж) - Спортива Итальяна (Ж)",
+   "first_seen": "2026-12-19T00:08:06Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T00:08:06Z",
+     "score": "46:54",
+     "sets": [
+      "20:31",
+      "17:21",
+      "9:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_zp5rzkt6nvw3r82",
+    "match_date": "2026-12-18T23:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_pxwrx5t9vzkqyk0",
+      "slug": "leones-quilpue-w-",
+      "name": "Леонес Кильпе (Ж)",
+      "short_name": "Леонес Кильпе (Ж)",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/808/3e6/7710c2f99e1b0d45f0be3b95cc35e569df.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ts_4wyrn1tenzgq86p",
+      "slug": "sportiva-italiana-women",
+      "name": "Спортива Итальяна (Ж)",
+      "short_name": "Спортива Итальяна (Ж)",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/5f61d2dfb655891b60178d146e5a43bb.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "46:54",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "20:31"
+     },
+     {
+      "type": "2",
+      "value": "17:21"
+     },
+     {
+      "type": "3",
+      "value": "9:2"
+     },
+     {
+      "type": "FT",
+      "value": "46:54"
+     }
+    ],
+    "slug": "18-12-2026-leones-quilpue-w-sportiva-italiana-women",
+    "sport_slug": "basketball",
+    "league_slug": "chile-women-s-liga-nacional",
+    "unique_tournament_name": "Лига Насиональ Женщины",
+    "unique_tournament": {
+     "name": "Лига Насиональ Женщины",
+     "short_name": "Chile WLNB",
+     "slug": "chile-women-s-liga-nacional",
+     "logo": "https://static.scores24.live/static/bk/froala/ebf/b0c/f210675acd20893d7b4163db5918f4eea5.png",
+     "isActual": false,
+     "country": {
+      "slug": "chile",
+      "name": "Чили",
+      "name_gen_ru": "Чили",
+      "iso": "CHL",
+      "logo": "https://static.scores24.live/upload/country/origin/39c/3d6/4d2809795bf077ae3c61d5b03257b92569.png"
+     }
+    },
+    "country": {
+     "slug": "chile",
+     "name": "Чили",
+     "name_gen_ru": "Чили",
+     "iso": "CHL",
+     "logo": "https://static.scores24.live/upload/country/origin/39c/3d6/4d2809795bf077ae3c61d5b03257b92569.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "06:26",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -87251,14 +88185,14 @@
  },
  "stats": {
   "alive": 4,
-  "dead": 877,
+  "dead": 880,
   "other": 16,
   "fulfilled": 9,
   "late": 108,
-  "ghost": 82,
+  "ghost": 83,
   "verify_ok": 0,
   "verify_fail": 19,
-  "cycles": 116,
+  "cycles": 117,
   "broken": 4,
   "tennis_dead": 0
  },
