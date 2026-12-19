@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797656245
+  "last": 1797657959
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -94338,6 +94338,15 @@
       "0:0"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-19T05:25:59Z",
+     "score": "1:0",
+     "sets": [
+      "6:2",
+      "4:1"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -94386,7 +94395,7 @@
      },
      {
       "type": "2",
-      "value": "0:0"
+      "value": "4:1"
      }
     ],
     "slug": "19-12-2026-rajski-maciej-mikovic-milos",
@@ -94422,12 +94431,12 @@
     "has_trends": true,
     "has_prediction": false,
     "expected_prediction": false,
-    "serving": "away",
+    "serving": "home",
     "lang_slug": "ru",
     "batting_team": null,
     "game_state": {
-     "home_score": "0",
-     "away_score": "0"
+     "home_score": "30",
+     "away_score": "15"
     },
     "type": "singles",
     "statistic": {
@@ -94448,6 +94457,15 @@
      "sets": [
       "7:5",
       "0:0"
+     ],
+     "live": true
+    },
+    {
+     "ts": "2026-12-19T05:25:59Z",
+     "score": "1:0",
+     "sets": [
+      "7:5",
+      "3:3"
      ],
      "live": true
     }
@@ -94495,7 +94513,7 @@
      },
      {
       "type": "2",
-      "value": "0:0"
+      "value": "3:3"
      }
     ],
     "slug": "15-12-2026-bernales-jessica-khatamova-shakhnoza",
@@ -94535,8 +94553,8 @@
     "lang_slug": "ru",
     "batting_team": null,
     "game_state": {
-     "home_score": "A",
-     "away_score": "40"
+     "home_score": "0",
+     "away_score": "0"
     },
     "type": "singles",
     "statistic": {
@@ -94557,6 +94575,16 @@
      "sets": [
       "20:21",
       "17:12"
+     ],
+     "live": true
+    },
+    {
+     "ts": "2026-12-19T05:25:59Z",
+     "score": "47:44",
+     "sets": [
+      "20:21",
+      "17:12",
+      "10:11"
      ],
      "live": true
     }
@@ -94598,7 +94626,7 @@
       "gender": "F"
      }
     ],
-    "result_score": "37:33",
+    "result_score": "47:44",
     "result_scores": [
      {
       "type": "1",
@@ -94609,8 +94637,12 @@
       "value": "17:12"
      },
      {
+      "type": "3",
+      "value": "10:11"
+     },
+     {
       "type": "FT",
-      "value": "37:33"
+      "value": "47:44"
      }
     ],
     "slug": "19-12-2026-toyota-boshoku-sunshine-rabbits-w-toyota-antelopes-w-",
@@ -94638,12 +94670,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
     },
     "status": {
-     "code": 30,
-     "name": "Перерыв"
+     "code": 15,
+     "name": "3-я четверть"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "10:00",
+    "minute": "01:48",
     "has_trends": true,
     "has_prediction": false,
     "expected_prediction": false,
@@ -94796,6 +94828,15 @@
       "0:4"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-19T05:25:59Z",
+     "score": "29:33",
+     "sets": [
+      "18:21",
+      "11:12"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -94836,7 +94877,7 @@
       "gender": "F"
      }
     ],
-    "result_score": "18:25",
+    "result_score": "29:33",
     "result_scores": [
      {
       "type": "1",
@@ -94844,11 +94885,11 @@
      },
      {
       "type": "2",
-      "value": "0:4"
+      "value": "11:12"
      },
      {
       "type": "FT",
-      "value": "18:25"
+      "value": "29:33"
      }
     ],
     "slug": "19-12-2026-denso-iris-w-fujitsu-red-wave-w-",
@@ -94876,12 +94917,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
     },
     "status": {
-     "code": 14,
-     "name": "2-ая четверть"
+     "code": 30,
+     "name": "Перерыв"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "07:55",
+    "minute": "10:00",
     "has_trends": true,
     "has_prediction": false,
     "expected_prediction": false,
@@ -94895,6 +94936,118 @@
        "teamB": 0
       }
      ],
+     "set1": []
+    }
+   }
+  },
+  "77966166": {
+   "sport": "tennis",
+   "league": "UTR PTT Phan Thiet Women 02",
+   "teams": "Амина Салибаева - Клара Вельдман",
+   "first_seen": "2026-12-19T05:25:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-19T05:25:59Z",
+     "score": "1:0",
+     "sets": [
+      "6:3",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77966166",
+    "match_date": "2026-12-19T04:25:00.000000Z",
+    "teams": [
+     {
+      "id": "774648",
+      "slug": "amina-salibayeva",
+      "name": "Амина Салибаева",
+      "short_name": "Салибаева",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/16e/ffb/8bdf46cbf302eec6411a388982e5a66ffa.jpeg",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "739689",
+      "slug": "klara-veldman",
+      "name": "Клара Вельдман",
+      "short_name": "Вельдман",
+      "country": {
+       "slug": "netherlands",
+       "name": "Нидерланды",
+       "name_gen_ru": "Нидерландов",
+       "iso": "NLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b7c/60c/517a7b53ada43c487aa31fcc793f19cff1.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:3"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "19-12-2026-salibayeva-amina-veldman-klara",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-phan-thiet-women-02-",
+    "unique_tournament_name": "UTR PTT Phan Thiet Women 02",
+    "unique_tournament": {
+     "name": "UTR PTT Phan Thiet Women 02",
+     "short_name": "",
+     "slug": "utr-ptt-phan-thiet-women-02-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "30",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
      "set1": []
     }
    }
@@ -94952,14 +95105,14 @@
  },
  "stats": {
   "alive": 6,
-  "dead": 965,
+  "dead": 970,
   "other": 27,
-  "fulfilled": 10,
-  "late": 124,
-  "ghost": 86,
+  "fulfilled": 11,
+  "late": 129,
+  "ghost": 87,
   "verify_ok": 0,
   "verify_fail": 25,
-  "cycles": 124,
+  "cycles": 125,
   "broken": 4,
   "tennis_dead": 0
  },
