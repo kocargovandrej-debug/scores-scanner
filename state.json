@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797796541
+  "last": 1797798743
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -139617,135 +139617,6 @@
     }
    }
   },
-  "ts_318q6wb1ejpymo9": {
-   "sport": "ice-hockey",
-   "league": "АХЛ",
-   "teams": "Калгари Рэнглерс - Абботсфорд Кэнакс",
-   "first_seen": "2026-12-20T19:25:59Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-20T19:25:59Z",
-     "score": "0:2",
-     "sets": [
-      "0:2"
-     ],
-     "live": true
-    },
-    {
-     "ts": "2026-12-20T19:55:41Z",
-     "score": "1:3",
-     "sets": [
-      "1:3"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ts_318q6wb1ejpymo9",
-    "match_date": "2026-12-20T19:00:00.000000Z",
-    "teams": [
-     {
-      "id": "923613",
-      "slug": "calgary-wranglers-3",
-      "name": "Калгари Рэнглерс",
-      "short_name": "Калгари",
-      "country": {
-       "slug": "usa",
-       "name": "США",
-       "name_gen_ru": "США",
-       "iso": "USA",
-       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/21a/608/2242975bde8bea545cdb21ab3811f6e8f3.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "821100",
-      "slug": "abbotsford-canucks",
-      "name": "Абботсфорд Кэнакс",
-      "short_name": "Абботсфорд ",
-      "country": {
-       "slug": "usa",
-       "name": "США",
-       "name_gen_ru": "США",
-       "iso": "USA",
-       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/e43/c43/d902a638ccc145e3f9cb56e34f27c3212c.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "1:3",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "1:3"
-     },
-     {
-      "type": "FT",
-      "value": "1:3"
-     }
-    ],
-    "slug": "20-12-2026-calgary-wranglers-abbotsford-canucks",
-    "sport_slug": "ice-hockey",
-    "league_slug": "usa-ahl",
-    "unique_tournament_name": "АХЛ",
-    "unique_tournament": {
-     "name": "АХЛ",
-     "short_name": "АХЛ",
-     "slug": "usa-ahl",
-     "logo": "https://static.scores24.live/upload/tournament/origin/1ee/207/f3f39bbe522a8d2529029023f87597fa62.png",
-     "level": 2,
-     "isActual": true,
-     "country": {
-      "slug": "usa",
-      "name": "США",
-      "name_gen_ru": "США",
-      "iso": "USA",
-      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
-     }
-    },
-    "country": {
-     "slug": "usa",
-     "name": "США",
-     "name_gen_ru": "США",
-     "iso": "USA",
-     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
-    },
-    "status": {
-     "code": 30,
-     "name": "Перерыв"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": true,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [
-      {
-       "type": "shots_on_target",
-       "teamA": 8,
-       "teamB": 9
-      }
-     ],
-     "set1": [
-      {
-       "type": "shots_on_target",
-       "teamA": 8,
-       "teamB": 9
-      }
-     ]
-    }
-   }
-  },
   "ts_965mk8t267nkm1g": {
    "sport": "basketball",
    "league": "Суперлига",
@@ -140900,6 +140771,466 @@
      "set1": []
     }
    }
+  },
+  "ba_13624897": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Виталий Каганович - Володимир Васиуков",
+   "first_seen": "2026-12-20T20:32:23Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T20:32:23Z",
+     "score": "1:0",
+     "sets": [
+      "12:10",
+      "3:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13624897",
+    "match_date": "2026-12-20T20:25:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1022285",
+      "slug": "vitalii-kaganovych",
+      "name": "Виталий Каганович",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_329594",
+      "slug": "volodymyr-vasiukov-3",
+      "name": "Володимир Васиуков",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:10"
+     },
+     {
+      "type": "2",
+      "value": "3:3"
+     }
+    ],
+    "slug": "20-12-2026-vitalii-kaganovych-volodymyr-vasiukov",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_8yomovtgd5zkq0j": {
+   "sport": "basketball",
+   "league": "Чемпионат Сербии",
+   "teams": "Младость Земун - ОКК Белград",
+   "first_seen": "2026-12-20T20:32:23Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T20:32:23Z",
+     "score": "59:50",
+     "sets": [
+      "31:24",
+      "28:26"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomovtgd5zkq0j",
+    "match_date": "2026-12-20T19:45:00.000000Z",
+    "teams": [
+     {
+      "id": "221974",
+      "slug": "kk-mladost-zemun-2",
+      "name": "Младость Земун",
+      "short_name": "Младость Земун",
+      "country": {
+       "slug": "serbia",
+       "name": "Сербия",
+       "name_gen_ru": "Сербии",
+       "iso": "SRB",
+       "logo": "https://static.scores24.live/upload/country/origin/bed/553/23b66fdd9333d406e9a13b93012f918058.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/daa/591/7909628f134f473643b509ff6af34966cf.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "38311",
+      "slug": "okk-beograd-22442",
+      "name": "ОКК Белград",
+      "short_name": "ОКК Белград",
+      "country": {
+       "slug": "serbia",
+       "name": "Сербия",
+       "name_gen_ru": "Сербии",
+       "iso": "SRB",
+       "logo": "https://static.scores24.live/upload/country/origin/bed/553/23b66fdd9333d406e9a13b93012f918058.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/998/c3d/04d2f57139f9f38210ab05b0ae7c618984.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "59:50",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "31:24"
+     },
+     {
+      "type": "2",
+      "value": "28:26"
+     },
+     {
+      "type": "FT",
+      "value": "59:50"
+     }
+    ],
+    "slug": "19-12-2026-mladost-zemun-okk-beograd",
+    "sport_slug": "basketball",
+    "league_slug": "serbia-a1-league",
+    "unique_tournament_name": "Чемпионат Сербии",
+    "unique_tournament": {
+     "name": "Чемпионат Сербии",
+     "short_name": "Чемпионат Сербии",
+     "slug": "serbia-a1-league",
+     "logo": "https://static.scores24.live/upload/tournament/origin/aad/931/f92182bdb05e0e4b0a4701823688cb1ee7.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "serbia",
+      "name": "Сербия",
+      "iso": "SRB"
+     }
+    },
+    "country": {
+     "slug": "serbia",
+     "name": "Сербия",
+     "iso": "SRB"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 8
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_3glrwetg8j92rdy": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Мартин Стусек - Яромир Зламал",
+   "first_seen": "2026-12-20T20:32:23Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T20:32:23Z",
+     "score": "2:1",
+     "sets": [
+      "11:6",
+      "10:12",
+      "11:8",
+      "9:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwetg8j92rdy",
+    "match_date": "2026-12-20T19:55:00.000000Z",
+    "teams": [
+     {
+      "id": "738419",
+      "slug": "martin-stusek",
+      "name": "Мартин Стусек",
+      "short_name": "Стусек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_zp5rz4te5w1q82w",
+      "slug": "zlamal-jaromir",
+      "name": "Яромир Зламал",
+      "short_name": "Зламал",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:6"
+     },
+     {
+      "type": "2",
+      "value": "10:12"
+     },
+     {
+      "type": "3",
+      "value": "11:8"
+     },
+     {
+      "type": "4",
+      "value": "9:8"
+     },
+     {
+      "type": "FT",
+      "value": "2:1"
+     }
+    ],
+    "slug": "20-12-2026-martin-stusek-jaromir-zlamal",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_965mk0t0v7wjq1g": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Иржи Швец - Милослав Любас",
+   "first_seen": "2026-12-20T20:32:23Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T20:32:23Z",
+     "score": "2:2",
+     "sets": [
+      "11:8",
+      "11:13",
+      "7:11",
+      "11:9",
+      "6:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mk0t0v7wjq1g",
+    "match_date": "2026-12-20T20:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_jw2r0ltge36rz84",
+      "slug": "jiri-svec-4",
+      "name": "Иржи Швец",
+      "short_name": "Швец",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "950027",
+      "slug": "miloslav-lubas",
+      "name": "Милослав Любас",
+      "short_name": "Любас",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "11:13"
+     },
+     {
+      "type": "3",
+      "value": "7:11"
+     },
+     {
+      "type": "4",
+      "value": "11:9"
+     },
+     {
+      "type": "5",
+      "value": "6:4"
+     },
+     {
+      "type": "FT",
+      "value": "2:2"
+     }
+    ],
+    "slug": "20-12-2026-jiri-svec-miloslav-lubas",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -141001,14 +141332,14 @@
  },
  "stats": {
   "alive": 7,
-  "dead": 1698,
+  "dead": 1704,
   "other": 60,
   "fulfilled": 31,
   "late": 227,
   "ghost": 96,
   "verify_ok": 0,
   "verify_fail": 53,
-  "cycles": 189,
+  "cycles": 190,
   "broken": 7,
   "tennis_dead": 0
  },
