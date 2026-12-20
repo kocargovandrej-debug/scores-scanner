@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797770849
+  "last": 1797773586
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -134142,6 +134142,708 @@
      "set1": []
     }
    }
+  },
+  "ts_y39mp9bogke0roj": {
+   "sport": "ice-hockey",
+   "league": "ДЕЛ",
+   "teams": "Кельнер Хайе - Адлер Маннхайм",
+   "first_seen": "2026-12-20T13:33:06Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T13:33:06Z",
+     "score": "0:0",
+     "sets": [
+      "0:0",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mp9bogke0roj",
+    "match_date": "2026-12-20T13:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3847",
+      "slug": "cologne-haie",
+      "name": "Кельнер Хайе",
+      "short_name": "Кельнер",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/59c/c02/78bd5866e8a11a9e9a72521cb954877c00.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3853",
+      "slug": "adler-mannheim",
+      "name": "Адлер Маннхайм",
+      "short_name": "Адлер ",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/338/5be/547c8a92743118500e4a59bb3ce4397fc2.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:0"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "0:0"
+     }
+    ],
+    "slug": "20-12-2026-cologne-haie-adler-mannheim",
+    "sport_slug": "ice-hockey",
+    "league_slug": "germany-del",
+    "unique_tournament_name": "ДЕЛ",
+    "unique_tournament": {
+     "name": "ДЕЛ",
+     "short_name": "Чемпионат Германии",
+     "slug": "germany-del",
+     "logo": "https://static.scores24.live/static/bk/froala/075/f64/045e3dc808b3847a43764942b83aab13d7.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "germany",
+      "name": "Германия",
+      "name_gen_ru": "Германии",
+      "iso": "DEU",
+      "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+     }
+    },
+    "country": {
+     "slug": "germany",
+     "name": "Германия",
+     "name_gen_ru": "Германии",
+     "iso": "DEU",
+     "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 7,
+       "teamB": 7
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 7,
+       "teamB": 7
+      }
+     ]
+    }
+   }
+  },
+  "ts_3glrwdbgo10lqdy": {
+   "sport": "ice-hockey",
+   "league": "Олимпбет ВХЛ",
+   "teams": "Молот - Нефтяник ",
+   "first_seen": "2026-12-20T13:33:06Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T13:33:06Z",
+     "score": "1:1",
+     "sets": [
+      "0:0",
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwdbgo10lqdy",
+    "match_date": "2026-12-20T12:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3942",
+      "slug": "hk-molot-3",
+      "name": "Молот",
+      "short_name": "Молот",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c7f/107/559baf9f99bce5a7e13440f54546dc1acb.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "77651",
+      "slug": "neftyanik-almetyevsk-2",
+      "name": "Нефтяник ",
+      "short_name": "Нефтяник ",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/501/2d3/8109f5a53f53b800ac096b6202c03baa55.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:0"
+     },
+     {
+      "type": "2",
+      "value": "1:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "20-12-2026-molot-prikamye-perm-neftjanik-",
+    "sport_slug": "ice-hockey",
+    "league_slug": "russia-vhl",
+    "unique_tournament_name": "Олимпбет ВХЛ",
+    "unique_tournament": {
+     "name": "Олимпбет ВХЛ",
+     "short_name": "ВХЛ",
+     "slug": "russia-vhl",
+     "logo": "https://static.scores24.live/static/bk/froala/638/aff/0afd3847df09ad49eed355a720ef3ca1e6.webp",
+     "level": 2,
+     "isActual": true,
+     "country": {
+      "slug": "russia",
+      "name": "Россия",
+      "name_gen_ru": "России",
+      "iso": "RUS",
+      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+     }
+    },
+    "country": {
+     "slug": "russia",
+     "name": "Россия",
+     "name_gen_ru": "России",
+     "iso": "RUS",
+     "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+    },
+    "status": {
+     "code": 2,
+     "name": "2-ой период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 17,
+       "teamB": 20
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 4,
+       "teamB": 15
+      }
+     ]
+    }
+   }
+  },
+  "ba_13624737": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Здробылко Богдан - Анатолии Ковэйлнко",
+   "first_seen": "2026-12-20T13:33:06Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T13:33:06Z",
+     "score": "1:0",
+     "sets": [
+      "14:12",
+      "8:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13624737",
+    "match_date": "2026-12-20T13:20:00.000000Z",
+    "teams": [
+     {
+      "id": "727491",
+      "slug": "zdrobylko-bohdan",
+      "name": "Здробылко Богдан",
+      "short_name": "Здробылко",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_373711",
+      "slug": "anatolii-kovalenko",
+      "name": "Анатолии Ковэйлнко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "14:12"
+     },
+     {
+      "type": "2",
+      "value": "8:10"
+     }
+    ],
+    "slug": "20-12-2026-bohdan-zaika-anatolii-kovalenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_zp5rz4tdkz7wq82": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Томас Рейн - Алес Брандтл Жр",
+   "first_seen": "2026-12-20T13:33:06Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T13:33:06Z",
+     "score": "1:0",
+     "sets": [
+      "11:7",
+      "5:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_zp5rz4tdkz7wq82",
+    "match_date": "2026-12-20T13:25:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_l5erg0to02npq8k",
+      "slug": "rein-tomas",
+      "name": "Томас Рейн",
+      "short_name": "Рейн",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_k82reyt4evoqepz",
+      "slug": "brandtl-jr-ales",
+      "name": "Алес Брандтл Жр",
+      "short_name": "Брандтл Жр",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "5:6"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "20-12-2026-tomas-rein-ales-brandtl-jr",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_318q6wb1y7pxmo9": {
+   "sport": "ice-hockey",
+   "league": "ДЕЛ",
+   "teams": "Айсбарен Берлин - Ингольштадт",
+   "first_seen": "2026-12-20T13:33:06Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T13:33:06Z",
+     "score": "0:0",
+     "sets": [
+      "0:0",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6wb1y7pxmo9",
+    "match_date": "2026-12-20T13:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3856",
+      "slug": "eisbaren-berlin",
+      "name": "Айсбарен Берлин",
+      "short_name": "Айсбарен ",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/196/b03/74db0a35835aef145a27664eadfad5bdbd.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3863",
+      "slug": "erc-ingolstadt",
+      "name": "Ингольштадт",
+      "short_name": "Ингольштадт",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/cc5/a8d/ac2235d13983c544e9599e2c5fa9e07d83.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:0"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "0:0"
+     }
+    ],
+    "slug": "20-12-2026-eisbaren-berlin-erc-ingolstadt",
+    "sport_slug": "ice-hockey",
+    "league_slug": "germany-del",
+    "unique_tournament_name": "ДЕЛ",
+    "unique_tournament": {
+     "name": "ДЕЛ",
+     "short_name": "Чемпионат Германии",
+     "slug": "germany-del",
+     "logo": "https://static.scores24.live/static/bk/froala/075/f64/045e3dc808b3847a43764942b83aab13d7.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "germany",
+      "name": "Германия",
+      "name_gen_ru": "Германии",
+      "iso": "DEU",
+      "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+     }
+    },
+    "country": {
+     "slug": "germany",
+     "name": "Германия",
+     "name_gen_ru": "Германии",
+     "iso": "DEU",
+     "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 7,
+       "teamB": 5
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 7,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ts_l7oqd0t9p4yvm51": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Joel Mathias Hlavenka - Габор Дохнал",
+   "first_seen": "2026-12-20T13:33:06Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T13:33:06Z",
+     "score": "1:1",
+     "sets": [
+      "11:6",
+      "9:11",
+      "8:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l7oqd0t9p4yvm51",
+    "match_date": "2026-12-20T13:20:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_l7oqd0tn1k7em51",
+      "slug": "joel-mathias-hlavenka",
+      "name": "Joel Mathias Hlavenka",
+      "short_name": "J.Hlavenka",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "894199",
+      "slug": "gabor-dohnal",
+      "name": "Габор Дохнал",
+      "short_name": "-",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:6"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "8:9"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "20-12-2026-joel-mathias-hlavenka-jaroslav-dohnal",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -134236,14 +134938,14 @@
  },
  "stats": {
   "alive": 7,
-  "dead": 1573,
+  "dead": 1581,
   "other": 55,
-  "fulfilled": 26,
+  "fulfilled": 28,
   "late": 202,
-  "ghost": 91,
+  "ghost": 92,
   "verify_ok": 0,
   "verify_fail": 48,
-  "cycles": 179,
+  "cycles": 180,
   "broken": 7,
   "tennis_dead": 0
  },
