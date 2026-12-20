@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797779196
+  "last": 1797781215
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -135933,6 +135933,337 @@
      ]
     }
    }
+  },
+  "ts_965mknbw9nkvm1g": {
+   "sport": "ice-hockey",
+   "league": "Экстралига",
+   "teams": "Маунтфилд - Мотор Ческе Будеевице",
+   "first_seen": "2026-12-20T15:40:15Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T15:40:15Z",
+     "score": "1:3",
+     "sets": [
+      "1:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mknbw9nkvm1g",
+    "match_date": "2026-12-20T15:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3877",
+      "slug": "mountfield-hk",
+      "name": "Маунтфилд",
+      "short_name": "Маунтфилд",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/de4/cbe/23570b4598db80297323da6aee8a42937f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "115097",
+      "slug": "ceske-budejovice",
+      "name": "Мотор Ческе Будеевице",
+      "short_name": "Мотор ",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/eaf/995/4f0cafadf1c2b237c4e4a6ff43abb6f614.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:3",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:3"
+     },
+     {
+      "type": "FT",
+      "value": "1:3"
+     }
+    ],
+    "slug": "20-12-2026-mountfield-ceske-budejovice",
+    "sport_slug": "ice-hockey",
+    "league_slug": "czech-republic-extraliga",
+    "unique_tournament_name": "Экстралига",
+    "unique_tournament": {
+     "name": "Экстралига",
+     "short_name": "Экстралига",
+     "slug": "czech-republic-extraliga",
+     "logo": "https://static.scores24.live/static/bk/froala/815/fa9/a88fbf5586eacb83df5f722e1d6c3747ae.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "name_gen_ru": "Чехии",
+      "iso": "CZE",
+      "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "name_gen_ru": "Чехии",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 13,
+       "teamB": 6
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 13,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "78003952": {
+   "sport": "tennis",
+   "league": "UTR PTT Nashville Women 02",
+   "teams": "Мя Ямакита - Esposito Cogan, Ava",
+   "first_seen": "2026-12-20T15:40:15Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T15:40:15Z",
+     "score": "0:1",
+     "sets": [
+      "2:6",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78003952",
+    "match_date": "2026-12-20T15:00:00.000000Z",
+    "teams": [
+     {
+      "id": "853893",
+      "slug": "yamakita-mia-1",
+      "name": "Мя Ямакита",
+      "short_name": "Ямакита",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "1070926",
+      "slug": "esposito-cogan-ava-1",
+      "name": "Esposito Cogan, Ava",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "iso": "USA"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:6"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "20-12-2026-yamakita-mia-esposito-cogan-ava",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-nashville-women-02-",
+    "unique_tournament_name": "UTR PTT Nashville Women 02",
+    "unique_tournament": {
+     "name": "UTR PTT Nashville Women 02",
+     "short_name": "",
+     "slug": "utr-ptt-nashville-women-02-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "15",
+     "away_score": "15"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13624842": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Серхии Приадко - Денис Ковтанюк",
+   "first_seen": "2026-12-20T15:40:15Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T15:40:15Z",
+     "score": "1:0",
+     "sets": [
+      "11:8",
+      "11:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13624842",
+    "match_date": "2026-12-20T15:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_697472",
+      "slug": "serhii-priadko",
+      "name": "Серхии Приадко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "946035",
+      "slug": "denys-kovtanyuk",
+      "name": "Денис Ковтанюк",
+      "short_name": "Ковтанюк",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "11:6"
+     }
+    ],
+    "slug": "20-12-2026-serhii-priadko-denis-aldayev",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -136027,14 +136358,14 @@
  },
  "stats": {
   "alive": 7,
-  "dead": 1602,
+  "dead": 1606,
   "other": 55,
-  "fulfilled": 28,
-  "late": 209,
-  "ghost": 93,
+  "fulfilled": 31,
+  "late": 210,
+  "ghost": 94,
   "verify_ok": 0,
   "verify_fail": 48,
-  "cycles": 182,
+  "cycles": 183,
   "broken": 7,
   "tennis_dead": 0
  },
