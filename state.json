@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797763101
+  "last": 1797764745
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -132418,6 +132418,757 @@
      "set1": []
     }
    }
+  },
+  "ba_13624546": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Олех Плиска - Лукас Крупник-младший",
+   "first_seen": "2026-12-20T11:05:45Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T11:05:45Z",
+     "score": "1:0",
+     "sets": [
+      "11:4",
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13624546",
+    "match_date": "2026-12-20T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_686616",
+      "slug": "oleh-plyska-4",
+      "name": "Олех Плиска",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_4jwq2ot88e8r0ve",
+      "slug": "krupnik-junior-lukas",
+      "name": "Лукас Крупник-младший",
+      "short_name": "Крупник-младший",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:4"
+     },
+     {
+      "type": "2",
+      "value": "0:1"
+     }
+    ],
+    "slug": "20-12-2026-oleh-plyska-lukas-krutina",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_23xmvetl53yzqg8": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Opanasiuk, Dmytro - Ян Зайчек",
+   "first_seen": "2026-12-20T11:05:45Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T11:05:45Z",
+     "score": "0:1",
+     "sets": [
+      "7:11",
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_23xmvetl53yzqg8",
+    "match_date": "2026-12-20T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_k82reytvo47lqep",
+      "slug": "opanasiuk-dmytro",
+      "name": "Opanasiuk, Dmytro",
+      "short_name": "Opanasiuk, Dmytro",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "788520",
+      "slug": "jan-zajicek",
+      "name": "Ян Зайчек",
+      "short_name": "Зайчек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "20-12-2026-dmytro-opanasiuk-jan-zajicek",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_8yomopt6p7pyq0j": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Даниэль Приесол - David Isa",
+   "first_seen": "2026-12-20T11:05:45Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T11:05:45Z",
+     "score": "1:0",
+     "sets": [
+      "11:6",
+      "5:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomopt6p7pyq0j",
+    "match_date": "2026-12-20T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_n54qlgt28j74rvy",
+      "slug": "priesol-daniel",
+      "name": "Даниэль Приесол",
+      "short_name": "Priesol, Daniel",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_n54qlgt2kwdlrvy",
+      "slug": "david-isa",
+      "name": "David Isa",
+      "short_name": "D.Isa",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:6"
+     },
+     {
+      "type": "2",
+      "value": "5:2"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "20-12-2026-daniel-priesol-david-isa",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_3glrwdbgokgzqdy": {
+   "sport": "ice-hockey",
+   "league": "Суперэлит до 20",
+   "teams": "Мальме до 20 - Линчепинг до 20",
+   "first_seen": "2026-12-20T11:05:45Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T11:05:45Z",
+     "score": "1:1",
+     "sets": [
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwdbgokgzqdy",
+    "match_date": "2026-12-20T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "531735",
+      "slug": "malmo-redhawks",
+      "name": "Мальме до 20",
+      "short_name": "Мальме до 20",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/91f/1d6/001edf982292c83879cc0d8a9e1bda20c0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_k82reebk8kkrepz",
+      "slug": "linkoping-hockey-u20",
+      "name": "Линчепинг до 20",
+      "short_name": "Линчепинг до 20",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://img.thesports.com/v2/team/d0bf8aeac1f626cf90c8dab38c4a2918.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "20-12-2026-malmo-redhawks-u20-linkoping-hockey-u20",
+    "sport_slug": "ice-hockey",
+    "league_slug": "u20-nationell",
+    "unique_tournament_name": "Суперэлит до 20",
+    "unique_tournament": {
+     "name": "Суперэлит до 20",
+     "short_name": "Суперэлит до 20",
+     "slug": "u20-nationell",
+     "logo": "https://static.scores24.live/static/bk/froala/849/4dc/147f56882d00c776f9735c0656f0fe0adc.png",
+     "isActual": false,
+     "country": {
+      "slug": "sweden",
+      "name": "Швеция",
+      "name_gen_ru": "Швеции",
+      "iso": "SWE",
+      "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+     }
+    },
+    "country": {
+     "slug": "sweden",
+     "name": "Швеция",
+     "name_gen_ru": "Швеции",
+     "iso": "SWE",
+     "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "1020",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_2y8m42teo3dnql0": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Мартин Гук - Ян Канера",
+   "first_seen": "2026-12-20T11:05:45Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T11:05:45Z",
+     "score": "0:1",
+     "sets": [
+      "8:11",
+      "7:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m42teo3dnql0",
+    "match_date": "2026-12-20T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "711861",
+      "slug": "martin-huk",
+      "name": "Мартин Гук",
+      "short_name": "Гук",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_338943",
+      "slug": "jan-kanera",
+      "name": "Ян Канера",
+      "short_name": "Канера",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "7:6"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "20-12-2026-martin-huk-yan-kanera",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_3glrwetg8w5erdy": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Михал Вондрак - Шимон Кадави",
+   "first_seen": "2026-12-20T11:05:45Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T11:05:45Z",
+     "score": "1:0",
+     "sets": [
+      "11:4",
+      "7:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwetg8w5erdy",
+    "match_date": "2026-12-20T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_n54qlgt22ke2rvy",
+      "slug": "vondrak-michal",
+      "name": "Михал Вондрак",
+      "short_name": "Vondrak, Michal",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "970525",
+      "slug": "simon-kadavy",
+      "name": "Шимон Кадави",
+      "short_name": "Кадави",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:4"
+     },
+     {
+      "type": "2",
+      "value": "7:6"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "20-12-2026-michal-vondrak-simon-kadavy",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13624697": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Александр Осадчий - Анатолии Ковэйлнко",
+   "first_seen": "2026-12-20T11:05:45Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T11:05:45Z",
+     "score": "0:2",
+     "sets": [
+      "7:11",
+      "8:11",
+      "0:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13624697",
+    "match_date": "2026-12-20T10:50:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_384386",
+      "slug": "oleksandr-osadchyi",
+      "name": "Александр Осадчий",
+      "short_name": "Осадчий",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_373711",
+      "slug": "anatolii-kovalenko",
+      "name": "Анатолии Ковэйлнко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "8:11"
+     },
+     {
+      "type": "3",
+      "value": "0:2"
+     }
+    ],
+    "slug": "20-12-2026-oleksandr-osadchyi-anatolii-kovalenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -132512,14 +133263,14 @@
  },
  "stats": {
   "alive": 7,
-  "dead": 1535,
+  "dead": 1540,
   "other": 55,
-  "fulfilled": 24,
+  "fulfilled": 25,
   "late": 196,
   "ghost": 91,
   "verify_ok": 0,
   "verify_fail": 48,
-  "cycles": 175,
+  "cycles": 176,
   "broken": 7,
   "tennis_dead": 0
  },
