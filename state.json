@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797723985
+  "last": 1797725184
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -120310,6 +120310,1049 @@
      "set1": []
     }
    }
+  },
+  "ts_ednm9kt2n095ryo": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Шарлотт Хорнетс - Портленд Трэйл Блэйзерс",
+   "first_seen": "2026-12-20T00:06:24Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T00:06:24Z",
+     "score": "56:49",
+     "sets": [
+      "20:26",
+      "36:23"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm9kt2n095ryo",
+    "match_date": "2026-12-19T23:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3430",
+      "slug": "charlotte-hornets",
+      "name": "Шарлотт Хорнетс",
+      "short_name": "Шарлотт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ac2/2e8/91dcfa3a20dacce96a118f3f9caed12385.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3414",
+      "slug": "portland-trail-blazers",
+      "name": "Портленд Трэйл Блэйзерс",
+      "short_name": "Портленд",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e35/469/eff51d7000f1dcfa13effb2791caa94b04.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "56:49",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "20:26"
+     },
+     {
+      "type": "2",
+      "value": "36:23"
+     },
+     {
+      "type": "FT",
+      "value": "56:49"
+     }
+    ],
+    "slug": "19-12-2026-charlotte-hornets-portland-trail-blazers",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "12:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 3
+      }
+     ]
+    }
+   }
+  },
+  "ts_ednm97tpy1wxqyo": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Ондржей Шваха - Иржи Ружичка",
+   "first_seen": "2026-12-20T00:06:24Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T00:06:24Z",
+     "score": "1:0",
+     "sets": [
+      "11:8",
+      "6:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm97tpy1wxqyo",
+    "match_date": "2026-12-20T00:00:00.000000Z",
+    "teams": [
+     {
+      "id": "925775",
+      "slug": "ondrej-svacha",
+      "name": "Ондржей Шваха",
+      "short_name": "Шваха",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_y0or53twv6zmwzv",
+      "slug": "ruzicka-jiri",
+      "name": "Иржи Ружичка",
+      "short_name": "Ружичка",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "6:2"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "20-12-2026-ondrej-svacha-jiri-ruzicka",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l7oqd0t9w770m51": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Юрий Головатюк - Иржи Плачи",
+   "first_seen": "2026-12-20T00:06:24Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T00:06:24Z",
+     "score": "0:1",
+     "sets": [
+      "4:11",
+      "7:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l7oqd0t9w770m51",
+    "match_date": "2026-12-20T00:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_y0or53tvd41mwzv",
+      "slug": "holovatiuk-yurii",
+      "name": "Юрий Головатюк",
+      "short_name": "Головатюк",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "827510",
+      "slug": "jiri-plachy",
+      "name": "Иржи Плачи",
+      "short_name": "Плачи",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "4:11"
+     },
+     {
+      "type": "2",
+      "value": "7:2"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "20-12-2026-yurii-holovatiuk-jiri-plachy",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "gs_5_2657656": {
+   "sport": "tennis",
+   "league": "ITF Новая Зеландия M25 Тауранга",
+   "teams": "Исаак Бекрофт - Чен Донг",
+   "first_seen": "2026-12-20T00:06:24Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T00:06:24Z",
+     "score": "1:0",
+     "sets": [
+      "6:1",
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "gs_5_2657656",
+    "match_date": "2026-12-19T23:30:00.000000Z",
+    "teams": [
+     {
+      "id": "457167",
+      "slug": "isaac-becroft-1",
+      "name": "Исаак Бекрофт",
+      "short_name": "Бекрофт",
+      "country": {
+       "slug": "new-zealand",
+       "name": "Новая Зеландия",
+       "name_gen_ru": "Новой Зеландии",
+       "iso": "NZL",
+       "logo": "https://static.scores24.live/upload/country/origin/57f/512/f144f71ce0559b24beda9ebf5758d1c257.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b95/ad1/7aa7f58ca28dc39a140a35215747e38866.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "405981",
+      "slug": "chen-dong",
+      "name": "Чен Донг",
+      "short_name": "Донг",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "name_gen_ru": "Австралии",
+       "iso": "AUS",
+       "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/17b/489/1d1a4cd11e21867ab163a310c6dbe80dc6.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:1"
+     },
+     {
+      "type": "2",
+      "value": "1:0"
+     }
+    ],
+    "slug": "20-12-2026-i-becroft-c-dong",
+    "sport_slug": "tennis",
+    "league_slug": "itf-m25-tauranga-new-zealand-men-singles",
+    "unique_tournament_name": "ITF Новая Зеландия M25 Тауранга",
+    "unique_tournament": {
+     "name": "ITF Новая Зеландия M25 Тауранга",
+     "short_name": "ITF Новая Зеландия M25 Тауранга",
+     "slug": "itf-m25-tauranga-new-zealand-men-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/efa/18d/d4be97707a5402ec67b6de52ec7f2b9874.webp",
+     "surface": "hardcourt_outdoor",
+     "isActual": false,
+     "country": {
+      "slug": "itf-men-singles",
+      "name": "ITF мужчины",
+      "iso": "T_ITMS"
+     }
+    },
+    "country": {
+     "slug": "itf-men-singles",
+     "name": "ITF мужчины",
+     "iso": "T_ITMS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "30",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13619977": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Виктор Слозка - Oleksii Rodin",
+   "first_seen": "2026-12-20T00:06:24Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T00:06:24Z",
+     "score": "1:2",
+     "sets": [
+      "13:15",
+      "7:11",
+      "11:1",
+      "3:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13619977",
+    "match_date": "2026-12-19T23:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_628267",
+      "slug": "viktor-slozka",
+      "name": "Виктор Слозка",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1264438",
+      "slug": "oleksii-rodin",
+      "name": "Oleksii Rodin",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "13:15"
+     },
+     {
+      "type": "2",
+      "value": "7:11"
+     },
+     {
+      "type": "3",
+      "value": "11:1"
+     },
+     {
+      "type": "4",
+      "value": "3:7"
+     }
+    ],
+    "slug": "19-12-2026-viktor-slozka-oleksii-rodin",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_x7lm73t3lyl6r2w": {
+   "sport": "basketball",
+   "league": "NCAA Женщины, Регулярный Сезон",
+   "teams": "Дьюк Блю Девилз (Ж) - Техас Стирс (Ж)",
+   "first_seen": "2026-12-20T00:06:24Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T00:06:24Z",
+     "score": "37:36",
+     "sets": [
+      "17:20",
+      "20:16"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_x7lm73t3lyl6r2w",
+    "match_date": "2026-12-19T23:00:00.000000Z",
+    "teams": [
+     {
+      "id": "322079",
+      "slug": "duke-blue-devils-33025",
+      "name": "Дьюк Блю Девилз (Ж)",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/961/3f4/c8120ba1967fd12847525170b1c66400f4.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "475948",
+      "slug": "texas-steers",
+      "name": "Техас Стирс (Ж)",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/21a/fc3/1892df83e4e640af7ac7c5cc522e5e7151.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "37:36",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "17:20"
+     },
+     {
+      "type": "2",
+      "value": "20:16"
+     },
+     {
+      "type": "FT",
+      "value": "37:36"
+     }
+    ],
+    "slug": "19-12-2026-duke-women-texas-women",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-women-1",
+    "unique_tournament_name": "NCAA Женщины, Регулярный Сезон",
+    "unique_tournament": {
+     "name": "NCAA Женщины, Регулярный Сезон",
+     "short_name": "NCAA Женщины, Регулярный Сезон",
+     "slug": "ncaa-women-1",
+     "logo": "https://static.scores24.live/upload/tournament/origin/28b/039/784c42dfa89e5361d154a26bf092c7f337.png",
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_ednm9kt23jojryo": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Техас Арлингтон Маверикс - Норт Флорида Оспрейс",
+   "first_seen": "2026-12-20T00:06:24Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T00:06:24Z",
+     "score": "29:51",
+     "sets": [
+      "26:49",
+      "3:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm9kt23jojryo",
+    "match_date": "2026-12-19T23:00:00.000000Z",
+    "teams": [
+     {
+      "id": "86790",
+      "slug": "texas-arlington-mavericks",
+      "name": "Техас Арлингтон Маверикс",
+      "short_name": "Техас Арлингтон",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/dd9/5b1/f30f6daa07cd82464fb8b1023269d666e1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "101913",
+      "slug": "north-florida-ospreys-736",
+      "name": "Норт Флорида Оспрейс",
+      "short_name": "Норт Флорида",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/15f/236/938495fea3cefe8a3cf880c0b694f92d60.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "29:51",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "26:49"
+     },
+     {
+      "type": "2",
+      "value": "3:2"
+     },
+     {
+      "type": "FT",
+      "value": "29:51"
+     }
+    ],
+    "slug": "19-12-2026-ut-arlington-mavericks-north-florida-ospreys",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "19:01",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_y39mp4t02xwgmoj": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Сан-Франциско Донс - Джордж Вашингтон Револьюшенерис",
+   "first_seen": "2026-12-20T00:06:24Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T00:06:24Z",
+     "score": "33:24",
+     "sets": [
+      "31:24",
+      "2:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mp4t02xwgmoj",
+    "match_date": "2026-12-19T23:00:00.000000Z",
+    "teams": [
+     {
+      "id": "86608",
+      "slug": "san-francisco-dons-29918",
+      "name": "Сан-Франциско Донс",
+      "short_name": "Сан-Франциско Донс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/67d/833/2ed0a0b6d815a318b0f8f4a23caf855c71.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "87204",
+      "slug": "george-washington-colonials-31863",
+      "name": "Джордж Вашингтон Револьюшенерис",
+      "short_name": "Джордж Вашингтон",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c76/da4/f589f438ca3533079033cca97097f2a433.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "33:24",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "31:24"
+     },
+     {
+      "type": "2",
+      "value": "2:0"
+     },
+     {
+      "type": "FT",
+      "value": "33:24"
+     }
+    ],
+    "slug": "19-12-2026-san-francisco-dons-george-washington-colonials",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "19:15",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 4
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_ednm9kt2jy16ryo": {
+   "sport": "basketball",
+   "league": "NCAA Женщины, Регулярный Сезон",
+   "teams": "Файрфилд Стэгс (Ж) - Манхеттен (Ж)",
+   "first_seen": "2026-12-20T00:06:24Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T00:06:24Z",
+     "score": "52:23",
+     "sets": [
+      "23:11",
+      "25:12",
+      "4:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm9kt2jy16ryo",
+    "match_date": "2026-12-19T23:00:00.000000Z",
+    "teams": [
+     {
+      "id": "346630",
+      "slug": "fairfield-stags-629",
+      "name": "Файрфилд Стэгс (Ж)",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ff4/30f/bd6623b251348f1f52b1c61e1bde12b222.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ts_1l4rjzt64kkm7vx",
+      "slug": "manhattan-women",
+      "name": "Манхеттен (Ж)",
+      "short_name": "Manhattan Women",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/bc17df327b294c2195d822737562989b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "52:23",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "23:11"
+     },
+     {
+      "type": "2",
+      "value": "25:12"
+     },
+     {
+      "type": "3",
+      "value": "4:0"
+     },
+     {
+      "type": "FT",
+      "value": "52:23"
+     }
+    ],
+    "slug": "19-12-2026-fairfield-women-manhattan-women",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-women-1",
+    "unique_tournament_name": "NCAA Женщины, Регулярный Сезон",
+    "unique_tournament": {
+     "name": "NCAA Женщины, Регулярный Сезон",
+     "short_name": "NCAA Женщины, Регулярный Сезон",
+     "slug": "ncaa-women-1",
+     "logo": "https://static.scores24.live/upload/tournament/origin/28b/039/784c42dfa89e5361d154a26bf092c7f337.png",
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "08:32",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -120395,14 +121438,14 @@
  },
  "stats": {
   "alive": 7,
-  "dead": 1393,
+  "dead": 1408,
   "other": 49,
-  "fulfilled": 22,
+  "fulfilled": 23,
   "late": 167,
   "ghost": 91,
   "verify_ok": 0,
   "verify_fail": 42,
-  "cycles": 159,
+  "cycles": 160,
   "broken": 7,
   "tennis_dead": 0
  },
