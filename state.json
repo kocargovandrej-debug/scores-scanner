@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797739226
+  "last": 1797741344
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -123919,151 +123919,6 @@
     }
    }
   },
-  "ts_k82re8t0kx9drep": {
-   "sport": "basketball",
-   "league": "НБА",
-   "teams": "Денвер Наггетс - Лос-Анджелес Лейкерс",
-   "first_seen": "2026-12-20T03:22:37Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-20T03:22:37Z",
-     "score": "60:61",
-     "sets": [
-      "34:26",
-      "26:35"
-     ],
-     "live": true
-    },
-    {
-     "ts": "2026-12-20T04:00:26Z",
-     "score": "86:84",
-     "sets": [
-      "34:26",
-      "26:35",
-      "26:23",
-      "0:0"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ts_k82re8t0kx9drep",
-    "match_date": "2026-12-20T02:00:00.000000Z",
-    "teams": [
-     {
-      "id": "3417",
-      "slug": "denver-nuggets",
-      "name": "Денвер Наггетс",
-      "short_name": "Денвер",
-      "country": {
-       "slug": "usa",
-       "name": "США",
-       "name_gen_ru": "США",
-       "iso": "USA",
-       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/89f/a96/0adadb386c19e177b8b3ab09f23b03446a.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "3427",
-      "slug": "los-angeles-lakers",
-      "name": "Лос-Анджелес Лейкерс",
-      "short_name": "Лейкерс",
-      "country": {
-       "slug": "usa",
-       "name": "США",
-       "name_gen_ru": "США",
-       "iso": "USA",
-       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/295/e3d/efa11e3298a4ade83fc52ff08674b39933.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "86:84",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "34:26"
-     },
-     {
-      "type": "2",
-      "value": "26:35"
-     },
-     {
-      "type": "3",
-      "value": "26:23"
-     },
-     {
-      "type": "4",
-      "value": "0:0"
-     },
-     {
-      "type": "FT",
-      "value": "86:84"
-     }
-    ],
-    "slug": "20-12-2026-denver-nuggets-los-angeles-lakers",
-    "sport_slug": "basketball",
-    "league_slug": "usa-nba",
-    "unique_tournament_name": "НБА",
-    "unique_tournament": {
-     "name": "НБА",
-     "short_name": "НБА",
-     "slug": "usa-nba",
-     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
-     "level": 1,
-     "isActual": true,
-     "country": {
-      "slug": "usa",
-      "name": "США",
-      "name_gen_ru": "США",
-      "iso": "USA",
-      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
-     }
-    },
-    "country": {
-     "slug": "usa",
-     "name": "США",
-     "name_gen_ru": "США",
-     "iso": "USA",
-     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
-    },
-    "status": {
-     "code": 16,
-     "name": "4-я четверть"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": "12:00",
-    "has_trends": true,
-    "has_prediction": true,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [
-      {
-       "type": "fouls",
-       "teamA": 19,
-       "teamB": 20
-      }
-     ],
-     "set1": [
-      {
-       "type": "fouls",
-       "teamA": 4,
-       "teamB": 5
-      }
-     ]
-    }
-   }
-  },
   "ts_965mk8t26jl3m1g": {
    "sport": "basketball",
    "league": "НСАА (М)",
@@ -124198,6 +124053,16 @@
       "17:20"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-20T04:35:44Z",
+     "score": "44:50",
+     "sets": [
+      "17:22",
+      "19:20",
+      "8:8"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -124238,7 +124103,7 @@
       "gender": "M"
      }
     ],
-    "result_score": "34:42",
+    "result_score": "44:50",
     "result_scores": [
      {
       "type": "1",
@@ -124246,11 +124111,15 @@
      },
      {
       "type": "2",
-      "value": "17:20"
+      "value": "19:20"
+     },
+     {
+      "type": "3",
+      "value": "8:8"
      },
      {
       "type": "FT",
-      "value": "34:42"
+      "value": "44:50"
      }
     ],
     "slug": "20-12-2026-osaka-evessa-utsunomiya-brex",
@@ -124276,12 +124145,12 @@
      "iso": "JPN"
     },
     "status": {
-     "code": 30,
-     "name": "Перерыв"
+     "code": 15,
+     "name": "3-я четверть"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "10:00",
+    "minute": "02:56",
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": false,
@@ -124291,8 +124160,8 @@
      "total": [
       {
        "type": "fouls",
-       "teamA": 6,
-       "teamB": 10
+       "teamA": 11,
+       "teamB": 12
       }
      ],
      "set1": [
@@ -124774,6 +124643,804 @@
      "set1": []
     }
    }
+  },
+  "ts_2y8m42teognpql0": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Vojtech Stach - Давид Мютл",
+   "first_seen": "2026-12-20T04:35:44Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T04:35:44Z",
+     "score": "1:0",
+     "sets": [
+      "11:8",
+      "5:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m42teognpql0",
+    "match_date": "2026-12-20T04:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_y0or53tleod1mwz",
+      "slug": "vojtech-stach",
+      "name": "Vojtech Stach",
+      "short_name": "V.Stach",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "828370",
+      "slug": "david-mutl",
+      "name": "Давид Мютл",
+      "short_name": "Мютл",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "5:3"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "20-12-2026-vojtech-stach-david-mutl-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l5erg0t71v2pq8k": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Радим Урбанец - Ондржей Шваха",
+   "first_seen": "2026-12-20T04:35:44Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T04:35:44Z",
+     "score": "1:0",
+     "sets": [
+      "11:7",
+      "4:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5erg0t71v2pq8k",
+    "match_date": "2026-12-20T04:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_318q6xte97eqo9j",
+      "slug": "urbaniec-radim",
+      "name": "Радим Урбанец",
+      "short_name": "Урбанец",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "925775",
+      "slug": "ondrej-svacha",
+      "name": "Ондржей Шваха",
+      "short_name": "Шваха",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "4:4"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "20-12-2026-urbaniec-radim-ondrej-svacha-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13620208": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Александр Духовенко - Евгений Криворотко",
+   "first_seen": "2026-12-20T04:35:44Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T04:35:44Z",
+     "score": "0:1",
+     "sets": [
+      "11:13",
+      "9:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13620208",
+    "match_date": "2026-12-20T04:25:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_329031",
+      "slug": "oleksandr-dukhovenko",
+      "name": "Александр Духовенко",
+      "short_name": "Духовенко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_387004",
+      "slug": "yevhenii-kryvorotko",
+      "name": "Евгений Криворотко",
+      "country": {
+       "name": "ua"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:13"
+     },
+     {
+      "type": "2",
+      "value": "9:9"
+     }
+    ],
+    "slug": "20-12-2026-oleksandr-dukhovenko-yevhenii-kryvorotko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4jwq25tz217lq0v": {
+   "sport": "basketball",
+   "league": "Женская баскетбольная лига",
+   "teams": "Саншайн Рэббитс (Ж) - Тойота Антелопес (Ж)",
+   "first_seen": "2026-12-20T04:35:44Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T04:35:44Z",
+     "score": "21:32",
+     "sets": [
+      "16:22",
+      "5:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq25tz217lq0v",
+    "match_date": "2026-12-20T04:00:00.000000Z",
+    "teams": [
+     {
+      "id": "290586",
+      "slug": "toyota-boshoku-sunshine-rabbits",
+      "name": "Саншайн Рэббитс (Ж)",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ebd/316/bd669cb8c9c4d3ce893d37d02cbe22d2b7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "290590",
+      "slug": "toyota-antelopes-613",
+      "name": "Тойота Антелопес (Ж)",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/5f7/276/cf319fd2670f27531c58365413d8738bb7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "21:32",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "16:22"
+     },
+     {
+      "type": "2",
+      "value": "5:10"
+     },
+     {
+      "type": "FT",
+      "value": "21:32"
+     }
+    ],
+    "slug": "20-12-2026-toyota-boshoku-sunshine-rabbits-w-toyota-antelopes-w-",
+    "sport_slug": "basketball",
+    "league_slug": "japan-women-s-basketball-league-5",
+    "unique_tournament_name": "Женская баскетбольная лига",
+    "unique_tournament": {
+     "name": "Женская баскетбольная лига",
+     "short_name": "Japan WJBL",
+     "slug": "japan-women-s-basketball-league-5",
+     "isActual": false,
+     "country": {
+      "slug": "japan",
+      "name": "Япония",
+      "name_gen_ru": "Японии",
+      "iso": "JPN",
+      "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+     }
+    },
+    "country": {
+     "slug": "japan",
+     "name": "Япония",
+     "name_gen_ru": "Японии",
+     "iso": "JPN",
+     "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "05:37",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_l7oqd4t8vz12q51": {
+   "sport": "basketball",
+   "league": "Б2 Лига",
+   "teams": "Фукуи Блоувиндс - Гифу Свупс",
+   "first_seen": "2026-12-20T04:35:44Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T04:35:44Z",
+     "score": "50:41",
+     "sets": [
+      "23:21",
+      "22:12",
+      "5:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l7oqd4t8vz12q51",
+    "match_date": "2026-12-20T03:05:00.000000Z",
+    "teams": [
+     {
+      "id": "1060150",
+      "slug": "fukui-blowwinds",
+      "name": "Фукуи Блоувиндс",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/5d2/f6e/9592e90c45b086c99e99cecabdbf46a643.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "547687",
+      "slug": "gifu-swoops",
+      "name": "Гифу Свупс",
+      "short_name": "Гифу Свупс",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/049/fff/325597a717ad0880abbe7914b9bc6484b9.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "50:41",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "23:21"
+     },
+     {
+      "type": "2",
+      "value": "22:12"
+     },
+     {
+      "type": "3",
+      "value": "5:8"
+     },
+     {
+      "type": "FT",
+      "value": "50:41"
+     }
+    ],
+    "slug": "20-12-2026-fukui-blowwinds-gifu-swoops",
+    "sport_slug": "basketball",
+    "league_slug": "japan-b2-league-",
+    "unique_tournament_name": "Б2 Лига",
+    "unique_tournament": {
+     "name": "Б2 Лига",
+     "short_name": "Б2 Лига",
+     "slug": "japan-b2-league-",
+     "logo": "https://static.scores24.live/upload/tournament/origin/751/546/8278a2181d2cd3891bc9e63c4e591638a9.png",
+     "level": 2,
+     "country": {
+      "slug": "japan",
+      "name": "Япония",
+      "name_gen_ru": "Японии",
+      "iso": "JPN",
+      "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+     }
+    },
+    "country": {
+     "slug": "japan",
+     "name": "Япония",
+     "name_gen_ru": "Японии",
+     "iso": "JPN",
+     "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "03:52",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 13,
+       "teamB": 15
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "77980028": {
+   "sport": "tennis",
+   "league": "UTR PTT Phan Thiet Women 02",
+   "teams": "Дениз Хрдинкова - Лаура Сватикова",
+   "first_seen": "2026-12-20T04:35:44Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T04:35:44Z",
+     "score": "1:0",
+     "sets": [
+      "6:3",
+      "3:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77980028",
+    "match_date": "2026-12-20T02:30:00.000000Z",
+    "teams": [
+     {
+      "id": "774480",
+      "slug": "hrdinkova-denise-1",
+      "name": "Дениз Хрдинкова",
+      "short_name": "Хрдинкова",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6b4/964/48734f2980e7e41a586b45e44955d88296.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "54961",
+      "slug": "svatikova-laura",
+      "name": "Лаура Сватикова",
+      "short_name": "Сватикова",
+      "country": {
+       "slug": "slovakia",
+       "name": "Словакия",
+       "name_gen_ru": "Словакии",
+       "iso": "SVK",
+       "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f5b/542/927dbdbbe1d13036e0ecbe5b23f369fc22.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:3"
+     },
+     {
+      "type": "2",
+      "value": "3:2"
+     }
+    ],
+    "slug": "20-12-2026-hrdinkova-denise-svatikova-laura",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-phan-thiet-women-02-",
+    "unique_tournament_name": "UTR PTT Phan Thiet Women 02",
+    "unique_tournament": {
+     "name": "UTR PTT Phan Thiet Women 02",
+     "short_name": "",
+     "slug": "utr-ptt-phan-thiet-women-02-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_6ypq3kt7j92emd7": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Сан-Диего Стэйт Ацтекс - Бригам Янг Кугарс",
+   "first_seen": "2026-12-20T04:35:44Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T04:35:44Z",
+     "score": "40:39",
+     "sets": [
+      "33:37",
+      "7:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3kt7j92emd7",
+    "match_date": "2026-12-20T03:30:00.000000Z",
+    "teams": [
+     {
+      "id": "41216",
+      "slug": "san-diego-state-aztecs-1232",
+      "name": "Сан-Диего Стэйт Ацтекс",
+      "short_name": "Сан-Диего Стэйт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/caa/735/88f4f0b29d73384d20f7ca39992d2178c3.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "34604",
+      "slug": "brigham-young-cougars",
+      "name": "Бригам Янг Кугарс",
+      "short_name": "Бригам Янг",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/0db/403/65355f8b72ed857b51550ca6d6ca91ed82.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "40:39",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "33:37"
+     },
+     {
+      "type": "2",
+      "value": "7:2"
+     },
+     {
+      "type": "FT",
+      "value": "40:39"
+     }
+    ],
+    "slug": "20-12-2026-san-diego-state-aztecs-byu-cougars",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "14:01",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 15,
+       "teamB": 14
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 13
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -124864,14 +125531,14 @@
  },
  "stats": {
   "alive": 7,
-  "dead": 1443,
+  "dead": 1449,
   "other": 52,
   "fulfilled": 24,
-  "late": 179,
+  "late": 186,
   "ghost": 91,
   "verify_ok": 0,
   "verify_fail": 45,
-  "cycles": 165,
+  "cycles": 166,
   "broken": 7,
   "tennis_dead": 0
  },
