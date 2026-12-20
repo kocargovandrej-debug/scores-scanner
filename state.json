@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797787498
+  "last": 1797789797
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -137289,6 +137289,719 @@
      "set1": []
     }
    }
+  },
+  "ts_ednm95boy10jryo": {
+   "sport": "ice-hockey",
+   "league": "Вторая Бундеслига",
+   "teams": "Блу Девилз Вейден - \tРегенсбург",
+   "first_seen": "2026-12-20T18:03:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T18:03:17Z",
+     "score": "1:0",
+     "sets": [
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm95boy10jryo",
+    "match_date": "2026-12-20T17:30:00.000000Z",
+    "teams": [
+     {
+      "id": "35352",
+      "slug": "ev-blue-devils-weiden",
+      "name": "Блу Девилз Вейден",
+      "short_name": "Блу Девилз Вейден",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/85e/fa0/3e13c9dc14056fe680cc52e5c967b7cf81.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "5427",
+      "slug": "eisbaren-regensburg-1",
+      "name": "\tРегенсбург",
+      "short_name": "Регенсбург",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/00a/85e/845a36ce2a65d745d57c600ce974eb4d99.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "20-12-2026-blue-devils-weiden-eisbaren-regensburg",
+    "sport_slug": "ice-hockey",
+    "league_slug": "germany-del-2-",
+    "unique_tournament_name": "Вторая Бундеслига",
+    "unique_tournament": {
+     "name": "Вторая Бундеслига",
+     "short_name": "Немецкая хоккейная лига 2",
+     "slug": "germany-del-2-",
+     "logo": "https://static.scores24.live/upload/tournament/origin/ec2/158/a60db1a345b4af49b78628b615d781e3c6.png",
+     "level": 2,
+     "country": {
+      "slug": "germany",
+      "name": "Германия",
+      "iso": "DEU"
+     }
+    },
+    "country": {
+     "slug": "germany",
+     "name": "Германия",
+     "iso": "DEU"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 3,
+       "teamB": 6
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 3,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "ts_4wyrn9b592xom86": {
+   "sport": "ice-hockey",
+   "league": "Лига Магнус",
+   "teams": "Гренобль - Амьен Сомма",
+   "first_seen": "2026-12-20T18:03:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T18:03:17Z",
+     "score": "4:0",
+     "sets": [
+      "4:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn9b592xom86",
+    "match_date": "2026-12-20T17:15:00.000000Z",
+    "teams": [
+     {
+      "id": "26311",
+      "slug": "grenoble-bruleurs-de-loups",
+      "name": "Гренобль",
+      "short_name": "Гренобль",
+      "country": {
+       "slug": "france",
+       "name": "Франция",
+       "name_gen_ru": "Франции",
+       "iso": "FRA",
+       "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/203/aa3/3e9ff6725b91f51623b3ceba73bc435a6d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "26312",
+      "slug": "hc-amiens-somme-4",
+      "name": "Амьен Сомма",
+      "short_name": "Амьен",
+      "country": {
+       "slug": "france",
+       "name": "Франция",
+       "name_gen_ru": "Франции",
+       "iso": "FRA",
+       "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/4e7/1fc/2d745f515be1f603e2b953da48885c9a24.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "4:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "4:0"
+     },
+     {
+      "type": "FT",
+      "value": "4:0"
+     }
+    ],
+    "slug": "20-12-2026-grenoble-bruleurs-de-loups-amiens-somme",
+    "sport_slug": "ice-hockey",
+    "league_slug": "france-ligue-magnus",
+    "unique_tournament_name": "Лига Магнус",
+    "unique_tournament": {
+     "name": "Лига Магнус",
+     "short_name": "Лига Магнус",
+     "slug": "france-ligue-magnus",
+     "logo": "https://static.scores24.live/static/bk/froala/f41/da5/1031588821c9dc346d6f8e768b2dfee3e5.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "france",
+      "name": "Франция",
+      "iso": "FRA"
+     }
+    },
+    "country": {
+     "slug": "france",
+     "name": "Франция",
+     "iso": "FRA"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 18,
+       "teamB": 13
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 18,
+       "teamB": 13
+      }
+     ]
+    }
+   }
+  },
+  "ts_n54ql7tp0nzxrvy": {
+   "sport": "basketball",
+   "league": "Чемпионат Литвы",
+   "teams": "Таураге - Нептунас",
+   "first_seen": "2026-12-20T18:03:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T18:03:17Z",
+     "score": "30:57",
+     "sets": [
+      "14:31",
+      "16:26"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54ql7tp0nzxrvy",
+    "match_date": "2026-12-20T17:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_318q6ntvkzomo9j",
+      "slug": "taurage-43541",
+      "name": "Таураге",
+      "short_name": "Таураге",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/80d/acc/7536108dc3dd364115d3869099aa25a33d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "58765",
+      "slug": "neptunas-klaipeda",
+      "name": "Нептунас",
+      "short_name": "Нептунас",
+      "country": {
+       "slug": "lithuania",
+       "name": "Литва",
+       "name_gen_ru": "Литвы",
+       "iso": "LTU",
+       "logo": "https://static.scores24.live/upload/country/origin/1a6/f5e/c77995e712dad43b90e1be593641e9eb47.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ef3/f3d/b897168f0b023632431ac647476e816523.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "30:57",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "14:31"
+     },
+     {
+      "type": "2",
+      "value": "16:26"
+     },
+     {
+      "type": "FT",
+      "value": "30:57"
+     }
+    ],
+    "slug": "20-12-2026-taurage-neptunas-klaipeda",
+    "sport_slug": "basketball",
+    "league_slug": "lithuania-lkl",
+    "unique_tournament_name": "Чемпионат Литвы",
+    "unique_tournament": {
+     "name": "Чемпионат Литвы",
+     "short_name": "Чемпионат Литвы",
+     "slug": "lithuania-lkl",
+     "logo": "https://static.scores24.live/static/bk/froala/48d/b44/bb8225cd24298447f93eef36b9853ae7ab.webp",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "lithuania",
+      "name": "Литва",
+      "iso": "LTU"
+     }
+    },
+    "country": {
+     "slug": "lithuania",
+     "name": "Литва",
+     "iso": "LTU"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 7
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 3
+      }
+     ]
+    }
+   }
+  },
+  "ts_3glrwyt381vgqdy": {
+   "sport": "basketball",
+   "league": "Баскетбольная лига ЛЕБ Оро",
+   "teams": "Форд Бургос - Эстудиантес",
+   "first_seen": "2026-12-20T18:03:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T18:03:17Z",
+     "score": "52:49",
+     "sets": [
+      "29:23",
+      "23:26"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwyt381vgqdy",
+    "match_date": "2026-12-20T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "124532",
+      "slug": "ford-burgos",
+      "name": "Форд Бургос",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/780/824/91238c2916c30ed2d932c0f12b3a8819de.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3550",
+      "slug": "movistar-estudiantes-1",
+      "name": "Эстудиантес",
+      "country": {
+       "slug": "spain",
+       "name": "Испания",
+       "name_gen_ru": "Испании",
+       "iso": "ESP",
+       "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a87/929/5f03a490261b51fe36e8cd76c6d600c64d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "52:49",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "29:23"
+     },
+     {
+      "type": "2",
+      "value": "23:26"
+     },
+     {
+      "type": "FT",
+      "value": "52:49"
+     }
+    ],
+    "slug": "18-12-2026-cb-tizona-cb-estudiantes",
+    "sport_slug": "basketball",
+    "league_slug": "spain-leb-oro",
+    "unique_tournament_name": "Баскетбольная лига ЛЕБ Оро",
+    "unique_tournament": {
+     "name": "Баскетбольная лига ЛЕБ Оро",
+     "short_name": "ЛЕБ Оро",
+     "slug": "spain-leb-oro",
+     "logo": "https://static.scores24.live/static/bk/froala/560/4bd/a1fbce05e530d18cf73760ff69855215e5.webp",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "spain",
+      "name": "Испания",
+      "name_gen_ru": "Испании",
+      "iso": "ESP",
+      "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+     }
+    },
+    "country": {
+     "slug": "spain",
+     "name": "Испания",
+     "name_gen_ru": "Испании",
+     "iso": "ESP",
+     "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 8
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_l5ergytl96wnr8k": {
+   "sport": "basketball",
+   "league": "Серия А",
+   "teams": "Де Лонги Тревизо - Тезенис Верона",
+   "first_seen": "2026-12-20T18:03:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T18:03:17Z",
+     "score": "46:45",
+     "sets": [
+      "25:27",
+      "21:18"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5ergytl96wnr8k",
+    "match_date": "2026-12-20T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "174580",
+      "slug": "de-longhi-treviso",
+      "name": "Де Лонги Тревизо",
+      "short_name": "Тревизо",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/8e8/161/0a2298f2ebf1424a529a7957b1fd3eac91.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3563",
+      "slug": "tezenis-verona",
+      "name": "Тезенис Верона",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/eb8/c4a/125462fad195409d12d10cb5c0c6c91e21.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "46:45",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "25:27"
+     },
+     {
+      "type": "2",
+      "value": "21:18"
+     },
+     {
+      "type": "FT",
+      "value": "46:45"
+     }
+    ],
+    "slug": "19-12-2026-de-longhi-treviso-scaligera-basket-verona",
+    "sport_slug": "basketball",
+    "league_slug": "basketball-italy-serie-a",
+    "unique_tournament_name": "Серия А",
+    "unique_tournament": {
+     "name": "Серия А",
+     "short_name": "Серия А",
+     "slug": "basketball-italy-serie-a",
+     "logo": "https://static.scores24.live/upload/tournament/origin/39a/4c2/1a8154e63ceb3f3a0d429132e9af4c743c.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "italy",
+      "name": "Италия",
+      "name_gen_ru": "Италии",
+      "iso": "ITA",
+      "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+     }
+    },
+    "country": {
+     "slug": "italy",
+     "name": "Италия",
+     "name_gen_ru": "Италии",
+     "iso": "ITA",
+     "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 11
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_l7oqd4t8p0l5q51": {
+   "sport": "basketball",
+   "league": "Баскетбольная лига ЛЕБ Оро",
+   "teams": "Сан Себастьян Гипускоа - Самора",
+   "first_seen": "2026-12-20T18:03:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T18:03:17Z",
+     "score": "36:47",
+     "sets": [
+      "17:22",
+      "19:25"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l7oqd4t8p0l5q51",
+    "match_date": "2026-12-20T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "6496",
+      "slug": "gipuzkoa-basket",
+      "name": "Сан Себастьян Гипускоа",
+      "short_name": "Гипускоа",
+      "country": {
+       "slug": "spain",
+       "name": "Испания",
+       "name_gen_ru": "Испании",
+       "iso": "ESP",
+       "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/193/733/71f6c28872ead3d84d1e451c3a1cedf55d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1169685",
+      "slug": "cb-zamora",
+      "name": "Самора",
+      "country": {
+       "slug": "spain",
+       "name": "Испания",
+       "iso": "ESP"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/71d/e8b/9d7442bcee2b33c225a552a4e3a6dec153.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "36:47",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "17:22"
+     },
+     {
+      "type": "2",
+      "value": "19:25"
+     },
+     {
+      "type": "FT",
+      "value": "36:47"
+     }
+    ],
+    "slug": "20-12-2026-gipuzkoa-basket-cb-zamora",
+    "sport_slug": "basketball",
+    "league_slug": "spain-leb-oro",
+    "unique_tournament_name": "Баскетбольная лига ЛЕБ Оро",
+    "unique_tournament": {
+     "name": "Баскетбольная лига ЛЕБ Оро",
+     "short_name": "ЛЕБ Оро",
+     "slug": "spain-leb-oro",
+     "logo": "https://static.scores24.live/static/bk/froala/560/4bd/a1fbce05e530d18cf73760ff69855215e5.webp",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "spain",
+      "name": "Испания",
+      "name_gen_ru": "Испании",
+      "iso": "ESP",
+      "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+     }
+    },
+    "country": {
+     "slug": "spain",
+     "name": "Испания",
+     "name_gen_ru": "Испании",
+     "iso": "ESP",
+     "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 12
+      }
+     ],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -137383,14 +138096,14 @@
  },
  "stats": {
   "alive": 7,
-  "dead": 1633,
+  "dead": 1654,
   "other": 55,
   "fulfilled": 31,
-  "late": 219,
-  "ghost": 94,
+  "late": 224,
+  "ghost": 95,
   "verify_ok": 0,
   "verify_fail": 48,
-  "cycles": 185,
+  "cycles": 186,
   "broken": 7,
   "tennis_dead": 0
  },
