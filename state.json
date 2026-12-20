@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797801712
+  "last": 1797804182
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -141807,6 +141807,15 @@
       "0:1"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-20T22:03:02Z",
+     "score": "0:1",
+     "sets": [
+      "0:1",
+      "0:0"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -141854,6 +141863,10 @@
       "value": "0:1"
      },
      {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
       "type": "FT",
       "value": "0:1"
      }
@@ -141883,12 +141896,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
     },
     "status": {
-     "code": 1,
-     "name": "1-ый период"
+     "code": 2,
+     "name": "2-ой период"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "600",
+    "minute": "1020",
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": false,
@@ -142371,6 +142384,1066 @@
      "set1": []
     }
    }
+  },
+  "ts_965mk0t0v30oq1g": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Мартин Стусек - Ондрей Кадави",
+   "first_seen": "2026-12-20T22:03:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T22:03:02Z",
+     "score": "0:2",
+     "sets": [
+      "7:11",
+      "2:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mk0t0v30oq1g",
+    "match_date": "2026-12-20T21:55:00.000000Z",
+    "teams": [
+     {
+      "id": "738419",
+      "slug": "martin-stusek",
+      "name": "Мартин Стусек",
+      "short_name": "Стусек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "916941",
+      "slug": "ondrej-kadavy",
+      "name": "Ондрей Кадави",
+      "short_name": "Кадави",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "2:11"
+     },
+     {
+      "type": "FT",
+      "value": "0:2"
+     }
+    ],
+    "slug": "20-12-2026-martin-stusek-ondrej-kadavy",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y0or5gtz2vxpqwz": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Теннесси Волантирс - Марист Ред Фоксес",
+   "first_seen": "2026-12-20T22:03:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T22:03:02Z",
+     "score": "25:18",
+     "sets": [
+      "25:18"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or5gtz2vxpqwz",
+    "match_date": "2026-12-20T21:00:00.000000Z",
+    "teams": [
+     {
+      "id": "34633",
+      "slug": "tennessee-48760",
+      "name": "Теннесси Волантирс",
+      "short_name": "Теннесси",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/11b/1c1/bc77ab9bc49bd8c477b56c43a7d5874f87.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "87186",
+      "slug": "marist-red-foxes-842",
+      "name": "Марист Ред Фоксес",
+      "short_name": "Марист",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/60c/0b1/3b76c125fa657a2fb8218c1bf9fb6b7320.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "25:18",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "25:18"
+     },
+     {
+      "type": "FT",
+      "value": "25:18"
+     }
+    ],
+    "slug": "20-12-2026-tennessee-volunteers-marist-red-foxes",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 7
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ]
+    }
+   }
+  },
+  "ts_pxwrx5txk4ypqyk": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Небраска Корнхаскерс - Фэйрли Дикинсон Найтс",
+   "first_seen": "2026-12-20T22:03:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T22:03:02Z",
+     "score": "50:31",
+     "sets": [
+      "50:31"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrx5txk4ypqyk",
+    "match_date": "2026-12-20T21:00:00.000000Z",
+    "teams": [
+     {
+      "id": "86762",
+      "slug": "nebraska-63300",
+      "name": "Небраска Корнхаскерс",
+      "short_name": "Небраска",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/71e/38b/2c943115b406bdcedb9611822300fb4814.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "246159",
+      "slug": "fairleigh-dickinson-knights-1181",
+      "name": "Фэйрли Дикинсон Найтс",
+      "short_name": "Фэйрли Дикинсон",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e30/c8b/85787bf6d3903539adac92339b1810845a.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "50:31",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "50:31"
+     },
+     {
+      "type": "FT",
+      "value": "50:31"
+     }
+    ],
+    "slug": "20-12-2026-nebraska-cornhuskers-fairleigh-dickinson-knights",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 1,
+       "teamB": 0
+      }
+     ]
+    }
+   }
+  },
+  "ts_y0or5gtz2744qwz": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Гарвард Кримсон - Нортерн Кентаки Норс",
+   "first_seen": "2026-12-20T22:03:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T22:03:02Z",
+     "score": "26:37",
+     "sets": [
+      "26:37"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or5gtz2744qwz",
+    "match_date": "2026-12-20T21:00:00.000000Z",
+    "teams": [
+     {
+      "id": "66348",
+      "slug": "harvard-crimson-1678",
+      "name": "Гарвард Кримсон",
+      "short_name": "Гарвард",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/7f4/4b0/057ea2bf5681dc2da3871e56df87fb76d7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "196368",
+      "slug": "nku-norse",
+      "name": "Нортерн Кентаки Норс",
+      "short_name": "Нортерн Кентаки",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/638/c32/2dcab927c96886eb51f2752242585fa8ec.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "26:37",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "26:37"
+     },
+     {
+      "type": "FT",
+      "value": "26:37"
+     }
+    ],
+    "slug": "20-12-2026-harvard-crimson-northern-kentucky-norse",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 7
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ba_13624935": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Владимир Кайдаков - Виталий Крохмаль",
+   "first_seen": "2026-12-20T22:03:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T22:03:02Z",
+     "score": "2:1",
+     "sets": [
+      "8:11",
+      "11:6",
+      "11:6",
+      "11:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13624935",
+    "match_date": "2026-12-20T21:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_810654",
+      "slug": "volodymyr-kaidakov",
+      "name": "Владимир Кайдаков",
+      "short_name": "Кайдаков",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1278109",
+      "slug": "vitalii-krokhmal",
+      "name": "Виталий Крохмаль",
+      "short_name": "Крохмаль",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "11:6"
+     },
+     {
+      "type": "3",
+      "value": "11:6"
+     },
+     {
+      "type": "4",
+      "value": "11:6"
+     }
+    ],
+    "slug": "20-12-2026-volodymyr-kaidakov-vitalii-krokhmal",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_1l4rjztj8yzpm7v": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Норт Техас Мин Грин - Бетьюн-Кукман Уайлдкэтс",
+   "first_seen": "2026-12-20T22:03:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T22:03:02Z",
+     "score": "29:34",
+     "sets": [
+      "29:34"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_1l4rjztj8yzpm7v",
+    "match_date": "2026-12-20T21:00:00.000000Z",
+    "teams": [
+     {
+      "id": "41203",
+      "slug": "north-texas-mean-green",
+      "name": "Норт Техас Мин Грин",
+      "short_name": "Норт Техас",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/568/266/fffa4e67d2cb69cc16b60080e6645d1601.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "88918",
+      "slug": "bethune-cookman-74662",
+      "name": "Бетьюн-Кукман Уайлдкэтс",
+      "short_name": "Бетьюн-Кукман",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/900/219/6e707a7cee86093bec0649471fbf56b9f8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "29:34",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "29:34"
+     },
+     {
+      "type": "FT",
+      "value": "29:34"
+     }
+    ],
+    "slug": "20-12-2026-north-texas-mean-green-bethune-cookman-wildcats",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 6
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_x7lm73t3l6wpr2w": {
+   "sport": "basketball",
+   "league": "NCAA Женщины, Регулярный Сезон",
+   "teams": "Гаваи Рэйнбоу Варриорс (Ж) - Университет Пеппердина (Ж)",
+   "first_seen": "2026-12-20T22:03:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T22:03:02Z",
+     "score": "32:34",
+     "sets": [
+      "23:23",
+      "9:11",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_x7lm73t3l6wpr2w",
+    "match_date": "2026-12-20T21:00:00.000000Z",
+    "teams": [
+     {
+      "id": "248469",
+      "slug": "hawaii-rainbow-warriors-1",
+      "name": "Гаваи Рэйнбоу Варриорс (Ж)",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/171/b80/1ac576073e792dc461ca98e04d363569e8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ts_jw2r02tl1wkqz84",
+      "slug": "pepperdine-university-women",
+      "name": "Университет Пеппердина (Ж)",
+      "short_name": "Pepperdine University Women",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/4258b56c139147dc95c738805a2684af.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "32:34",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "23:23"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "32:34"
+     }
+    ],
+    "slug": "20-12-2026-hawaii-women-pepperdine-university-women",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-women-1",
+    "unique_tournament_name": "NCAA Женщины, Регулярный Сезон",
+    "unique_tournament": {
+     "name": "NCAA Женщины, Регулярный Сезон",
+     "short_name": "NCAA Женщины, Регулярный Сезон",
+     "slug": "ncaa-women-1",
+     "logo": "https://static.scores24.live/upload/tournament/origin/28b/039/784c42dfa89e5361d154a26bf092c7f337.png",
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "09:36",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_pxwrx0bn4zy8ryk": {
+   "sport": "ice-hockey",
+   "league": "АХЛ",
+   "teams": "Колорадо Иглз - Туксон Роадраннерс",
+   "first_seen": "2026-12-20T22:03:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T22:03:02Z",
+     "score": "2:1",
+     "sets": [
+      "2:1",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrx0bn4zy8ryk",
+    "match_date": "2026-12-20T21:05:00.000000Z",
+    "teams": [
+     {
+      "id": "383044",
+      "slug": "colorado-eagles-30363",
+      "name": "Колорадо Иглз",
+      "short_name": "Колорадо",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a70/158/2906b6d7d0759cb43e5a11c3f398e34bee.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "45176",
+      "slug": "tucson-roadrunners-39914",
+      "name": "Туксон Роадраннерс",
+      "short_name": "Туксон ",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6d1/862/4e48f652778ab5283ad4e533e1b555635f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:1"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "2:1"
+     }
+    ],
+    "slug": "20-12-2026-colorado-eagles-tucson-roadrunners",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-ahl",
+    "unique_tournament_name": "АХЛ",
+    "unique_tournament": {
+     "name": "АХЛ",
+     "short_name": "АХЛ",
+     "slug": "usa-ahl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/1ee/207/f3f39bbe522a8d2529029023f87597fa62.png",
+     "level": 2,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 2,
+     "name": "2-ой период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "1140",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 7,
+       "teamB": 7
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 7,
+       "teamB": 7
+      }
+     ]
+    }
+   }
+  },
+  "ts_vjxm8xt5n18pq6o": {
+   "sport": "basketball",
+   "league": "NCAA Женщины, Регулярный Сезон",
+   "teams": "Говард Байзон (Ж) - Лайола Мэримаунт (Ж)",
+   "first_seen": "2026-12-20T22:03:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T22:03:02Z",
+     "score": "35:39",
+     "sets": [
+      "20:22",
+      "10:9",
+      "5:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm8xt5n18pq6o",
+    "match_date": "2026-12-20T21:00:00.000000Z",
+    "teams": [
+     {
+      "id": "346022",
+      "slug": "howard-bison-1315",
+      "name": "Говард Байзон (Ж)",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c6f/e1d/31c1c8ac6bf436be76679ec129ae7b0173.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ts_k82re8tyo6yrepz",
+      "slug": "loyola-marymount-w-",
+      "name": "Лайола Мэримаунт (Ж)",
+      "short_name": "Лайола Мэримаунт (Ж)",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/4f204193b65af72447336d8da819e553.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "35:39",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "20:22"
+     },
+     {
+      "type": "2",
+      "value": "10:9"
+     },
+     {
+      "type": "3",
+      "value": "5:8"
+     },
+     {
+      "type": "FT",
+      "value": "35:39"
+     }
+    ],
+    "slug": "20-12-2026-howard-women-loyola-marymount-w-",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-women-1",
+    "unique_tournament_name": "NCAA Женщины, Регулярный Сезон",
+    "unique_tournament": {
+     "name": "NCAA Женщины, Регулярный Сезон",
+     "short_name": "NCAA Женщины, Регулярный Сезон",
+     "slug": "ncaa-women-1",
+     "logo": "https://static.scores24.live/upload/tournament/origin/28b/039/784c42dfa89e5361d154a26bf092c7f337.png",
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "06:38",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -142399,7 +143472,8 @@
   "ts_y0or5gtz2v61qwz|9c9b8b38fd48527a42fca9d934f66c13": 1797735046,
   "ts_x7lm7phj6kz2m2w|428c7f05d6319c7a59ddf7326a9cfe73": 1797757428,
   "ts_l7oqd4t85v69q51|cdd7315a854672019138dcbfed8aff58": 1797792380,
-  "ts_vjxm8xt5zn98q6o|5e388ff249b8aae6c2300b51597bef4c": 1797796544
+  "ts_vjxm8xt5zn98q6o|5e388ff249b8aae6c2300b51597bef4c": 1797796544,
+  "ts_y0or5gtz2vxpqwz|81318cdd10275bf3a5e690772aa1c3c7": 1797804184
  },
  "prev_odd": {
   "ts_23xmv1tpn749mg8|7b7fbc4060d11a2ddb1c0415e5b6eaf4": 1.64,
@@ -142468,18 +143542,21 @@
   "ts_23xmv1tpn754mg8|227a1818eb424eeda37823539b94adac": 1.72,
   "ts_vjxm8xt5zn98q6o|5e388ff249b8aae6c2300b51597bef4c": 1.87,
   "ts_vjxm8xt5z1kgq6o|6d5bdfcca249201ace686653e1c3c015": 1.95,
-  "ts_ednm9kt2j808ryo|0a5be8cc37fa2201478087902b9a97cd": 1.89
+  "ts_ednm9kt2j808ryo|0a5be8cc37fa2201478087902b9a97cd": 1.89,
+  "ts_y0or5gtz2vxpqwz|81318cdd10275bf3a5e690772aa1c3c7": 1.89,
+  "ts_y0or5gtz2vxpqwz|b937b96cae9e06748ec8b8de9bd1086e": 1.81,
+  "ts_pxwrx5txk4ypqyk|ce393d7c41fd41175a6f5c1fe7de917b": 1.72
  },
  "stats": {
   "alive": 7,
-  "dead": 1720,
-  "other": 60,
+  "dead": 1726,
+  "other": 63,
   "fulfilled": 32,
-  "late": 227,
+  "late": 228,
   "ghost": 97,
   "verify_ok": 0,
-  "verify_fail": 53,
-  "cycles": 191,
+  "verify_fail": 56,
+  "cycles": 192,
   "broken": 7,
   "tennis_dead": 0
  },
@@ -142642,6 +143719,14 @@
   },
   "ts_ednm9kt2j808ryo": {
    "ts": 1797796542,
+   "facts": null
+  },
+  "ts_y0or5gtz2vxpqwz": {
+   "ts": 1797804182,
+   "facts": null
+  },
+  "ts_pxwrx5txk4ypqyk": {
+   "ts": 1797804182,
    "facts": null
   }
  }
