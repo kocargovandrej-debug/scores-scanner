@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797798743
+  "last": 1797801712
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -141231,6 +141231,1146 @@
      "set1": []
     }
    }
+  },
+  "ts_l5ergytlzxk0r8k": {
+   "sport": "basketball",
+   "league": "Джи-Лига НБА",
+   "teams": "Санта Крус Уорриорс - Бирмингем Сквадрон",
+   "first_seen": "2026-12-20T21:21:52Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T21:21:52Z",
+     "score": "57:48",
+     "sets": [
+      "32:23",
+      "25:25",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5ergytlzxk0r8k",
+    "match_date": "2026-12-20T20:30:00.000000Z",
+    "teams": [
+     {
+      "id": "131424",
+      "slug": "santa-cruz-warriors-58509",
+      "name": "Санта Крус Уорриорс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a8c/eb2/500a3bc8c950524b3c847065dc8e9d1ca6.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "131398",
+      "slug": "erie-bayhawks-98443",
+      "name": "Бирмингем Сквадрон",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/56a/018/d7e05fdfdde2b69e8cbc360220b15465bb.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "57:48",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "32:23"
+     },
+     {
+      "type": "2",
+      "value": "25:25"
+     },
+     {
+      "type": "3",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "57:48"
+     }
+    ],
+    "slug": "20-12-2026-santa-cruz-warriors-birmingham-squadron",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba-development-league",
+    "unique_tournament_name": "Джи-Лига НБА",
+    "unique_tournament": {
+     "name": "Джи-Лига НБА",
+     "short_name": "Джи-Лига НБА",
+     "slug": "usa-nba-development-league",
+     "logo": "https://static.scores24.live/upload/tournament/origin/115/560/2e6fad9c24936407b9ae949c7ac4272851.png",
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "720",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 7
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_4wyrn0t53d6lm86": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Радомир Бенеш - Mayrhofer, Jindrich",
+   "first_seen": "2026-12-20T21:21:52Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T21:21:52Z",
+     "score": "0:1",
+     "sets": [
+      "11:13",
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn0t53d6lm86",
+    "match_date": "2026-12-20T21:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_6ypq3jtj604rd7o",
+      "slug": "benesz-radomir",
+      "name": "Радомир Бенеш",
+      "short_name": "Бенеш",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_4jwq2ot4xnz6r0v",
+      "slug": "mayrhofer-jindrich",
+      "name": "Mayrhofer, Jindrich",
+      "short_name": "Mayrhofer, Jindrich",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:13"
+     },
+     {
+      "type": "2",
+      "value": "1:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "20-12-2026-radomir-benesz-jindrich-mayrhofer",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13624902": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Роман Конкуловский - Ярослав Ворсуляк",
+   "first_seen": "2026-12-20T21:21:52Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T21:21:52Z",
+     "score": "1:0",
+     "sets": [
+      "11:4",
+      "7:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13624902",
+    "match_date": "2026-12-20T21:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_634047",
+      "slug": "roman-konkulovskyi",
+      "name": "Роман Конкуловский",
+      "short_name": "Конкуловский",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "691165",
+      "slug": "yaroslav-vorsulyak",
+      "name": "Ярослав Ворсуляк",
+      "short_name": "Ворсуляк",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:4"
+     },
+     {
+      "type": "2",
+      "value": "7:8"
+     }
+    ],
+    "slug": "20-12-2026-roman-konkulovskyi-yaroslav-vorsuliak",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y0or5gtzvp30qwz": {
+   "sport": "basketball",
+   "league": "NCAA Женщины, Регулярный Сезон",
+   "teams": "Вирджния (Ж) - Кентуки Вилдкатс (Ж)",
+   "first_seen": "2026-12-20T21:21:52Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T21:21:52Z",
+     "score": "20:33",
+     "sets": [
+      "8:14",
+      "12:19"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or5gtzvp30qwz",
+    "match_date": "2026-12-20T20:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_4jwq25t4k87q0ve",
+      "slug": "virginia-women-6",
+      "name": "Вирджния (Ж)",
+      "short_name": "Virginia Women",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/444056fff44f49efad08e925d62e539a.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "248483",
+      "slug": "kentucky-wildcats-1930",
+      "name": "Кентуки Вилдкатс (Ж)",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/076/97b/af15824aff77ec6537ec7dce2497a79a0c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "20:33",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:14"
+     },
+     {
+      "type": "2",
+      "value": "12:19"
+     },
+     {
+      "type": "FT",
+      "value": "20:33"
+     }
+    ],
+    "slug": "20-12-2026-virginia-women-kentucky-women",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-women-1",
+    "unique_tournament_name": "NCAA Женщины, Регулярный Сезон",
+    "unique_tournament": {
+     "name": "NCAA Женщины, Регулярный Сезон",
+     "short_name": "NCAA Женщины, Регулярный Сезон",
+     "slug": "ncaa-women-1",
+     "logo": "https://static.scores24.live/upload/tournament/origin/28b/039/784c42dfa89e5361d154a26bf092c7f337.png",
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_x7lm7wt260j1q2w": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Томас Молин - Даниэль Бранни",
+   "first_seen": "2026-12-20T21:21:52Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T21:21:52Z",
+     "score": "2:0",
+     "sets": [
+      "11:5",
+      "13:11",
+      "3:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_x7lm7wt260j1q2w",
+    "match_date": "2026-12-20T21:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_l5erg0toee7pq8k",
+      "slug": "tomas-molin",
+      "name": "Томас Молин",
+      "short_name": "T.Molin",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_4wyrn0tk8j7m86p",
+      "slug": "branny-daniel",
+      "name": "Даниэль Бранни",
+      "short_name": "Бранни",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:5"
+     },
+     {
+      "type": "2",
+      "value": "13:11"
+     },
+     {
+      "type": "3",
+      "value": "3:3"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "20-12-2026-tomas-molin-branny-daniel",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4wyrn9bwnz66m86": {
+   "sport": "ice-hockey",
+   "league": "Хоккейная лига Восточного побережья",
+   "teams": "Талса Ойлерс - Нью-Мексико Гоутхедс",
+   "first_seen": "2026-12-20T21:21:52Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T21:21:52Z",
+     "score": "0:1",
+     "sets": [
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn9bwnz66m86",
+    "match_date": "2026-12-20T21:05:00.000000Z",
+    "teams": [
+     {
+      "id": "383074",
+      "slug": "tulsa-oilers-30343",
+      "name": "Талса Ойлерс",
+      "short_name": "Талса Ойлерс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6eb/3a9/be469c804d6c6ab7da289cf9baed327b74.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_3glrwdbwydgzqdy",
+      "slug": "new-mexico-goatheads",
+      "name": "Нью-Мексико Гоутхедс",
+      "short_name": "Нью-Мексико",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/310/041/a23eee198ff518de81bd3c65244f2623c1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "20-12-2026-tulsa-oilers-new-mexico-goatheads",
+    "sport_slug": "ice-hockey",
+    "league_slug": "echl-1",
+    "unique_tournament_name": "Хоккейная лига Восточного побережья",
+    "unique_tournament": {
+     "name": "Хоккейная лига Восточного побережья",
+     "short_name": "ECHL",
+     "slug": "echl-1",
+     "logo": "https://static.scores24.live/static/bk/froala/6cd/50f/4bd2e3485340af5921a3885315cbb796f1.png",
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_318q6nt6eg0pmo9": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Бруклин Нетс - Вашингтон Уизардс",
+   "first_seen": "2026-12-20T21:21:52Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T21:21:52Z",
+     "score": "51:49",
+     "sets": [
+      "28:33",
+      "23:16"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6nt6eg0pmo9",
+    "match_date": "2026-12-20T20:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3436",
+      "slug": "brooklyn-nets",
+      "name": "Бруклин Нетс",
+      "short_name": "Бруклин",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6da/47a/1e94585f5ba47f204d17e6827d7302ab03.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3431",
+      "slug": "washington-wizards",
+      "name": "Вашингтон Уизардс",
+      "short_name": "Вашингтон",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/cb4/e63/9537c22dbbb6f95d046cdd391bb344ebdf.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "51:49",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "28:33"
+     },
+     {
+      "type": "2",
+      "value": "23:16"
+     },
+     {
+      "type": "FT",
+      "value": "51:49"
+     }
+    ],
+    "slug": "20-12-2026-brooklyn-nets-washington-wizards",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "12:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 13,
+       "teamB": 7
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_l5erg0t71v4lq8k": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Сзимон Радло - Марцин Стемпень",
+   "first_seen": "2026-12-20T21:21:52Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T21:21:52Z",
+     "score": "1:2",
+     "sets": [
+      "11:7",
+      "8:11",
+      "9:11",
+      "4:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5erg0t71v4lq8k",
+    "match_date": "2026-12-20T21:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_688986",
+      "slug": "szymon-radlo-2",
+      "name": "Сзимон Радло",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "929825",
+      "slug": "marcin-stepien",
+      "name": "Марцин Стемпень",
+      "short_name": "Стемпень",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "8:11"
+     },
+     {
+      "type": "3",
+      "value": "9:11"
+     },
+     {
+      "type": "4",
+      "value": "4:6"
+     },
+     {
+      "type": "FT",
+      "value": "1:2"
+     }
+    ],
+    "slug": "20-12-2026-szymon-radlo-marcin-stepien",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13624992": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Давид Брихачек - Мартин Брук",
+   "first_seen": "2026-12-20T21:21:52Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T21:21:52Z",
+     "score": "2:2",
+     "sets": [
+      "12:14",
+      "11:7",
+      "11:5",
+      "9:11",
+      "3:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13624992",
+    "match_date": "2026-12-20T21:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_382781",
+      "slug": "david-brichacek-4",
+      "name": "Давид Брихачек",
+      "short_name": "Брихачек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_543462",
+      "slug": "martin-bruk",
+      "name": "Мартин Брук",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:14"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     },
+     {
+      "type": "3",
+      "value": "11:5"
+     },
+     {
+      "type": "4",
+      "value": "9:11"
+     },
+     {
+      "type": "5",
+      "value": "3:3"
+     }
+    ],
+    "slug": "20-12-2026-david-brichacek-martin-bruk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "77731498": {
+   "sport": "tennis",
+   "league": "UTR PTT Carvoeiro Men 11",
+   "teams": "Михай Александру Коман - Карим Ал-Амин",
+   "first_seen": "2026-12-20T21:21:52Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T21:21:52Z",
+     "score": "0:1",
+     "sets": [
+      "4:6",
+      "2:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77731498",
+    "match_date": "2026-12-20T20:05:00.000000Z",
+    "teams": [
+     {
+      "id": "634348",
+      "slug": "mihai-alexandru-coman",
+      "name": "Михай Александру Коман",
+      "short_name": "Коман",
+      "country": {
+       "slug": "romania",
+       "name": "Румыния",
+       "name_gen_ru": "Румынии",
+       "iso": "ROU",
+       "logo": "https://static.scores24.live/upload/country/origin/98d/199/8c52166f7c48812779a0bece12ba230289.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/0f3/7cc/dd5200b7da5713eaf1784ddc93f00666f8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "844704",
+      "slug": "karim-al-amin",
+      "name": "Карим Ал-Амин",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "4:6"
+     },
+     {
+      "type": "2",
+      "value": "2:1"
+     }
+    ],
+    "slug": "14-12-2026-coman-mihai-alexandru-al-amin-karim",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-carvoeiro-men-11-",
+    "unique_tournament_name": "UTR PTT Carvoeiro Men 11",
+    "unique_tournament": {
+     "name": "UTR PTT Carvoeiro Men 11",
+     "short_name": "",
+     "slug": "utr-ptt-carvoeiro-men-11-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": false,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -141332,14 +142472,14 @@
  },
  "stats": {
   "alive": 7,
-  "dead": 1704,
+  "dead": 1720,
   "other": 60,
-  "fulfilled": 31,
+  "fulfilled": 32,
   "late": 227,
-  "ghost": 96,
+  "ghost": 97,
   "verify_ok": 0,
   "verify_fail": 53,
-  "cycles": 190,
+  "cycles": 191,
   "broken": 7,
   "tennis_dead": 0
  },
