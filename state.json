@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797768199
+  "last": 1797770849
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -133794,6 +133794,354 @@
      "set1": []
     }
    }
+  },
+  "ts_l5ergytl13xvr8k": {
+   "sport": "basketball",
+   "league": "Чемпионат Польши",
+   "teams": "Дзики Варшава - Домброва-Гурнича",
+   "first_seen": "2026-12-20T12:47:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T12:47:29Z",
+     "score": "51:43",
+     "sets": [
+      "24:22",
+      "27:21"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5ergytl13xvr8k",
+    "match_date": "2026-12-20T11:30:00.000000Z",
+    "teams": [
+     {
+      "id": "504434",
+      "slug": "dziki-warshawa",
+      "name": "Дзики Варшава",
+      "short_name": "",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/4c9/fcc/e54b54c6843582e4f764d050e3b226cfbf.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "173660",
+      "slug": "mks-dabrowa-gornicza",
+      "name": "Домброва-Гурнича",
+      "short_name": "Домброва Гурнича",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f22/a9d/68ba5f027369d66b89def44f8fada5af62.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "51:43",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "24:22"
+     },
+     {
+      "type": "2",
+      "value": "27:21"
+     },
+     {
+      "type": "FT",
+      "value": "51:43"
+     }
+    ],
+    "slug": "19-12-2026-dziki-warshawa-mks-dabrowa-gornicza",
+    "sport_slug": "basketball",
+    "league_slug": "poland-plk",
+    "unique_tournament_name": "Чемпионат Польши",
+    "unique_tournament": {
+     "name": "Чемпионат Польши",
+     "short_name": "Чемпионат Польши",
+     "slug": "poland-plk",
+     "logo": "https://static.scores24.live/upload/tournament/origin/079/c16/557f0e4fd9d40114ba60c53da21b889d15.png",
+     "level": 1,
+     "country": {
+      "slug": "poland",
+      "name": "Польша",
+      "name_gen_ru": "Польши",
+      "iso": "POL",
+      "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+     }
+    },
+    "country": {
+     "slug": "poland",
+     "name": "Польша",
+     "name_gen_ru": "Польши",
+     "iso": "POL",
+     "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 16,
+       "teamB": 15
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 7
+      }
+     ]
+    }
+   }
+  },
+  "ts_8yomopt6p2e7q0j": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Ян Крупник - Даниэль Витасек",
+   "first_seen": "2026-12-20T12:47:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T12:47:29Z",
+     "score": "0:1",
+     "sets": [
+      "15:17",
+      "1:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomopt6p2e7q0j",
+    "match_date": "2026-12-20T12:40:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_l7oqd0t512xm510",
+      "slug": "krupnik-jan",
+      "name": "Ян Крупник",
+      "short_name": "Крупник",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_3glrwetwyyg4rdy",
+      "slug": "daniel-vitasek",
+      "name": "Даниэль Витасек",
+      "short_name": "D.Vitasek",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "15:17"
+     },
+     {
+      "type": "2",
+      "value": "1:3"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "20-12-2026-jan-krupnik-daniel-vitasek",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_jw2r02t6ez4gqz8": {
+   "sport": "basketball",
+   "league": "Румыния Лига 1",
+   "teams": "ЦСУ Стиинта Бухарест - CSU Craiova",
+   "first_seen": "2026-12-20T12:47:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T12:47:29Z",
+     "score": "61:30",
+     "sets": [
+      "32:19",
+      "29:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_jw2r02t6ez4gqz8",
+    "match_date": "2026-12-20T12:00:00.000000Z",
+    "teams": [
+     {
+      "id": "867165",
+      "slug": "csu-stiinta-bucuresti-1",
+      "name": "ЦСУ Стиинта Бухарест",
+      "country": {
+       "slug": "romania",
+       "name": "Румыния",
+       "iso": "ROU"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ba8/1c1/a843d4fe8afb0e4eb35f6182a7ca8655ce.jpeg",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_x7lm73tow7wr2wd",
+      "slug": "csu-craiova",
+      "name": "CSU Craiova",
+      "short_name": "CSU Craiova",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/617ba783bfa3d788931707dc0a22af22.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "61:30",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "32:19"
+     },
+     {
+      "type": "2",
+      "value": "29:11"
+     },
+     {
+      "type": "FT",
+      "value": "61:30"
+     }
+    ],
+    "slug": "20-12-2026-csu-science-bucharest-csu-craiova",
+    "sport_slug": "basketball",
+    "league_slug": "romania-liga-1--62",
+    "unique_tournament_name": "Румыния Лига 1",
+    "unique_tournament": {
+     "name": "Румыния Лига 1",
+     "short_name": "Romania Liga 1",
+     "slug": "romania-liga-1--62",
+     "logo": "https://static.scores24.live/static/bk/froala/aa5/304/7dd74c28a605b1de225660da3c04c97a50.png",
+     "isActual": false,
+     "country": {
+      "slug": "romania",
+      "name": "Румыния",
+      "name_gen_ru": "Румынии",
+      "iso": "ROU",
+      "logo": "https://static.scores24.live/upload/country/origin/98d/199/8c52166f7c48812779a0bece12ba230289.png"
+     }
+    },
+    "country": {
+     "slug": "romania",
+     "name": "Румыния",
+     "name_gen_ru": "Румынии",
+     "iso": "ROU",
+     "logo": "https://static.scores24.live/upload/country/origin/98d/199/8c52166f7c48812779a0bece12ba230289.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 8
+      }
+     ],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -133888,14 +134236,14 @@
  },
  "stats": {
   "alive": 7,
-  "dead": 1560,
+  "dead": 1573,
   "other": 55,
-  "fulfilled": 25,
+  "fulfilled": 26,
   "late": 202,
   "ghost": 91,
   "verify_ok": 0,
   "verify_fail": 48,
-  "cycles": 178,
+  "cycles": 179,
   "broken": 7,
   "tennis_dead": 0
  },
