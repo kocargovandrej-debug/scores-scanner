@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797794759
+  "last": 1797796541
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -139630,6 +139630,14 @@
       "0:2"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-20T19:55:41Z",
+     "score": "1:3",
+     "sets": [
+      "1:3"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -139671,15 +139679,15 @@
       "gender": "M"
      }
     ],
-    "result_score": "0:2",
+    "result_score": "1:3",
     "result_scores": [
      {
       "type": "1",
-      "value": "0:2"
+      "value": "1:3"
      },
      {
       "type": "FT",
-      "value": "0:2"
+      "value": "1:3"
      }
     ],
     "slug": "20-12-2026-calgary-wranglers-abbotsford-canucks",
@@ -139709,12 +139717,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
     },
     "status": {
-     "code": 1,
-     "name": "1-ый период"
+     "code": 30,
+     "name": "Перерыв"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "480",
+    "minute": null,
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": false,
@@ -139724,15 +139732,15 @@
      "total": [
       {
        "type": "shots_on_target",
-       "teamA": 4,
-       "teamB": 6
+       "teamA": 8,
+       "teamB": 9
       }
      ],
      "set1": [
       {
        "type": "shots_on_target",
-       "teamA": 4,
-       "teamB": 6
+       "teamA": 8,
+       "teamB": 9
       }
      ]
     }
@@ -140205,6 +140213,693 @@
      "set1": []
     }
    }
+  },
+  "ts_6ypq3kt7261gmd7": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Дюкейн Дьюкс - Ниагара Пёрпл Иглз",
+   "first_seen": "2026-12-20T19:55:41Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T19:55:41Z",
+     "score": "30:35",
+     "sets": [
+      "30:35"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3kt7261gmd7",
+    "match_date": "2026-12-20T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "86782",
+      "slug": "duquesne-dukes-24",
+      "name": "Дюкейн Дьюкс",
+      "short_name": "Дюкейн",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/792/4c2/d53620844b568993d1f838d105e6776451.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "86854",
+      "slug": "niagara-purple-eagles-53945",
+      "name": "Ниагара Пёрпл Иглз",
+      "short_name": "Ниагара",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/390/903/0c7cf36094e9a8903a6c4c9b56e7ec1df7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "30:35",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "30:35"
+     },
+     {
+      "type": "FT",
+      "value": "30:35"
+     }
+    ],
+    "slug": "20-12-2026-duquesne-dukes-niagara-purple-eagles",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 9
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_2y8m42teog57ql0": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Jan Oleksik - Радомир Бенеш",
+   "first_seen": "2026-12-20T19:55:41Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T19:55:41Z",
+     "score": "1:1",
+     "sets": [
+      "8:11",
+      "11:7",
+      "8:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m42teog57ql0",
+    "match_date": "2026-12-20T19:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_y0or53tl33ddmwz",
+      "slug": "jan-oleksik",
+      "name": "Jan Oleksik",
+      "short_name": "J.Oleksik",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_6ypq3jtj604rd7o",
+      "slug": "benesz-radomir",
+      "name": "Радомир Бенеш",
+      "short_name": "Бенеш",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     },
+     {
+      "type": "3",
+      "value": "8:5"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "20-12-2026-jan-oleksik-radomir-benesz",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_vjxm8xt5zn98q6o": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Роберт Моррис Колониалс - Вермонт Кэтамаунтс",
+   "first_seen": "2026-12-20T19:55:41Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T19:55:41Z",
+     "score": "26:29",
+     "sets": [
+      "26:29"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm8xt5zn98q6o",
+    "match_date": "2026-12-20T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "34657",
+      "slug": "robert-morris-colonials",
+      "name": "Роберт Моррис Колониалс",
+      "short_name": "Роберт Моррис",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/59a/fad/1c8e3ae02c33ef1baab2b2d16e505b91cc.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "41221",
+      "slug": "vermont-122390",
+      "name": "Вермонт Кэтамаунтс",
+      "short_name": "Вермонт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/d73/884/39c1704b7b3ae93f273eef94e73d23b0de.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "26:29",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "26:29"
+     },
+     {
+      "type": "FT",
+      "value": "26:29"
+     }
+    ],
+    "slug": "20-12-2026-robert-morris-colonials-vermont-catamounts",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 7
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_jw2r02t6oo9yqz8": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Миннесота Голден Гоферс - Алкорн Стэйт Брейвс",
+   "first_seen": "2026-12-20T19:55:41Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T19:55:41Z",
+     "score": "52:27",
+     "sets": [
+      "52:27"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_jw2r02t6oo9yqz8",
+    "match_date": "2026-12-20T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "34617",
+      "slug": "minnesota-91095",
+      "name": "Миннесота Голден Гоферс",
+      "short_name": "Миннесота Голден Гоферс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ca5/571/89aa626be2ac1986eab0ac6e22d1403ee3.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "86864",
+      "slug": "alcorn-state-braves-868",
+      "name": "Алкорн Стэйт Брейвс",
+      "short_name": "Алкорн Стэйт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/dad/9d0/dbb793ee202a78d5a03d0d6aed8ab770db.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "52:27",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "52:27"
+     },
+     {
+      "type": "FT",
+      "value": "52:27"
+     }
+    ],
+    "slug": "20-12-2026-minnesota-golden-gophers-alcorn-state-braves",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 5
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_vjxm8xt5z1kgq6o": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Норт Дакота Стэйт Байсон - Айдахо Стэйт Бенгалс",
+   "first_seen": "2026-12-20T19:55:41Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T19:55:41Z",
+     "score": "42:28",
+     "sets": [
+      "42:28"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm8xt5z1kgq6o",
+    "match_date": "2026-12-20T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "34635",
+      "slug": "north-dakota-state-bison",
+      "name": "Норт Дакота Стэйт Байсон",
+      "short_name": "Норт Дакота Стэйт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9e8/c4e/17b01daaceafd4d1521fcd6bc731edb27b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "86836",
+      "slug": "idaho-state-bengals",
+      "name": "Айдахо Стэйт Бенгалс",
+      "short_name": "Айдахо Стэйт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/7ff/c4f/88feb5f0aa1016e0e61a88cc06fe223791.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "42:28",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "42:28"
+     },
+     {
+      "type": "FT",
+      "value": "42:28"
+     }
+    ],
+    "slug": "20-12-2026-north-dakota-state-bison-idaho-state-bengals",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 7
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_ednm9kt2j808ryo": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Фордхэм Рэмс - Сентрал Коннектикут Блю Девилс",
+   "first_seen": "2026-12-20T19:55:41Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T19:55:41Z",
+     "score": "27:20",
+     "sets": [
+      "27:20"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm9kt2j808ryo",
+    "match_date": "2026-12-20T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "86850",
+      "slug": "fordham-rams-2109",
+      "name": "Фордхэм Рэмс",
+      "short_name": "Фордхэм",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/141/e53/973fc68b5cc6399d650380b7a8d11c41af.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "101895",
+      "slug": "central-connecticut-state-50984",
+      "name": "Сентрал Коннектикут Блю Девилс",
+      "short_name": "Сентрал Коннектикут",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/48b/f8f/921da5a3fbaf1b9da0cebc547621199eec.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "27:20",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "27:20"
+     },
+     {
+      "type": "FT",
+      "value": "27:20"
+     }
+    ],
+    "slug": "20-12-2026-fordham-rams-central-connecticut-state-blue-devils",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "00:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 4
+      }
+     ],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -140232,7 +140927,8 @@
   "ts_965mk8t26j1km1g|20526a02a2e82d91cba45c8a797d8b09": 1797730677,
   "ts_y0or5gtz2v61qwz|9c9b8b38fd48527a42fca9d934f66c13": 1797735046,
   "ts_x7lm7phj6kz2m2w|428c7f05d6319c7a59ddf7326a9cfe73": 1797757428,
-  "ts_l7oqd4t85v69q51|cdd7315a854672019138dcbfed8aff58": 1797792380
+  "ts_l7oqd4t85v69q51|cdd7315a854672019138dcbfed8aff58": 1797792380,
+  "ts_vjxm8xt5zn98q6o|5e388ff249b8aae6c2300b51597bef4c": 1797796544
  },
  "prev_odd": {
   "ts_23xmv1tpn749mg8|7b7fbc4060d11a2ddb1c0415e5b6eaf4": 1.64,
@@ -140298,18 +140994,21 @@
   "ts_x7lm7phj6kz2m2w|751ec6dfe95e697f6c7e814b7e8fb439": 1.78,
   "ts_x7lm7phj6kz2m2w|ab58d7833adf938d1ec19f0bb3912fc7": 1.64,
   "ts_l7oqd4t85v69q51|cdd7315a854672019138dcbfed8aff58": 1.84,
-  "ts_23xmv1tpn754mg8|227a1818eb424eeda37823539b94adac": 1.72
+  "ts_23xmv1tpn754mg8|227a1818eb424eeda37823539b94adac": 1.72,
+  "ts_vjxm8xt5zn98q6o|5e388ff249b8aae6c2300b51597bef4c": 1.87,
+  "ts_vjxm8xt5z1kgq6o|6d5bdfcca249201ace686653e1c3c015": 1.95,
+  "ts_ednm9kt2j808ryo|0a5be8cc37fa2201478087902b9a97cd": 1.89
  },
  "stats": {
   "alive": 7,
-  "dead": 1683,
-  "other": 57,
+  "dead": 1698,
+  "other": 60,
   "fulfilled": 31,
-  "late": 226,
+  "late": 227,
   "ghost": 96,
   "verify_ok": 0,
-  "verify_fail": 50,
-  "cycles": 188,
+  "verify_fail": 53,
+  "cycles": 189,
   "broken": 7,
   "tennis_dead": 0
  },
@@ -140460,6 +141159,18 @@
   },
   "ts_23xmv1tpn754mg8": {
    "ts": 1797792378,
+   "facts": null
+  },
+  "ts_vjxm8xt5zn98q6o": {
+   "ts": 1797796541,
+   "facts": null
+  },
+  "ts_vjxm8xt5z1kgq6o": {
+   "ts": 1797796542,
+   "facts": null
+  },
+  "ts_ednm9kt2j808ryo": {
+   "ts": 1797796542,
    "facts": null
   }
  }
