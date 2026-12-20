@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797773586
+  "last": 1797776708
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -134844,6 +134844,220 @@
      "set1": []
     }
    }
+  },
+  "gs_5_2657671": {
+   "sport": "tennis",
+   "league": "ITF Доминикана W50 Пунта-Кана 3",
+   "teams": "Ксения Ефремова - София Джонсон",
+   "first_seen": "2026-12-20T14:25:08Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T14:25:08Z",
+     "score": "0:1",
+     "sets": [
+      "3:6",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "gs_5_2657671",
+    "match_date": "2026-12-20T13:40:00.000000Z",
+    "teams": [
+     {
+      "id": "1080692",
+      "slug": "efremova-ksenia",
+      "name": "Ксения Ефремова",
+      "short_name": "Ефремова",
+      "country": {
+       "slug": "france",
+       "name": "Франция",
+       "name_gen_ru": "Франции",
+       "iso": "FRA",
+       "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/8fe/5d9/20174b97e3df396ef95d4826bb697d0932.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "738983",
+      "slug": "sofia-johnson",
+      "name": "София Джонсон",
+      "short_name": "Джонсон",
+      "country": {
+       "slug": "england",
+       "name": "Великобритания",
+       "name_gen_ru": "Великобритании",
+       "iso": "GBR",
+       "logo": "https://static.scores24.live/upload/country/origin/6b5/17b/7b8dd37dab1edf459b7a31c8df0bd4cb7f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ad1/815/0292d2947e0463cff91df561538d2bde04.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "3:6"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "20-12-2026-k-efremova-s-johnson",
+    "sport_slug": "tennis",
+    "league_slug": "itf-w50-punta-cana-3-dominican-republic-women-singles",
+    "unique_tournament_name": "ITF Доминикана W50 Пунта-Кана 3",
+    "unique_tournament": {
+     "name": "ITF Доминикана W50 Пунта-Кана 3",
+     "short_name": "ITF Доминикана W50 Пунта-Кана 3",
+     "slug": "itf-w50-punta-cana-3-dominican-republic-women-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/efa/18d/d4be97707a5402ec67b6de52ec7f2b9874.webp",
+     "surface": "red_clay",
+     "isActual": false,
+     "country": {
+      "slug": "itf-women-singles",
+      "name": "ITF женщины",
+      "iso": "T_ITWS"
+     }
+    },
+    "country": {
+     "slug": "itf-women-singles",
+     "name": "ITF женщины",
+     "iso": "T_ITWS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13624956": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Франтайск Щмидтмаир - Йозеф Ганачек",
+   "first_seen": "2026-12-20T14:25:08Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T14:25:08Z",
+     "score": "1:0",
+     "sets": [
+      "11:8",
+      "8:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13624956",
+    "match_date": "2026-12-20T14:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_695439",
+      "slug": "frantisek-schmidtmayer",
+      "name": "Франтайск Щмидтмаир",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1122807",
+      "slug": "josef-hanacek",
+      "name": "Йозеф Ганачек",
+      "short_name": "Ганачек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "8:10"
+     }
+    ],
+    "slug": "20-12-2026-frantisek-schmidtmayer-josef-hanacek",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -134938,14 +135152,14 @@
  },
  "stats": {
   "alive": 7,
-  "dead": 1581,
+  "dead": 1593,
   "other": 55,
   "fulfilled": 28,
-  "late": 202,
-  "ghost": 92,
+  "late": 209,
+  "ghost": 93,
   "verify_ok": 0,
   "verify_fail": 48,
-  "cycles": 180,
+  "cycles": 181,
   "broken": 7,
   "tennis_dead": 0
  },
