@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797759360
+  "last": 1797761286
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -130306,6 +130306,1005 @@
      "set1": []
     }
    }
+  },
+  "ts_l5erg0t71v99q8k": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Збынек Зиентек - David Isa",
+   "first_seen": "2026-12-20T10:08:06Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T10:08:06Z",
+     "score": "1:0",
+     "sets": [
+      "14:12",
+      "6:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5erg0t71v99q8k",
+    "match_date": "2026-12-20T10:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_x7lm7wt64lpq2wd",
+      "slug": "zientek-zbynek",
+      "name": "Збынек Зиентек",
+      "short_name": "Зиентек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_n54qlgt2kwdlrvy",
+      "slug": "david-isa",
+      "name": "David Isa",
+      "short_name": "D.Isa",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "14:12"
+     },
+     {
+      "type": "2",
+      "value": "6:3"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "20-12-2026-zbynek-zientek-david-isa",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13624576": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Дмитро Кузменко - Максим Губенко",
+   "first_seen": "2026-12-20T10:08:06Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T10:08:06Z",
+     "score": "1:0",
+     "sets": [
+      "11:9",
+      "8:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13624576",
+    "match_date": "2026-12-20T10:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_594901",
+      "slug": "dmitro-kuzmenko",
+      "name": "Дмитро Кузменко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_712999",
+      "slug": "maksym-hubenko",
+      "name": "Максим Губенко",
+      "short_name": "Губенко",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "8:7"
+     }
+    ],
+    "slug": "20-12-2026-dmitro-kuzmenko-maksym-hubenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_pxwrxet04919qyk": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Йонас Кулвейт - Якуб Дворак",
+   "first_seen": "2026-12-20T10:08:06Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T10:08:06Z",
+     "score": "2:0",
+     "sets": [
+      "11:8",
+      "11:7",
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrxet04919qyk",
+    "match_date": "2026-12-20T09:55:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_x7lm7wt24opq2wd",
+      "slug": "jonas-kulveit--1",
+      "name": "Йонас Кулвейт",
+      "short_name": "Кулвейт",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "964963",
+      "slug": "jakub-dvorak",
+      "name": "Якуб Дворак",
+      "short_name": "Дворак",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     },
+     {
+      "type": "3",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "20-12-2026-jonas-kulveit-jakub-dvorak",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13624388": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Владимир Коробко - Серхии Прус",
+   "first_seen": "2026-12-20T10:08:06Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T10:08:06Z",
+     "score": "1:1",
+     "sets": [
+      "13:11",
+      "4:11",
+      "8:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13624388",
+    "match_date": "2026-12-20T09:55:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_377353",
+      "slug": "volodymyr-korobko-4",
+      "name": "Владимир Коробко",
+      "short_name": "Коробко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_377084",
+      "slug": "serhii-prus",
+      "name": "Серхии Прус",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "13:11"
+     },
+     {
+      "type": "2",
+      "value": "4:11"
+     },
+     {
+      "type": "3",
+      "value": "8:2"
+     }
+    ],
+    "slug": "20-12-2026-volodymyr-korobko-serhii-prus",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_8yomovtgwl30q0j": {
+   "sport": "basketball",
+   "league": "П.Лига+",
+   "teams": "Фубон Бравес - Тайнань Гостхоукс",
+   "first_seen": "2026-12-20T10:08:06Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T10:08:06Z",
+     "score": "58:49",
+     "sets": [
+      "29:21",
+      "29:28"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomovtgwl30q0j",
+    "match_date": "2026-12-20T09:00:00.000000Z",
+    "teams": [
+     {
+      "id": "379364",
+      "slug": "fubon-braves",
+      "name": "Фубон Бравес",
+      "short_name": "Fubon Braves",
+      "country": {
+       "slug": "chinese-taipei-2",
+       "name": "Тайвань",
+       "name_gen_ru": "Тайваня",
+       "iso": "TPE",
+       "logo": "https://static.scores24.live/upload/country/origin/76b/5de/7f5f0124b8f46f79b1c63e7682f8bd3c6f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6f1/6e0/1869d232dcbb2eb5f858150799c4374005.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "953861",
+      "slug": "tainan-tsg-ghosthawks",
+      "name": "Тайнань Гостхоукс",
+      "country": {
+       "slug": "chinese-taipei-2",
+       "name": "Тайвань",
+       "name_gen_ru": "Тайваня",
+       "iso": "TPE",
+       "logo": "https://static.scores24.live/upload/country/origin/76b/5de/7f5f0124b8f46f79b1c63e7682f8bd3c6f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/602/5ef/7ae3761ae7e837f1795251f2d258c0382b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "58:49",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "29:21"
+     },
+     {
+      "type": "2",
+      "value": "29:28"
+     },
+     {
+      "type": "FT",
+      "value": "58:49"
+     }
+    ],
+    "slug": "20-12-2026-fubon-braves-tainan-tsg-ghosthawks",
+    "sport_slug": "basketball",
+    "league_slug": "p-league-1",
+    "unique_tournament_name": "П.Лига+",
+    "unique_tournament": {
+     "name": "П.Лига+",
+     "short_name": "",
+     "slug": "p-league-1",
+     "logo": "https://static.scores24.live/static/bk/froala/5cb/a10/4a7190b23b14cac9275983e7dfbbb63b1b.png",
+     "country": {
+      "slug": "chinese-taipei-2",
+      "name": "Тайвань",
+      "name_gen_ru": "Тайваня",
+      "iso": "TPE"
+     }
+    },
+    "country": {
+     "slug": "chinese-taipei-2",
+     "name": "Тайвань",
+     "name_gen_ru": "Тайваня",
+     "iso": "TPE"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "12:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 14
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_y39mp4t02vxymoj": {
+   "sport": "basketball",
+   "league": "ТПБЛ",
+   "teams": "Таоюань Клаудед Леопард - Тайбэй Тайшин Марс",
+   "first_seen": "2026-12-20T10:08:06Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T10:08:06Z",
+     "score": "47:54",
+     "sets": [
+      "21:29",
+      "26:25"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mp4t02vxymoj",
+    "match_date": "2026-12-20T09:00:00.000000Z",
+    "teams": [
+     {
+      "id": "879999",
+      "slug": "taoyuan-clouded-leopard",
+      "name": "Таоюань Клаудед Леопард",
+      "country": {
+       "slug": "chinese-taipei-2",
+       "name": "Тайвань",
+       "name_gen_ru": "Тайваня",
+       "iso": "TPE",
+       "logo": "https://static.scores24.live/upload/country/origin/76b/5de/7f5f0124b8f46f79b1c63e7682f8bd3c6f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/d67/13f/c65170e1b066bdae534663f18271e15ffc.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1058513",
+      "slug": "taipei-taishin-mars",
+      "name": "Тайбэй Тайшин Марс",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a9d/050/4c7a124244f31ec9204b9037cf46a76ed0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "47:54",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "21:29"
+     },
+     {
+      "type": "2",
+      "value": "26:25"
+     },
+     {
+      "type": "FT",
+      "value": "47:54"
+     }
+    ],
+    "slug": "20-12-2026-taoyuan-clouded-leopard-taipei-taishin-mars",
+    "sport_slug": "basketball",
+    "league_slug": "tpbl-1",
+    "unique_tournament_name": "ТПБЛ",
+    "unique_tournament": {
+     "name": "ТПБЛ",
+     "short_name": "",
+     "slug": "tpbl-1",
+     "isActual": true,
+     "country": {
+      "slug": "chinese-taipei-2",
+      "name": "Тайвань",
+      "iso": "TPE"
+     }
+    },
+    "country": {
+     "slug": "chinese-taipei-2",
+     "name": "Тайвань",
+     "iso": "TPE"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "12:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "77999228": {
+   "sport": "tennis",
+   "league": "UTR Оломоуц W03",
+   "teams": "Линда Севчикова - Адéла Кроисовá",
+   "first_seen": "2026-12-20T10:08:06Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T10:08:06Z",
+     "score": "0:1",
+     "sets": [
+      "3:6",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77999228",
+    "match_date": "2026-12-20T09:20:00.000000Z",
+    "teams": [
+     {
+      "id": "286451",
+      "slug": "sevcikova-linda",
+      "name": "Линда Севчикова",
+      "short_name": "Севчикова",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "835918",
+      "slug": "ad-la-kroisov--1",
+      "name": "Адéла Кроисовá",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "3:6"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "20-12-2026-sevcikova-linda-kroisova-adela",
+    "sport_slug": "tennis",
+    "league_slug": "utr-olomouc-w03",
+    "unique_tournament_name": "UTR Оломоуц W03",
+    "unique_tournament": {
+     "name": "UTR Оломоуц W03",
+     "short_name": "",
+     "slug": "utr-olomouc-w03",
+     "sport_slug": "tennis",
+     "surface": "carpet_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "40",
+     "away_score": "A"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_3glrwyt38gpeqdy": {
+   "sport": "basketball",
+   "league": "Б-Лига",
+   "teams": "Рюкю Голден Кингз Окинава - Кобе Сторкс",
+   "first_seen": "2026-12-20T10:08:06Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T10:08:06Z",
+     "score": "34:28",
+     "sets": [
+      "18:14",
+      "16:14"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwyt38gpeqdy",
+    "match_date": "2026-12-20T09:05:00.000000Z",
+    "teams": [
+     {
+      "id": "124608",
+      "slug": "ryukyu-golden-kings-okinawa",
+      "name": "Рюкю Голден Кингз Окинава",
+      "short_name": "Рюкю Голден Кингз Окинава",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/bd5/3d0/2549a3cd6294d167330b37ec76b7dd54ec.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_jw2r02tnog0qz84",
+      "slug": "kobe-storks-21",
+      "name": "Кобе Сторкс",
+      "short_name": "Кобе Сторкс",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/5afe612c32412250878ab65ae82e4c3b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "34:28",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "18:14"
+     },
+     {
+      "type": "2",
+      "value": "16:14"
+     },
+     {
+      "type": "FT",
+      "value": "34:28"
+     }
+    ],
+    "slug": "20-12-2026-ryukyu-golden-kings-okinawa-kobe-storks",
+    "sport_slug": "basketball",
+    "league_slug": "japan-b-league-",
+    "unique_tournament_name": "Б-Лига",
+    "unique_tournament": {
+     "name": "Б-Лига",
+     "short_name": "Б-Лига",
+     "slug": "japan-b-league-",
+     "logo": "https://static.scores24.live/upload/tournament/origin/624/1f3/a205516f86feeaee7f83300c5843c9d07d.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "japan",
+      "name": "Япония",
+      "iso": "JPN"
+     }
+    },
+    "country": {
+     "slug": "japan",
+     "name": "Япония",
+     "iso": "JPN"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 3,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ba_13624827": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Андрей Котяш - Серхии Соломко",
+   "first_seen": "2026-12-20T10:08:06Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T10:08:06Z",
+     "score": "2:1",
+     "sets": [
+      "1:11",
+      "11:5",
+      "11:9",
+      "11:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13624827",
+    "match_date": "2026-12-20T09:50:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1109277",
+      "slug": "andrii-kotiash",
+      "name": "Андрей Котяш",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_326136",
+      "slug": "serhii-solomko-3",
+      "name": "Серхии Соломко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:11"
+     },
+     {
+      "type": "2",
+      "value": "11:5"
+     },
+     {
+      "type": "3",
+      "value": "11:9"
+     },
+     {
+      "type": "4",
+      "value": "11:5"
+     }
+    ],
+    "slug": "20-12-2026-andrii-kotiash-serhii-solomko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -130400,14 +131399,14 @@
  },
  "stats": {
   "alive": 7,
-  "dead": 1518,
+  "dead": 1528,
   "other": 55,
   "fulfilled": 24,
   "late": 195,
   "ghost": 91,
   "verify_ok": 0,
   "verify_fail": 48,
-  "cycles": 173,
+  "cycles": 174,
   "broken": 7,
   "tennis_dead": 0
  },
