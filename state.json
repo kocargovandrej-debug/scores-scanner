@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797784075
+  "last": 1797787498
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -136719,6 +136719,576 @@
      ]
     }
    }
+  },
+  "ts_318q6wb3kn6vmo9": {
+   "sport": "ice-hockey",
+   "league": "Польская хоккейная лига",
+   "teams": "Комарх Краковия - Заглебье Сосновец",
+   "first_seen": "2026-12-20T17:24:58Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T17:24:58Z",
+     "score": "3:2",
+     "sets": [
+      "2:0",
+      "1:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6wb3kn6vmo9",
+    "match_date": "2026-12-20T16:00:00.000000Z",
+    "teams": [
+     {
+      "id": "5603",
+      "slug": "comarch-cracovia",
+      "name": "Комарх Краковия",
+      "short_name": "Краковия",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/cd4/b08/5c3365f0e6ab790725a7a78e63c28a9feb.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3957",
+      "slug": "kh-zaglebie-sosnowiec",
+      "name": "Заглебье Сосновец",
+      "short_name": "Заглебье",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c93/a99/814b835019b75a305defa41a768ac605b4.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "3:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:0"
+     },
+     {
+      "type": "2",
+      "value": "1:2"
+     },
+     {
+      "type": "FT",
+      "value": "3:2"
+     }
+    ],
+    "slug": "20-12-2026-comarch-cracovia-kh-zaglebie-sosnowiec",
+    "sport_slug": "ice-hockey",
+    "league_slug": "poland-ekstraliga",
+    "unique_tournament_name": "Польская хоккейная лига",
+    "unique_tournament": {
+     "name": "Польская хоккейная лига",
+     "short_name": "Польская хоккейная лига",
+     "slug": "poland-ekstraliga",
+     "logo": "https://static.scores24.live/static/bk/froala/5ea/959/2ffe1dba8d14242bcaa1e0634d49d7c4bf.webp",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "poland",
+      "name": "Польша",
+      "iso": "POL"
+     }
+    },
+    "country": {
+     "slug": "poland",
+     "name": "Польша",
+     "iso": "POL"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 14,
+       "teamB": 21
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 8,
+       "teamB": 10
+      }
+     ]
+    }
+   }
+  },
+  "72765046": {
+   "sport": "volleyball",
+   "league": "Плюс Лига",
+   "teams": "Ресовия Жешув - Ястшембе Барком",
+   "first_seen": "2026-12-20T17:24:58Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T17:24:58Z",
+     "score": "1:0",
+     "sets": [
+      "25:16"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "72765046",
+    "match_date": "2026-12-20T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "38864",
+      "slug": "asseco-resovia-rzeszow",
+      "name": "Ресовия Жешув",
+      "short_name": "Ресовия",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/aed/6e4/e46522de692642af7a67bb4a1936660430.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "233504",
+      "slug": "barkom-kazhany-lviv",
+      "name": "Ястшембе Барком",
+      "short_name": "Ястшембе Барком",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/52a/9f8/db2063498fc07d54cae56cde219d609f99.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "25:16"
+     }
+    ],
+    "slug": "19-12-2026-resovia-rzeszow-barkom-kazhany-lviv",
+    "sport_slug": "volleyball",
+    "league_slug": "poland-liga-siatkowki",
+    "unique_tournament_name": "Плюс Лига",
+    "unique_tournament": {
+     "name": "Плюс Лига",
+     "short_name": "Плюс Лига, мужчины",
+     "slug": "poland-liga-siatkowki",
+     "sport_slug": "volleyball",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "poland",
+      "name": "Польша",
+      "iso": "POL"
+     }
+    },
+    "country": {
+     "slug": "poland",
+     "name": "Польша",
+     "iso": "POL",
+     "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": [],
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_ednm97tpnzpvqyo": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Ян Бенак - Марек Кулишек",
+   "first_seen": "2026-12-20T17:24:58Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T17:24:58Z",
+     "score": "1:0",
+     "sets": [
+      "11:3",
+      "7:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm97tpnzpvqyo",
+    "match_date": "2026-12-20T17:20:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_y39mpptx1womojx",
+      "slug": "benak-jan",
+      "name": "Ян Бенак",
+      "short_name": "Бенак",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "738553",
+      "slug": "marek-kulisek",
+      "name": "Марек Кулишек",
+      "short_name": "Кулишек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:3"
+     },
+     {
+      "type": "2",
+      "value": "7:4"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "20-12-2026-jan-benak-marek-kulisek",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_dj2ry7tewoy0r1z": {
+   "sport": "basketball",
+   "league": "А1 Женская Лига",
+   "teams": "Брод На Сави (Ж) - Задар Плюс (Ж)",
+   "first_seen": "2026-12-20T17:24:58Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T17:24:58Z",
+     "score": "40:16",
+     "sets": [
+      "34:16",
+      "6:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dj2ry7tewoy0r1z",
+    "match_date": "2026-12-20T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_2y8m4pt3820ml07",
+      "slug": "brod-na-savi-women-34",
+      "name": "Брод На Сави (Ж)",
+      "short_name": "Брод На Сави (Ж)",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/68693526f7e147e0bb14f4345d7b8e58.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "25740",
+      "slug": "zkk-zadar",
+      "name": "Задар Плюс (Ж)",
+      "country": {
+       "slug": "croatia",
+       "name": "Хорватия",
+       "name_gen_ru": "Хорватии",
+       "iso": "HRV",
+       "logo": "https://static.scores24.live/upload/country/origin/b56/df6/03afaaae501f775f7612707e97a602dc12.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f33/7d0/f24a52f5ec97e70221f27ceb94a9f56fec.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "40:16",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "34:16"
+     },
+     {
+      "type": "2",
+      "value": "6:0"
+     },
+     {
+      "type": "FT",
+      "value": "40:16"
+     }
+    ],
+    "slug": "20-12-2026-brod-na-savi-women-zadar-plus-women",
+    "sport_slug": "basketball",
+    "league_slug": "croatia-a1-liga-women",
+    "unique_tournament_name": "А1 Женская Лига",
+    "unique_tournament": {
+     "name": "А1 Женская Лига",
+     "short_name": "А1 лига",
+     "slug": "croatia-a1-liga-women",
+     "logo": "https://static.scores24.live/upload/tournament/origin/d4b/948/624010d7a6633ee91b6402546bced976ea.png",
+     "level": 2,
+     "country": {
+      "slug": "croatia",
+      "name": "Хорватия",
+      "iso": "HRV"
+     }
+    },
+    "country": {
+     "slug": "croatia",
+     "name": "Хорватия",
+     "iso": "HRV"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "08:40",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 7
+      }
+     ]
+    }
+   }
+  },
+  "ts_8yomovtgwp7pq0j": {
+   "sport": "basketball",
+   "league": "Национальная Лига А",
+   "teams": "ЕС Радес - Клуб Африкан",
+   "first_seen": "2026-12-20T17:24:58Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T17:24:58Z",
+     "score": "8:31",
+     "sets": [
+      "8:25",
+      "0:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomovtgwp7pq0j",
+    "match_date": "2026-12-20T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "201003",
+      "slug": "etoile-sportive-rades",
+      "name": "ЕС Радес",
+      "short_name": "Радес",
+      "country": {
+       "slug": "tunisia",
+       "name": "Тунис",
+       "name_gen_ru": "Туниса",
+       "iso": "TUN",
+       "logo": "https://static.scores24.live/upload/country/origin/237/9fc/d081cb1f0f7cb37c1ca9e025f823e37ca5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/fd6/93e/c6b128d4903c87bcc759b283765293adf2.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "418303",
+      "slug": "club-africain-11987",
+      "name": "Клуб Африкан",
+      "short_name": "",
+      "country": {
+       "slug": "tunisia",
+       "name": "Тунис",
+       "name_gen_ru": "Туниса",
+       "iso": "TUN",
+       "logo": "https://static.scores24.live/upload/country/origin/237/9fc/d081cb1f0f7cb37c1ca9e025f823e37ca5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/036/0c5/f371c23c542c57b1f6b01eb79f2a8fcd6e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "8:31",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:25"
+     },
+     {
+      "type": "2",
+      "value": "0:6"
+     },
+     {
+      "type": "FT",
+      "value": "8:31"
+     }
+    ],
+    "slug": "20-12-2026-es-rades-club-africain",
+    "sport_slug": "basketball",
+    "league_slug": "national-a-league-3",
+    "unique_tournament_name": "Национальная Лига А",
+    "unique_tournament": {
+     "name": "Национальная Лига А",
+     "short_name": "Национальная Лига А",
+     "slug": "national-a-league-3",
+     "logo": "https://static.scores24.live/upload/tournament/origin/e77/34b/957a621c5ae2526a965055fb4749ef15a3.png",
+     "isActual": false,
+     "country": {
+      "slug": "tunisia",
+      "name": "Тунис",
+      "name_gen_ru": "Туниса",
+      "iso": "TUN"
+     }
+    },
+    "country": {
+     "slug": "tunisia",
+     "name": "Тунис",
+     "name_gen_ru": "Туниса",
+     "iso": "TUN"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "08:24",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -136813,14 +137383,14 @@
  },
  "stats": {
   "alive": 7,
-  "dead": 1619,
+  "dead": 1633,
   "other": 55,
   "fulfilled": 31,
-  "late": 212,
+  "late": 219,
   "ghost": 94,
   "verify_ok": 0,
   "verify_fail": 48,
-  "cycles": 184,
+  "cycles": 185,
   "broken": 7,
   "tennis_dead": 0
  },
