@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797757426
+  "last": 1797759360
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -129665,6 +129665,647 @@
      "set1": []
     }
    }
+  },
+  "ts_1l4rj0td76poq7v": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Томас Постелт - Либор Прикаский",
+   "first_seen": "2026-12-20T09:36:00Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T09:36:00Z",
+     "score": "1:0",
+     "sets": [
+      "14:12",
+      "1:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_1l4rj0td76poq7v",
+    "match_date": "2026-12-20T09:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_387783",
+      "slug": "tomas-postelt-4",
+      "name": "Томас Постелт",
+      "short_name": "Постелт",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_23xmvet3kd9dqg8",
+      "slug": "prikasky-libor",
+      "name": "Либор Прикаский",
+      "short_name": "Прикаский",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "14:12"
+     },
+     {
+      "type": "2",
+      "value": "1:2"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "20-12-2026-tomas-postelt-libor-prikasky",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_jw2r0ltgzlz0rz8": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Филип Зурек - David Isa",
+   "first_seen": "2026-12-20T09:36:00Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T09:36:00Z",
+     "score": "2:0",
+     "sets": [
+      "11:3",
+      "11:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_jw2r0ltgzlz0rz8",
+    "match_date": "2026-12-20T09:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_6ypq3jt0wn6ord7",
+      "slug": "filip-zurek",
+      "name": "Филип Зурек",
+      "short_name": "Зурек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_n54qlgt2kwdlrvy",
+      "slug": "david-isa",
+      "name": "David Isa",
+      "short_name": "D.Isa",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:3"
+     },
+     {
+      "type": "2",
+      "value": "11:3"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "20-12-2026-filip-zurek-isa-david",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13624590": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Евгений Письменный - Роман Резниченко",
+   "first_seen": "2026-12-20T09:36:00Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T09:36:00Z",
+     "score": "1:0",
+     "sets": [
+      "12:10",
+      "8:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13624590",
+    "match_date": "2026-12-20T09:25:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_341318",
+      "slug": "evgeniy-pismenniy-3",
+      "name": "Евгений Письменный",
+      "short_name": "Письменный",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_770067",
+      "slug": "roman-reznychenko",
+      "name": "Роман Резниченко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:10"
+     },
+     {
+      "type": "2",
+      "value": "8:11"
+     }
+    ],
+    "slug": "20-12-2026-evgeniy-pismenniy-roman-reznychenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_1l4rj1bde029r7v": {
+   "sport": "ice-hockey",
+   "league": "ЖХЛ",
+   "teams": "Белые Медведицы (Ж) - Химик Воскресенск (Ж)",
+   "first_seen": "2026-12-20T09:36:00Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T09:36:00Z",
+     "score": "0:1",
+     "sets": [
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_1l4rj1bde029r7v",
+    "match_date": "2026-12-20T09:00:00.000000Z",
+    "teams": [
+     {
+      "id": "388506",
+      "slug": "beliye-medveditsy-chelyabinsk",
+      "name": "Белые Медведицы (Ж)",
+      "short_name": "Белые Медведицы",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/578/df9/9124f24826f0106f6d0bdd79d433f4808d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ts_4jwq2lb4766jr0v",
+      "slug": "khimik-voskresensk-2",
+      "name": "Химик Воскресенск (Ж)",
+      "short_name": "Химик (Ж)",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ca9/1d5/66d3da5e304f480c03343161b9772e4825.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "19-12-2026-beliye-medveditsy-chelyabinsk-w-khimik-voskresensk",
+    "sport_slug": "ice-hockey",
+    "league_slug": "whl-0",
+    "unique_tournament_name": "ЖХЛ",
+    "unique_tournament": {
+     "name": "ЖХЛ",
+     "short_name": "ЖХЛ",
+     "slug": "whl-0",
+     "logo": "https://static.scores24.live/static/bk/froala/1fa/4ef/4b05d8b834f776fe6e066ee0a481860dd5.png",
+     "isActual": false,
+     "country": {
+      "slug": "russia",
+      "name": "Россия",
+      "name_gen_ru": "России",
+      "iso": "RUS",
+      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+     }
+    },
+    "country": {
+     "slug": "russia",
+     "name": "Россия",
+     "name_gen_ru": "России",
+     "iso": "RUS",
+     "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13624443": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Денис Малцев - Микола Слозка",
+   "first_seen": "2026-12-20T09:36:00Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T09:36:00Z",
+     "score": "2:0",
+     "sets": [
+      "11:3",
+      "11:4",
+      "6:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13624443",
+    "match_date": "2026-12-20T09:25:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_661146",
+      "slug": "denys-maltsev",
+      "name": "Денис Малцев",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_655687",
+      "slug": "mykola-slozka",
+      "name": "Микола Слозка",
+      "short_name": "Слозка",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:3"
+     },
+     {
+      "type": "2",
+      "value": "11:4"
+     },
+     {
+      "type": "3",
+      "value": "6:4"
+     }
+    ],
+    "slug": "20-12-2026-denys-maltsev-mykola-slozka",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_3glrwyt3x7o2qdy": {
+   "sport": "basketball",
+   "league": "Азиатская университетская баскетбольная лига",
+   "teams": "Тайюаньский технологический университет - Университет Конкук",
+   "first_seen": "2026-12-20T09:36:00Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T09:36:00Z",
+     "score": "41:35",
+     "sets": [
+      "26:26",
+      "15:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwyt3x7o2qdy",
+    "match_date": "2026-12-20T09:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_8yomovt77gkq0j6",
+      "slug": "taiyuan-university-of-technology",
+      "name": "Тайюаньский технологический университет",
+      "short_name": "TYUT",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/ede39fcee048e6dad7fec3d6fefdd2e1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_jednm9kt1odryox",
+      "slug": "konkuk-university-1",
+      "name": "Университет Конкук",
+      "short_name": "Konkuk University",
+      "country": {
+       "slug": "south-korea",
+       "name": "Южная Корея",
+       "name_gen_ru": "Южной Кореи",
+       "iso": "KOR",
+       "logo": "https://static.scores24.live/upload/country/origin/4f8/5bf/11708087600d95f7c5ddaec09ddb5b37b8.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/f42406e30bed5e40e629b6abb8156392.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "41:35",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "26:26"
+     },
+     {
+      "type": "2",
+      "value": "15:9"
+     },
+     {
+      "type": "FT",
+      "value": "41:35"
+     }
+    ],
+    "slug": "20-12-2026-taiyuan-university-of-technology-konkuk-university",
+    "sport_slug": "basketball",
+    "league_slug": "asian-university-basketball-league",
+    "unique_tournament_name": "Азиатская университетская баскетбольная лига",
+    "unique_tournament": {
+     "name": "Азиатская университетская баскетбольная лига",
+     "short_name": "AUBL",
+     "slug": "asian-university-basketball-league",
+     "logo": "https://static.scores24.live/static/bk/froala/400/5ff/4fd3eb416cbe7c45629e0aa990f12c2451.jpeg",
+     "isActual": false,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD",
+      "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -129759,14 +130400,14 @@
  },
  "stats": {
   "alive": 7,
-  "dead": 1504,
+  "dead": 1518,
   "other": 55,
   "fulfilled": 24,
-  "late": 193,
+  "late": 195,
   "ghost": 91,
   "verify_ok": 0,
   "verify_fail": 48,
-  "cycles": 172,
+  "cycles": 173,
   "broken": 7,
   "tennis_dead": 0
  },
