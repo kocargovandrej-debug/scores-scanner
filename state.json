@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797730675
+  "last": 1797732800
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -121925,6 +121925,14 @@
       "0:1"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-20T02:13:20Z",
+     "score": "1:4",
+     "sets": [
+      "1:4"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -121966,15 +121974,15 @@
       "gender": "M"
      }
     ],
-    "result_score": "0:1",
+    "result_score": "1:4",
     "result_scores": [
      {
       "type": "1",
-      "value": "0:1"
+      "value": "1:4"
      },
      {
       "type": "FT",
-      "value": "0:1"
+      "value": "1:4"
      }
     ],
     "slug": "20-12-2026-allen-americans-rapid-city-rush",
@@ -122002,12 +122010,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
     },
     "status": {
-     "code": 1,
-     "name": "1-ый период"
+     "code": 30,
+     "name": "Перерыв"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "660",
+    "minute": null,
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": false,
@@ -122466,6 +122474,974 @@
      "set1": []
     }
    }
+  },
+  "ts_dn1m15bxj8o8qoe": {
+   "sport": "ice-hockey",
+   "league": "АХЛ",
+   "teams": "Сан-Диего Гуллс - Коачелла Вэлли",
+   "first_seen": "2026-12-20T02:13:20Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T02:13:20Z",
+     "score": "0:1",
+     "sets": [
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dn1m15bxj8o8qoe",
+    "match_date": "2026-12-20T02:00:00.000000Z",
+    "teams": [
+     {
+      "id": "45169",
+      "slug": "san-diego-gulls-9845",
+      "name": "Сан-Диего Гуллс",
+      "short_name": "Сан-Диего",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/72f/d56/f7b62ddb471b98109059b322b6d17415ea.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "923167",
+      "slug": "coachella-valley-firebirds-3",
+      "name": "Коачелла Вэлли",
+      "short_name": "Коачелла",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/aa9/743/c89b22a2a39dde6d6c00149c7343b2f337.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "20-12-2026-san-diego-gulls-coachella-valley-firebirds",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-ahl",
+    "unique_tournament_name": "АХЛ",
+    "unique_tournament": {
+     "name": "АХЛ",
+     "short_name": "АХЛ",
+     "slug": "usa-ahl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/1ee/207/f3f39bbe522a8d2529029023f87597fa62.png",
+     "level": 2,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "900",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 2,
+       "teamB": 1
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 2,
+       "teamB": 1
+      }
+     ]
+    }
+   }
+  },
+  "ts_y39mp4t0l45emoj": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Даллас Маверикс - Чикаго Буллз",
+   "first_seen": "2026-12-20T02:13:20Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T02:13:20Z",
+     "score": "60:45",
+     "sets": [
+      "33:19",
+      "27:26"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mp4t0l45emoj",
+    "match_date": "2026-12-20T01:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3411",
+      "slug": "dallas-mavericks",
+      "name": "Даллас Маверикс",
+      "short_name": "Даллас",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/65a/bdc/73cbabed60bf78445eba8a2894ccd8d365.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3409",
+      "slug": "chicago-bulls",
+      "name": "Чикаго Буллз",
+      "short_name": "Чикаго",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/0c2/fa3/b4e384e8c341e3867825096a5e8ae321f5.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "60:45",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "33:19"
+     },
+     {
+      "type": "2",
+      "value": "27:26"
+     },
+     {
+      "type": "FT",
+      "value": "60:45"
+     }
+    ],
+    "slug": "20-12-2026-dallas-mavericks-chicago-bulls",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "720",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 16
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "77983940": {
+   "sport": "tennis",
+   "league": "UTR PTT Newport Beach Women 30",
+   "teams": "Шахноза Хатамова - Полина Марахтанова",
+   "first_seen": "2026-12-20T02:13:20Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T02:13:20Z",
+     "score": "0:1",
+     "sets": [
+      "6:7",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77983940",
+    "match_date": "2026-12-20T00:55:00.000000Z",
+    "teams": [
+     {
+      "id": "148242",
+      "slug": "khatamova-shakhnoza",
+      "name": "Шахноза Хатамова",
+      "country": {
+       "slug": "uzbekistan",
+       "name": "Узбекистан",
+       "name_gen_ru": "Узбекистана",
+       "iso": "UZB",
+       "logo": "https://static.scores24.live/upload/country/origin/d34/975/ff421be2b33016cb041881c58b9ea2e43a.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "784800",
+      "slug": "polina-marakhtanova",
+      "name": "Полина Марахтанова",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:7",
+      "away_tiebreak_score": 7,
+      "home_tiebreak_score": 4
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "19-12-2026-khatamova-shakhnoza-marakhtanova-polina",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-newport-beach-women-30-",
+    "unique_tournament_name": "UTR PTT Newport Beach Women 30",
+    "unique_tournament": {
+     "name": "UTR PTT Newport Beach Women 30",
+     "short_name": "",
+     "slug": "utr-ptt-newport-beach-women-30-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "40",
+     "away_score": "40"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_pxwrxet08dxdqyk": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Давид Мютл - Леос Хаврда",
+   "first_seen": "2026-12-20T02:13:20Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T02:13:20Z",
+     "score": "1:1",
+     "sets": [
+      "11:7",
+      "10:12",
+      "1:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrxet08dxdqyk",
+    "match_date": "2026-12-20T02:00:00.000000Z",
+    "teams": [
+     {
+      "id": "828370",
+      "slug": "david-mutl",
+      "name": "Давид Мютл",
+      "short_name": "Мютл",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "902035",
+      "slug": "leos-havrda",
+      "name": "Леос Хаврда",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "10:12"
+     },
+     {
+      "type": "3",
+      "value": "1:6"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "20-12-2026-david-mutl-leos-havrda",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_pxwrx5txkd37qyk": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Орал Робертс Голден Иглз - Сентрал Арканзас Беарс",
+   "first_seen": "2026-12-20T02:13:20Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T02:13:20Z",
+     "score": "59:49",
+     "sets": [
+      "54:41",
+      "5:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrx5txkd37qyk",
+    "match_date": "2026-12-20T01:00:00.000000Z",
+    "teams": [
+     {
+      "id": "101883",
+      "slug": "oral-roberts-golden-eagles",
+      "name": "Орал Робертс Голден Иглз",
+      "short_name": "Орал Робертс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9a5/4d5/a761189b499ebd491138515c439e4b48b4.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "101867",
+      "slug": "central-arkansas-bears-28231",
+      "name": "Сентрал Арканзас Беарс",
+      "short_name": "Сентрал Арканзас",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/477/f54/fbbe920f83f9d00b761ae9f48b7a5e52a6.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "59:49",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "54:41"
+     },
+     {
+      "type": "2",
+      "value": "5:8"
+     },
+     {
+      "type": "FT",
+      "value": "59:49"
+     }
+    ],
+    "slug": "20-12-2026-oral-roberts-golden-eagles-central-arkansas-bears",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "17:01",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 11
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_n54ql7tpolglrvy": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Портленд Пайлотс - Вайоминг Ковбойс",
+   "first_seen": "2026-12-20T02:13:20Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T02:13:20Z",
+     "score": "38:33",
+     "sets": [
+      "26:27",
+      "12:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54ql7tpolglrvy",
+    "match_date": "2026-12-20T01:00:00.000000Z",
+    "teams": [
+     {
+      "id": "87196",
+      "slug": "portland-pilots-570",
+      "name": "Портленд Пайлотс",
+      "short_name": "Портленд Пайлотс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ffc/d5d/51303a1955e1f9635c97ec9fa8a50cf3a6.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "86770",
+      "slug": "wyoming-cowboys-197",
+      "name": "Вайоминг Ковбойс",
+      "short_name": "Вайоминг",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ee3/cd4/6e554dc068a896ee6e8138f20d2b6cb2e3.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "38:33",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "26:27"
+     },
+     {
+      "type": "2",
+      "value": "12:6"
+     },
+     {
+      "type": "FT",
+      "value": "38:33"
+     }
+    ],
+    "slug": "20-12-2026-portland-pilots-wyoming-cowboys",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "15:56",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 7
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_l5erg6bd1zjzq8k": {
+   "sport": "ice-hockey",
+   "league": "НХЛ",
+   "teams": "Миннесота Уайлд - Монреаль Канадиенс",
+   "first_seen": "2026-12-20T02:13:20Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T02:13:20Z",
+     "score": "2:2",
+     "sets": [
+      "0:2",
+      "1:0",
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5erg6bd1zjzq8k",
+    "match_date": "2026-12-20T00:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3689",
+      "slug": "minnesota-wild",
+      "name": "Миннесота Уайлд",
+      "short_name": "Миннесота",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/d20/381/cc588dd8e758ba853a94f9d205024196ce.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3690",
+      "slug": "montreal-canadiens",
+      "name": "Монреаль Канадиенс",
+      "short_name": "Монреаль",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e6c/b20/0034cd5d75916a9c3c6ba1f10698b24c6c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:2"
+     },
+     {
+      "type": "2",
+      "value": "1:0"
+     },
+     {
+      "type": "3",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "2:2"
+     }
+    ],
+    "slug": "19-12-2026-minnesota-wild-montreal-canadiens",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-nhl",
+    "unique_tournament_name": "НХЛ",
+    "unique_tournament": {
+     "name": "НХЛ",
+     "short_name": "НХЛ",
+     "slug": "usa-nhl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/31f/e46/687aeaf91d3be4acbe7381d373f917e476.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 3,
+     "name": "3-ий период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "872",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 36,
+       "teamB": 14
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 16,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "ts_jw2r0ob3zwv8rz8": {
+   "sport": "ice-hockey",
+   "league": "АХЛ",
+   "teams": "Техас Старс - Чикаго Вулвз",
+   "first_seen": "2026-12-20T02:13:20Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T02:13:20Z",
+     "score": "2:2",
+     "sets": [
+      "1:2",
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_jw2r0ob3zwv8rz8",
+    "match_date": "2026-12-20T01:00:00.000000Z",
+    "teams": [
+     {
+      "id": "45185",
+      "slug": "texas-stars-44852",
+      "name": "Техас Старс",
+      "short_name": "Техас ",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/973/d3c/966b48a6a692c878fd2ce8ce025aec2676.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "45159",
+      "slug": "chicago-wolves",
+      "name": "Чикаго Вулвз",
+      "short_name": "Чикаго ",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/113/e86/d60f3e8c48f8036321d00fa665a1dd4bf7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:2"
+     },
+     {
+      "type": "2",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "2:2"
+     }
+    ],
+    "slug": "20-12-2026-texas-stars-chicago-wolves",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-ahl",
+    "unique_tournament_name": "АХЛ",
+    "unique_tournament": {
+     "name": "АХЛ",
+     "short_name": "АХЛ",
+     "slug": "usa-ahl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/1ee/207/f3f39bbe522a8d2529029023f87597fa62.png",
+     "level": 2,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 2,
+     "name": "2-ой период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "780",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 16,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 12,
+       "teamB": 4
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -122553,14 +123529,14 @@
  },
  "stats": {
   "alive": 7,
-  "dead": 1415,
+  "dead": 1422,
   "other": 50,
   "fulfilled": 24,
-  "late": 167,
+  "late": 175,
   "ghost": 91,
   "verify_ok": 0,
   "verify_fail": 43,
-  "cycles": 161,
+  "cycles": 162,
   "broken": 7,
   "tennis_dead": 0
  },
