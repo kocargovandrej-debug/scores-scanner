@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797808832
+  "last": 1797811087
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -144121,6 +144121,16 @@
       "13:14"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-20T23:58:07Z",
+     "score": "46:33",
+     "sets": [
+      "19:13",
+      "13:16",
+      "14:4"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -144160,7 +144170,7 @@
       "gender": "F"
      }
     ],
-    "result_score": "32:27",
+    "result_score": "46:33",
     "result_scores": [
      {
       "type": "1",
@@ -144168,11 +144178,15 @@
      },
      {
       "type": "2",
-      "value": "13:14"
+      "value": "13:16"
+     },
+     {
+      "type": "3",
+      "value": "14:4"
      },
      {
       "type": "FT",
-      "value": "32:27"
+      "value": "46:33"
      }
     ],
     "slug": "20-12-2026-louisville-women-clemson-women",
@@ -144199,12 +144213,12 @@
      "iso": "USA"
     },
     "status": {
-     "code": 30,
-     "name": "Перерыв"
+     "code": 15,
+     "name": "3-я четверть"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "10:00",
+    "minute": "02:20",
     "has_trends": true,
     "has_prediction": false,
     "expected_prediction": false,
@@ -144233,6 +144247,15 @@
      "score": "1:0",
      "sets": [
       "1:0"
+     ],
+     "live": true
+    },
+    {
+     "ts": "2026-12-20T23:58:07Z",
+     "score": "1:1",
+     "sets": [
+      "1:1",
+      "0:0"
      ],
      "live": true
     }
@@ -144276,15 +144299,19 @@
       "gender": "M"
      }
     ],
-    "result_score": "1:0",
+    "result_score": "1:1",
     "result_scores": [
      {
       "type": "1",
-      "value": "1:0"
+      "value": "1:1"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
      },
      {
       "type": "FT",
-      "value": "1:0"
+      "value": "1:1"
      }
     ],
     "slug": "20-12-2026-buffalo-sabres-los-angeles-kings",
@@ -144314,12 +144341,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
     },
     "status": {
-     "code": 1,
-     "name": "1-ый период"
+     "code": 30,
+     "name": "Перерыв"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "815",
+    "minute": null,
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": false,
@@ -144329,15 +144356,15 @@
      "total": [
       {
        "type": "shots_on_target",
-       "teamA": 2,
-       "teamB": 1
+       "teamA": 7,
+       "teamB": 13
       }
      ],
      "set1": [
       {
        "type": "shots_on_target",
-       "teamA": 2,
-       "teamB": 1
+       "teamA": 7,
+       "teamB": 13
       }
      ]
     }
@@ -144793,6 +144820,230 @@
      "set1": []
     }
    }
+  },
+  "ts_4jwq25tz3384q0v": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Колорадо Стэйт Рэмс - Флорида Атлантик Оулс",
+   "first_seen": "2026-12-20T23:58:07Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T23:58:07Z",
+     "score": "25:43",
+     "sets": [
+      "25:43"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq25tz3384q0v",
+    "match_date": "2026-12-20T23:00:00.000000Z",
+    "teams": [
+     {
+      "id": "66372",
+      "slug": "colorado-state-51651",
+      "name": "Колорадо Стэйт Рэмс",
+      "short_name": "Колорадо Стэйт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/140/74a/4ffb5fd2808ef7e7457d6f8cda259dfd03.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "86612",
+      "slug": "florida-owls-3042",
+      "name": "Флорида Атлантик Оулс",
+      "short_name": "Флорида Атлантик",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f43/0e8/ddfcffa4d36e86efeeb5aa68c1c8f1f5a3.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "25:43",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "25:43"
+     },
+     {
+      "type": "FT",
+      "value": "25:43"
+     }
+    ],
+    "slug": "20-12-2026-colorado-state-rams-florida-atlantic-owls",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 5
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_y0or5xbw1ol9mwz": {
+   "sport": "ice-hockey",
+   "league": "Лига Онтарио",
+   "teams": "Ошава Дженералз - Питерборо Питс",
+   "first_seen": "2026-12-20T23:58:07Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T23:58:07Z",
+     "score": "0:0",
+     "sets": [
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or5xbw1ol9mwz",
+    "match_date": "2026-12-20T23:05:00.000000Z",
+    "teams": [
+     {
+      "id": "119598",
+      "slug": "oshawa-generals-64860",
+      "name": "Ошава Дженералз",
+      "short_name": "Ошава",
+      "country": {
+       "slug": "canada",
+       "name": "Канада",
+       "name_gen_ru": "Канады",
+       "iso": "CAN",
+       "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/caa/a62/287de62eecf6973595caaa153dc9cecff8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "119604",
+      "slug": "peterborough-petes-5760",
+      "name": "Питерборо Питс",
+      "short_name": "Питерборо Питс",
+      "country": {
+       "slug": "canada",
+       "name": "Канада",
+       "name_gen_ru": "Канады",
+       "iso": "CAN",
+       "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/7c3/e79/a85c1c7e3524bcdc114ee1bcba90e7b149.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "0:0"
+     }
+    ],
+    "slug": "20-12-2026-oshawa-generals-peterborough-petes",
+    "sport_slug": "ice-hockey",
+    "league_slug": "canada-ohl",
+    "unique_tournament_name": "Лига Онтарио",
+    "unique_tournament": {
+     "name": "Лига Онтарио",
+     "short_name": "Лига Онтарио",
+     "slug": "canada-ohl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/454/691/0e39b6eb94d349c322942f9d72274499a0.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "canada",
+      "name": "Канада",
+      "name_gen_ru": "Канады",
+      "iso": "CAN",
+      "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+     }
+    },
+    "country": {
+     "slug": "canada",
+     "name": "Канада",
+     "name_gen_ru": "Канады",
+     "iso": "CAN",
+     "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -144822,7 +145073,8 @@
   "ts_x7lm7phj6kz2m2w|428c7f05d6319c7a59ddf7326a9cfe73": 1797757428,
   "ts_l7oqd4t85v69q51|cdd7315a854672019138dcbfed8aff58": 1797792380,
   "ts_vjxm8xt5zn98q6o|5e388ff249b8aae6c2300b51597bef4c": 1797796544,
-  "ts_y0or5gtz2vxpqwz|81318cdd10275bf3a5e690772aa1c3c7": 1797804184
+  "ts_y0or5gtz2vxpqwz|81318cdd10275bf3a5e690772aa1c3c7": 1797804184,
+  "ts_4jwq25tz3384q0v|7307d18d591f1e878c49e3f170ce9146": 1797811089
  },
  "prev_odd": {
   "ts_23xmv1tpn749mg8|7b7fbc4060d11a2ddb1c0415e5b6eaf4": 1.64,
@@ -144894,18 +145146,19 @@
   "ts_ednm9kt2j808ryo|0a5be8cc37fa2201478087902b9a97cd": 1.89,
   "ts_y0or5gtz2vxpqwz|81318cdd10275bf3a5e690772aa1c3c7": 1.89,
   "ts_y0or5gtz2vxpqwz|b937b96cae9e06748ec8b8de9bd1086e": 1.81,
-  "ts_pxwrx5txk4ypqyk|ce393d7c41fd41175a6f5c1fe7de917b": 1.72
+  "ts_pxwrx5txk4ypqyk|ce393d7c41fd41175a6f5c1fe7de917b": 1.72,
+  "ts_4jwq25tz3384q0v|7307d18d591f1e878c49e3f170ce9146": 1.87
  },
  "stats": {
-  "alive": 7,
-  "dead": 1736,
+  "alive": 8,
+  "dead": 1743,
   "other": 63,
   "fulfilled": 32,
-  "late": 229,
+  "late": 231,
   "ghost": 97,
   "verify_ok": 0,
-  "verify_fail": 56,
-  "cycles": 194,
+  "verify_fail": 57,
+  "cycles": 195,
   "broken": 7,
   "tennis_dead": 0
  },
@@ -145076,6 +145329,10 @@
   },
   "ts_pxwrx5txk4ypqyk": {
    "ts": 1797804182,
+   "facts": null
+  },
+  "ts_4jwq25tz3384q0v": {
+   "ts": 1797811087,
    "facts": null
   }
  }
