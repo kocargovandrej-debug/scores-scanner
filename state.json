@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797747287
+  "last": 1797750240
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -126931,6 +126931,1062 @@
      ]
     }
    }
+  },
+  "ts_x7lm7wt26k2xq2w": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Тадеас Зика - Михал Вавречка",
+   "first_seen": "2026-12-20T07:04:00Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T07:04:00Z",
+     "score": "1:0",
+     "sets": [
+      "11:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_x7lm7wt26k2xq2w",
+    "match_date": "2026-12-20T07:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_2y8m42to2ngql07",
+      "slug": "zika-tadeas",
+      "name": "Тадеас Зика",
+      "short_name": "Зика",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_23xmvet577yqg8n",
+      "slug": "vavrecka-michal",
+      "name": "Михал Вавречка",
+      "short_name": "Вавречка",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "20-12-2026-tadeas-zika-michal-vavrecka",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l5ergytl1kn7r8k": {
+   "sport": "basketball",
+   "league": "Б2 Лига",
+   "teams": "Йокогама Экселенс - Ниигата Альбирекс",
+   "first_seen": "2026-12-20T07:04:00Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T07:04:00Z",
+     "score": "53:37",
+     "sets": [
+      "32:17",
+      "21:20"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5ergytl1kn7r8k",
+    "match_date": "2026-12-20T06:05:00.000000Z",
+    "teams": [
+     {
+      "id": "287393",
+      "slug": "tokyo-excellence",
+      "name": "Йокогама Экселенс",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a8d/59e/c11cb8acafc66b5d3bdcfef14eeb4415a4.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "124576",
+      "slug": "niigata-albirex-bb",
+      "name": "Ниигата Альбирекс",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/25f/eb0/e94b000243adea53c1b8aed9079e7c38c7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "53:37",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "32:17"
+     },
+     {
+      "type": "2",
+      "value": "21:20"
+     },
+     {
+      "type": "FT",
+      "value": "53:37"
+     }
+    ],
+    "slug": "20-12-2026-yokohama-excellence-niigata-albirex-bb",
+    "sport_slug": "basketball",
+    "league_slug": "japan-b2-league-",
+    "unique_tournament_name": "Б2 Лига",
+    "unique_tournament": {
+     "name": "Б2 Лига",
+     "short_name": "Б2 Лига",
+     "slug": "japan-b2-league-",
+     "logo": "https://static.scores24.live/upload/tournament/origin/751/546/8278a2181d2cd3891bc9e63c4e591638a9.png",
+     "level": 2,
+     "country": {
+      "slug": "japan",
+      "name": "Япония",
+      "name_gen_ru": "Японии",
+      "iso": "JPN",
+      "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+     }
+    },
+    "country": {
+     "slug": "japan",
+     "name": "Япония",
+     "name_gen_ru": "Японии",
+     "iso": "JPN",
+     "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_dj2ry7teo7k7r1z": {
+   "sport": "basketball",
+   "league": "Б-Лига",
+   "teams": "Айсин Сихорсес Микава - Шимане Сусаноо Мэджик",
+   "first_seen": "2026-12-20T07:04:00Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T07:04:00Z",
+     "score": "38:38",
+     "sets": [
+      "14:22",
+      "24:16"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dj2ry7teo7k7r1z",
+    "match_date": "2026-12-20T06:05:00.000000Z",
+    "teams": [
+     {
+      "id": "123566",
+      "slug": "aisin-seahorses-mikawa",
+      "name": "Айсин Сихорсес Микава",
+      "short_name": "Сихорсес Микава",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/5d8/370/efbd1799926bdf621ec9ffef496751a935.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "124600",
+      "slug": "shimane-susanoo-magic",
+      "name": "Шимане Сусаноо Мэджик",
+      "short_name": "Shimane",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9dd/e53/d1307d90abedce9f3fe9dc797107c34298.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "38:38",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "14:22"
+     },
+     {
+      "type": "2",
+      "value": "24:16"
+     },
+     {
+      "type": "FT",
+      "value": "38:38"
+     }
+    ],
+    "slug": "20-12-2026-seahorses-mikawa-shimane-susanoo-magic",
+    "sport_slug": "basketball",
+    "league_slug": "japan-b-league-",
+    "unique_tournament_name": "Б-Лига",
+    "unique_tournament": {
+     "name": "Б-Лига",
+     "short_name": "Б-Лига",
+     "slug": "japan-b-league-",
+     "logo": "https://static.scores24.live/upload/tournament/origin/624/1f3/a205516f86feeaee7f83300c5843c9d07d.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "japan",
+      "name": "Япония",
+      "iso": "JPN"
+     }
+    },
+    "country": {
+     "slug": "japan",
+     "name": "Япония",
+     "iso": "JPN"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 3
+      }
+     ]
+    }
+   }
+  },
+  "ts_dn1m17tpjxp4moe": {
+   "sport": "basketball",
+   "league": "Б-Лига",
+   "teams": "Ибараки Роботс - Акита Нортерн Хэппинетс",
+   "first_seen": "2026-12-20T07:04:00Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T07:04:00Z",
+     "score": "38:36",
+     "sets": [
+      "10:17",
+      "28:19"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dn1m17tpjxp4moe",
+    "match_date": "2026-12-20T06:05:00.000000Z",
+    "teams": [
+     {
+      "id": "123574",
+      "slug": "ibaraki-robots",
+      "name": "Ибараки Роботс",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/eec/b95/7a1b46399492d70f5b5f56404b2a1a96eb.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "124568",
+      "slug": "akita-northern-happinets",
+      "name": "Акита Нортерн Хэппинетс",
+      "short_name": "Akita",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/48f/95f/87d768fe1088537f959a78100e11576793.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "38:36",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "10:17"
+     },
+     {
+      "type": "2",
+      "value": "28:19"
+     },
+     {
+      "type": "FT",
+      "value": "38:36"
+     }
+    ],
+    "slug": "20-12-2026-ibaraki-robots-akita-northern-happinets",
+    "sport_slug": "basketball",
+    "league_slug": "japan-b-league-",
+    "unique_tournament_name": "Б-Лига",
+    "unique_tournament": {
+     "name": "Б-Лига",
+     "short_name": "Б-Лига",
+     "slug": "japan-b-league-",
+     "logo": "https://static.scores24.live/upload/tournament/origin/624/1f3/a205516f86feeaee7f83300c5843c9d07d.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "japan",
+      "name": "Япония",
+      "iso": "JPN"
+     }
+    },
+    "country": {
+     "slug": "japan",
+     "name": "Япония",
+     "iso": "JPN"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ba_13624880": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Андрей Котяш - Анатолии Ковэйлнко",
+   "first_seen": "2026-12-20T07:04:00Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T07:04:00Z",
+     "score": "0:2",
+     "sets": [
+      "9:11",
+      "8:11",
+      "10:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13624880",
+    "match_date": "2026-12-20T06:50:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1109277",
+      "slug": "andrii-kotiash",
+      "name": "Андрей Котяш",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_373711",
+      "slug": "anatolii-kovalenko",
+      "name": "Анатолии Ковэйлнко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "8:11"
+     },
+     {
+      "type": "3",
+      "value": "10:5"
+     }
+    ],
+    "slug": "20-12-2026-andrii-kotiash-anatolii-kovalenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_ednm9kt2no12ryo": {
+   "sport": "basketball",
+   "league": "Б-Лига",
+   "teams": "Альварк Токио - Сендай 89-е",
+   "first_seen": "2026-12-20T07:04:00Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T07:04:00Z",
+     "score": "44:36",
+     "sets": [
+      "22:17",
+      "22:19"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm9kt2no12ryo",
+    "match_date": "2026-12-20T06:05:00.000000Z",
+    "teams": [
+     {
+      "id": "123560",
+      "slug": "toyota-alvark-tokyo",
+      "name": "Альварк Токио",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/bca/58a/1548cc589d45e0357c6aeb9056a20bd250.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "124574",
+      "slug": "sendai-89ers",
+      "name": "Сендай 89-е",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e60/fd0/85fdf84d881ee61eb47abdd90a70830109.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "44:36",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "22:17"
+     },
+     {
+      "type": "2",
+      "value": "22:19"
+     },
+     {
+      "type": "FT",
+      "value": "44:36"
+     }
+    ],
+    "slug": "20-12-2026-alvark-tokyo-sendai-89ers",
+    "sport_slug": "basketball",
+    "league_slug": "japan-b-league-",
+    "unique_tournament_name": "Б-Лига",
+    "unique_tournament": {
+     "name": "Б-Лига",
+     "short_name": "Б-Лига",
+     "slug": "japan-b-league-",
+     "logo": "https://static.scores24.live/upload/tournament/origin/624/1f3/a205516f86feeaee7f83300c5843c9d07d.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "japan",
+      "name": "Япония",
+      "iso": "JPN"
+     }
+    },
+    "country": {
+     "slug": "japan",
+     "name": "Япония",
+     "iso": "JPN"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 11
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "ba_13624490": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Милан Выдра - Lukas Boura",
+   "first_seen": "2026-12-20T07:04:00Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T07:04:00Z",
+     "score": "1:1",
+     "sets": [
+      "14:16",
+      "11:9",
+      "10:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13624490",
+    "match_date": "2026-12-20T06:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_974743",
+      "slug": "milan-vydra",
+      "name": "Милан Выдра",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1121484",
+      "slug": "lukas-boura",
+      "name": "Lukas Boura",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "14:16"
+     },
+     {
+      "type": "2",
+      "value": "11:9"
+     },
+     {
+      "type": "3",
+      "value": "10:7"
+     }
+    ],
+    "slug": "20-12-2026-milan-vydra-lukas-boura",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_965mk8t2v82vm1g": {
+   "sport": "basketball",
+   "league": "Б2 Лига",
+   "teams": "Саитама Бронкос - Эртфрендс Токио З",
+   "first_seen": "2026-12-20T07:04:00Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T07:04:00Z",
+     "score": "39:41",
+     "sets": [
+      "19:19",
+      "20:22"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mk8t2v82vm1g",
+    "match_date": "2026-12-20T06:05:00.000000Z",
+    "teams": [
+     {
+      "id": "124584",
+      "slug": "saitama-broncos",
+      "name": "Саитама Бронкос",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e77/72e/389b7520763ce0440d91cfc9b8af4d67de.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "287395",
+      "slug": "earthfriends-tokyo-z",
+      "name": "Эртфрендс Токио З",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/bac/035/c5e07be8b52337b2f6b8b7929f2d1078f1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "39:41",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "19:19"
+     },
+     {
+      "type": "2",
+      "value": "20:22"
+     },
+     {
+      "type": "FT",
+      "value": "39:41"
+     }
+    ],
+    "slug": "20-12-2026-saitama-broncos-earthfriends-tokyo-z",
+    "sport_slug": "basketball",
+    "league_slug": "japan-b2-league-",
+    "unique_tournament_name": "Б2 Лига",
+    "unique_tournament": {
+     "name": "Б2 Лига",
+     "short_name": "Б2 Лига",
+     "slug": "japan-b2-league-",
+     "logo": "https://static.scores24.live/upload/tournament/origin/751/546/8278a2181d2cd3891bc9e63c4e591638a9.png",
+     "level": 2,
+     "country": {
+      "slug": "japan",
+      "name": "Япония",
+      "name_gen_ru": "Японии",
+      "iso": "JPN",
+      "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+     }
+    },
+    "country": {
+     "slug": "japan",
+     "name": "Япония",
+     "name_gen_ru": "Японии",
+     "iso": "JPN",
+     "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 1,
+       "teamB": 2
+      }
+     ]
+    }
+   }
+  },
+  "ts_ednm9kt2y1ndryo": {
+   "sport": "basketball",
+   "league": "НБЛ",
+   "teams": "Кэрнс Тайпанс - Перт Вайлдкетс",
+   "first_seen": "2026-12-20T07:04:00Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-20T07:04:00Z",
+     "score": "67:42",
+     "sets": [
+      "40:16",
+      "27:26",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm9kt2y1ndryo",
+    "match_date": "2026-12-20T06:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3604",
+      "slug": "cairns-taipans",
+      "name": "Кэрнс Тайпанс",
+      "short_name": "Кэрнс Тайпанс",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "name_gen_ru": "Австралии",
+       "iso": "AUS",
+       "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/3e6/19e/47e1a2fe214d91b3c467699d26c831084f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3609",
+      "slug": "perth-wildcats",
+      "name": "Перт Вайлдкетс",
+      "short_name": "\tПерт Вайлдкетс",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "name_gen_ru": "Австралии",
+       "iso": "AUS",
+       "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/1d0/f94/97e16e88df11760c8a5a34dcc7969d1b1b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "67:42",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "40:16"
+     },
+     {
+      "type": "2",
+      "value": "27:26"
+     },
+     {
+      "type": "3",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "67:42"
+     }
+    ],
+    "slug": "20-12-2026-cairns-taipans-perth-wildcats",
+    "sport_slug": "basketball",
+    "league_slug": "australia-nbl",
+    "unique_tournament_name": "НБЛ",
+    "unique_tournament": {
+     "name": "НБЛ",
+     "short_name": "НБЛ",
+     "slug": "australia-nbl",
+     "logo": "https://static.scores24.live/static/bk/froala/2a8/93b/1bd06022a8fad7fb170778592ba7dabd5f.webp",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "australia",
+      "name": "Австралия",
+      "name_gen_ru": "Австралии",
+      "iso": "AUS",
+      "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+     }
+    },
+    "country": {
+     "slug": "australia",
+     "name": "Австралия",
+     "name_gen_ru": "Австралии",
+     "iso": "AUS",
+     "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "09:41",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 6
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -127021,14 +128077,14 @@
  },
  "stats": {
   "alive": 7,
-  "dead": 1472,
+  "dead": 1492,
   "other": 52,
   "fulfilled": 24,
   "late": 192,
   "ghost": 91,
   "verify_ok": 0,
   "verify_fail": 45,
-  "cycles": 169,
+  "cycles": 170,
   "broken": 7,
   "tennis_dead": 0
  },
