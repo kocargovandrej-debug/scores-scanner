@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797888139
+  "last": 1797890301
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -162854,6 +162854,778 @@
      "set1": []
     }
    }
+  },
+  "ts_8yomovtgdw7lq0j": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Мичиган Вулверинс - Детройт Мерси Титанс ",
+   "first_seen": "2026-12-21T21:58:21Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T21:58:21Z",
+     "score": "49:32",
+     "sets": [
+      "49:32"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomovtgdw7lq0j",
+    "match_date": "2026-12-21T21:00:00.000000Z",
+    "teams": [
+     {
+      "id": "34615",
+      "slug": "michigan-wolverines-28521",
+      "name": "Мичиган Вулверинс",
+      "short_name": "Мичиган",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/97b/1e3/9548738e8818fa381997ce8ecae2114f47.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "66368",
+      "slug": "detroit-titans-605",
+      "name": "Детройт Мерси Титанс ",
+      "short_name": "Детройт Мерси",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f28/cb4/444a902a0bab571e0620d372f540849c07.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "49:32",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "49:32"
+     },
+     {
+      "type": "FT",
+      "value": "49:32"
+     }
+    ],
+    "slug": "21-12-2026-michigan-wolverines-detroit-mercy-titans",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 14
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_4wyrn0t5396gm86": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Радек Земан - Збынек Выскоцил",
+   "first_seen": "2026-12-21T21:58:21Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T21:58:21Z",
+     "score": "0:2",
+     "sets": [
+      "2:11",
+      "10:12"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn0t5396gm86",
+    "match_date": "2026-12-21T21:50:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_dn1m1vt4vv49moe",
+      "slug": "zeman-radek",
+      "name": "Радек Земан",
+      "short_name": "Земан",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_x7lm7wtd3k7q2wd",
+      "slug": "zbynek-vyskocil-3",
+      "name": "Збынек Выскоцил",
+      "short_name": "Выскоцил",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:11"
+     },
+     {
+      "type": "2",
+      "value": "10:12"
+     },
+     {
+      "type": "FT",
+      "value": "0:2"
+     }
+    ],
+    "slug": "21-12-2026-radek-zeman-zbynek-vyskocil",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_n54ql7tpol1krvy": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Сан-Франциско Донс - Талса Голден Харрикейн",
+   "first_seen": "2026-12-21T21:58:21Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T21:58:21Z",
+     "score": "30:27",
+     "sets": [
+      "30:27"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54ql7tpol1krvy",
+    "match_date": "2026-12-21T21:00:00.000000Z",
+    "teams": [
+     {
+      "id": "86608",
+      "slug": "san-francisco-dons-29918",
+      "name": "Сан-Франциско Донс",
+      "short_name": "Сан-Франциско Донс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/67d/833/2ed0a0b6d815a318b0f8f4a23caf855c71.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "86792",
+      "slug": "tulsa-golden-hurricane-1078",
+      "name": "Талса Голден Харрикейн",
+      "short_name": "Талса",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/219/220/f0636b5cd67a600ba08cd191d754ca6027.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "30:27",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "30:27"
+     },
+     {
+      "type": "FT",
+      "value": "30:27"
+     }
+    ],
+    "slug": "21-12-2026-san-francisco-dons-tulsa-golden-hurricane",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 7
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_jw2r02t2nnw5qz8": {
+   "sport": "basketball",
+   "league": "NCAA Женщины, Регулярный Сезон",
+   "teams": "Санта Клара Бронкос (Ж) - Монтана Стэйт Бобкатс (Ж)",
+   "first_seen": "2026-12-21T21:58:21Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T21:58:21Z",
+     "score": "29:30",
+     "sets": [
+      "17:14",
+      "12:16"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_jw2r02t2nnw5qz8",
+    "match_date": "2026-12-21T21:00:00.000000Z",
+    "teams": [
+     {
+      "id": "347194",
+      "slug": "santa-clara-broncos-589",
+      "name": "Санта Клара Бронкос (Ж)",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/63e/496/c11566ecfc08a0064bd1e4316429411a1d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "322077",
+      "slug": "montana-state-bobcats-1",
+      "name": "Монтана Стэйт Бобкатс (Ж)",
+      "short_name": "",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e39/20f/e65aacabcb12286e54dd1ff64ddf19f019.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "29:30",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "17:14"
+     },
+     {
+      "type": "2",
+      "value": "12:16"
+     },
+     {
+      "type": "FT",
+      "value": "29:30"
+     }
+    ],
+    "slug": "21-12-2026-santa-clara-women-montana-state-women",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-women-1",
+    "unique_tournament_name": "NCAA Женщины, Регулярный Сезон",
+    "unique_tournament": {
+     "name": "NCAA Женщины, Регулярный Сезон",
+     "short_name": "NCAA Женщины, Регулярный Сезон",
+     "slug": "ncaa-women-1",
+     "logo": "https://static.scores24.live/upload/tournament/origin/28b/039/784c42dfa89e5361d154a26bf092c7f337.png",
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13631174": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Виталий Жарский - Виталий Крохмаль",
+   "first_seen": "2026-12-21T21:58:21Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T21:58:21Z",
+     "score": "0:2",
+     "sets": [
+      "9:11",
+      "9:11",
+      "5:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13631174",
+    "match_date": "2026-12-21T21:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_336048",
+      "slug": "vitaliy-zharskiy-3",
+      "name": "Виталий Жарский",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1278109",
+      "slug": "vitalii-krokhmal",
+      "name": "Виталий Крохмаль",
+      "short_name": "Крохмаль",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "5:3"
+     }
+    ],
+    "slug": "21-12-2026-vitaliy-zharskiy-vitalii-krokhmal",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4jwq25tekk77q0v": {
+   "sport": "basketball",
+   "league": "NCAA Женщины, Регулярный Сезон",
+   "teams": "Талса (Ж) - Аубурн Тайгерс (Ж)",
+   "first_seen": "2026-12-21T21:58:21Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T21:58:21Z",
+     "score": "44:29",
+     "sets": [
+      "20:18",
+      "24:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq25tekk77q0v",
+    "match_date": "2026-12-21T21:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_2y8m4pt3gklml07",
+      "slug": "tulsa-women",
+      "name": "Талса (Ж)",
+      "short_name": "Tulsa Women",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/e51f7a78885748aab061239aa074891c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "248443",
+      "slug": "auburn-tigers-2198",
+      "name": "Аубурн Тайгерс (Ж)",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e0e/919/261e49440ca6002f9e1c58edb2b8a6d966.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "44:29",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "20:18"
+     },
+     {
+      "type": "2",
+      "value": "24:11"
+     },
+     {
+      "type": "FT",
+      "value": "44:29"
+     }
+    ],
+    "slug": "21-12-2026-tulsa-women-auburn-women",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-women-1",
+    "unique_tournament_name": "NCAA Женщины, Регулярный Сезон",
+    "unique_tournament": {
+     "name": "NCAA Женщины, Регулярный Сезон",
+     "short_name": "NCAA Женщины, Регулярный Сезон",
+     "slug": "ncaa-women-1",
+     "logo": "https://static.scores24.live/upload/tournament/origin/28b/039/784c42dfa89e5361d154a26bf092c7f337.png",
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13636233": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Милан Цуба - Ян Врнак",
+   "first_seen": "2026-12-21T21:58:21Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T21:58:21Z",
+     "score": "0:2",
+     "sets": [
+      "9:11",
+      "9:11",
+      "12:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13636233",
+    "match_date": "2026-12-21T21:38:35.000000Z",
+    "teams": [
+     {
+      "id": "ba_682965",
+      "slug": "milan-cuba-3",
+      "name": "Милан Цуба",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1069895",
+      "slug": "jan-vrnak",
+      "name": "Ян Врнак",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "12:10"
+     }
+    ],
+    "slug": "21-12-2026-milan-cuba-jan-vrnak",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -162886,7 +163658,8 @@
   "ts_y0or5gtz2vxpqwz|81318cdd10275bf3a5e690772aa1c3c7": 1797804184,
   "ts_4jwq25tz3384q0v|7307d18d591f1e878c49e3f170ce9146": 1797811089,
   "ts_y0or5gtzv5llqwz|944572e66238abb09fa75696e2f683e1": 1797814221,
-  "ts_l7oqd4t855gnq51|b71456b6057b023a3a3dd47e28e2ef28": 1797885944
+  "ts_l7oqd4t855gnq51|b71456b6057b023a3a3dd47e28e2ef28": 1797885944,
+  "ts_n54ql7tpol1krvy|bc350b60d6abe6abf4af2813c013e074": 1797890303
  },
  "prev_odd": {
   "ts_23xmv1tpn749mg8|7b7fbc4060d11a2ddb1c0415e5b6eaf4": 1.64,
@@ -162963,18 +163736,20 @@
   "ts_y0or5gtzv5llqwz|944572e66238abb09fa75696e2f683e1": 1.82,
   "ts_y0or5gtzv5llqwz|2f0b622e38237724b949744b31e8d76a": 1.88,
   "ts_l7oqd4t855gnq51|b71456b6057b023a3a3dd47e28e2ef28": 1.85,
-  "ts_l7oqd4t855gnq51|2fdf969dfa514c57bca839f42843ba32": 1.87
+  "ts_l7oqd4t855gnq51|2fdf969dfa514c57bca839f42843ba32": 1.87,
+  "ts_n54ql7tpol1krvy|bc350b60d6abe6abf4af2813c013e074": 2,
+  "ts_n54ql7tpol1krvy|e6df58dc11f209a63eb642c8b3fd8eac": 1.85
  },
  "stats": {
   "alive": 8,
-  "dead": 1883,
-  "other": 67,
+  "dead": 1888,
+  "other": 69,
   "fulfilled": 35,
-  "late": 248,
+  "late": 253,
   "ghost": 113,
   "verify_ok": 0,
-  "verify_fail": 61,
-  "cycles": 220,
+  "verify_fail": 63,
+  "cycles": 221,
   "broken": 8,
   "tennis_dead": 0
  },
@@ -163157,6 +163932,10 @@
   },
   "ts_l7oqd4t855gnq51": {
    "ts": 1797885941,
+   "facts": null
+  },
+  "ts_n54ql7tpol1krvy": {
+   "ts": 1797890301,
    "facts": null
   }
  }
