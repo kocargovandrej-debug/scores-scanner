@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# github_scanner.py — адаптер v7.0 для GitHub Actions + волейбольные сеты — cool-v7.0-actions-vb1
+# github_scanner.py — адаптер v7.2-fix2 для GitHub Actions + волейбольные сеты — cool-v7.2-actions-fix2
 # Один прогон = один цикл сканера: fetch -> фильтр v2.1 + теннисные отсеки ->
 # Telegram-пуш -> state/pace_base сохраняются в репозиторий.
 import os
@@ -102,11 +102,11 @@ cfg = {
     "series_min": 8,
     "sports": [],
     "max_messages_per_cycle": 3,
-    "max_other_per_cycle": 1,
+    "max_other_per_cycle": 0,
     "max_verify_per_cycle": 4,
 }
 
-print("[start] cool-v7.0-actions-vb1 single cycle, dry_run =", cfg["dry_run"])
+print("[start] cool-v7.2-actions-fix2 single cycle, dry_run =", cfg["dry_run"])
 try:
     collect_volleyball_sets()
 except Exception as e:
