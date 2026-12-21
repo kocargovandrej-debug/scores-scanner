@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797857548
+  "last": 1797860839
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -152532,6 +152532,772 @@
      "set1": []
     }
    }
+  },
+  "ts_l7oqd2b9162nr51": {
+   "sport": "ice-hockey",
+   "league": "Олимпбет ВХЛ",
+   "teams": "Горняк-УГМК - Динамо Санкт-Петербург",
+   "first_seen": "2026-12-21T13:47:19Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T13:47:19Z",
+     "score": "0:1",
+     "sets": [
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l7oqd2b9162nr51",
+    "match_date": "2026-12-21T13:30:00.000000Z",
+    "teams": [
+     {
+      "id": "275943",
+      "slug": "gornyak-ugmk-verkhnyaya-pyshma-1",
+      "name": "Горняк-УГМК",
+      "short_name": "Горняк-УГМК",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/cc1/bf9/fe67de5ac4c35f1a2194b0b4b52c2215a0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "279709",
+      "slug": "hk-dinamo-st-petersburg-3",
+      "name": "Динамо Санкт-Петербург",
+      "short_name": "Динамо СПб",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/566/62e/12286778ad8970d50332d97301c9893a03.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "21-12-2026-gornyak-ugmk-verkhnyaya-pyshma-hk-dinamo-st-petersburg",
+    "sport_slug": "ice-hockey",
+    "league_slug": "russia-vhl",
+    "unique_tournament_name": "Олимпбет ВХЛ",
+    "unique_tournament": {
+     "name": "Олимпбет ВХЛ",
+     "short_name": "ВХЛ",
+     "slug": "russia-vhl",
+     "logo": "https://static.scores24.live/static/bk/froala/638/aff/0afd3847df09ad49eed355a720ef3ca1e6.webp",
+     "level": 2,
+     "isActual": true,
+     "country": {
+      "slug": "russia",
+      "name": "Россия",
+      "name_gen_ru": "России",
+      "iso": "RUS",
+      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+     }
+    },
+    "country": {
+     "slug": "russia",
+     "name": "Россия",
+     "name_gen_ru": "России",
+     "iso": "RUS",
+     "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 4,
+       "teamB": 3
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 4,
+       "teamB": 3
+      }
+     ]
+    }
+   }
+  },
+  "ts_318q6xt3ej0jqo9": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Мэйтж Холуб - Радим Покорны",
+   "first_seen": "2026-12-21T13:47:19Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T13:47:19Z",
+     "score": "0:1",
+     "sets": [
+      "10:12",
+      "2:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6xt3ej0jqo9",
+    "match_date": "2026-12-21T13:35:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_855908",
+      "slug": "matej-holub",
+      "name": "Мэйтж Холуб",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_2y8m42tolnxql07",
+      "slug": "pokorny-radim",
+      "name": "Радим Покорны",
+      "short_name": "Покорны",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "10:12"
+     },
+     {
+      "type": "2",
+      "value": "2:2"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "21-12-2026-matej-holub-radim-pokorny",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13631311": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Вкитор Сидорчук - Oleksandr Bolnyh",
+   "first_seen": "2026-12-21T13:47:19Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T13:47:19Z",
+     "score": "1:1",
+     "sets": [
+      "11:8",
+      "8:11",
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13631311",
+    "match_date": "2026-12-21T13:35:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1190757",
+      "slug": "viktor-sydorchuk",
+      "name": "Вкитор Сидорчук",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_1233234",
+      "slug": "oleksandr-bolnyh",
+      "name": "Oleksandr Bolnyh",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "8:11"
+     },
+     {
+      "type": "3",
+      "value": "1:0"
+     }
+    ],
+    "slug": "21-12-2026-viktor-sydorchuk-oleksandr-bolnyh",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13631376": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Oleksii Korobov - Виталии Сидоренко",
+   "first_seen": "2026-12-21T13:47:19Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T13:47:19Z",
+     "score": "1:0",
+     "sets": [
+      "11:7",
+      "11:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13631376",
+    "match_date": "2026-12-21T13:35:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_392134",
+      "slug": "oleksii-korobov",
+      "name": "Oleksii Korobov",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_347643",
+      "slug": "vitalii-sydorenko-2",
+      "name": "Виталии Сидоренко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     }
+    ],
+    "slug": "21-12-2026-oleksii-korobov-vitalii-sydorenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13631260": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Серхии Балэйби - Сергей Кушниренко",
+   "first_seen": "2026-12-21T13:47:19Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T13:47:19Z",
+     "score": "0:2",
+     "sets": [
+      "9:11",
+      "8:11",
+      "8:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13631260",
+    "match_date": "2026-12-21T13:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_868973",
+      "slug": "serhii-balabei",
+      "name": "Серхии Балэйби",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1164487",
+      "slug": "serhii-kushnirenko",
+      "name": "Сергей Кушниренко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "8:11"
+     },
+     {
+      "type": "3",
+      "value": "8:9"
+     }
+    ],
+    "slug": "21-12-2026-serhii-balabei-serhii-kushnirenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4wyrn0t5pgk8m86": {
+   "sport": "table-tennis",
+   "league": "Челленджер Серия ТТ",
+   "teams": "Джейми Лама - Акито Итагаки",
+   "first_seen": "2026-12-21T13:47:19Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T13:47:19Z",
+     "score": "1:1",
+     "sets": [
+      "12:10",
+      "6:11",
+      "2:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn0t5pgk8m86",
+    "match_date": "2026-12-21T13:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_k82reytv957jqep",
+      "slug": "lama-jaime",
+      "name": "Джейми Лама",
+      "short_name": "Lama, Jaime",
+      "country": {
+       "slug": "chile",
+       "name": "Чили",
+       "name_gen_ru": "Чили",
+       "iso": "CHL",
+       "logo": "https://static.scores24.live/upload/country/origin/39c/3d6/4d2809795bf077ae3c61d5b03257b92569.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_k82reytkw2nqepz",
+      "slug": "itagaki-akito",
+      "name": "Акито Итагаки",
+      "short_name": "Итагаки",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:10"
+     },
+     {
+      "type": "2",
+      "value": "6:11"
+     },
+     {
+      "type": "3",
+      "value": "2:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "21-12-2026-jaime-lama-akito-itagaki",
+    "sport_slug": "table-tennis",
+    "league_slug": "challenger-series-tt",
+    "unique_tournament_name": "Челленджер Серия ТТ",
+    "unique_tournament": {
+     "name": "Челленджер Серия ТТ",
+     "short_name": "",
+     "slug": "challenger-series-tt",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "germany",
+      "name": "Германия",
+      "iso": "DEU"
+     }
+    },
+    "country": {
+     "slug": "germany",
+     "name": "Германия",
+     "iso": "DEU",
+     "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_23xmvetl5dj4qg8": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Честа Гаврда - Daniel Cupec",
+   "first_seen": "2026-12-21T13:47:19Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T13:47:19Z",
+     "score": "2:1",
+     "sets": [
+      "9:11",
+      "11:7",
+      "12:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_23xmvetl5dj4qg8",
+    "match_date": "2026-12-21T13:30:00.000000Z",
+    "teams": [
+     {
+      "id": "885331",
+      "slug": "cesta-havrda",
+      "name": "Честа Гаврда",
+      "short_name": "Гаврда",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l7oqd0tn4y3wm51",
+      "slug": "daniel-cupec",
+      "name": "Daniel Cupec",
+      "short_name": "D.Cupec",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     },
+     {
+      "type": "3",
+      "value": "12:10"
+     },
+     {
+      "type": "FT",
+      "value": "2:1"
+     }
+    ],
+    "slug": "21-12-2026-cesta-havrda-daniel-cupec",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -152642,14 +153408,14 @@
  },
  "stats": {
   "alive": 8,
-  "dead": 1799,
+  "dead": 1808,
   "other": 65,
   "fulfilled": 32,
   "late": 239,
   "ghost": 104,
   "verify_ok": 0,
   "verify_fail": 59,
-  "cycles": 208,
+  "cycles": 209,
   "broken": 7,
   "tennis_dead": 0
  },
