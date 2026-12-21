@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797818677
+  "last": 1797824515
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -146334,6 +146334,563 @@
      ]
     }
    }
+  },
+  "ba_13624995": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Артем Деревинскии - Даниил Ус",
+   "first_seen": "2026-12-21T03:41:55Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T03:41:55Z",
+     "score": "0:1",
+     "sets": [
+      "10:12",
+      "6:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13624995",
+    "match_date": "2026-12-21T03:35:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_328893",
+      "slug": "artem-derevinskii-1",
+      "name": "Артем Деревинскии",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_1070032",
+      "slug": "danylo-us",
+      "name": "Даниил Ус",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "10:12"
+     },
+     {
+      "type": "2",
+      "value": "6:6"
+     }
+    ],
+    "slug": "21-12-2026-artem-derevinskii-danylo-us",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_2y8m42teo3enql0": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Volf, Matej - Мартин Собишек",
+   "first_seen": "2026-12-21T03:41:55Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T03:41:55Z",
+     "score": "2:0",
+     "sets": [
+      "11:9",
+      "12:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m42teo3enql0",
+    "match_date": "2026-12-21T03:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_x7lm7wtkk6l7q2w",
+      "slug": "volf-matej",
+      "name": "Volf, Matej",
+      "short_name": "Volf, Matej",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l7oqd0tzgp3m510",
+      "slug": "martin-sobisek-4",
+      "name": "Мартин Собишек",
+      "short_name": "Собишек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "12:10"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "21-12-2026-matej-volf-martin-sobisek",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y0or53twplypmwz": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Милан Смрчек - Мартин Штефек",
+   "first_seen": "2026-12-21T03:41:55Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T03:41:55Z",
+     "score": "0:2",
+     "sets": [
+      "8:11",
+      "9:11",
+      "6:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or53twplypmwz",
+    "match_date": "2026-12-21T03:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_zp5rz4tdn43q82w",
+      "slug": "smrcek-milan-1",
+      "name": "Милан Смрчек",
+      "short_name": "Смрчек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_pxwrxet4dd7qyk0",
+      "slug": "stefek-martin",
+      "name": "Мартин Штефек",
+      "short_name": "Штефек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "6:5"
+     },
+     {
+      "type": "FT",
+      "value": "0:2"
+     }
+    ],
+    "slug": "21-12-2026-smrcek-milan-martin-stefek",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13624986": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Олег Гаврилюк - Олександр В Ковалчук",
+   "first_seen": "2026-12-21T03:41:55Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T03:41:55Z",
+     "score": "2:2",
+     "sets": [
+      "6:11",
+      "2:11",
+      "11:9",
+      "11:5",
+      "2:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13624986",
+    "match_date": "2026-12-21T03:25:00.000000Z",
+    "teams": [
+     {
+      "id": "688677",
+      "slug": "oleg-gavrilyuk",
+      "name": "Олег Гаврилюк",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_395325",
+      "slug": "oleksandr-v-kovalchuk",
+      "name": "Олександр В Ковалчук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:11"
+     },
+     {
+      "type": "2",
+      "value": "2:11"
+     },
+     {
+      "type": "3",
+      "value": "11:9"
+     },
+     {
+      "type": "4",
+      "value": "11:5"
+     },
+     {
+      "type": "5",
+      "value": "2:0"
+     }
+    ],
+    "slug": "21-12-2026-oleg-gavryshko-oleksandr-v-kovalchuk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l5ergytlz1e1r8k": {
+   "sport": "basketball",
+   "league": "NCAA Женщины, Регулярный Сезон",
+   "teams": "Аубурн Тайгерс (Ж) - Саус Флорида Буллс (Ж)",
+   "first_seen": "2026-12-21T03:41:55Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T03:41:55Z",
+     "score": "47:45",
+     "sets": [
+      "10:19",
+      "19:15",
+      "18:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5ergytlz1e1r8k",
+    "match_date": "2026-12-21T02:00:00.000000Z",
+    "teams": [
+     {
+      "id": "248443",
+      "slug": "auburn-tigers-2198",
+      "name": "Аубурн Тайгерс (Ж)",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e0e/919/261e49440ca6002f9e1c58edb2b8a6d966.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "248523",
+      "slug": "south-florida-bulls-627",
+      "name": "Саус Флорида Буллс (Ж)",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a1e/b32/c54772ac95baad7cde42fde530f5a105df.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "47:45",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "10:19"
+     },
+     {
+      "type": "2",
+      "value": "19:15"
+     },
+     {
+      "type": "3",
+      "value": "18:11"
+     },
+     {
+      "type": "FT",
+      "value": "47:45"
+     }
+    ],
+    "slug": "21-12-2026-auburn-women-south-florida-women",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-women-1",
+    "unique_tournament_name": "NCAA Женщины, Регулярный Сезон",
+    "unique_tournament": {
+     "name": "NCAA Женщины, Регулярный Сезон",
+     "short_name": "NCAA Женщины, Регулярный Сезон",
+     "slug": "ncaa-women-1",
+     "logo": "https://static.scores24.live/upload/tournament/origin/28b/039/784c42dfa89e5361d154a26bf092c7f337.png",
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "00:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -146444,14 +147001,14 @@
  },
  "stats": {
   "alive": 8,
-  "dead": 1766,
+  "dead": 1767,
   "other": 65,
   "fulfilled": 32,
   "late": 235,
   "ghost": 97,
   "verify_ok": 0,
   "verify_fail": 59,
-  "cycles": 197,
+  "cycles": 198,
   "broken": 7,
   "tennis_dead": 0
  },
