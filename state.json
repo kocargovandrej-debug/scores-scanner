@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797873984
+  "last": 1797876209
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -158222,6 +158222,1038 @@
      "set1": []
     }
    }
+  },
+  "ts_6ypq3kt729l5md7": {
+   "sport": "basketball",
+   "league": "Северная Македония 2 лига",
+   "teams": "Вардар Скопье - Тетекс ТТК",
+   "first_seen": "2026-12-21T18:03:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T18:03:29Z",
+     "score": "52:38",
+     "sets": [
+      "29:18",
+      "23:20"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3kt729l5md7",
+    "match_date": "2026-12-21T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "308634",
+      "slug": "kk-vardar-skopje",
+      "name": "Вардар Скопье",
+      "country": {
+       "slug": "macedonia",
+       "name": "Северная Македония",
+       "name_gen_ru": "Македонии",
+       "iso": "MKD",
+       "logo": "https://static.scores24.live/upload/country/origin/c52/2b3/98829addbe60827b8fd084d72b0eac1868.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/8fd/67f/410958e9c02cb6d588abcab576ee254dfb.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_pxwrx5t9jl8qyk0",
+      "slug": "teteks-ttk",
+      "name": "Тетекс ТТК",
+      "short_name": "",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/a126f457c47a074d0b93224cab6b163a.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "52:38",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "29:18"
+     },
+     {
+      "type": "2",
+      "value": "23:20"
+     },
+     {
+      "type": "FT",
+      "value": "52:38"
+     }
+    ],
+    "slug": "21-12-2026-vardar-fyr-teteks-ttk",
+    "sport_slug": "basketball",
+    "league_slug": "north-macedonia-2nd-league",
+    "unique_tournament_name": "Северная Македония 2 лига",
+    "unique_tournament": {
+     "name": "Северная Македония 2 лига",
+     "short_name": "NM2L",
+     "slug": "north-macedonia-2nd-league",
+     "logo": "https://static.scores24.live/static/bk/froala/b4f/771/49aa7afbed41cd769c8c9551756fb44ced.webp",
+     "isActual": false,
+     "country": {
+      "slug": "macedonia",
+      "name": "Македония",
+      "name_gen_ru": "Македонии",
+      "iso": "MKD",
+      "logo": "https://static.scores24.live/upload/country/origin/c52/2b3/98829addbe60827b8fd084d72b0eac1868.png"
+     }
+    },
+    "country": {
+     "slug": "macedonia",
+     "name": "Македония",
+     "name_gen_ru": "Македонии",
+     "iso": "MKD",
+     "logo": "https://static.scores24.live/upload/country/origin/c52/2b3/98829addbe60827b8fd084d72b0eac1868.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "77949446": {
+   "sport": "tennis",
+   "league": "UTR Лафборо W01",
+   "teams": "Андри Бургате Белтран - Элиза Малони",
+   "first_seen": "2026-12-21T18:03:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T18:03:29Z",
+     "score": "0:1",
+     "sets": [
+      "2:6",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77949446",
+    "match_date": "2026-12-21T17:10:00.000000Z",
+    "teams": [
+     {
+      "id": "518758",
+      "slug": "andrea-burguete-beltran",
+      "name": "Андри Бургате Белтран",
+      "short_name": "Бургате Белтран",
+      "country": {
+       "slug": "spain",
+       "name": "Испания",
+       "name_gen_ru": "Испании",
+       "iso": "ESP",
+       "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "295506",
+      "slug": "maloney-eliz",
+      "name": "Элиза Малони",
+      "short_name": "Малони",
+      "country": {
+       "slug": "england",
+       "name": "Великобритания",
+       "name_gen_ru": "Великобритании",
+       "iso": "GBR",
+       "logo": "https://static.scores24.live/upload/country/origin/6b5/17b/7b8dd37dab1edf459b7a31c8df0bd4cb7f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c31/055/bb7f3d979aa153d49e841afabf4285cc34.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:6"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "20-12-2026-burguete-beltran-andrea-maloney-eliz",
+    "sport_slug": "tennis",
+    "league_slug": "utr-loughborough-w01",
+    "unique_tournament_name": "UTR Лафборо W01",
+    "unique_tournament": {
+     "name": "UTR Лафборо W01",
+     "short_name": "",
+     "slug": "utr-loughborough-w01",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_zp5rz4tdk1g3q82": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Ондрей Кадави - Филип Стрежц",
+   "first_seen": "2026-12-21T18:03:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T18:03:29Z",
+     "score": "1:0",
+     "sets": [
+      "11:8",
+      "10:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_zp5rz4tdk1g3q82",
+    "match_date": "2026-12-21T17:55:00.000000Z",
+    "teams": [
+     {
+      "id": "916941",
+      "slug": "ondrej-kadavy",
+      "name": "Ондрей Кадави",
+      "short_name": "Кадави",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_6ypq3jty1jgrd7o",
+      "slug": "strejc-filip",
+      "name": "Филип Стрежц",
+      "short_name": "Стрежц",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "10:4"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "21-12-2026-ondrej-kadavy-strejc-filip",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13631452": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Олех Бандурка - Назар Ковальчук",
+   "first_seen": "2026-12-21T18:03:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T18:03:29Z",
+     "score": "0:1",
+     "sets": [
+      "8:11",
+      "9:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13631452",
+    "match_date": "2026-12-21T17:55:00.000000Z",
+    "teams": [
+     {
+      "id": "898965",
+      "slug": "oleh-bandurka",
+      "name": "Олех Бандурка",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "690363",
+      "slug": "nazar-kovalchuk",
+      "name": "Назар Ковальчук",
+      "short_name": "Ковальчук",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "9:7"
+     }
+    ],
+    "slug": "21-12-2026-oleh-bindas-nazar-kovalchuk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_8yomovtgw4jlq0j": {
+   "sport": "basketball",
+   "league": "ВБЛ Женщины",
+   "teams": "Маккаби Раанана (Ж) - Хапоэль Иерусалим (Ж)",
+   "first_seen": "2026-12-21T18:03:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T18:03:29Z",
+     "score": "33:40",
+     "sets": [
+      "22:21",
+      "11:19"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomovtgw4jlq0j",
+    "match_date": "2026-12-21T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "307450",
+      "slug": "maccabi-raanana",
+      "name": "Маккаби Раанана (Ж)",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/8e5/a29/3e763e2c46e643a7578f3ae77d7f5a384c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "849033",
+      "slug": "hapoel-lev-jerusalem",
+      "name": "Хапоэль Иерусалим (Ж)",
+      "country": {
+       "slug": "israel",
+       "name": "Израиль",
+       "name_gen_ru": "Израиля",
+       "iso": "ISR",
+       "logo": "https://static.scores24.live/upload/country/origin/20d/c81/04ff0e6bdbdec2b59d7c0ab332e0d5a532.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/7dd/a56/a6859c56e9a32bc583f3db10300861fdcd.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "33:40",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "22:21"
+     },
+     {
+      "type": "2",
+      "value": "11:19"
+     },
+     {
+      "type": "FT",
+      "value": "33:40"
+     }
+    ],
+    "slug": "21-12-2026-maccabi-raanana-w-hapoel-lev-jerusalem-w-",
+    "sport_slug": "basketball",
+    "league_slug": "wbl-women",
+    "unique_tournament_name": "ВБЛ Женщины",
+    "unique_tournament": {
+     "name": "ВБЛ Женщины",
+     "short_name": "",
+     "slug": "wbl-women",
+     "logo": "https://static.scores24.live/static/bk/froala/cae/367/08c60e60c215748ab2debeb615150fcb29.png",
+     "isActual": true,
+     "country": {
+      "slug": "israel",
+      "name": "Израиль",
+      "iso": "ISR"
+     }
+    },
+    "country": {
+     "slug": "israel",
+     "name": "Израиль",
+     "iso": "ISR"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 7
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_2y8m42teo1v8ql0": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Ондрей Фиклик - Зденек Заградка",
+   "first_seen": "2026-12-21T18:03:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T18:03:29Z",
+     "score": "0:2",
+     "sets": [
+      "6:11",
+      "10:12",
+      "11:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m42teo1v8ql0",
+    "match_date": "2026-12-21T17:50:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_629518",
+      "slug": "ondrej-fiklik-2",
+      "name": "Ондрей Фиклик",
+      "short_name": "Фиклик",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "887161",
+      "slug": "zdenek-zahradka",
+      "name": "Зденек Заградка",
+      "short_name": "Заградка",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:11"
+     },
+     {
+      "type": "2",
+      "value": "10:12"
+     },
+     {
+      "type": "3",
+      "value": "11:11"
+     },
+     {
+      "type": "FT",
+      "value": "0:2"
+     }
+    ],
+    "slug": "21-12-2026-ondrej-fiklik-zdenek-zahradka",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y39mp4t0l5xjmoj": {
+   "sport": "basketball",
+   "league": "Чемпионат Польши",
+   "teams": "ГТК Гливице - Анвил Влоцлавек",
+   "first_seen": "2026-12-21T18:03:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T18:03:29Z",
+     "score": "44:43",
+     "sets": [
+      "28:20",
+      "16:23"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mp4t0l5xjmoj",
+    "match_date": "2026-12-21T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "380342",
+      "slug": "gtk-gliwice",
+      "name": "ГТК Гливице",
+      "short_name": "Гливице",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/1e5/eb7/b6daaf4525f582219642c9a4145353ba9d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "6674",
+      "slug": "anwil-wloclawek",
+      "name": "Анвил Влоцлавек",
+      "short_name": "Анвил ",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a3e/874/d34795114dbfd9c9fb705fa8390767b51f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "44:43",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "28:20"
+     },
+     {
+      "type": "2",
+      "value": "16:23"
+     },
+     {
+      "type": "FT",
+      "value": "44:43"
+     }
+    ],
+    "slug": "21-12-2026-gtk-gliwice-anwil-wloclawek",
+    "sport_slug": "basketball",
+    "league_slug": "poland-plk",
+    "unique_tournament_name": "Чемпионат Польши",
+    "unique_tournament": {
+     "name": "Чемпионат Польши",
+     "short_name": "Чемпионат Польши",
+     "slug": "poland-plk",
+     "logo": "https://static.scores24.live/upload/tournament/origin/079/c16/557f0e4fd9d40114ba60c53da21b889d15.png",
+     "level": 1,
+     "country": {
+      "slug": "poland",
+      "name": "Польша",
+      "name_gen_ru": "Польши",
+      "iso": "POL",
+      "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+     }
+    },
+    "country": {
+     "slug": "poland",
+     "name": "Польша",
+     "name_gen_ru": "Польши",
+     "iso": "POL",
+     "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 7
+      }
+     ]
+    }
+   }
+  },
+  "ba_13631379": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Александр Струтинский - Андрей Деревянко",
+   "first_seen": "2026-12-21T18:03:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T18:03:29Z",
+     "score": "1:2",
+     "sets": [
+      "9:11",
+      "7:11",
+      "12:10",
+      "6:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13631379",
+    "match_date": "2026-12-21T17:40:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_771310",
+      "slug": "oleksandr-strutinskiy",
+      "name": "Александр Струтинский",
+      "short_name": "Струтинский",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_347199",
+      "slug": "andrii-derevianko-3",
+      "name": "Андрей Деревянко",
+      "short_name": "Деревянко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "7:11"
+     },
+     {
+      "type": "3",
+      "value": "12:10"
+     },
+     {
+      "type": "4",
+      "value": "6:9"
+     }
+    ],
+    "slug": "21-12-2026-oleksandr-strutinskiy-andrii-derevianko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_n54ql7tpl6vorvy": {
+   "sport": "basketball",
+   "league": "Премьер-лига Саудовской Аравии",
+   "teams": "Аль-Халидж - Аль-Ховайльдия",
+   "first_seen": "2026-12-21T18:03:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T18:03:29Z",
+     "score": "34:33",
+     "sets": [
+      "18:20",
+      "14:11",
+      "2:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54ql7tpl6vorvy",
+    "match_date": "2026-12-21T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_6ypq3kt078lmd7o",
+      "slug": "al-khaleej-149",
+      "name": "Аль-Халидж",
+      "short_name": "Al Khaleej",
+      "country": {
+       "slug": "saudi-arabia",
+       "name": "Саудовская аравия",
+       "name_gen_ru": "Саудовской Аравии",
+       "iso": "SAU",
+       "logo": "https://static.scores24.live/upload/country/origin/4b9/8de/f2cb4fff739e3188aeba3716df33dd0861.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/f7bc386a709f7f49b8d1a560edd58500.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "335229",
+      "slug": "al-khowaildiyah",
+      "name": "Аль-Ховайльдия",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/02d/d0a/2b7c1d83bc1de66799d8567c248dd0ea32.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "34:33",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "18:20"
+     },
+     {
+      "type": "2",
+      "value": "14:11"
+     },
+     {
+      "type": "3",
+      "value": "2:2"
+     },
+     {
+      "type": "FT",
+      "value": "34:33"
+     }
+    ],
+    "slug": "21-12-2026-al-khaleej-al-khowaidliyah",
+    "sport_slug": "basketball",
+    "league_slug": "saudi-arabia-premier-league-74",
+    "unique_tournament_name": "Премьер-лига Саудовской Аравии",
+    "unique_tournament": {
+     "name": "Премьер-лига Саудовской Аравии",
+     "short_name": "Saudi Arabia SAPL",
+     "slug": "saudi-arabia-premier-league-74",
+     "logo": "https://static.scores24.live/static/bk/froala/bbb/38c/bc209b37056ae4ffc5752b8291ba5c8317.webp",
+     "isActual": false,
+     "country": {
+      "slug": "saudi-arabia",
+      "name": "Саудовская аравия",
+      "name_gen_ru": "Саудовской Аравии",
+      "iso": "SAU",
+      "logo": "https://static.scores24.live/upload/country/origin/4b9/8de/f2cb4fff739e3188aeba3716df33dd0861.png"
+     }
+    },
+    "country": {
+     "slug": "saudi-arabia",
+     "name": "Саудовская аравия",
+     "name_gen_ru": "Саудовской Аравии",
+     "iso": "SAU",
+     "logo": "https://static.scores24.live/upload/country/origin/4b9/8de/f2cb4fff739e3188aeba3716df33dd0861.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "09:02",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 6
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 3,
+       "teamB": 2
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -158332,14 +159364,14 @@
  },
  "stats": {
   "alive": 8,
-  "dead": 1846,
+  "dead": 1856,
   "other": 65,
   "fulfilled": 32,
   "late": 245,
-  "ghost": 109,
+  "ghost": 110,
   "verify_ok": 0,
   "verify_fail": 59,
-  "cycles": 214,
+  "cycles": 215,
   "broken": 7,
   "tennis_dead": 0
  },
