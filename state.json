@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797814219
+  "last": 1797818677
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -145393,6 +145393,947 @@
      "set1": []
     }
    }
+  },
+  "ts_8yomopt6p7oyq0j": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Вацлав Долезал - Мартин Штефек",
+   "first_seen": "2026-12-21T02:04:37Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T02:04:37Z",
+     "score": "1:0",
+     "sets": [
+      "11:9",
+      "2:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomopt6p7oyq0j",
+    "match_date": "2026-12-21T02:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_4jwq2ot449dpr0v",
+      "slug": "dolezal-vaclav",
+      "name": "Вацлав Долезал",
+      "short_name": "Dolezal, Vaclav",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_pxwrxet4dd7qyk0",
+      "slug": "stefek-martin",
+      "name": "Мартин Штефек",
+      "short_name": "Штефек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "2:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "21-12-2026-vaclav-dolezal-martin-stefek",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4wyrn0t538wdm86": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Михал Ведмоч - Мартин Собишек",
+   "first_seen": "2026-12-21T02:04:37Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T02:04:37Z",
+     "score": "0:1",
+     "sets": [
+      "7:11",
+      "1:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn0t538wdm86",
+    "match_date": "2026-12-21T02:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_y0or53tp7v0mwzv",
+      "slug": "vedmoch-michal",
+      "name": "Михал Ведмоч",
+      "short_name": "Ведмоч",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l7oqd0tzgp3m510",
+      "slug": "martin-sobisek-4",
+      "name": "Мартин Собишек",
+      "short_name": "Собишек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "1:2"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "21-12-2026-michal-vedmoch-martin-sobisek",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l7oqd2bxple2r51": {
+   "sport": "ice-hockey",
+   "league": "АХЛ",
+   "teams": "Коачелла Вэлли - Сан-Диего Гуллс",
+   "first_seen": "2026-12-21T02:04:37Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T02:04:37Z",
+     "score": "2:0",
+     "sets": [
+      "2:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l7oqd2bxple2r51",
+    "match_date": "2026-12-21T01:00:00.000000Z",
+    "teams": [
+     {
+      "id": "923167",
+      "slug": "coachella-valley-firebirds-3",
+      "name": "Коачелла Вэлли",
+      "short_name": "Коачелла",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/aa9/743/c89b22a2a39dde6d6c00149c7343b2f337.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "45169",
+      "slug": "san-diego-gulls-9845",
+      "name": "Сан-Диего Гуллс",
+      "short_name": "Сан-Диего",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/72f/d56/f7b62ddb471b98109059b322b6d17415ea.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:0"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "21-12-2026-coachella-valley-firebirds-san-diego-gulls",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-ahl",
+    "unique_tournament_name": "АХЛ",
+    "unique_tournament": {
+     "name": "АХЛ",
+     "short_name": "АХЛ",
+     "slug": "usa-ahl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/1ee/207/f3f39bbe522a8d2529029023f87597fa62.png",
+     "level": 2,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 14,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 14,
+       "teamB": 8
+      }
+     ]
+    }
+   }
+  },
+  "77967920": {
+   "sport": "tennis",
+   "league": "UTR PTT Hyogo Men 03",
+   "teams": "Тоа Маэда - Нацуки Ямамото",
+   "first_seen": "2026-12-21T02:04:37Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T02:04:37Z",
+     "score": "0:1",
+     "sets": [
+      "2:6",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77967920",
+    "match_date": "2026-12-21T01:00:00.000000Z",
+    "teams": [
+     {
+      "id": "1056407",
+      "slug": "maeda-toa",
+      "name": "Тоа Маэда",
+      "short_name": "Маэда",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1002297",
+      "slug": "yamamoto-natsuki",
+      "name": "Нацуки Ямамото",
+      "short_name": "Ямамото",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:6"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "22-12-2026-maeda-toa-yamamoto-natsuki",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-hyogo-men-03-",
+    "unique_tournament_name": "UTR PTT Hyogo Men 03",
+    "unique_tournament": {
+     "name": "UTR PTT Hyogo Men 03",
+     "short_name": "",
+     "slug": "utr-ptt-hyogo-men-03-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "30",
+     "away_score": "15"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13625048": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Дмитрий Щегельский - Роман Конкуловский",
+   "first_seen": "2026-12-21T02:04:37Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T02:04:37Z",
+     "score": "2:1",
+     "sets": [
+      "12:14",
+      "11:6",
+      "11:6",
+      "3:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13625048",
+    "match_date": "2026-12-21T01:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_950489",
+      "slug": "dmytro-shchegelskyi",
+      "name": "Дмитрий Щегельский",
+      "short_name": "Щегельский",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_634047",
+      "slug": "roman-konkulovskyi",
+      "name": "Роман Конкуловский",
+      "short_name": "Конкуловский",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:14"
+     },
+     {
+      "type": "2",
+      "value": "11:6"
+     },
+     {
+      "type": "3",
+      "value": "11:6"
+     },
+     {
+      "type": "4",
+      "value": "3:6"
+     }
+    ],
+    "slug": "21-12-2026-dmytro-shchegelskyi-roman-konkulovskyi",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_vjxm87b01n62r6o": {
+   "sport": "ice-hockey",
+   "league": "НХЛ",
+   "teams": "Колорадо Эвеланш - Сиэтл Кракен",
+   "first_seen": "2026-12-21T02:04:37Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T02:04:37Z",
+     "score": "1:2",
+     "sets": [
+      "1:2",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm87b01n62r6o",
+    "match_date": "2026-12-21T01:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3682",
+      "slug": "colorado-avalanche",
+      "name": "Колорадо Эвеланш",
+      "short_name": "Колорадо",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e08/7f8/05ed7b176c75078e7bd4f7b87b9eb5bbc7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "794340",
+      "slug": "seattle-kraken-7",
+      "name": "Сиэтл Кракен",
+      "short_name": "Сиэтл",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/990/81c/ae0e34a14a39f1f5f5b591ed217a2341ed.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:2"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:2"
+     }
+    ],
+    "slug": "20-12-2026-colorado-avalanche-seattle-kraken",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-nhl",
+    "unique_tournament_name": "НХЛ",
+    "unique_tournament": {
+     "name": "НХЛ",
+     "short_name": "НХЛ",
+     "slug": "usa-nhl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/31f/e46/687aeaf91d3be4acbe7381d373f917e476.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 10,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 10,
+       "teamB": 9
+      }
+     ]
+    }
+   }
+  },
+  "ts_jw2r0ob3zwp7rz8": {
+   "sport": "ice-hockey",
+   "league": "АХЛ",
+   "teams": "Хендерсон Силвер Найтс - Онтарио Рэйн",
+   "first_seen": "2026-12-21T02:04:37Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T02:04:37Z",
+     "score": "0:2",
+     "sets": [
+      "0:2",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_jw2r0ob3zwp7rz8",
+    "match_date": "2026-12-21T01:00:00.000000Z",
+    "teams": [
+     {
+      "id": "771360",
+      "slug": "henderson-silver-knights-2",
+      "name": "Хендерсон Силвер Найтс",
+      "short_name": "Хендерсон ",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a81/60f/470a8cd1735b9aed0cf6d8fde6a1135428.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "45166",
+      "slug": "ontario-reign-49754",
+      "name": "Онтарио Рэйн",
+      "short_name": "Онтарио ",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/318/a8c/16879889dc4708f404adb6f1ea873dc587.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:2"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "0:2"
+     }
+    ],
+    "slug": "21-12-2026-henderson-silver-knights-ontario-reign",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-ahl",
+    "unique_tournament_name": "АХЛ",
+    "unique_tournament": {
+     "name": "АХЛ",
+     "short_name": "АХЛ",
+     "slug": "usa-ahl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/1ee/207/f3f39bbe522a8d2529029023f87597fa62.png",
+     "level": 2,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 2,
+     "name": "2-ой период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "960",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 8,
+       "teamB": 11
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 7,
+       "teamB": 11
+      }
+     ]
+    }
+   }
+  },
+  "ts_vjxm8xt5z1dlq6o": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Иллинойс Файтинг Иллини - Миссури Тайгерс",
+   "first_seen": "2026-12-21T02:04:37Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T02:04:37Z",
+     "score": "63:56",
+     "sets": [
+      "55:45",
+      "8:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm8xt5z1dlq6o",
+    "match_date": "2026-12-21T00:30:00.000000Z",
+    "teams": [
+     {
+      "id": "34628",
+      "slug": "illinois-fighting-illini-2740",
+      "name": "Иллинойс Файтинг Иллини",
+      "short_name": "Иллинойс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c31/8a8/8ca3c86fd24e0bf544b580e7989049176e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "34640",
+      "slug": "missouri-51430",
+      "name": "Миссури Тайгерс",
+      "short_name": "Миссури",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6f6/805/938c44ffad53468f4223f08ca5bb1ef708.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "63:56",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "55:45"
+     },
+     {
+      "type": "2",
+      "value": "8:11"
+     },
+     {
+      "type": "FT",
+      "value": "63:56"
+     }
+    ],
+    "slug": "21-12-2026-illinois-fighting-illini-missouri-tigers",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "15:52",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 8
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -145503,14 +146444,14 @@
  },
  "stats": {
   "alive": 8,
-  "dead": 1757,
+  "dead": 1766,
   "other": 65,
   "fulfilled": 32,
-  "late": 232,
+  "late": 235,
   "ghost": 97,
   "verify_ok": 0,
   "verify_fail": 59,
-  "cycles": 196,
+  "cycles": 197,
   "broken": 7,
   "tennis_dead": 0
  },
