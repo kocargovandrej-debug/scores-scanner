@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797876209
+  "last": 1797878875
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -159254,6 +159254,779 @@
      ]
     }
    }
+  },
+  "ba_13631393": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Oleksandr Bolnyh - Davyd Lysak",
+   "first_seen": "2026-12-21T18:47:55Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T18:47:55Z",
+     "score": "1:0",
+     "sets": [
+      "11:8",
+      "8:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13631393",
+    "match_date": "2026-12-21T18:35:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1233234",
+      "slug": "oleksandr-bolnyh",
+      "name": "Oleksandr Bolnyh",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1367857",
+      "slug": "davyd-lysak",
+      "name": "Davyd Lysak",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "8:2"
+     }
+    ],
+    "slug": "21-12-2026-oleksandr-bolnyh-davyd-lysak",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_6ypq3kt355wymd7": {
+   "sport": "basketball",
+   "league": "NCAA Женщины, Регулярный Сезон",
+   "teams": "Ист Тенесси Стейт Букканирс(Ж) - Вандербильт Коммодорс (Ж)",
+   "first_seen": "2026-12-21T18:47:55Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T18:47:55Z",
+     "score": "25:65",
+     "sets": [
+      "9:42",
+      "16:23"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3kt355wymd7",
+    "match_date": "2026-12-21T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "346034",
+      "slug": "east-tennessee-state-buccaneers",
+      "name": "Ист Тенесси Стейт Букканирс(Ж)",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/dbe/acc/60fb5b0b5a65e7c0596579e67c6ac12763.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "346628",
+      "slug": "vanderbilt-commodores-796",
+      "name": "Вандербильт Коммодорс (Ж)",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/073/caa/153903420211783e357ed32f7f3ca08871.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "25:65",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:42"
+     },
+     {
+      "type": "2",
+      "value": "16:23"
+     },
+     {
+      "type": "FT",
+      "value": "25:65"
+     }
+    ],
+    "slug": "21-12-2026-east-tennessee-state-women-vanderbilt-women",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-women-1",
+    "unique_tournament_name": "NCAA Женщины, Регулярный Сезон",
+    "unique_tournament": {
+     "name": "NCAA Женщины, Регулярный Сезон",
+     "short_name": "NCAA Женщины, Регулярный Сезон",
+     "slug": "ncaa-women-1",
+     "logo": "https://static.scores24.live/upload/tournament/origin/28b/039/784c42dfa89e5361d154a26bf092c7f337.png",
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_6ypq3jtp91d7rd7": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Miroslav Dolezal - Bartolomej Jonas",
+   "first_seen": "2026-12-21T18:47:55Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T18:47:55Z",
+     "score": "1:0",
+     "sets": [
+      "11:9",
+      "8:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3jtp91d7rd7",
+    "match_date": "2026-12-21T18:40:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_jw2r0ltlwn57rz8",
+      "slug": "miroslav-dolezal-4",
+      "name": "Miroslav Dolezal",
+      "short_name": "M.Dolezal",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_1l4rj0t6xk24q7v",
+      "slug": "bartolomej-jonas",
+      "name": "Bartolomej Jonas",
+      "short_name": "B.Jonas",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "8:6"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "21-12-2026-miroslav-dolezal-bartolomej-jonas",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4jwq25tz23wkq0v": {
+   "sport": "basketball",
+   "league": "Суперлига",
+   "teams": "Ирони Нес Циона - Хапоэль Эйлат",
+   "first_seen": "2026-12-21T18:47:55Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T18:47:55Z",
+     "score": "44:21",
+     "sets": [
+      "19:13",
+      "25:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq25tz23wkq0v",
+    "match_date": "2026-12-21T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "118874",
+      "slug": "ironi-ness-ziona",
+      "name": "Ирони Нес Циона",
+      "short_name": "Ирони Нес Циона",
+      "country": {
+       "slug": "israel",
+       "name": "Израиль",
+       "name_gen_ru": "Израиля",
+       "iso": "ISR",
+       "logo": "https://static.scores24.live/upload/country/origin/20d/c81/04ff0e6bdbdec2b59d7c0ab332e0d5a532.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/bd6/d2c/63ff3c1e2d84498bc1a9028defee79723d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "82201",
+      "slug": "hapoel-eilat",
+      "name": "Хапоэль Эйлат",
+      "short_name": "Хапоэль Эйлат",
+      "country": {
+       "slug": "israel",
+       "name": "Израиль",
+       "name_gen_ru": "Израиля",
+       "iso": "ISR",
+       "logo": "https://static.scores24.live/upload/country/origin/20d/c81/04ff0e6bdbdec2b59d7c0ab332e0d5a532.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/79e/a42/40f254d7e16ccde30378a4cdca9ce905cd.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "44:21",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "19:13"
+     },
+     {
+      "type": "2",
+      "value": "25:8"
+     },
+     {
+      "type": "FT",
+      "value": "44:21"
+     }
+    ],
+    "slug": "20-12-2026-ironi-ness-ziona-hapoel-eilat",
+    "sport_slug": "basketball",
+    "league_slug": "israel-super-league",
+    "unique_tournament_name": "Суперлига",
+    "unique_tournament": {
+     "name": "Суперлига",
+     "short_name": "Суперлига",
+     "slug": "israel-super-league",
+     "logo": "https://static.scores24.live/upload/tournament/origin/22a/7b1/223c39259f68c75ebcc176295a281e3363.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "israel",
+      "name": "Израиль",
+      "name_gen_ru": "Израиля",
+      "iso": "ISR",
+      "logo": "https://static.scores24.live/upload/country/origin/20d/c81/04ff0e6bdbdec2b59d7c0ab332e0d5a532.png"
+     }
+    },
+    "country": {
+     "slug": "israel",
+     "name": "Израиль",
+     "name_gen_ru": "Израиля",
+     "iso": "ISR",
+     "logo": "https://static.scores24.live/upload/country/origin/20d/c81/04ff0e6bdbdec2b59d7c0ab332e0d5a532.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 2
+      }
+     ]
+    }
+   }
+  },
+  "ba_13635493": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Серхии Пономэйрнко - Роман Хорох",
+   "first_seen": "2026-12-21T18:47:55Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T18:47:55Z",
+     "score": "2:0",
+     "sets": [
+      "11:7",
+      "13:11",
+      "8:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13635493",
+    "match_date": "2026-12-21T18:35:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_329033",
+      "slug": "serhii-ponomarenko",
+      "name": "Серхии Пономэйрнко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_657878",
+      "slug": "roman-horokh",
+      "name": "Роман Хорох",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "13:11"
+     },
+     {
+      "type": "3",
+      "value": "8:7"
+     }
+    ],
+    "slug": "21-12-2026-serhii-ponomarenko-roman-horokh",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13631378": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Ян Врнак - Милан Цуба",
+   "first_seen": "2026-12-21T18:47:55Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T18:47:55Z",
+     "score": "0:2",
+     "sets": [
+      "7:11",
+      "2:11",
+      "15:16"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13631378",
+    "match_date": "2026-12-21T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1069895",
+      "slug": "jan-vrnak",
+      "name": "Ян Врнак",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_682965",
+      "slug": "milan-cuba-3",
+      "name": "Милан Цуба",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "2:11"
+     },
+     {
+      "type": "3",
+      "value": "15:16"
+     }
+    ],
+    "slug": "21-12-2026-jan-vrnak-milan-cuba",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_2y8m42teo1ovql0": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Wolf, Filip - Петр Брадач",
+   "first_seen": "2026-12-21T18:47:55Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T18:47:55Z",
+     "score": "1:2",
+     "sets": [
+      "10:12",
+      "10:12",
+      "11:7",
+      "7:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m42teo1ovql0",
+    "match_date": "2026-12-21T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_dj2ry4tkg9plr1z",
+      "slug": "wolf-filip",
+      "name": "Wolf, Filip",
+      "short_name": "Wolf, Filip",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l5erg0t7g01q8k0",
+      "slug": "petr-bradach-4",
+      "name": "Петр Брадач",
+      "short_name": "Брадач",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "10:12"
+     },
+     {
+      "type": "2",
+      "value": "10:12"
+     },
+     {
+      "type": "3",
+      "value": "11:7"
+     },
+     {
+      "type": "4",
+      "value": "7:9"
+     },
+     {
+      "type": "FT",
+      "value": "1:2"
+     }
+    ],
+    "slug": "21-12-2026-filip-wolf-petr-bradach-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -159364,14 +160137,14 @@
  },
  "stats": {
   "alive": 8,
-  "dead": 1856,
+  "dead": 1866,
   "other": 65,
   "fulfilled": 32,
   "late": 245,
-  "ghost": 110,
+  "ghost": 112,
   "verify_ok": 0,
   "verify_fail": 59,
-  "cycles": 215,
+  "cycles": 216,
   "broken": 7,
   "tennis_dead": 0
  },
