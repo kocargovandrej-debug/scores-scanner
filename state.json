@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797890301
+  "last": 1797892233
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -162868,6 +162868,15 @@
       "49:32"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-21T22:30:33Z",
+     "score": "76:47",
+     "sets": [
+      "51:32",
+      "25:15"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -162909,15 +162918,19 @@
       "gender": "M"
      }
     ],
-    "result_score": "49:32",
+    "result_score": "76:47",
     "result_scores": [
      {
       "type": "1",
-      "value": "49:32"
+      "value": "51:32"
+     },
+     {
+      "type": "2",
+      "value": "25:15"
      },
      {
       "type": "FT",
-      "value": "49:32"
+      "value": "76:47"
      }
     ],
     "slug": "21-12-2026-michigan-wolverines-detroit-mercy-titans",
@@ -162947,12 +162960,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
     },
     "status": {
-     "code": 30,
-     "name": "Перерыв"
+     "code": 14,
+     "name": "2-ая четверть"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "0",
+    "minute": "11:46",
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": true,
@@ -163626,6 +163639,684 @@
      "set1": []
     }
    }
+  },
+  "ts_3glrwetg8ljdrdy": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Томаш Огроцки - Иржи Ванус",
+   "first_seen": "2026-12-21T22:30:33Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T22:30:33Z",
+     "score": "1:0",
+     "sets": [
+      "11:6",
+      "2:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwetg8ljdrdy",
+    "match_date": "2026-12-21T22:25:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_dj2ry4tznpor1zp",
+      "slug": "ogrocki-tomas",
+      "name": "Томаш Огроцки",
+      "short_name": "Огроцки",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_y39mppt232jmojx",
+      "slug": "vanous-jiri",
+      "name": "Иржи Ванус",
+      "short_name": "Ванус",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:6"
+     },
+     {
+      "type": "2",
+      "value": "2:2"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "21-12-2026-tomas-ogrocki-jiri-vanous-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13631172": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Роман Конкуловский - Ярослав Ворсуляк",
+   "first_seen": "2026-12-21T22:30:33Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T22:30:33Z",
+     "score": "0:2",
+     "sets": [
+      "7:11",
+      "5:11",
+      "7:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13631172",
+    "match_date": "2026-12-21T22:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_634047",
+      "slug": "roman-konkulovskyi",
+      "name": "Роман Конкуловский",
+      "short_name": "Конкуловский",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "691165",
+      "slug": "yaroslav-vorsulyak",
+      "name": "Ярослав Ворсуляк",
+      "short_name": "Ворсуляк",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "5:11"
+     },
+     {
+      "type": "3",
+      "value": "7:11"
+     }
+    ],
+    "slug": "21-12-2026-roman-konkulovskyi-yaroslav-vorsuliak-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_vjxm8xt5n1jpq6o": {
+   "sport": "basketball",
+   "league": "Джи-Лига НБА",
+   "teams": "Остин Спёрс - Осеола Мэджик",
+   "first_seen": "2026-12-21T22:30:33Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T22:30:33Z",
+     "score": "45:45",
+     "sets": [
+      "19:20",
+      "26:25",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm8xt5n1jpq6o",
+    "match_date": "2026-12-21T21:30:00.000000Z",
+    "teams": [
+     {
+      "id": "131404",
+      "slug": "austin-spurs-29767",
+      "name": "Остин Спёрс",
+      "short_name": "Остин",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/5a8/575/5c3f5f292647574ecbc954ed9af3a2fa98.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "389686",
+      "slug": "lakeland-magic-106543",
+      "name": "Осеола Мэджик",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/faa/dd0/d5acd19d4a1e62ae0744407bca7a0077fc.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "45:45",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "19:20"
+     },
+     {
+      "type": "2",
+      "value": "26:25"
+     },
+     {
+      "type": "3",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "45:45"
+     }
+    ],
+    "slug": "21-12-2026-austin-spurs-osceola-magic",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba-development-league",
+    "unique_tournament_name": "Джи-Лига НБА",
+    "unique_tournament": {
+     "name": "Джи-Лига НБА",
+     "short_name": "Джи-Лига НБА",
+     "slug": "usa-nba-development-league",
+     "logo": "https://static.scores24.live/upload/tournament/origin/115/560/2e6fad9c24936407b9ae949c7ac4272851.png",
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "720",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 11
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ]
+    }
+   }
+  },
+  "ba_13636320": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Томас Холик - Артур Акопян",
+   "first_seen": "2026-12-21T22:30:33Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T22:30:33Z",
+     "score": "1:2",
+     "sets": [
+      "8:11",
+      "9:11",
+      "11:5",
+      "0:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13636320",
+    "match_date": "2026-12-21T22:10:00.000000Z",
+    "teams": [
+     {
+      "id": "738427",
+      "slug": "tomas-holik",
+      "name": "Томас Холик",
+      "short_name": "Холик",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_383874",
+      "slug": "artur-akopyan",
+      "name": "Артур Акопян",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "11:5"
+     },
+     {
+      "type": "4",
+      "value": "0:3"
+     }
+    ],
+    "slug": "21-12-2026-tomas-holomek-artur-akopyan",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13631401": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Олександр Бондарчук - Васили Вербяни",
+   "first_seen": "2026-12-21T22:30:33Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T22:30:33Z",
+     "score": "2:2",
+     "sets": [
+      "11:8",
+      "11:8",
+      "6:11",
+      "7:11",
+      "4:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13631401",
+    "match_date": "2026-12-21T22:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_375462",
+      "slug": "oleksandr-bondarchuk",
+      "name": "Олександр Бондарчук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_335666",
+      "slug": "vasily-verbyany-3",
+      "name": "Васили Вербяни",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     },
+     {
+      "type": "3",
+      "value": "6:11"
+     },
+     {
+      "type": "4",
+      "value": "7:11"
+     },
+     {
+      "type": "5",
+      "value": "4:11"
+     }
+    ],
+    "slug": "21-12-2026-oleksandr-bondarchuk-vasily-verbyany",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "75360728": {
+   "sport": "volleyball",
+   "league": "Суперлига",
+   "teams": "Клуб Прайя - Монтес Кларос",
+   "first_seen": "2026-12-21T22:30:33Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-21T22:30:33Z",
+     "score": "1:0",
+     "sets": [
+      "25:18",
+      "23:20"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "75360728",
+    "match_date": "2026-12-21T21:30:00.000000Z",
+    "teams": [
+     {
+      "id": "841714",
+      "slug": "praia-clube-2",
+      "name": "Клуб Прайя",
+      "short_name": "Клуб Прайя",
+      "country": {
+       "slug": "brazil",
+       "name": "Бразилия",
+       "iso": "BRA"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/22e/990/e273770e2ca5c745f1bdc9782e84589bce.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "119338",
+      "slug": "montes-claros",
+      "name": "Монтес Кларос",
+      "country": {
+       "slug": "brazil",
+       "name": "Бразилия",
+       "name_gen_ru": "Бразилии",
+       "iso": "BRA",
+       "logo": "https://static.scores24.live/upload/country/origin/86e/91c/029e53ed160ad0205f4b15b87a4d89f208.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/702/f68/4ca99c7c5f3a322f5a76e60dca29a0aef9.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "25:18"
+     },
+     {
+      "type": "2",
+      "value": "23:20"
+     }
+    ],
+    "slug": "21-12-2026-praia-clube-montes-claros",
+    "sport_slug": "volleyball",
+    "league_slug": "brazil-superliga",
+    "unique_tournament_name": "Суперлига",
+    "unique_tournament": {
+     "name": "Суперлига",
+     "short_name": "Суперлига",
+     "slug": "brazil-superliga",
+     "sport_slug": "volleyball",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "brazil",
+      "name": "Бразилия",
+      "iso": "BRA"
+     }
+    },
+    "country": {
+     "slug": "brazil",
+     "name": "Бразилия",
+     "iso": "BRA",
+     "logo": "https://static.scores24.live/upload/country/origin/86e/91c/029e53ed160ad0205f4b15b87a4d89f208.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": [],
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -163745,11 +164436,11 @@
   "dead": 1888,
   "other": 69,
   "fulfilled": 35,
-  "late": 253,
+  "late": 257,
   "ghost": 113,
   "verify_ok": 0,
   "verify_fail": 63,
-  "cycles": 221,
+  "cycles": 222,
   "broken": 8,
   "tennis_dead": 0
  },
