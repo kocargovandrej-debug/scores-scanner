@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797939883
+  "last": 1797942298
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -174813,6 +174813,908 @@
      "set1": []
     }
    }
+  },
+  "ts_4jwq2ot520k0r0v": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Ондрей Себек - Мичал Корицки",
+   "first_seen": "2026-12-22T12:24:58Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T12:24:58Z",
+     "score": "0:0",
+     "sets": [
+      "10:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq2ot520k0r0v",
+    "match_date": "2026-12-22T12:20:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_3glrwet25g4rdyj",
+      "slug": "sebek-ondrej",
+      "name": "Ондрей Себек",
+      "short_name": "Себек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "886025",
+      "slug": "michal-korycki",
+      "name": "Мичал Корицки",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "10:9"
+     },
+     {
+      "type": "FT",
+      "value": "0:0"
+     }
+    ],
+    "slug": "22-12-2026-sebek-ondrej-michal-kolbusovsky",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 8,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l5ergytlzynjr8k": {
+   "sport": "basketball",
+   "league": "ЖКБА",
+   "teams": "Гуаньси Циньхай (Ж) - Фуцзянь (Ж)",
+   "first_seen": "2026-12-22T12:24:58Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T12:24:58Z",
+     "score": "30:45",
+     "sets": [
+      "12:34",
+      "18:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5ergytlzynjr8k",
+    "match_date": "2026-12-22T11:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_1l4rjztze5lm7vx",
+      "slug": "guangxi-jinhai-women",
+      "name": "Гуаньси Циньхай (Ж)",
+      "short_name": "Гуаньси Циньхай (Ж)",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/2e49b96d5faf8fe50d2b2feb17ac73e3.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "265847",
+      "slug": "fujian-32377",
+      "name": "Фуцзянь (Ж)",
+      "short_name": "Фуцзянь",
+      "country": {
+       "slug": "china",
+       "name": "Китай",
+       "name_gen_ru": "Китая",
+       "iso": "CHN",
+       "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6b8/85a/5501c786e29b4f44191977215f4bd05d15.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "30:45",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:34"
+     },
+     {
+      "type": "2",
+      "value": "18:11"
+     },
+     {
+      "type": "FT",
+      "value": "30:45"
+     }
+    ],
+    "slug": "22-12-2026-guangxi-jinhai-w-fujian-w-",
+    "sport_slug": "basketball",
+    "league_slug": "china-wcba",
+    "unique_tournament_name": "ЖКБА",
+    "unique_tournament": {
+     "name": "ЖКБА",
+     "short_name": "ВКБА",
+     "slug": "china-wcba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/e57/612/e4bac4a06f72f4e2673d07adfe52d4973b.png",
+     "country": {
+      "slug": "china",
+      "name": "Китай",
+      "iso": "CHN"
+     }
+    },
+    "country": {
+     "slug": "china",
+     "name": "Китай",
+     "iso": "CHN"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_dj2ry7tew4nor1z": {
+   "sport": "basketball",
+   "league": "ЖКБА",
+   "teams": "Хенан Элефантс (Ж) - Шаньси Син Руи Флейм (Ж)",
+   "first_seen": "2026-12-22T12:24:58Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T12:24:58Z",
+     "score": "43:50",
+     "sets": [
+      "19:27",
+      "24:23"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dj2ry7tew4nor1z",
+    "match_date": "2026-12-22T11:30:00.000000Z",
+    "teams": [
+     {
+      "id": "233994",
+      "slug": "henan-elephants-42",
+      "name": "Хенан Элефантс (Ж)",
+      "short_name": "Хенан Элефантс",
+      "country": {
+       "slug": "china",
+       "name": "Китай",
+       "name_gen_ru": "Китая",
+       "iso": "CHN",
+       "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/5a5/479/907a15a40e1bcf5bd3cb4527e3a32cba87.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "234006",
+      "slug": "shanxi-xing-rui-flame-3231",
+      "name": "Шаньси Син Руи Флейм (Ж)",
+      "short_name": "Шаньси Син Руи Флейм",
+      "country": {
+       "slug": "china",
+       "name": "Китай",
+       "name_gen_ru": "Китая",
+       "iso": "CHN",
+       "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/0ff/c0f/0c982f71d5ccc1706e7b1099c7d80f5a4b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "43:50",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "19:27"
+     },
+     {
+      "type": "2",
+      "value": "24:23"
+     },
+     {
+      "type": "FT",
+      "value": "43:50"
+     }
+    ],
+    "slug": "22-12-2026-henan-elephants-w-shanxi-xing-rui-flame-w-",
+    "sport_slug": "basketball",
+    "league_slug": "china-wcba",
+    "unique_tournament_name": "ЖКБА",
+    "unique_tournament": {
+     "name": "ЖКБА",
+     "short_name": "ВКБА",
+     "slug": "china-wcba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/e57/612/e4bac4a06f72f4e2673d07adfe52d4973b.png",
+     "country": {
+      "slug": "china",
+      "name": "Китай",
+      "iso": "CHN"
+     }
+    },
+    "country": {
+     "slug": "china",
+     "name": "Китай",
+     "iso": "CHN"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_1l4rjztjw12dm7v": {
+   "sport": "basketball",
+   "league": "КБА",
+   "teams": "Бейджинг Дакс - Цзянсу Дрэгонс",
+   "first_seen": "2026-12-22T12:24:58Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T12:24:58Z",
+     "score": "50:46",
+     "sets": [
+      "21:25",
+      "29:21"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_1l4rjztjw12dm7v",
+    "match_date": "2026-12-22T11:35:00.000000Z",
+    "teams": [
+     {
+      "id": "130124",
+      "slug": "beijing-jinyu",
+      "name": "Бейджинг Дакс",
+      "short_name": "Бейджинг Дакс",
+      "country": {
+       "slug": "china",
+       "name": "Китай",
+       "name_gen_ru": "Китая",
+       "iso": "CHN",
+       "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/548/4fc/f0ae441a1fda43bd40a504e22707f986c0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "130108",
+      "slug": "jiangsu-dragons",
+      "name": "Цзянсу Дрэгонс",
+      "short_name": "Цзянсу ",
+      "country": {
+       "slug": "china",
+       "name": "Китай",
+       "name_gen_ru": "Китая",
+       "iso": "CHN",
+       "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b25/983/59b43161d23aafd3ab3fbc1706b996addc.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "50:46",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "21:25"
+     },
+     {
+      "type": "2",
+      "value": "29:21"
+     },
+     {
+      "type": "FT",
+      "value": "50:46"
+     }
+    ],
+    "slug": "22-12-2026-beijing-ducks-jiangsu-dragons",
+    "sport_slug": "basketball",
+    "league_slug": "china-cba",
+    "unique_tournament_name": "КБА",
+    "unique_tournament": {
+     "name": "КБА",
+     "short_name": "КБА",
+     "slug": "china-cba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/f14/d90/4a1ce24085a25d1188a0b66ccdfda94803.png",
+     "isActual": false,
+     "country": {
+      "slug": "china",
+      "name": "Китай",
+      "name_gen_ru": "Китая",
+      "iso": "CHN",
+      "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+     }
+    },
+    "country": {
+     "slug": "china",
+     "name": "Китай",
+     "name_gen_ru": "Китая",
+     "iso": "CHN",
+     "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ts_zp5rzkt6l70or82": {
+   "sport": "basketball",
+   "league": "КБА",
+   "teams": "Цзилинь Тайгерс - Шаньдун",
+   "first_seen": "2026-12-22T12:24:58Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T12:24:58Z",
+     "score": "48:43",
+     "sets": [
+      "24:20",
+      "24:23"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_zp5rzkt6l70or82",
+    "match_date": "2026-12-22T11:35:00.000000Z",
+    "teams": [
+     {
+      "id": "130118",
+      "slug": "jilin-northeast-tigers",
+      "name": "Цзилинь Тайгерс",
+      "short_name": "Цзилинь",
+      "country": {
+       "slug": "china",
+       "name": "Китай",
+       "name_gen_ru": "Китая",
+       "iso": "CHN",
+       "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/2f4/936/77a14b74ed4726cfcdb28011220b4e4777.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "130120",
+      "slug": "shandong-gold",
+      "name": "Шаньдун",
+      "short_name": "Шаньдун",
+      "country": {
+       "slug": "china",
+       "name": "Китай",
+       "name_gen_ru": "Китая",
+       "iso": "CHN",
+       "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f22/1ab/7e06923cbea126cc85a8b51d499ea65e63.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "48:43",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "24:20"
+     },
+     {
+      "type": "2",
+      "value": "24:23"
+     },
+     {
+      "type": "FT",
+      "value": "48:43"
+     }
+    ],
+    "slug": "22-12-2026-jilin-northeast-tigers-shandong-kirin",
+    "sport_slug": "basketball",
+    "league_slug": "china-cba",
+    "unique_tournament_name": "КБА",
+    "unique_tournament": {
+     "name": "КБА",
+     "short_name": "КБА",
+     "slug": "china-cba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/f14/d90/4a1ce24085a25d1188a0b66ccdfda94803.png",
+     "isActual": false,
+     "country": {
+      "slug": "china",
+      "name": "Китай",
+      "name_gen_ru": "Китая",
+      "iso": "CHN",
+      "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+     }
+    },
+    "country": {
+     "slug": "china",
+     "name": "Китай",
+     "name_gen_ru": "Китая",
+     "iso": "CHN",
+     "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 12
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 7
+      }
+     ]
+    }
+   }
+  },
+  "ba_13635872": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Марек Выскочил - Якуб Шенк",
+   "first_seen": "2026-12-22T12:24:58Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T12:24:58Z",
+     "score": "0:1",
+     "sets": [
+      "9:11",
+      "10:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13635872",
+    "match_date": "2026-12-22T12:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_997416",
+      "slug": "marek-vyskocil",
+      "name": "Марек Выскочил",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "905705",
+      "slug": "jakub-senk-2",
+      "name": "Якуб Шенк",
+      "short_name": "Шенк",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "10:6"
+     }
+    ],
+    "slug": "22-12-2026-marek-vyskocil-jakub-senk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_pxwrxet042g6qyk": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Патрик Стурма - Михал Яник",
+   "first_seen": "2026-12-22T12:24:58Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T12:24:58Z",
+     "score": "1:1",
+     "sets": [
+      "2:11",
+      "11:6",
+      "3:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrxet042g6qyk",
+    "match_date": "2026-12-22T12:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_394121",
+      "slug": "patrik-sturma",
+      "name": "Патрик Стурма",
+      "short_name": "Стурма",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_pxwrxet467vqyk0",
+      "slug": "janik-michal",
+      "name": "Михал Яник",
+      "short_name": "Яник",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:11"
+     },
+     {
+      "type": "2",
+      "value": "11:6"
+     },
+     {
+      "type": "3",
+      "value": "3:5"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "22-12-2026-patrik-sturma-michal-janik",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13635858": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Васили Кондрэйтнко - Стефан Якаймнко",
+   "first_seen": "2026-12-22T12:24:58Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T12:24:58Z",
+     "score": "1:1",
+     "sets": [
+      "11:7",
+      "8:11",
+      "8:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13635858",
+    "match_date": "2026-12-22T12:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_326672",
+      "slug": "vasily-kondratenko",
+      "name": "Васили Кондрэйтнко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_326487",
+      "slug": "stefan-yakimenko-3",
+      "name": "Стефан Якаймнко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "8:11"
+     },
+     {
+      "type": "3",
+      "value": "8:11"
+     }
+    ],
+    "slug": "22-12-2026-vasily-kondratenko-stefan-yakimenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -174950,14 +175852,14 @@
  },
  "stats": {
   "alive": 11,
-  "dead": 1971,
+  "dead": 1987,
   "other": 79,
   "fulfilled": 37,
   "late": 270,
-  "ghost": 113,
+  "ghost": 114,
   "verify_ok": 0,
   "verify_fail": 76,
-  "cycles": 240,
+  "cycles": 241,
   "broken": 8,
   "tennis_dead": 0
  },
