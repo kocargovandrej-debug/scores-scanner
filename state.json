@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797962392
+  "last": 1797964878
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -180299,6 +180299,346 @@
      "set1": []
     }
    }
+  },
+  "ts_ednm9kt23vo2ryo": {
+   "sport": "basketball",
+   "league": "Чемпионат по баскетболу среди женщин",
+   "teams": "Баскет 25 Быдгощ (Ж) - Слеза Вроцлав (Ж)",
+   "first_seen": "2026-12-22T18:41:18Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T18:41:18Z",
+     "score": "30:38",
+     "sets": [
+      "11:21",
+      "19:17"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm9kt23vo2ryo",
+    "match_date": "2026-12-22T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "175898",
+      "slug": "artego-bydgoszcz",
+      "name": "Баскет 25 Быдгощ (Ж)",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/50b/cc4/412c290738f49a6227c721a44580f41a21.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "175914",
+      "slug": "sleza-wroclaw",
+      "name": "Слеза Вроцлав (Ж)",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c15/8ca/659a73b3be57e71d61660cd02d42f7dec0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "30:38",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:21"
+     },
+     {
+      "type": "2",
+      "value": "19:17"
+     },
+     {
+      "type": "FT",
+      "value": "30:38"
+     }
+    ],
+    "slug": "22-12-2026-artego-bydgoszcz-w-sleza-wroclaw-w-",
+    "sport_slug": "basketball",
+    "league_slug": "poland-plkk",
+    "unique_tournament_name": "Чемпионат по баскетболу среди женщин",
+    "unique_tournament": {
+     "name": "Чемпионат по баскетболу среди женщин",
+     "short_name": "ПЛКК",
+     "slug": "poland-plkk",
+     "logo": "https://static.scores24.live/upload/tournament/origin/106/55c/bc31a15a281cbc65b464b1add073d8320a.png",
+     "country": {
+      "slug": "poland",
+      "name": "Польша",
+      "name_gen_ru": "Польши",
+      "iso": "POL",
+      "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+     }
+    },
+    "country": {
+     "slug": "poland",
+     "name": "Польша",
+     "name_gen_ru": "Польши",
+     "iso": "POL",
+     "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 6
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ts_dn1m15bgovzlqoe": {
+   "sport": "ice-hockey",
+   "league": "Альпийская хоккейная лига",
+   "teams": "КХЛ Сисак - Ред Булл Хоккей Юниорс",
+   "first_seen": "2026-12-22T18:41:18Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T18:41:18Z",
+     "score": "1:1",
+     "sets": [
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dn1m15bgovzlqoe",
+    "match_date": "2026-12-22T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "303466",
+      "slug": "khl-sisak",
+      "name": "КХЛ Сисак",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/7c0/c67/75a697c8107fc021f8767e9a4d438beca1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "271055",
+      "slug": "red-bull-hockey-juniors-2",
+      "name": "Ред Булл Хоккей Юниорс",
+      "country": {
+       "slug": "austria",
+       "name": "Австрия",
+       "name_gen_ru": "Австрии",
+       "iso": "AUT",
+       "logo": "https://static.scores24.live/upload/country/origin/dec/1a0/21e64ae54e4ea29827ca052d097d75b036.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/328/ead/b28906ec44c88d0ffce25f6dbaad79c3cc.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "22-12-2026-khl-sisak-red-bull-hockey-juniors",
+    "sport_slug": "ice-hockey",
+    "league_slug": "international-alps-hockey-league",
+    "unique_tournament_name": "Альпийская хоккейная лига",
+    "unique_tournament": {
+     "name": "Альпийская хоккейная лига",
+     "short_name": "Альпийская хоккейная лига",
+     "slug": "international-alps-hockey-league",
+     "logo": "https://static.scores24.live/upload/tournament/origin/66a/f3b/8efee265eb3af8a8cacf8f2b427f1f9bbb.png",
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "720",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_6ypq3jtp9gdord7": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Збынек Пагач - Kypr, Tomas",
+   "first_seen": "2026-12-22T18:41:18Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T18:41:18Z",
+     "score": "1:1",
+     "sets": [
+      "9:11",
+      "11:3",
+      "1:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3jtp9gdord7",
+    "match_date": "2026-12-22T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_6ypq3jt92glrd7o",
+      "slug": "pagac-zbynek",
+      "name": "Збынек Пагач",
+      "short_name": "Пагач",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_n54qlgt28yz6rvy",
+      "slug": "kypr-tomas",
+      "name": "Kypr, Tomas",
+      "short_name": "Kypr, Tomas",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "11:3"
+     },
+     {
+      "type": "3",
+      "value": "1:4"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "22-12-2026-zbynek-pagac-tomas-kypr-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -180445,14 +180785,14 @@
  },
  "stats": {
   "alive": 13,
-  "dead": 2015,
+  "dead": 2044,
   "other": 83,
   "fulfilled": 38,
   "late": 273,
   "ghost": 115,
   "verify_ok": 0,
   "verify_fail": 82,
-  "cycles": 246,
+  "cycles": 247,
   "broken": 8,
   "tennis_dead": 0
  },
