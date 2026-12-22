@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797977010
+  "last": 1797979195
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -184957,6 +184957,769 @@
      "set1": []
     }
    }
+  },
+  "ts_l7oqd0t9pd10m51": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Кшиштоф Запала - Томаш Стачера",
+   "first_seen": "2026-12-22T22:39:55Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T22:39:55Z",
+     "score": "0:1",
+     "sets": [
+      "11:13"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l7oqd0t9pd10m51",
+    "match_date": "2026-12-22T22:35:00.000000Z",
+    "teams": [
+     {
+      "id": "932659",
+      "slug": "krzysztof-zapala",
+      "name": "Кшиштоф Запала",
+      "short_name": "Запала",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_jw2r0lt8ln0rz84",
+      "slug": "stachera-tomasz",
+      "name": "Томаш Стачера",
+      "short_name": "Stachera Tomasz",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:13"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "22-12-2026-krzysztof-zapala-stachera-tomasz-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13636135": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Iurii Hrekh - Виктор Слозка",
+   "first_seen": "2026-12-22T22:39:55Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T22:39:55Z",
+     "score": "1:0",
+     "sets": [
+      "11:7",
+      "11:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13636135",
+    "match_date": "2026-12-22T22:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1258340",
+      "slug": "iurii-hrekh",
+      "name": "Iurii Hrekh",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_628267",
+      "slug": "viktor-slozka",
+      "name": "Виктор Слозка",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     }
+    ],
+    "slug": "22-12-2026-iurii-hrekh-viktor-slozka",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_2y8m42teonljql0": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Иржи Плачи - Лукас Крок",
+   "first_seen": "2026-12-22T22:39:55Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T22:39:55Z",
+     "score": "1:1",
+     "sets": [
+      "6:11",
+      "12:10",
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m42teonljql0",
+    "match_date": "2026-12-22T22:30:00.000000Z",
+    "teams": [
+     {
+      "id": "827510",
+      "slug": "jiri-plachy",
+      "name": "Иржи Плачи",
+      "short_name": "Плачи",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_x7lm7wt66k2q2wd",
+      "slug": "krok-lukas",
+      "name": "Лукас Крок",
+      "short_name": "Крок",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:11"
+     },
+     {
+      "type": "2",
+      "value": "12:10"
+     },
+     {
+      "type": "3",
+      "value": "1:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "22-12-2026-jiri-plachy-lukas-krok",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_6ypq3jtp9gxwrd7": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Эрик Мареш - Ян Зайчек",
+   "first_seen": "2026-12-22T22:39:55Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T22:39:55Z",
+     "score": "2:0",
+     "sets": [
+      "11:5",
+      "11:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3jtp9gxwrd7",
+    "match_date": "2026-12-22T22:30:00.000000Z",
+    "teams": [
+     {
+      "id": "738721",
+      "slug": "erik-mares",
+      "name": "Эрик Мареш",
+      "short_name": "Мареш",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "788520",
+      "slug": "jan-zajicek",
+      "name": "Ян Зайчек",
+      "short_name": "Зайчек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:5"
+     },
+     {
+      "type": "2",
+      "value": "11:6"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "22-12-2026-erik-mares-jan-zajicek",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13636122": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Владимир Панасенко - Эдуард Рубцов",
+   "first_seen": "2026-12-22T22:39:55Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T22:39:55Z",
+     "score": "1:1",
+     "sets": [
+      "14:12",
+      "8:11",
+      "3:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13636122",
+    "match_date": "2026-12-22T22:25:00.000000Z",
+    "teams": [
+     {
+      "id": "723609",
+      "slug": "volodymyr-panasenko",
+      "name": "Владимир Панасенко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "688421",
+      "slug": "eduard-rubtsov",
+      "name": "Эдуард Рубцов",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "14:12"
+     },
+     {
+      "type": "2",
+      "value": "8:11"
+     },
+     {
+      "type": "3",
+      "value": "3:3"
+     }
+    ],
+    "slug": "22-12-2026-volodymyr-panasenko-eduard-rubtsov",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_n54qlgtw09vzrvy": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Лукас Величка - Ричард Скаселик",
+   "first_seen": "2026-12-22T22:39:55Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T22:39:55Z",
+     "score": "0:2",
+     "sets": [
+      "6:11",
+      "6:11",
+      "4:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54qlgtw09vzrvy",
+    "match_date": "2026-12-22T22:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_318q6xto4ky1qo9",
+      "slug": "lukas-velicka",
+      "name": "Лукас Величка",
+      "short_name": "Л. Величка",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_vjxm88tz402m6od",
+      "slug": "skacelik-richard",
+      "name": "Ричард Скаселик",
+      "short_name": "Скаселик",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:11"
+     },
+     {
+      "type": "2",
+      "value": "6:11"
+     },
+     {
+      "type": "3",
+      "value": "4:9"
+     },
+     {
+      "type": "FT",
+      "value": "0:2"
+     }
+    ],
+    "slug": "22-12-2026-lukas-velicka-richard-skacelik-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_jw2r02t2nn15qz8": {
+   "sport": "basketball",
+   "league": "Кубок Женщины",
+   "teams": "CP Natacao Women - Braga Women",
+   "first_seen": "2026-12-22T22:39:55Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T22:39:55Z",
+     "score": "46:65",
+     "sets": [
+      "21:26",
+      "22:26",
+      "3:13"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_jw2r02t2nn15qz8",
+    "match_date": "2026-12-22T21:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_4jwq25tk0xjq0ve",
+      "slug": "cp-natacao-women",
+      "name": "CP Natacao Women",
+      "short_name": "CP Natacao Women",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/68028cd7ff205d5c52614f605d994ab3.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ts_y0or5gt4y9jqwzv",
+      "slug": "braga-women-86",
+      "name": "Braga Women",
+      "short_name": "Braga(w)",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/06627c31ad2070debf42dafcbe2cf7d9.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "46:65",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "21:26"
+     },
+     {
+      "type": "2",
+      "value": "22:26"
+     },
+     {
+      "type": "3",
+      "value": "3:13"
+     },
+     {
+      "type": "FT",
+      "value": "46:65"
+     }
+    ],
+    "slug": "22-12-2026-cp-natacao-women-braga-women",
+    "sport_slug": "basketball",
+    "league_slug": "portugal-women-s-basketball-cup-94",
+    "unique_tournament_name": "Кубок Женщины",
+    "unique_tournament": {
+     "name": "Кубок Женщины",
+     "short_name": "Portugal WPBC",
+     "slug": "portugal-women-s-basketball-cup-94",
+     "isActual": false,
+     "country": {
+      "slug": "portugal",
+      "name": "Португалия",
+      "name_gen_ru": "Португалии",
+      "iso": "PRT",
+      "logo": "https://static.scores24.live/upload/country/origin/add/e51/d9905872c723fc8eb7e49462bc833eefab.png"
+     }
+    },
+    "country": {
+     "slug": "portugal",
+     "name": "Португалия",
+     "name_gen_ru": "Португалии",
+     "iso": "PRT",
+     "logo": "https://static.scores24.live/upload/country/origin/add/e51/d9905872c723fc8eb7e49462bc833eefab.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "05:46",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -185114,14 +185877,14 @@
  },
  "stats": {
   "alive": 13,
-  "dead": 2095,
+  "dead": 2097,
   "other": 92,
   "fulfilled": 38,
   "late": 275,
   "ghost": 120,
   "verify_ok": 0,
   "verify_fail": 89,
-  "cycles": 252,
+  "cycles": 253,
   "broken": 8,
   "tennis_dead": 0
  },
