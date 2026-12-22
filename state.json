@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797932063
+  "last": 1797934956
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -172336,6 +172336,550 @@
      ]
     }
    }
+  },
+  "ts_23xmvetl5wx2qg8": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Далибор Велки мл. - Антон Велиев",
+   "first_seen": "2026-12-22T10:22:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T10:22:36Z",
+     "score": "1:1",
+     "sets": [
+      "11:9",
+      "2:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_23xmvetl5wx2qg8",
+    "match_date": "2026-12-22T10:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_688190",
+      "slug": "dalibor-velky-jnr",
+      "name": "Далибор Велки мл.",
+      "short_name": "Велки",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "688425",
+      "slug": "anton-veliev",
+      "name": "Антон Велиев",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "2:11"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "22-12-2026-dalibor-velky-junior-anton-veliev",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13635558": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Михаил Сеник - Юрий Щепанский",
+   "first_seen": "2026-12-22T10:22:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T10:22:36Z",
+     "score": "0:1",
+     "sets": [
+      "6:11",
+      "6:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13635558",
+    "match_date": "2026-12-22T10:05:00.000000Z",
+    "teams": [
+     {
+      "id": "771354",
+      "slug": "mykhailo-senyk-1",
+      "name": "Михаил Сеник",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "728721",
+      "slug": "yuriy-schepanskiy",
+      "name": "Юрий Щепанский",
+      "short_name": "Щепанский",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:11"
+     },
+     {
+      "type": "2",
+      "value": "6:10"
+     }
+    ],
+    "slug": "22-12-2026-mykhailo-senyk-yuriy-shcherbak",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13635649": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Олег Пономаренко - Дмитро Кунчуров",
+   "first_seen": "2026-12-22T10:22:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T10:22:36Z",
+     "score": "2:0",
+     "sets": [
+      "11:8",
+      "13:11",
+      "7:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13635649",
+    "match_date": "2026-12-22T10:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_326857",
+      "slug": "oleh-ponomarenko",
+      "name": "Олег Пономаренко",
+      "short_name": "Пономаренко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_324012",
+      "slug": "dmytro-kunchurov",
+      "name": "Дмитро Кунчуров",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "13:11"
+     },
+     {
+      "type": "3",
+      "value": "7:6"
+     }
+    ],
+    "slug": "22-12-2026-oleh-ponomarenko-dmytro-kunchurov",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13635658": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Вэйлнтин Курлиук - Олександр Баданин",
+   "first_seen": "2026-12-22T10:22:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T10:22:36Z",
+     "score": "2:1",
+     "sets": [
+      "11:5",
+      "7:11",
+      "11:7",
+      "8:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13635658",
+    "match_date": "2026-12-22T10:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_893168",
+      "slug": "valentyn-kurliuk",
+      "name": "Вэйлнтин Курлиук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_869974",
+      "slug": "oleksandr-badanin",
+      "name": "Олександр Баданин",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:5"
+     },
+     {
+      "type": "2",
+      "value": "7:11"
+     },
+     {
+      "type": "3",
+      "value": "11:7"
+     },
+     {
+      "type": "4",
+      "value": "8:4"
+     }
+    ],
+    "slug": "22-12-2026-valentyn-kurliuk-oleksandr-badanin",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13635622": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Дмитро Кузменко - Максим Губенко",
+   "first_seen": "2026-12-22T10:22:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T10:22:36Z",
+     "score": "2:2",
+     "sets": [
+      "11:9",
+      "11:8",
+      "6:11",
+      "6:11",
+      "7:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13635622",
+    "match_date": "2026-12-22T10:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_594901",
+      "slug": "dmitro-kuzmenko",
+      "name": "Дмитро Кузменко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_712999",
+      "slug": "maksym-hubenko",
+      "name": "Максим Губенко",
+      "short_name": "Губенко",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     },
+     {
+      "type": "3",
+      "value": "6:11"
+     },
+     {
+      "type": "4",
+      "value": "6:11"
+     },
+     {
+      "type": "5",
+      "value": "7:10"
+     }
+    ],
+    "slug": "22-12-2026-dmitro-kuzmenko-maksym-hubenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -172476,11 +173020,11 @@
   "dead": 1957,
   "other": 79,
   "fulfilled": 35,
-  "late": 269,
+  "late": 270,
   "ghost": 113,
   "verify_ok": 0,
   "verify_fail": 76,
-  "cycles": 237,
+  "cycles": 238,
   "broken": 8,
   "tennis_dead": 0
  },
