@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797905209
+  "last": 1797908049
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -167885,6 +167885,823 @@
      "set1": []
     }
    }
+  },
+  "ts_4wyrn1tokkd7q86": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Аризона Уайлдкэтс - Нортерн Иллинойс Хаскис",
+   "first_seen": "2026-12-22T02:54:09Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T02:54:09Z",
+     "score": "40:22",
+     "sets": [
+      "40:22"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn1tokkd7q86",
+    "match_date": "2026-12-22T02:00:00.000000Z",
+    "teams": [
+     {
+      "id": "34645",
+      "slug": "arizona-wildcats-570",
+      "name": "Аризона Уайлдкэтс",
+      "short_name": "Аризона",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/581/13a/647dbabb172d64e369d943b7b6c0a7546c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "86688",
+      "slug": "northern-illinois-46016",
+      "name": "Нортерн Иллинойс Хаскис",
+      "short_name": "Нортерн Иллинойс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e3f/983/6d0774962748dae9fb2785d932b885f90f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "40:22",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "40:22"
+     },
+     {
+      "type": "FT",
+      "value": "40:22"
+     }
+    ],
+    "slug": "21-12-2026-arizona-wildcats-northern-illinois-huskies",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 3,
+       "teamB": 11
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 2
+      }
+     ]
+    }
+   }
+  },
+  "ba_13631148": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Виталий Крохмаль - Oleksandr Pohonov",
+   "first_seen": "2026-12-22T02:54:09Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T02:54:09Z",
+     "score": "0:1",
+     "sets": [
+      "12:14",
+      "7:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13631148",
+    "match_date": "2026-12-22T02:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1278109",
+      "slug": "vitalii-krokhmal",
+      "name": "Виталий Крохмаль",
+      "short_name": "Крохмаль",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_836252",
+      "slug": "oleksandr-pohonov",
+      "name": "Oleksandr Pohonov",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:14"
+     },
+     {
+      "type": "2",
+      "value": "7:6"
+     }
+    ],
+    "slug": "22-12-2026-vitalii-krokhmal-oleksandr-pohonov",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4jwq25tz3399q0v": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Иллинойс Стэйт Рэдбёрдс - Бельмонт Бруинс",
+   "first_seen": "2026-12-22T02:54:09Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T02:54:09Z",
+     "score": "27:29",
+     "sets": [
+      "27:29"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq25tz3399q0v",
+    "match_date": "2026-12-22T02:00:00.000000Z",
+    "teams": [
+     {
+      "id": "86780",
+      "slug": "illinois-state-redbirds-729",
+      "name": "Иллинойс Стэйт Рэдбёрдс",
+      "short_name": "Иллинойс Стэйт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/918/21e/3f7dd1ce2a2831f3cd7c1276971833644d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "49858",
+      "slug": "belmont-bruins-754",
+      "name": "Бельмонт Бруинс",
+      "short_name": "Бельмонт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ca9/d1e/9f1a30229b5da131fbc5c8638d003ca671.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "27:29",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "27:29"
+     },
+     {
+      "type": "FT",
+      "value": "27:29"
+     }
+    ],
+    "slug": "21-12-2026-illinois-state-redbirds-belmont-bruins",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 6
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_ednm95bonj4oryo": {
+   "sport": "ice-hockey",
+   "league": "НХЛ",
+   "teams": "Ванкувер Кэнакс - Юта Мамонт",
+   "first_seen": "2026-12-22T02:54:09Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T02:54:09Z",
+     "score": "1:0",
+     "sets": [
+      "1:0",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm95bonj4oryo",
+    "match_date": "2026-12-22T02:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3692",
+      "slug": "vancouver-canucks",
+      "name": "Ванкувер Кэнакс",
+      "short_name": "Ванкувер",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a3b/99e/7371af7c6bea1d159ebfef1241d0c2ac0d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1148725",
+      "slug": "utah-hockey-club",
+      "name": "Юта Мамонт",
+      "short_name": "Юта ",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "iso": "USA"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/2eb/768/81783868384284731e8e28e730440db10d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "21-12-2026-vancouver-canucks-utah-mammoth",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-nhl",
+    "unique_tournament_name": "НХЛ",
+    "unique_tournament": {
+     "name": "НХЛ",
+     "short_name": "НХЛ",
+     "slug": "usa-nhl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/31f/e46/687aeaf91d3be4acbe7381d373f917e476.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 9,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 9,
+       "teamB": 9
+      }
+     ]
+    }
+   }
+  },
+  "ba_13631263": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Дмитрий Ким - Mykhailo Skliar",
+   "first_seen": "2026-12-22T02:54:09Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T02:54:09Z",
+     "score": "2:1",
+     "sets": [
+      "11:9",
+      "12:10",
+      "6:11",
+      "8:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13631263",
+    "match_date": "2026-12-22T02:35:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_342969",
+      "slug": "dmitriy-kim-3",
+      "name": "Дмитрий Ким",
+      "short_name": "Ким",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_1290301",
+      "slug": "mykhailo-skliar",
+      "name": "Mykhailo Skliar",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "12:10"
+     },
+     {
+      "type": "3",
+      "value": "6:11"
+     },
+     {
+      "type": "4",
+      "value": "8:11"
+     }
+    ],
+    "slug": "22-12-2026-dmitriy-kim-mykhailo-skliar",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13631131": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Дмитро Зениук - Бохдан Кохут",
+   "first_seen": "2026-12-22T02:54:09Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T02:54:09Z",
+     "score": "2:1",
+     "sets": [
+      "15:13",
+      "6:11",
+      "14:12",
+      "5:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13631131",
+    "match_date": "2026-12-22T02:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_348105",
+      "slug": "dmytro-zeniuk",
+      "name": "Дмитро Зениук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6fc/23d/f1f545e0f8583870cf034b2dee37bcf6a2.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_184225",
+      "slug": "bohdan-kohut-3",
+      "name": "Бохдан Кохут",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/042/bb3/4006136a77ab8e860b5077c9a61398ccdc.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "15:13"
+     },
+     {
+      "type": "2",
+      "value": "6:11"
+     },
+     {
+      "type": "3",
+      "value": "14:12"
+     },
+     {
+      "type": "4",
+      "value": "5:10"
+     }
+    ],
+    "slug": "22-12-2026-dmytro-zeniuk-bohdan-kohut",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_n54ql7tp0zx1rvy": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Миннесота Тимбервулвз - Финикс Санз",
+   "first_seen": "2026-12-22T02:54:09Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T02:54:09Z",
+     "score": "85:87",
+     "sets": [
+      "26:34",
+      "32:31",
+      "27:22"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54ql7tp0zx1rvy",
+    "match_date": "2026-12-22T01:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3426",
+      "slug": "minnesota-timberwolves",
+      "name": "Миннесота Тимбервулвз",
+      "short_name": "Миннесота",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/5cf/c05/4bf63d8e8978752085a67e518494de09f5.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3416",
+      "slug": "phoenix-suns",
+      "name": "Финикс Санз",
+      "short_name": "Финикс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6f3/695/0e04e088f01963b32c34298d8c3ffcc092.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "85:87",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "26:34"
+     },
+     {
+      "type": "2",
+      "value": "32:31"
+     },
+     {
+      "type": "3",
+      "value": "27:22"
+     },
+     {
+      "type": "FT",
+      "value": "85:87"
+     }
+    ],
+    "slug": "22-12-2026-minnesota-timberwolves-phoenix-suns",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "00:11",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 19,
+       "teamB": 20
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 8
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -167925,7 +168742,8 @@
   "ts_4jwq25tz32vlq0v|71ce474d803c6707dc3c726564d2cc10": 1797901814,
   "ts_6ypq3kt7j91vmd7|8ee57ddaeba12553ca0df5c59b5d446d": 1797901820,
   "ts_k82re8t07kwgrep|64e7611825b00d3bc86be67ee3ecb762": 1797905211,
-  "ts_y39mp4t022ypmoj|1c15f1771ee585729407c33ee01e0e20": 1797905213
+  "ts_y39mp4t022ypmoj|1c15f1771ee585729407c33ee01e0e20": 1797905213,
+  "ts_4jwq25tz3399q0v|ff2f516477b81b98efc49979fce3256d": 1797908050
  },
  "prev_odd": {
   "ts_23xmv1tpn749mg8|7b7fbc4060d11a2ddb1c0415e5b6eaf4": 1.64,
@@ -168015,18 +168833,20 @@
   "ts_3glrwyt3vde2qdy|05b00b80a2798e330b6a29bfd0275ec9": 1.83,
   "ts_k82re8t07kwgrep|2bace6facc38d3253b7a6f4b59d828ab": 1.87,
   "ts_k82re8t07kwgrep|64e7611825b00d3bc86be67ee3ecb762": 1.78,
-  "ts_k82re8t07kwgrep|f8077f500aa6bc7950de99ad341255f8": 1.89
+  "ts_k82re8t07kwgrep|f8077f500aa6bc7950de99ad341255f8": 1.89,
+  "ts_4jwq25tz3399q0v|ff2f516477b81b98efc49979fce3256d": 1.87,
+  "ts_4jwq25tz3399q0v|c86608a8c4ced7d64b4098a2597550ed": 1.81
  },
  "stats": {
   "alive": 11,
-  "dead": 1938,
-  "other": 77,
+  "dead": 1939,
+  "other": 79,
   "fulfilled": 35,
-  "late": 260,
+  "late": 261,
   "ghost": 113,
   "verify_ok": 0,
-  "verify_fail": 74,
-  "cycles": 228,
+  "verify_fail": 76,
+  "cycles": 229,
   "broken": 8,
   "tennis_dead": 0
  },
@@ -168241,6 +169061,10 @@
   },
   "ts_3glrwyt3vde2qdy": {
    "ts": 1797905209,
+   "facts": null
+  },
+  "ts_4jwq25tz3399q0v": {
+   "ts": 1797908049,
    "facts": null
   }
  }
