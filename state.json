@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797967835
+  "last": 1797970564
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -181664,6 +181664,686 @@
      ]
     }
    }
+  },
+  "ts_1l4rj0td73v3q7v": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Михал Рашка - Даниэль Бранни",
+   "first_seen": "2026-12-22T20:16:04Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T20:16:04Z",
+     "score": "0:1",
+     "sets": [
+      "9:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_1l4rj0td73v3q7v",
+    "match_date": "2026-12-22T20:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_dj2ry4to855r1zp",
+      "slug": "raska-michal",
+      "name": "Михал Рашка",
+      "short_name": "Рашка",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_4wyrn0tk8j7m86p",
+      "slug": "branny-daniel",
+      "name": "Даниэль Бранни",
+      "short_name": "Бранни",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "22-12-2026-michal-raska-branny-daniel",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4jwq25tz3eoxq0v": {
+   "sport": "basketball",
+   "league": "Лига Про Б",
+   "teams": "Виши - Фос Прованс",
+   "first_seen": "2026-12-22T20:16:04Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T20:16:04Z",
+     "score": "40:41",
+     "sets": [
+      "19:16",
+      "21:25"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq25tz3eoxq0v",
+    "match_date": "2026-12-22T19:30:00.000000Z",
+    "teams": [
+     {
+      "id": "218202",
+      "slug": "ja-vichy-clermont",
+      "name": "Виши",
+      "short_name": "Виши",
+      "country": {
+       "slug": "france",
+       "name": "Франция",
+       "name_gen_ru": "Франции",
+       "iso": "FRA",
+       "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c9d/dfa/ef888c73c87a89c074142f9a61aad37eb8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "81913",
+      "slug": "fos-ouest-provence",
+      "name": "Фос Прованс",
+      "short_name": "Прованс",
+      "country": {
+       "slug": "france",
+       "name": "Франция",
+       "name_gen_ru": "Франции",
+       "iso": "FRA",
+       "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/95f/b7d/276cf08f1f9a9099e29d4ecc2c216f2cc2.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "40:41",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "19:16"
+     },
+     {
+      "type": "2",
+      "value": "21:25"
+     },
+     {
+      "type": "FT",
+      "value": "40:41"
+     }
+    ],
+    "slug": "22-12-2026-ja-vichy-clermont-fos-provence-basket",
+    "sport_slug": "basketball",
+    "league_slug": "france-pro-b",
+    "unique_tournament_name": "Лига Про Б",
+    "unique_tournament": {
+     "name": "Лига Про Б",
+     "short_name": "Про Б",
+     "slug": "france-pro-b",
+     "logo": "https://static.scores24.live/static/bk/froala/8f6/4be/4687985310a6b6699cc7e15250d13d9ca6.webp",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "france",
+      "name": "Франция",
+      "name_gen_ru": "Франции",
+      "iso": "FRA",
+      "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+     }
+    },
+    "country": {
+     "slug": "france",
+     "name": "Франция",
+     "name_gen_ru": "Франции",
+     "iso": "FRA",
+     "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "ts_3glrwetg8lxkrdy": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Ладислав Восика - Ян Кабелка",
+   "first_seen": "2026-12-22T20:16:04Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T20:16:04Z",
+     "score": "2:0",
+     "sets": [
+      "12:10",
+      "11:4",
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwetg8lxkrdy",
+    "match_date": "2026-12-22T20:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_23xmvet5eg8qg8n",
+      "slug": "vosyka-ladislav",
+      "name": "Ладислав Восика",
+      "short_name": "Восика",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_6ypq3jt9xx4rd7o",
+      "slug": "kabelka-jan",
+      "name": "Ян Кабелка",
+      "short_name": "Кабелка",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:10"
+     },
+     {
+      "type": "2",
+      "value": "11:4"
+     },
+     {
+      "type": "3",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "22-12-2026-ladislav-vosyka-jan-kabelka",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13635997": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Вадим Рева - Владимир Кругляк",
+   "first_seen": "2026-12-22T20:16:04Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T20:16:04Z",
+     "score": "2:0",
+     "sets": [
+      "11:8",
+      "11:8",
+      "2:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13635997",
+    "match_date": "2026-12-22T20:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_338060",
+      "slug": "vadim-reva-3",
+      "name": "Вадим Рева",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1082715",
+      "slug": "volodymyr-kruglyak",
+      "name": "Владимир Кругляк",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     },
+     {
+      "type": "3",
+      "value": "2:4"
+     }
+    ],
+    "slug": "22-12-2026-vadim-reva-volodymyr-kruglyak",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_vjxm87b7x3lzr6o": {
+   "sport": "ice-hockey",
+   "league": "Лига Магнус",
+   "teams": "Англет Хормади Элит - Шамони",
+   "first_seen": "2026-12-22T20:16:04Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T20:16:04Z",
+     "score": "0:1",
+     "sets": [
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm87b7x3lzr6o",
+    "match_date": "2026-12-22T19:30:00.000000Z",
+    "teams": [
+     {
+      "id": "127830",
+      "slug": "anglet-hormadi-elite",
+      "name": "Англет Хормади Элит",
+      "short_name": "Англет Хормади",
+      "country": {
+       "slug": "france",
+       "name": "Франция",
+       "name_gen_ru": "Франции",
+       "iso": "FRA",
+       "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6dd/d03/96892bbb5676f14adfacafcbba9b0813c9.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "272027",
+      "slug": "chamonix-morzine-hc",
+      "name": "Шамони",
+      "country": {
+       "slug": "france",
+       "name": "Франция",
+       "name_gen_ru": "Франции",
+       "iso": "FRA",
+       "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/30d/608/c3413fefa2f97b5140830f57db7fa62d31.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "22-12-2026-anglet-hormadi-elite-chamonix-mont-blanc-pionieers",
+    "sport_slug": "ice-hockey",
+    "league_slug": "france-ligue-magnus",
+    "unique_tournament_name": "Лига Магнус",
+    "unique_tournament": {
+     "name": "Лига Магнус",
+     "short_name": "Лига Магнус",
+     "slug": "france-ligue-magnus",
+     "logo": "https://static.scores24.live/static/bk/froala/f41/da5/1031588821c9dc346d6f8e768b2dfee3e5.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "france",
+      "name": "Франция",
+      "iso": "FRA"
+     }
+    },
+    "country": {
+     "slug": "france",
+     "name": "Франция",
+     "iso": "FRA"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 15,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 15,
+       "teamB": 8
+      }
+     ]
+    }
+   }
+  },
+  "ts_pxwrxet042kdqyk": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Блажей Гола - Томаш Стачера",
+   "first_seen": "2026-12-22T20:16:04Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-22T20:16:04Z",
+     "score": "0:2",
+     "sets": [
+      "7:11",
+      "9:11",
+      "3:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrxet042kdqyk",
+    "match_date": "2026-12-22T20:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_832727",
+      "slug": "blazej-gola",
+      "name": "Блажей Гола",
+      "short_name": "Гола",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_jw2r0lt8ln0rz84",
+      "slug": "stachera-tomasz",
+      "name": "Томаш Стачера",
+      "short_name": "Stachera Tomasz",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "3:4"
+     },
+     {
+      "type": "FT",
+      "value": "0:2"
+     }
+    ],
+    "slug": "22-12-2026-blazej-gola-stachera-tomasz",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -181810,14 +182490,14 @@
  },
  "stats": {
   "alive": 13,
-  "dead": 2054,
+  "dead": 2072,
   "other": 83,
   "fulfilled": 38,
   "late": 274,
-  "ghost": 116,
+  "ghost": 118,
   "verify_ok": 0,
   "verify_fail": 82,
-  "cycles": 248,
+  "cycles": 249,
   "broken": 8,
   "tennis_dead": 0
  },
