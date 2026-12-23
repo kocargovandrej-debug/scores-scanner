@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798017066
+  "last": 1798019724
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -194562,6 +194562,683 @@
      ]
     }
    }
+  },
+  "ba_13642458": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Lukas Boura - Мартин Холуб",
+   "first_seen": "2026-12-23T09:55:24Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T09:55:24Z",
+     "score": "1:0",
+     "sets": [
+      "11:9",
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13642458",
+    "match_date": "2026-12-23T09:50:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1121484",
+      "slug": "lukas-boura",
+      "name": "Lukas Boura",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_683462",
+      "slug": "martin-holub",
+      "name": "Мартин Холуб",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "0:1"
+     }
+    ],
+    "slug": "23-12-2026-lukas-boura-martin-holub",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_zp5rzkt6v8kpr82": {
+   "sport": "basketball",
+   "league": "НБЛ",
+   "teams": "Мельбурн Юнайтед - Кэрнс Тайпанс",
+   "first_seen": "2026-12-23T09:55:24Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T09:55:24Z",
+     "score": "41:43",
+     "sets": [
+      "21:17",
+      "20:26"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_zp5rzkt6v8kpr82",
+    "match_date": "2026-12-23T09:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3608",
+      "slug": "melbourne-united",
+      "name": "Мельбурн Юнайтед",
+      "short_name": "Мельбурн Юнайтед",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "name_gen_ru": "Австралии",
+       "iso": "AUS",
+       "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/06f/4a5/1364c94424b5f3493910879d269033ca2d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3604",
+      "slug": "cairns-taipans",
+      "name": "Кэрнс Тайпанс",
+      "short_name": "Кэрнс Тайпанс",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "name_gen_ru": "Австралии",
+       "iso": "AUS",
+       "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/3e6/19e/47e1a2fe214d91b3c467699d26c831084f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "41:43",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "21:17"
+     },
+     {
+      "type": "2",
+      "value": "20:26"
+     },
+     {
+      "type": "FT",
+      "value": "41:43"
+     }
+    ],
+    "slug": "23-12-2026-melbourne-united-cairns-taipans",
+    "sport_slug": "basketball",
+    "league_slug": "australia-nbl",
+    "unique_tournament_name": "НБЛ",
+    "unique_tournament": {
+     "name": "НБЛ",
+     "short_name": "НБЛ",
+     "slug": "australia-nbl",
+     "logo": "https://static.scores24.live/static/bk/froala/2a8/93b/1bd06022a8fad7fb170778592ba7dabd5f.webp",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "australia",
+      "name": "Австралия",
+      "name_gen_ru": "Австралии",
+      "iso": "AUS",
+      "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+     }
+    },
+    "country": {
+     "slug": "australia",
+     "name": "Австралия",
+     "name_gen_ru": "Австралии",
+     "iso": "AUS",
+     "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 7
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "78114812": {
+   "sport": "tennis",
+   "league": "UTR Лафборо M01",
+   "teams": "Curtis, Jack - Tomizawa, Naoto",
+   "first_seen": "2026-12-23T09:55:24Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T09:55:24Z",
+     "score": "0:1",
+     "sets": [
+      "3:6",
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78114812",
+    "match_date": "2026-12-23T09:00:00.000000Z",
+    "teams": [
+     {
+      "id": "1154593",
+      "slug": "curtis-jack-1",
+      "name": "Curtis, Jack",
+      "country": {
+       "slug": "england",
+       "name": "Великобритания",
+       "iso": "GBR"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1222973",
+      "slug": "tomizawa-naoto",
+      "name": "Tomizawa, Naoto",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "iso": "JPN"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "3:6"
+     },
+     {
+      "type": "2",
+      "value": "1:1"
+     }
+    ],
+    "slug": "23-12-2026-curtis-jack-tomizawa-naoto",
+    "sport_slug": "tennis",
+    "league_slug": "utr-loughborough-m01",
+    "unique_tournament_name": "UTR Лафборо M01",
+    "unique_tournament": {
+     "name": "UTR Лафборо M01",
+     "short_name": "",
+     "slug": "utr-loughborough-m01",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "40",
+     "away_score": "A"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78114102": {
+   "sport": "tennis",
+   "league": "UTR Лафборо W01",
+   "teams": "Изабелла Вонг - Ема Баранякова",
+   "first_seen": "2026-12-23T09:55:24Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T09:55:24Z",
+     "score": "0:1",
+     "sets": [
+      "3:6",
+      "0:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78114102",
+    "match_date": "2026-12-23T09:00:00.000000Z",
+    "teams": [
+     {
+      "id": "1091923",
+      "slug": "wong-isabella",
+      "name": "Изабелла Вонг",
+      "short_name": "Вонг",
+      "country": {
+       "slug": "england",
+       "name": "Великобритания",
+       "name_gen_ru": "Великобритании",
+       "iso": "GBR",
+       "logo": "https://static.scores24.live/upload/country/origin/6b5/17b/7b8dd37dab1edf459b7a31c8df0bd4cb7f.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "831580",
+      "slug": "ema-baraniakova",
+      "name": "Ема Баранякова",
+      "country": {
+       "slug": "slovakia",
+       "name": "Словакия",
+       "name_gen_ru": "Словакии",
+       "iso": "SVK",
+       "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "3:6"
+     },
+     {
+      "type": "2",
+      "value": "0:2"
+     }
+    ],
+    "slug": "23-12-2026-wong-isabella-baraniakova-ema",
+    "sport_slug": "tennis",
+    "league_slug": "utr-loughborough-w01",
+    "unique_tournament_name": "UTR Лафборо W01",
+    "unique_tournament": {
+     "name": "UTR Лафборо W01",
+     "short_name": "",
+     "slug": "utr-loughborough-w01",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "15",
+     "away_score": "30"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13639813": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Назар Данилиук - Васили Вербяни",
+   "first_seen": "2026-12-23T09:55:24Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T09:55:24Z",
+     "score": "1:2",
+     "sets": [
+      "10:12",
+      "9:11",
+      "11:7",
+      "4:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13639813",
+    "match_date": "2026-12-23T09:35:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_641657",
+      "slug": "nazar-danyliuk",
+      "name": "Назар Данилиук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_335666",
+      "slug": "vasily-verbyany-3",
+      "name": "Васили Вербяни",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "10:12"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "11:7"
+     },
+     {
+      "type": "4",
+      "value": "4:0"
+     }
+    ],
+    "slug": "23-12-2026-nazar-danyliuk-vasily-verbyany",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_n54qlgtw09e1rvy": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Иржи Швец - Вацлав Грушка-старший",
+   "first_seen": "2026-12-23T09:55:24Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T09:55:24Z",
+     "score": "2:2",
+     "sets": [
+      "15:13",
+      "5:11",
+      "13:15",
+      "11:2",
+      "3:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54qlgtw09e1rvy",
+    "match_date": "2026-12-23T09:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_jw2r0ltge36rz84",
+      "slug": "jiri-svec-4",
+      "name": "Иржи Швец",
+      "short_name": "Швец",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_606056",
+      "slug": "vaclav-hruska-sr",
+      "name": "Вацлав Грушка-старший",
+      "short_name": "Грушка",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "15:13"
+     },
+     {
+      "type": "2",
+      "value": "5:11"
+     },
+     {
+      "type": "3",
+      "value": "13:15"
+     },
+     {
+      "type": "4",
+      "value": "11:2"
+     },
+     {
+      "type": "5",
+      "value": "3:1"
+     },
+     {
+      "type": "FT",
+      "value": "2:2"
+     }
+    ],
+    "slug": "23-12-2026-jiri-svec-vaclav-hruska",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -194731,14 +195408,14 @@
  },
  "stats": {
   "alive": 14,
-  "dead": 2149,
+  "dead": 2154,
   "other": 99,
   "fulfilled": 38,
   "late": 297,
   "ghost": 120,
   "verify_ok": 0,
   "verify_fail": 97,
-  "cycles": 266,
+  "cycles": 267,
   "broken": 8,
   "tennis_dead": 0
  },
