@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798049617
+  "last": 1798052512
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -202824,6 +202824,1062 @@
      ]
     }
    }
+  },
+  "ts_1l4rj1bgovj6r7v": {
+   "sport": "ice-hockey",
+   "league": "Вторая Бундеслига",
+   "teams": "Дрезднер Айсловен - Ревенсбург",
+   "first_seen": "2026-12-23T19:01:52Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T19:01:52Z",
+     "score": "1:1",
+     "sets": [
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_1l4rj1bgovj6r7v",
+    "match_date": "2026-12-23T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "5424",
+      "slug": "dresdner-eislowen",
+      "name": "Дрезднер Айсловен",
+      "short_name": "Дрезднер",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a47/43f/dff5a30bd3114a6b8bd8b6fd83c91cfc5e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "6278",
+      "slug": "ravensburg-towerstars-2",
+      "name": "Ревенсбург",
+      "short_name": "Ревенсбург",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/0f6/128/bd34cec7d4a8cadf7191bb0c58dd2ee0bb.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "23-12-2026-dresdner-eislowen-ravensburg-towerstars",
+    "sport_slug": "ice-hockey",
+    "league_slug": "germany-del-2-",
+    "unique_tournament_name": "Вторая Бундеслига",
+    "unique_tournament": {
+     "name": "Вторая Бундеслига",
+     "short_name": "Немецкая хоккейная лига 2",
+     "slug": "germany-del-2-",
+     "logo": "https://static.scores24.live/upload/tournament/origin/ec2/158/a60db1a345b4af49b78628b615d781e3c6.png",
+     "level": 2,
+     "country": {
+      "slug": "germany",
+      "name": "Германия",
+      "iso": "DEU"
+     }
+    },
+    "country": {
+     "slug": "germany",
+     "name": "Германия",
+     "iso": "DEU"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 9,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 9,
+       "teamB": 9
+      }
+     ]
+    }
+   }
+  },
+  "ba_13640304": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Виачеслав Ковэйлнко - Олег Гаврилюк",
+   "first_seen": "2026-12-23T19:01:52Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T19:01:52Z",
+     "score": "1:0",
+     "sets": [
+      "11:7",
+      "4:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13640304",
+    "match_date": "2026-12-23T18:55:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_328892",
+      "slug": "viacheslav-kovalenko",
+      "name": "Виачеслав Ковэйлнко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "688677",
+      "slug": "oleg-gavrilyuk",
+      "name": "Олег Гаврилюк",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "4:2"
+     }
+    ],
+    "slug": "23-12-2026-viacheslav-kovalenko-oleg-gavryshko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y39mp9bog701roj": {
+   "sport": "ice-hockey",
+   "league": "Вторая Бундеслига",
+   "teams": "Дюссельдорфер - Мемминген",
+   "first_seen": "2026-12-23T19:01:52Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T19:01:52Z",
+     "score": "0:0",
+     "sets": [
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mp9bog701roj",
+    "match_date": "2026-12-23T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "3862",
+      "slug": "dusseldorfer-eg",
+      "name": "Дюссельдорфер",
+      "short_name": "Дюссельдорфер",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/0fa/99c/f86a99a52c160a5bed707c99cf5fc3a3cf.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "842408",
+      "slug": "memmingen-indians",
+      "name": "Мемминген",
+      "short_name": "Мемминген",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/35d/499/54ea8884b9fe15224709bc285cdede684a.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "0:0"
+     }
+    ],
+    "slug": "23-12-2026-dusseldorfer-eg-memmingen-indians",
+    "sport_slug": "ice-hockey",
+    "league_slug": "germany-del-2-",
+    "unique_tournament_name": "Вторая Бундеслига",
+    "unique_tournament": {
+     "name": "Вторая Бундеслига",
+     "short_name": "Немецкая хоккейная лига 2",
+     "slug": "germany-del-2-",
+     "logo": "https://static.scores24.live/upload/tournament/origin/ec2/158/a60db1a345b4af49b78628b615d781e3c6.png",
+     "level": 2,
+     "country": {
+      "slug": "germany",
+      "name": "Германия",
+      "iso": "DEU"
+     }
+    },
+    "country": {
+     "slug": "germany",
+     "name": "Германия",
+     "iso": "DEU"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 8,
+       "teamB": 4
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 8,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_y0or5xb5y0demwz": {
+   "sport": "ice-hockey",
+   "league": "ДЕЛ",
+   "teams": "Фиштаун Пингвинз - Ингольштадт",
+   "first_seen": "2026-12-23T19:01:52Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T19:01:52Z",
+     "score": "1:0",
+     "sets": [
+      "1:0",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or5xb5y0demwz",
+    "match_date": "2026-12-23T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "5435",
+      "slug": "fischtown-pinguins-bremerhaven",
+      "name": "Фиштаун Пингвинз",
+      "short_name": "Фиштаун ",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/19f/598/8cacc1fb2cc05b80a8f6b0efb495d938eb.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3863",
+      "slug": "erc-ingolstadt",
+      "name": "Ингольштадт",
+      "short_name": "Ингольштадт",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/cc5/a8d/ac2235d13983c544e9599e2c5fa9e07d83.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "23-12-2026-fischtown-pinguins-bremerhaven-erc-ingolstadt",
+    "sport_slug": "ice-hockey",
+    "league_slug": "germany-del",
+    "unique_tournament_name": "ДЕЛ",
+    "unique_tournament": {
+     "name": "ДЕЛ",
+     "short_name": "Чемпионат Германии",
+     "slug": "germany-del",
+     "logo": "https://static.scores24.live/static/bk/froala/075/f64/045e3dc808b3847a43764942b83aab13d7.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "germany",
+      "name": "Германия",
+      "name_gen_ru": "Германии",
+      "iso": "DEU",
+      "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+     }
+    },
+    "country": {
+     "slug": "germany",
+     "name": "Германия",
+     "name_gen_ru": "Германии",
+     "iso": "DEU",
+     "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 5,
+       "teamB": 7
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 5,
+       "teamB": 7
+      }
+     ]
+    }
+   }
+  },
+  "ts_pxwrx0bn820dryk": {
+   "sport": "ice-hockey",
+   "league": "ДЕЛ",
+   "teams": "Нюрнберг Айс Тайгерс - Левен Франкфурт",
+   "first_seen": "2026-12-23T19:01:52Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T19:01:52Z",
+     "score": "2:0",
+     "sets": [
+      "2:0",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrx0bn820dryk",
+    "match_date": "2026-12-23T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "3858",
+      "slug": "thomas-sabo-ice-tigers",
+      "name": "Нюрнберг Айс Тайгерс",
+      "short_name": "Нюрнберг ",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/728/182/4829b9e919f016f772549196af22441f0e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "53017",
+      "slug": "lowen-frankfurt",
+      "name": "Левен Франкфурт",
+      "short_name": "Франкфурт",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/1ac/912/88f9b9c4436aca9de11fe1bb795b870145.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:0"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "23-12-2026-thomas-sabo-ice-tigers-lowen-frankfurt",
+    "sport_slug": "ice-hockey",
+    "league_slug": "germany-del",
+    "unique_tournament_name": "ДЕЛ",
+    "unique_tournament": {
+     "name": "ДЕЛ",
+     "short_name": "Чемпионат Германии",
+     "slug": "germany-del",
+     "logo": "https://static.scores24.live/static/bk/froala/075/f64/045e3dc808b3847a43764942b83aab13d7.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "germany",
+      "name": "Германия",
+      "name_gen_ru": "Германии",
+      "iso": "DEU",
+      "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+     }
+    },
+    "country": {
+     "slug": "germany",
+     "name": "Германия",
+     "name_gen_ru": "Германии",
+     "iso": "DEU",
+     "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 15,
+       "teamB": 2
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 15,
+       "teamB": 2
+      }
+     ]
+    }
+   }
+  },
+  "ts_965mk0t0voykq1g": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Марек Кулишек - Давид Сохор",
+   "first_seen": "2026-12-23T19:01:52Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T19:01:52Z",
+     "score": "0:1",
+     "sets": [
+      "8:11",
+      "6:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mk0t0voykq1g",
+    "match_date": "2026-12-23T18:55:00.000000Z",
+    "teams": [
+     {
+      "id": "738553",
+      "slug": "marek-kulisek",
+      "name": "Марек Кулишек",
+      "short_name": "Кулишек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_zp5rz4tjz7kyq82",
+      "slug": "david-sochor",
+      "name": "Давид Сохор",
+      "short_name": "Сохор",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "6:6"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "23-12-2026-marek-kulisek-miroslav-sochor",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_3glrwyt3v01oqdy": {
+   "sport": "basketball",
+   "league": "Еврокубок",
+   "teams": "Ратиофарм Ульм - ПАОК",
+   "first_seen": "2026-12-23T19:01:52Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T19:01:52Z",
+     "score": "47:39",
+     "sets": [
+      "22:19",
+      "25:20"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwyt3v01oqdy",
+    "match_date": "2026-12-23T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "6255",
+      "slug": "ratiopharm-ulm",
+      "name": "Ратиофарм Ульм",
+      "short_name": "Ратиофарм ",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c88/c43/8bd3e8b8ad29877eb1426053fc57b12363.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3509",
+      "slug": "paok-bc",
+      "name": "ПАОК",
+      "short_name": "ПАОК",
+      "country": {
+       "slug": "greece",
+       "name": "Греция",
+       "name_gen_ru": "Греции",
+       "iso": "GRC",
+       "logo": "https://static.scores24.live/upload/country/origin/e5d/4de/fa334ecb4bfbe3dcb5d4c23383c227789f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/df7/f23/70ff5b26bf9b585875090ec0936878466f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "47:39",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "22:19"
+     },
+     {
+      "type": "2",
+      "value": "25:20"
+     },
+     {
+      "type": "FT",
+      "value": "47:39"
+     }
+    ],
+    "slug": "23-12-2026-ratiopharm-ulm-paok",
+    "sport_slug": "basketball",
+    "league_slug": "international-eurocup",
+    "unique_tournament_name": "Еврокубок",
+    "unique_tournament": {
+     "name": "Еврокубок",
+     "short_name": "Еврокубок",
+     "slug": "international-eurocup",
+     "logo": "https://static.scores24.live/upload/tournament/origin/6ae/d38/e11d7cf90a6eab51ba6f93a3acc6b23568.png",
+     "isActual": true,
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 13,
+       "teamB": 13
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "ba_13640488": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Ян Крамес - Томас Лиска",
+   "first_seen": "2026-12-23T19:01:52Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T19:01:52Z",
+     "score": "2:1",
+     "sets": [
+      "11:13",
+      "11:5",
+      "12:10",
+      "2:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13640488",
+    "match_date": "2026-12-23T18:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_392825",
+      "slug": "jan-krames-sr",
+      "name": "Ян Крамес",
+      "short_name": "Крамес",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_678323",
+      "slug": "tomas-liska-4",
+      "name": "Томас Лиска",
+      "short_name": "Лиска",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:13"
+     },
+     {
+      "type": "2",
+      "value": "11:5"
+     },
+     {
+      "type": "3",
+      "value": "12:10"
+     },
+     {
+      "type": "4",
+      "value": "2:8"
+     }
+    ],
+    "slug": "23-12-2026-jan-krames-sr-tomas-liska",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_zp5rzkt6kynwr82": {
+   "sport": "basketball",
+   "league": "Евролига",
+   "teams": "Жальгирис - Валенсия Баскет",
+   "first_seen": "2026-12-23T19:01:52Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T19:01:52Z",
+     "score": "49:55",
+     "sets": [
+      "23:25",
+      "26:30"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_zp5rzkt6kynwr82",
+    "match_date": "2026-12-23T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "6662",
+      "slug": "bc-zalgiris-kaunas",
+      "name": "Жальгирис",
+      "short_name": "Жальгирис",
+      "country": {
+       "slug": "lithuania",
+       "name": "Литва",
+       "name_gen_ru": "Литвы",
+       "iso": "LTU",
+       "logo": "https://static.scores24.live/upload/country/origin/1a6/f5e/c77995e712dad43b90e1be593641e9eb47.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9cc/f01/d5fac9fe753b41aeeef75944082f8967c0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3545",
+      "slug": "valencia-basket",
+      "name": "Валенсия Баскет",
+      "short_name": "Валенсия",
+      "country": {
+       "slug": "spain",
+       "name": "Испания",
+       "name_gen_ru": "Испании",
+       "iso": "ESP",
+       "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/dfe/68e/24a9e12ad2a0717e5d750538aec319399b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "49:55",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "23:25"
+     },
+     {
+      "type": "2",
+      "value": "26:30"
+     },
+     {
+      "type": "FT",
+      "value": "49:55"
+     }
+    ],
+    "slug": "23-12-2026-zalgiris-kaunas-valencia-basket",
+    "sport_slug": "basketball",
+    "league_slug": "international-euroleague",
+    "unique_tournament_name": "Евролига",
+    "unique_tournament": {
+     "name": "Евролига",
+     "short_name": "Евролига",
+     "slug": "international-euroleague",
+     "logo": "https://static.scores24.live/upload/tournament/origin/785/d99/4f93144322a66d11d9e15e195f975c82f6.png",
+     "isActual": true,
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 12
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 7
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -202993,14 +204049,14 @@
  },
  "stats": {
   "alive": 14,
-  "dead": 2218,
+  "dead": 2237,
   "other": 99,
   "fulfilled": 39,
-  "late": 309,
+  "late": 310,
   "ghost": 122,
   "verify_ok": 0,
   "verify_fail": 97,
-  "cycles": 276,
+  "cycles": 277,
   "broken": 8,
   "tennis_dead": 0
  },
