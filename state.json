@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798047086
+  "last": 1798049617
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -201845,6 +201845,985 @@
      "set1": []
     }
    }
+  },
+  "ts_ednm9kt238veryo": {
+   "sport": "basketball",
+   "league": "Лига чемпионов",
+   "teams": "Порту - Телеком Баскет Бонн",
+   "first_seen": "2026-12-23T18:13:37Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T18:13:37Z",
+     "score": "39:43",
+     "sets": [
+      "18:20",
+      "21:23"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm9kt238veryo",
+    "match_date": "2026-12-23T17:30:00.000000Z",
+    "teams": [
+     {
+      "id": "228616",
+      "slug": "fc-porto",
+      "name": "Порту",
+      "short_name": "Порту",
+      "country": {
+       "slug": "portugal",
+       "name": "Португалия",
+       "name_gen_ru": "Португалии",
+       "iso": "PRT",
+       "logo": "https://static.scores24.live/upload/country/origin/add/e51/d9905872c723fc8eb7e49462bc833eefab.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/88c/c00/149a656b3c7c1099fc62211d21f9c1fa12.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3529",
+      "slug": "telekom-baskets-bonn",
+      "name": "Телеком Баскет Бонн",
+      "short_name": "Баскет Бонн",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/93b/b64/c46d0bfd523647a2ab93e67700c94c0eba.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "39:43",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "18:20"
+     },
+     {
+      "type": "2",
+      "value": "21:23"
+     },
+     {
+      "type": "FT",
+      "value": "39:43"
+     }
+    ],
+    "slug": "23-12-2026-porto-telekom-baskets-bonn",
+    "sport_slug": "basketball",
+    "league_slug": "international-champions-league",
+    "unique_tournament_name": "Лига чемпионов",
+    "unique_tournament": {
+     "name": "Лига чемпионов",
+     "short_name": "Лига чемпионов",
+     "slug": "international-champions-league",
+     "logo": "https://static.scores24.live/static/bk/froala/7bc/1d5/6ac5a5d69127c8741a0a25002242107c5d.webp",
+     "isActual": true,
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 3,
+       "teamB": 3
+      }
+     ]
+    }
+   }
+  },
+  "ba_13639886": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап, Женщины",
+   "teams": "Анна Горчакова - Анастасия Волгина",
+   "first_seen": "2026-12-23T18:13:37Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T18:13:37Z",
+     "score": "1:0",
+     "sets": [
+      "11:6",
+      "4:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13639886",
+    "match_date": "2026-12-23T18:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1197447",
+      "slug": "anna-gorchakova",
+      "name": "Анна Горчакова",
+      "short_name": "Горчакова",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ba_831999",
+      "slug": "anastasiia-volgina",
+      "name": "Анастасия Волгина",
+      "short_name": "Волгина",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:6"
+     },
+     {
+      "type": "2",
+      "value": "4:4"
+     }
+    ],
+    "slug": "23-12-2026-anna-gorchakova-anastasiia-volgina",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-women-3",
+    "unique_tournament_name": "Сетка Кап, Женщины",
+    "unique_tournament": {
+     "name": "Сетка Кап, Женщины",
+     "short_name": "",
+     "slug": "setka-cup-women-3",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13643962": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Серхии Балэйби - Сергей Кушниренко",
+   "first_seen": "2026-12-23T18:13:37Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T18:13:37Z",
+     "score": "1:2",
+     "sets": [
+      "7:11",
+      "5:11",
+      "11:7",
+      "3:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13643962",
+    "match_date": "2026-12-23T17:59:07.000000Z",
+    "teams": [
+     {
+      "id": "ba_868973",
+      "slug": "serhii-balabei",
+      "name": "Серхии Балэйби",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1164487",
+      "slug": "serhii-kushnirenko",
+      "name": "Сергей Кушниренко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "5:11"
+     },
+     {
+      "type": "3",
+      "value": "11:7"
+     },
+     {
+      "type": "4",
+      "value": "3:2"
+     }
+    ],
+    "slug": "23-12-2026-serhii-balabei-serhii-kushnirenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_zp5rzkt6ngvnr82": {
+   "sport": "basketball",
+   "league": "Еврокубок",
+   "teams": "Тофаш Бурса - Куоре Наполи",
+   "first_seen": "2026-12-23T18:13:37Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T18:13:37Z",
+     "score": "52:57",
+     "sets": [
+      "27:25",
+      "22:24",
+      "3:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_zp5rzkt6ngvnr82",
+    "match_date": "2026-12-23T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "37760",
+      "slug": "tofas-bursa",
+      "name": "Тофаш Бурса",
+      "short_name": "Тофаш ",
+      "country": {
+       "slug": "turkey",
+       "name": "Турция",
+       "name_gen_ru": "Турции",
+       "iso": "TUR",
+       "logo": "https://static.scores24.live/upload/country/origin/124/31c/ad073acb732f71f8ec8c531dd3fd4e7e4e.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/994/740/1d3d93c5c2ad370283f5ff0843d5222803.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "377624",
+      "slug": "cuore-napoli-basket",
+      "name": "Куоре Наполи",
+      "short_name": "Наполи",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6bb/044/9da127779e746a4a0b3689284f7becfb0e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "52:57",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "27:25"
+     },
+     {
+      "type": "2",
+      "value": "22:24"
+     },
+     {
+      "type": "3",
+      "value": "3:8"
+     },
+     {
+      "type": "FT",
+      "value": "52:57"
+     }
+    ],
+    "slug": "23-12-2026-tofas-bursa-napoli-basket",
+    "sport_slug": "basketball",
+    "league_slug": "international-eurocup",
+    "unique_tournament_name": "Еврокубок",
+    "unique_tournament": {
+     "name": "Еврокубок",
+     "short_name": "Еврокубок",
+     "slug": "international-eurocup",
+     "logo": "https://static.scores24.live/upload/tournament/origin/6ae/d38/e11d7cf90a6eab51ba6f93a3acc6b23568.png",
+     "isActual": true,
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "08:17",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 12
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 8
+      }
+     ]
+    }
+   }
+  },
+  "ts_l7oqd4t85dvnq51": {
+   "sport": "basketball",
+   "league": "Кубок Европы ФИБА",
+   "teams": "Орадя - Миконос",
+   "first_seen": "2026-12-23T18:13:37Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T18:13:37Z",
+     "score": "33:34",
+     "sets": [
+      "15:14",
+      "15:14",
+      "3:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l7oqd4t85dvnq51",
+    "match_date": "2026-12-23T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "110317",
+      "slug": "csm-oradea",
+      "name": "Орадя",
+      "short_name": "Орадя",
+      "country": {
+       "slug": "romania",
+       "name": "Румыния",
+       "name_gen_ru": "Румынии",
+       "iso": "ROU",
+       "logo": "https://static.scores24.live/upload/country/origin/98d/199/8c52166f7c48812779a0bece12ba230289.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6e0/bbf/0b23d18ab2c8c655110a90330c8a6189be.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "932473",
+      "slug": "ao-mykonoy",
+      "name": "Миконос",
+      "short_name": "Миконос",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/8f1/ba0/3feb07d319f369ad4fefb979034edb7c75.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "33:34",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "15:14"
+     },
+     {
+      "type": "2",
+      "value": "15:14"
+     },
+     {
+      "type": "3",
+      "value": "3:6"
+     },
+     {
+      "type": "FT",
+      "value": "33:34"
+     }
+    ],
+    "slug": "23-12-2026-csm-csu-raiffeisen-oradea-mykonos",
+    "sport_slug": "basketball",
+    "league_slug": "international-europe-cup",
+    "unique_tournament_name": "Кубок Европы ФИБА",
+    "unique_tournament": {
+     "name": "Кубок Европы ФИБА",
+     "short_name": "Кубок Европы ФИБА",
+     "slug": "international-europe-cup",
+     "logo": "https://static.scores24.live/upload/tournament/origin/949/cba/a776d98dc8cce2e6a4bbc85b08730b97e8.png",
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "06:22",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 13
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 3,
+       "teamB": 7
+      }
+     ]
+    }
+   }
+  },
+  "ts_vjxm8xt51621q6o": {
+   "sport": "basketball",
+   "league": "Женская адриатическая лига",
+   "teams": "Атлет Целе (Ж) - Брод На Сави (Ж)",
+   "first_seen": "2026-12-23T18:13:37Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T18:13:37Z",
+     "score": "65:54",
+     "sets": [
+      "25:18",
+      "30:20",
+      "10:16"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm8xt51621q6o",
+    "match_date": "2026-12-23T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_4zp5rzktnozr82w",
+      "slug": "athlete-celje-women-s-123",
+      "name": "Атлет Целе (Ж)",
+      "short_name": "Athlete Celje Women'(w)",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/91a/ebe/6a6c81c19d34893df7992683530baff06f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ts_2y8m4pt3820ml07",
+      "slug": "brod-na-savi-women-34",
+      "name": "Брод На Сави (Ж)",
+      "short_name": "Брод На Сави (Ж)",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/68693526f7e147e0bb14f4345d7b8e58.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "65:54",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "25:18"
+     },
+     {
+      "type": "2",
+      "value": "30:20"
+     },
+     {
+      "type": "3",
+      "value": "10:16"
+     },
+     {
+      "type": "FT",
+      "value": "65:54"
+     }
+    ],
+    "slug": "16-12-2026-athlete-celje-women-s-brod-na-savi-women",
+    "sport_slug": "basketball",
+    "league_slug": "waba-league",
+    "unique_tournament_name": "Женская адриатическая лига",
+    "unique_tournament": {
+     "name": "Женская адриатическая лига",
+     "short_name": "",
+     "slug": "waba-league",
+     "logo": "https://static.scores24.live/static/bk/froala/4c7/7fd/a0eaf44ada7b1b5fe993cfcc98b123c657.png",
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "04:13",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 16,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_2y8m4ptwo59zml0": {
+   "sport": "basketball",
+   "league": "НБ 1",
+   "teams": "Керменд - Альба Фехервар",
+   "first_seen": "2026-12-23T18:13:37Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T18:13:37Z",
+     "score": "52:57",
+     "sets": [
+      "25:21",
+      "20:20",
+      "7:16"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m4ptwo59zml0",
+    "match_date": "2026-12-23T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "75267",
+      "slug": "lami-ved-kormend",
+      "name": "Керменд",
+      "short_name": "Керменд",
+      "country": {
+       "slug": "hungary",
+       "name": "Венгрия",
+       "name_gen_ru": "Венгрии",
+       "iso": "HUN",
+       "logo": "https://static.scores24.live/upload/country/origin/636/c11/b6f27d6d0f0249d71c0d805e2c7545f62d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9fc/a4c/ec933c00abe167a0185d0b326fb6df8bc5.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "125204",
+      "slug": "alba-fehervar",
+      "name": "Альба Фехервар",
+      "country": {
+       "slug": "hungary",
+       "name": "Венгрия",
+       "name_gen_ru": "Венгрии",
+       "iso": "HUN",
+       "logo": "https://static.scores24.live/upload/country/origin/636/c11/b6f27d6d0f0249d71c0d805e2c7545f62d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/229/04e/71475b460d6b6444fb90bd78738e37b134.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "52:57",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "25:21"
+     },
+     {
+      "type": "2",
+      "value": "20:20"
+     },
+     {
+      "type": "3",
+      "value": "7:16"
+     },
+     {
+      "type": "FT",
+      "value": "52:57"
+     }
+    ],
+    "slug": "30-12-2026-kormend-alba-fehervar",
+    "sport_slug": "basketball",
+    "league_slug": "nb-i-190",
+    "unique_tournament_name": "НБ 1",
+    "unique_tournament": {
+     "name": "НБ 1",
+     "short_name": "",
+     "slug": "nb-i-190",
+     "logo": "https://static.scores24.live/static/bk/froala/847/e4b/48e9f2e0999e6dfab9fa885775d9348ed4.webp",
+     "country": {
+      "slug": "hungary",
+      "name": "Венгрия",
+      "name_gen_ru": "Венгрии",
+      "iso": "HUN"
+     }
+    },
+    "country": {
+     "slug": "hungary",
+     "name": "Венгрия",
+     "name_gen_ru": "Венгрии",
+     "iso": "HUN"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "03:58",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 14
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 3
+      }
+     ]
+    }
+   }
+  },
+  "ts_y39mp4t0x62jmoj": {
+   "sport": "basketball",
+   "league": "Еврокубок",
+   "teams": "Ригас Зелли - Хапоэль Иерусалим",
+   "first_seen": "2026-12-23T18:13:37Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T18:13:37Z",
+     "score": "42:48",
+     "sets": [
+      "16:18",
+      "20:18",
+      "6:12"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mp4t0x62jmoj",
+    "match_date": "2026-12-23T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "1053115",
+      "slug": "rigas-zelli",
+      "name": "Ригас Зелли",
+      "short_name": "Ригас Зелли",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6f8/c77/f4add0b20a1bcddf1826a13fcb83416cfc.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "6682",
+      "slug": "hapoel-jerusalem",
+      "name": "Хапоэль Иерусалим",
+      "short_name": "Хапоэль Иерусалим",
+      "country": {
+       "slug": "israel",
+       "name": "Израиль",
+       "name_gen_ru": "Израиля",
+       "iso": "ISR",
+       "logo": "https://static.scores24.live/upload/country/origin/20d/c81/04ff0e6bdbdec2b59d7c0ab332e0d5a532.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/3ab/b3e/3de1822b596fef9e5eb27c300404344ad0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "42:48",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "16:18"
+     },
+     {
+      "type": "2",
+      "value": "20:18"
+     },
+     {
+      "type": "3",
+      "value": "6:12"
+     },
+     {
+      "type": "FT",
+      "value": "42:48"
+     }
+    ],
+    "slug": "23-12-2026-rigas-zelli-hapoel-jerusalem",
+    "sport_slug": "basketball",
+    "league_slug": "international-eurocup",
+    "unique_tournament_name": "Еврокубок",
+    "unique_tournament": {
+     "name": "Еврокубок",
+     "short_name": "Еврокубок",
+     "slug": "international-eurocup",
+     "logo": "https://static.scores24.live/upload/tournament/origin/6ae/d38/e11d7cf90a6eab51ba6f93a3acc6b23568.png",
+     "isActual": true,
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "04:19",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 13,
+       "teamB": 11
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 4
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -202014,14 +202993,14 @@
  },
  "stats": {
   "alive": 14,
-  "dead": 2211,
+  "dead": 2218,
   "other": 99,
   "fulfilled": 39,
-  "late": 307,
+  "late": 309,
   "ghost": 122,
   "verify_ok": 0,
   "verify_fail": 97,
-  "cycles": 275,
+  "cycles": 276,
   "broken": 8,
   "tennis_dead": 0
  },
