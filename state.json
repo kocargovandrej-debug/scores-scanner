@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797985038
+  "last": 1797989177
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -187756,6 +187756,951 @@
      "set1": []
     }
    }
+  },
+  "ts_8yomovtgdp4jq0j": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Теннесси Тек Голден Иглз - Мерсер Беарс",
+   "first_seen": "2026-12-23T01:26:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T01:26:17Z",
+     "score": "44:41",
+     "sets": [
+      "44:41"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomovtgdp4jq0j",
+    "match_date": "2026-12-23T00:30:00.000000Z",
+    "teams": [
+     {
+      "id": "86656",
+      "slug": "tennessee-tech-60641",
+      "name": "Теннесси Тек Голден Иглз",
+      "short_name": "Теннесси Тек",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a28/6f4/9dac86c03a367ead1ddb45c58b0f5fbcd8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "101875",
+      "slug": "mercer-bears-1",
+      "name": "Мерсер Беарс",
+      "short_name": "Мерсер",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/796/502/0cc3421dc9ce51444ecc0886183c8c462f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "44:41",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "44:41"
+     },
+     {
+      "type": "FT",
+      "value": "44:41"
+     }
+    ],
+    "slug": "23-12-2026-tennessee-tech-golden-eagles-mercer-bears",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 7
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ba_13636157": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Ярослав Тебенко - Александр Стороженко",
+   "first_seen": "2026-12-23T01:26:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T01:26:17Z",
+     "score": "1:1",
+     "sets": [
+      "4:11",
+      "12:10",
+      "1:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13636157",
+    "match_date": "2026-12-23T01:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_355265",
+      "slug": "yaroslav-tebenko",
+      "name": "Ярослав Тебенко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1252880",
+      "slug": "oleksandr-storozhenko",
+      "name": "Александр Стороженко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "4:11"
+     },
+     {
+      "type": "2",
+      "value": "12:10"
+     },
+     {
+      "type": "3",
+      "value": "1:2"
+     }
+    ],
+    "slug": "23-12-2026-yaroslav-tebenko-oleksandr-storozhenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_ednm9kt2n0z5ryo": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Вашингтон Уизардс - Торонто Рэпторс ",
+   "first_seen": "2026-12-23T01:26:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T01:26:17Z",
+     "score": "54:56",
+     "sets": [
+      "29:21",
+      "25:35"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm9kt2n0z5ryo",
+    "match_date": "2026-12-23T00:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3431",
+      "slug": "washington-wizards",
+      "name": "Вашингтон Уизардс",
+      "short_name": "Вашингтон",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/cb4/e63/9537c22dbbb6f95d046cdd391bb344ebdf.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3433",
+      "slug": "toronto-raptors",
+      "name": "Торонто Рэпторс ",
+      "short_name": "Торонто",
+      "country": {
+       "slug": "canada",
+       "name": "Канада",
+       "name_gen_ru": "Канады",
+       "iso": "CAN",
+       "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/67b/a37/c46bd084fc63019b2402ded64d1ef2a397.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "54:56",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "29:21"
+     },
+     {
+      "type": "2",
+      "value": "25:35"
+     },
+     {
+      "type": "FT",
+      "value": "54:56"
+     }
+    ],
+    "slug": "23-12-2026-washington-wizards-toronto-raptors",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "12:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 6
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 2,
+       "teamB": 3
+      }
+     ]
+    }
+   }
+  },
+  "ts_1l4rjztj8yepm7v": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Сан-Хосе Стэйт Спартанс - УК Сан-Диего Тритонс",
+   "first_seen": "2026-12-23T01:26:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T01:26:17Z",
+     "score": "47:29",
+     "sets": [
+      "47:29"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_1l4rjztj8yepm7v",
+    "match_date": "2026-12-23T00:30:00.000000Z",
+    "teams": [
+     {
+      "id": "87192",
+      "slug": "san-jose-state-spartans-683",
+      "name": "Сан-Хосе Стэйт Спартанс",
+      "short_name": "Сан-Хосе Стэйт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/06a/791/27c7d910b7df8e89c7692fdd0d644785cf.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "420455",
+      "slug": "uc-san-diego-tritons",
+      "name": "УК Сан-Диего Тритонс",
+      "short_name": "УК Сан-Диего",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ae9/eec/93edc04b32707b7c8afaf4fc418737b47f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "47:29",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "47:29"
+     },
+     {
+      "type": "FT",
+      "value": "47:29"
+     }
+    ],
+    "slug": "22-12-2026-san-jose-state-spartans-uc-san-diego-tritons",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 5
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_pxwrx5tx686wqyk": {
+   "sport": "basketball",
+   "league": "Лига Уругвая",
+   "teams": "Агуада - Клуб Малвин",
+   "first_seen": "2026-12-23T01:26:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T01:26:17Z",
+     "score": "40:42",
+     "sets": [
+      "22:25",
+      "18:17"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrx5tx686wqyk",
+    "match_date": "2026-12-23T00:30:00.000000Z",
+    "teams": [
+     {
+      "id": "134394",
+      "slug": "aguada",
+      "name": "Агуада",
+      "country": {
+       "slug": "uruguay",
+       "name": "Уругвай",
+       "name_gen_ru": "Уругвая",
+       "iso": "URY",
+       "logo": "https://static.scores24.live/upload/country/origin/7ac/cee/12f56abbd472ea48f7aabc8d6af68aadd4.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/285/f4b/9cd76166e618ca5b1b66a7fff7eafd8446.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "177622",
+      "slug": "club-malvin",
+      "name": "Клуб Малвин",
+      "short_name": "Клуб Малвин",
+      "country": {
+       "slug": "uruguay",
+       "name": "Уругвай",
+       "name_gen_ru": "Уругвая",
+       "iso": "URY",
+       "logo": "https://static.scores24.live/upload/country/origin/7ac/cee/12f56abbd472ea48f7aabc8d6af68aadd4.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c12/440/fd09cfe800d569abb13209e2b27f19d95c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "40:42",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "22:25"
+     },
+     {
+      "type": "2",
+      "value": "18:17"
+     },
+     {
+      "type": "FT",
+      "value": "40:42"
+     }
+    ],
+    "slug": "23-12-2026-aguada-club-malvin",
+    "sport_slug": "basketball",
+    "league_slug": "lub-100",
+    "unique_tournament_name": "Лига Уругвая",
+    "unique_tournament": {
+     "name": "Лига Уругвая",
+     "short_name": "Лига Уругвая",
+     "slug": "lub-100",
+     "logo": "https://static.scores24.live/static/bk/froala/fd0/335/c37e2179af767828f984c7f1fbca885392.png",
+     "isActual": false,
+     "country": {
+      "slug": "uruguay",
+      "name": "Уругвай",
+      "name_gen_ru": "Уругвая",
+      "iso": "URY",
+      "logo": "https://static.scores24.live/upload/country/origin/7ac/cee/12f56abbd472ea48f7aabc8d6af68aadd4.png"
+     }
+    },
+    "country": {
+     "slug": "uruguay",
+     "name": "Уругвай",
+     "name_gen_ru": "Уругвая",
+     "iso": "URY",
+     "logo": "https://static.scores24.live/upload/country/origin/7ac/cee/12f56abbd472ea48f7aabc8d6af68aadd4.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 7
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ts_y0or5gtzvw7jqwz": {
+   "sport": "basketball",
+   "league": "Чемпионат Аргентины",
+   "teams": "Сан Мартин - Ла Унион Формоса",
+   "first_seen": "2026-12-23T01:26:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T01:26:17Z",
+     "score": "46:39",
+     "sets": [
+      "27:23",
+      "19:16"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or5gtzvw7jqwz",
+    "match_date": "2026-12-23T00:30:00.000000Z",
+    "teams": [
+     {
+      "id": "125900",
+      "slug": "san-martin-corrientes",
+      "name": "Сан Мартин",
+      "short_name": "Сан Мартин",
+      "country": {
+       "slug": "argentina",
+       "name": "Аргентина",
+       "name_gen_ru": "Аргентины",
+       "iso": "ARG",
+       "logo": "https://static.scores24.live/upload/country/origin/4ac/ae2/17ea234edc2be2ce84e9d0caf2ce542968.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/1a4/e08/781753523d97df4277acd0c4241040b405.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "125880",
+      "slug": "la-union-formosa",
+      "name": "Ла Унион Формоса",
+      "short_name": "Унион де Формоса",
+      "country": {
+       "slug": "argentina",
+       "name": "Аргентина",
+       "name_gen_ru": "Аргентины",
+       "iso": "ARG",
+       "logo": "https://static.scores24.live/upload/country/origin/4ac/ae2/17ea234edc2be2ce84e9d0caf2ce542968.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/bad/b5e/e79054e687a50869bb7cda00770d8579e3.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "46:39",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "27:23"
+     },
+     {
+      "type": "2",
+      "value": "19:16"
+     },
+     {
+      "type": "FT",
+      "value": "46:39"
+     }
+    ],
+    "slug": "23-12-2026-san-martin-corrientes-la-union-formosa",
+    "sport_slug": "basketball",
+    "league_slug": "argentina-lnb",
+    "unique_tournament_name": "Чемпионат Аргентины",
+    "unique_tournament": {
+     "name": "Чемпионат Аргентины",
+     "short_name": "Чемпионат Аргентины",
+     "slug": "argentina-lnb",
+     "logo": "https://static.scores24.live/upload/tournament/origin/24c/c5b/db44a24515b013b48468dcdae6564503d6.png",
+     "isActual": false,
+     "country": {
+      "slug": "argentina",
+      "name": "Аргентина",
+      "name_gen_ru": "Аргентины",
+      "iso": "ARG",
+      "logo": "https://static.scores24.live/upload/country/origin/4ac/ae2/17ea234edc2be2ce84e9d0caf2ce542968.png"
+     }
+    },
+    "country": {
+     "slug": "argentina",
+     "name": "Аргентина",
+     "name_gen_ru": "Аргентины",
+     "iso": "ARG",
+     "logo": "https://static.scores24.live/upload/country/origin/4ac/ae2/17ea234edc2be2ce84e9d0caf2ce542968.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 9
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_6ypq3kt7jx0jmd7": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Вирджиния Коммонвелт Рэмс - Морган Стэйт Беарс",
+   "first_seen": "2026-12-23T01:26:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T01:26:17Z",
+     "score": "59:36",
+     "sets": [
+      "50:30",
+      "9:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3kt7jx0jmd7",
+    "match_date": "2026-12-23T00:00:00.000000Z",
+    "teams": [
+     {
+      "id": "34627",
+      "slug": "vcu-rams-117957",
+      "name": "Вирджиния Коммонвелт Рэмс",
+      "short_name": "Вирджиния Коммонвелт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a66/951/77d0d3b98a4d855939c2380fb74d70e467.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "34625",
+      "slug": "morgan-state-62026",
+      "name": "Морган Стэйт Беарс",
+      "short_name": "Морган Стэйт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/5d5/cd9/49f38800ff8a58697d69baee40c633703f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "59:36",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "50:30"
+     },
+     {
+      "type": "2",
+      "value": "9:6"
+     },
+     {
+      "type": "FT",
+      "value": "59:36"
+     }
+    ],
+    "slug": "23-12-2026-vcu-rams-morgan-state-bears",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "16:08",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 18
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_965mk8t26je1m1g": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Джорджия Тек Йеллоу Джекетс - Лонгвуд Лансерс",
+   "first_seen": "2026-12-23T01:26:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T01:26:17Z",
+     "score": "45:47",
+     "sets": [
+      "37:43",
+      "8:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mk8t26je1m1g",
+    "match_date": "2026-12-23T00:00:00.000000Z",
+    "teams": [
+     {
+      "id": "41219",
+      "slug": "georgia-tech-104167",
+      "name": "Джорджия Тек Йеллоу Джекетс",
+      "short_name": "Джорджия Тек",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/eb9/feb/a31f62eb562a11505bb65aa1b273c2dda3.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "101905",
+      "slug": "longwood-lancers-2",
+      "name": "Лонгвуд Лансерс",
+      "short_name": "Лонгвуд",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/2dd/3c1/a2fecce3dce9838f29d8f16496cf98fa86.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "45:47",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "37:43"
+     },
+     {
+      "type": "2",
+      "value": "8:4"
+     },
+     {
+      "type": "FT",
+      "value": "45:47"
+     }
+    ],
+    "slug": "23-12-2026-georgia-tech-yellow-jackets-longwood-lancers",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "17:04",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 12
+      }
+     ],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -187917,14 +188862,14 @@
  },
  "stats": {
   "alive": 14,
-  "dead": 2099,
+  "dead": 2119,
   "other": 93,
   "fulfilled": 38,
-  "late": 276,
+  "late": 279,
   "ghost": 120,
   "verify_ok": 0,
   "verify_fail": 91,
-  "cycles": 256,
+  "cycles": 257,
   "broken": 8,
   "tennis_dead": 0
  },
