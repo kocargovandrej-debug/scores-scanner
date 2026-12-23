@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1797997812
+  "last": 1798000622
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -189996,140 +189996,6 @@
     }
    }
   },
-  "ts_jw2r0ob3zeyjrz8": {
-   "sport": "ice-hockey",
-   "league": "НХЛ",
-   "teams": "Анахайм Дакс - Вегас Голден Найтс",
-   "first_seen": "2026-12-23T03:03:18Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-23T03:03:18Z",
-     "score": "1:0",
-     "sets": [
-      "1:0"
-     ],
-     "live": true
-    },
-    {
-     "ts": "2026-12-23T03:50:12Z",
-     "score": "2:1",
-     "sets": [
-      "2:1",
-      "0:0"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ts_jw2r0ob3zeyjrz8",
-    "match_date": "2026-12-23T02:30:00.000000Z",
-    "teams": [
-     {
-      "id": "3675",
-      "slug": "anaheim-ducks",
-      "name": "Анахайм Дакс",
-      "short_name": "Анахайм",
-      "country": {
-       "slug": "usa",
-       "name": "США",
-       "name_gen_ru": "США",
-       "iso": "USA",
-       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/ea7/85f/50e9ffc0c4eb49043c013940850cf97b39.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "344158",
-      "slug": "vegas-golden-knights",
-      "name": "Вегас Голден Найтс",
-      "short_name": "Вегас",
-      "country": {
-       "slug": "usa",
-       "name": "США",
-       "name_gen_ru": "США",
-       "iso": "USA",
-       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/342/d84/0dbc184bcd47e6dbb3666dd2e0d30a64b8.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "2:1",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "2:1"
-     },
-     {
-      "type": "2",
-      "value": "0:0"
-     },
-     {
-      "type": "FT",
-      "value": "2:1"
-     }
-    ],
-    "slug": "22-12-2026-anaheim-ducks-vegas-golden-knights",
-    "sport_slug": "ice-hockey",
-    "league_slug": "usa-nhl",
-    "unique_tournament_name": "НХЛ",
-    "unique_tournament": {
-     "name": "НХЛ",
-     "short_name": "НХЛ",
-     "slug": "usa-nhl",
-     "logo": "https://static.scores24.live/upload/tournament/origin/31f/e46/687aeaf91d3be4acbe7381d373f917e476.png",
-     "level": 1,
-     "isActual": true,
-     "country": {
-      "slug": "usa",
-      "name": "США",
-      "name_gen_ru": "США",
-      "iso": "USA",
-      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
-     }
-    },
-    "country": {
-     "slug": "usa",
-     "name": "США",
-     "name_gen_ru": "США",
-     "iso": "USA",
-     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
-    },
-    "status": {
-     "code": 2,
-     "name": "2-ой период"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": "895",
-    "has_trends": true,
-    "has_prediction": true,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [
-      {
-       "type": "shots_on_target",
-       "teamA": 15,
-       "teamB": 10
-      }
-     ],
-     "set1": [
-      {
-       "type": "shots_on_target",
-       "teamA": 15,
-       "teamB": 9
-      }
-     ]
-    }
-   }
-  },
   "ts_vjxm8xt5zn8yq6o": {
    "sport": "basketball",
    "league": "НСАА (М)",
@@ -190839,6 +190705,15 @@
       "37:42"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-23T04:37:02Z",
+     "score": "69:59",
+     "sets": [
+      "37:42",
+      "32:17"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -190880,15 +190755,19 @@
       "gender": "M"
      }
     ],
-    "result_score": "37:42",
+    "result_score": "69:59",
     "result_scores": [
      {
       "type": "1",
       "value": "37:42"
      },
      {
+      "type": "2",
+      "value": "32:17"
+     },
+     {
       "type": "FT",
-      "value": "37:42"
+      "value": "69:59"
      }
     ],
     "slug": "23-12-2026-seattle-pacific-falcons-uc-davis-aggies",
@@ -190918,12 +190797,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
     },
     "status": {
-     "code": 30,
-     "name": "Перерыв"
+     "code": 14,
+     "name": "2-ая четверть"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "0",
+    "minute": "07:54",
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": true,
@@ -190933,8 +190812,8 @@
      "total": [
       {
        "type": "fouls",
-       "teamA": 7,
-       "teamB": 6
+       "teamA": 10,
+       "teamB": 12
       }
      ],
      "set1": []
@@ -191635,6 +191514,787 @@
      ]
     }
    }
+  },
+  "ts_3glrwetg86kordy": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Иржи Дедек - Иржи Плачи",
+   "first_seen": "2026-12-23T04:37:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T04:37:02Z",
+     "score": "1:0",
+     "sets": [
+      "11:8",
+      "3:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwetg86kordy",
+    "match_date": "2026-12-23T04:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_n54qlgt2x515rvy",
+      "slug": "jiri-dedek",
+      "name": "Иржи Дедек",
+      "short_name": "J.Dedek",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "827510",
+      "slug": "jiri-plachy",
+      "name": "Иржи Плачи",
+      "short_name": "Плачи",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "3:4"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "23-12-2026-jiri-dedek-jiri-plachy",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_n54qlgtw015zrvy": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Мартин Сохор - Ян Штеффан",
+   "first_seen": "2026-12-23T04:37:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T04:37:02Z",
+     "score": "0:1",
+     "sets": [
+      "8:11",
+      "8:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54qlgtw015zrvy",
+    "match_date": "2026-12-23T04:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_809981",
+      "slug": "martin-sochor",
+      "name": "Мартин Сохор",
+      "short_name": "Сохор",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_318q6xty35eqo9j",
+      "slug": "steffan-jan-2",
+      "name": "Ян Штеффан",
+      "short_name": "Штеффан",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "8:9"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "23-12-2026-martin-sochor-steffan-jan",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_pxwrxet04epzqyk": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Томас Яната - Zmuda Petr",
+   "first_seen": "2026-12-23T04:37:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T04:37:02Z",
+     "score": "1:1",
+     "sets": [
+      "11:6",
+      "4:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrxet04epzqyk",
+    "match_date": "2026-12-23T04:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_8yomoptd08wq0j6",
+      "slug": "janata-tomas",
+      "name": "Томас Яната",
+      "short_name": "Яната",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_y39mppt3j4ggmoj",
+      "slug": "zmuda-petr",
+      "name": "Zmuda Petr",
+      "short_name": "Z.Petr",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:6"
+     },
+     {
+      "type": "2",
+      "value": "4:11"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "23-12-2026-tomas-janata-zmuda-petr",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13636199": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Владимир Панасенко - Олександр В Ковалчук",
+   "first_seen": "2026-12-23T04:37:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T04:37:02Z",
+     "score": "0:2",
+     "sets": [
+      "7:11",
+      "2:11",
+      "8:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13636199",
+    "match_date": "2026-12-23T04:25:00.000000Z",
+    "teams": [
+     {
+      "id": "723609",
+      "slug": "volodymyr-panasenko",
+      "name": "Владимир Панасенко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_395325",
+      "slug": "oleksandr-v-kovalchuk",
+      "name": "Олександр В Ковалчук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "2:11"
+     },
+     {
+      "type": "3",
+      "value": "8:11"
+     }
+    ],
+    "slug": "23-12-2026-volodymyr-panasenko-oleksandr-v-kovalchuk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "77967944": {
+   "sport": "tennis",
+   "league": "UTR PTT Hyogo Men 03",
+   "teams": "Котаро Мочизуки - Sakamoto, Hiiro",
+   "first_seen": "2026-12-23T04:37:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T04:37:02Z",
+     "score": "0:1",
+     "sets": [
+      "4:6",
+      "0:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77967944",
+    "match_date": "2026-12-23T03:20:00.000000Z",
+    "teams": [
+     {
+      "id": "1219749",
+      "slug": "mochizuki-kotaro",
+      "name": "Котаро Мочизуки",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "iso": "JPN"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1256469",
+      "slug": "sakamoto-hiiro",
+      "name": "Sakamoto, Hiiro",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "iso": "JPN"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "4:6"
+     },
+     {
+      "type": "2",
+      "value": "0:2"
+     }
+    ],
+    "slug": "22-12-2026-mochizuki-kotaro-sakamoto-hiiro",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-hyogo-men-03-",
+    "unique_tournament_name": "UTR PTT Hyogo Men 03",
+    "unique_tournament": {
+     "name": "UTR PTT Hyogo Men 03",
+     "short_name": "",
+     "slug": "utr-ptt-hyogo-men-03-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "40",
+     "away_score": "A"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_1l4rjztjw7j2m7v": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "ЮСК Троджанс - Вестерн Мичиган Бронкос",
+   "first_seen": "2026-12-23T04:37:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T04:37:02Z",
+     "score": "51:34",
+     "sets": [
+      "37:25",
+      "14:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_1l4rjztjw7j2m7v",
+    "match_date": "2026-12-23T03:00:00.000000Z",
+    "teams": [
+     {
+      "id": "34647",
+      "slug": "usc-trojans-510",
+      "name": "ЮСК Троджанс",
+      "short_name": "ЮСК",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b49/fca/90cf828d1d7cd912bfedd125f92483d3b1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "86784",
+      "slug": "western-michigan-broncos-725",
+      "name": "Вестерн Мичиган Бронкос",
+      "short_name": "Вестерн Мичиган",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/2d2/5ba/c73627a4bcbd2aa0731e2e57df99a41c83.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "51:34",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "37:25"
+     },
+     {
+      "type": "2",
+      "value": "14:9"
+     },
+     {
+      "type": "FT",
+      "value": "51:34"
+     }
+    ],
+    "slug": "22-12-2026-trojans-western-michigan-broncos",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "14:50",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 17
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ]
+    }
+   }
+  },
+  "ts_x7lm73t314wpr2w": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Истерн Вашингтон Иглз - Вашингтон Стэйт Кугарс",
+   "first_seen": "2026-12-23T04:37:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T04:37:02Z",
+     "score": "37:46",
+     "sets": [
+      "24:31",
+      "13:15"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_x7lm73t314wpr2w",
+    "match_date": "2026-12-23T03:00:00.000000Z",
+    "teams": [
+     {
+      "id": "86720",
+      "slug": "eastern-washington-eagles-2205",
+      "name": "Истерн Вашингтон Иглз",
+      "short_name": "Истерн Вашингтон",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/709/de3/582250f29502ee21edfada63d62b0b430c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "86860",
+      "slug": "washington-st-cougars-576",
+      "name": "Вашингтон Стэйт Кугарс",
+      "short_name": "Вашингтон Стэйт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/7dd/e7f/3e4f514faa8dd6fe2016a8aff1cb38daac.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "37:46",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "24:31"
+     },
+     {
+      "type": "2",
+      "value": "13:15"
+     },
+     {
+      "type": "FT",
+      "value": "37:46"
+     }
+    ],
+    "slug": "22-12-2026-eastern-washington-eagles-washington-state-cougars",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "09:24",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 15,
+       "teamB": 11
+      }
+     ],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -191804,14 +192464,14 @@
  },
  "stats": {
   "alive": 14,
-  "dead": 2139,
+  "dead": 2143,
   "other": 99,
   "fulfilled": 38,
   "late": 293,
   "ghost": 120,
   "verify_ok": 0,
   "verify_fail": 97,
-  "cycles": 260,
+  "cycles": 261,
   "broken": 8,
   "tennis_dead": 0
  },
