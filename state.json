@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798068182
+  "last": 1798070109
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -207451,6 +207451,823 @@
      ]
     }
    }
+  },
+  "ts_l5ergytl1gzvr8k": {
+   "sport": "basketball",
+   "league": "Чемпионат Бразилии",
+   "teams": "Фламенго - Пинейрос",
+   "first_seen": "2026-12-23T23:55:09Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T23:55:09Z",
+     "score": "54:35",
+     "sets": [
+      "25:23",
+      "29:12"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5ergytl1gzvr8k",
+    "match_date": "2026-12-23T23:00:00.000000Z",
+    "teams": [
+     {
+      "id": "89918",
+      "slug": "flamengo",
+      "name": "Фламенго",
+      "short_name": "Фламенго",
+      "country": {
+       "slug": "brazil",
+       "name": "Бразилия",
+       "name_gen_ru": "Бразилии",
+       "iso": "BRA",
+       "logo": "https://static.scores24.live/upload/country/origin/86e/91c/029e53ed160ad0205f4b15b87a4d89f208.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/483/602/a4f0e0df6ea117e7035c142f19edf32736.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "89916",
+      "slug": "pinheiros-sao-paulo",
+      "name": "Пинейрос",
+      "short_name": "Пинейрос",
+      "country": {
+       "slug": "brazil",
+       "name": "Бразилия",
+       "name_gen_ru": "Бразилии",
+       "iso": "BRA",
+       "logo": "https://static.scores24.live/upload/country/origin/86e/91c/029e53ed160ad0205f4b15b87a4d89f208.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/169/d3d/36d92b4279105eb4b2b6ef52d190d246d7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "54:35",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "25:23"
+     },
+     {
+      "type": "2",
+      "value": "29:12"
+     },
+     {
+      "type": "FT",
+      "value": "54:35"
+     }
+    ],
+    "slug": "23-12-2026-flamengo-rj-ec-pinheiros",
+    "sport_slug": "basketball",
+    "league_slug": "brazil-nbb",
+    "unique_tournament_name": "Чемпионат Бразилии",
+    "unique_tournament": {
+     "name": "Чемпионат Бразилии",
+     "short_name": "Чемпионат Бразилии",
+     "slug": "brazil-nbb",
+     "logo": "https://static.scores24.live/static/bk/froala/409/74c/128231323ffb9ae72be49d30b5202023f5.webp",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "brazil",
+      "name": "Бразилия",
+      "name_gen_ru": "Бразилии",
+      "iso": "BRA",
+      "logo": "https://static.scores24.live/upload/country/origin/86e/91c/029e53ed160ad0205f4b15b87a4d89f208.png"
+     }
+    },
+    "country": {
+     "slug": "brazil",
+     "name": "Бразилия",
+     "name_gen_ru": "Бразилии",
+     "iso": "BRA",
+     "logo": "https://static.scores24.live/upload/country/origin/86e/91c/029e53ed160ad0205f4b15b87a4d89f208.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 3
+      }
+     ]
+    }
+   }
+  },
+  "ba_13640267": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Владислав Ковальчук - Ярослав Тебенко",
+   "first_seen": "2026-12-23T23:55:09Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T23:55:09Z",
+     "score": "1:0",
+     "sets": [
+      "11:8",
+      "12:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13640267",
+    "match_date": "2026-12-23T23:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_974511",
+      "slug": "vladyslav-kovalchuk",
+      "name": "Владислав Ковальчук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_355265",
+      "slug": "yaroslav-tebenko",
+      "name": "Ярослав Тебенко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "12:10"
+     }
+    ],
+    "slug": "23-12-2026-vladyslav-kovalchuk-yaroslav-tebenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_318q6nt65561mo9": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Батлер Бульдогс - Маркетт Голден Иглз",
+   "first_seen": "2026-12-23T23:55:09Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T23:55:09Z",
+     "score": "32:38",
+     "sets": [
+      "32:38"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6nt65561mo9",
+    "match_date": "2026-12-23T23:00:00.000000Z",
+    "teams": [
+     {
+      "id": "34601",
+      "slug": "butler-bulldogs-3319",
+      "name": "Батлер Бульдогс",
+      "short_name": "Батлер",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/68e/b12/b5bde28da8fac5854588f8c6dfdc46a9dc.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "34636",
+      "slug": "marquette-golden-eagles-5080",
+      "name": "Маркетт Голден Иглз",
+      "short_name": "Маркетт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/097/82d/1dfc085f626e263a89ac5c4122c1845c22.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "32:38",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "32:38"
+     },
+     {
+      "type": "FT",
+      "value": "32:38"
+     }
+    ],
+    "slug": "23-12-2026-butler-bulldogs-marquette-golden-eagles",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 8
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_6ypq3jtp9g1grd7": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Петр Пичек - Томас Андрле",
+   "first_seen": "2026-12-23T23:55:09Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T23:55:09Z",
+     "score": "1:1",
+     "sets": [
+      "13:15",
+      "11:6",
+      "9:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3jtp9g1grd7",
+    "match_date": "2026-12-23T23:30:00.000000Z",
+    "teams": [
+     {
+      "id": "935547",
+      "slug": "petr-picek",
+      "name": "Петр Пичек",
+      "short_name": "Пичек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l7oqd0t9vl5m510",
+      "slug": "tomas-andrle-3",
+      "name": "Томас Андрле",
+      "short_name": "Андрле",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "13:15"
+     },
+     {
+      "type": "2",
+      "value": "11:6"
+     },
+     {
+      "type": "3",
+      "value": "9:8"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "23-12-2026-petr-picek-tomas-andrle",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_n54qlgtw0958rvy": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Мартин Новак - Ярослав Стрнад",
+   "first_seen": "2026-12-23T23:55:09Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T23:55:09Z",
+     "score": "2:1",
+     "sets": [
+      "12:10",
+      "9:11",
+      "11:8",
+      "2:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54qlgtw0958rvy",
+    "match_date": "2026-12-23T23:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_vjxm88t63w4m6od",
+      "slug": "martin-novak-4",
+      "name": "Мартин Новак",
+      "short_name": "Новак ",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_dn1m1vtd2zvmoep",
+      "slug": "strnad-jaroslav-1",
+      "name": "Ярослав Стрнад",
+      "short_name": "Стрнад",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:10"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "11:8"
+     },
+     {
+      "type": "4",
+      "value": "2:3"
+     },
+     {
+      "type": "FT",
+      "value": "2:1"
+     }
+    ],
+    "slug": "23-12-2026-martin-novak-jaroslav-strnad",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_318q6nt6el5zmo9": {
+   "sport": "basketball",
+   "league": "Чемпионат Бразилии",
+   "teams": "Ботафого - Осаско",
+   "first_seen": "2026-12-23T23:55:09Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T23:55:09Z",
+     "score": "43:44",
+     "sets": [
+      "29:22",
+      "14:22"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6nt6el5zmo9",
+    "match_date": "2026-12-23T23:00:00.000000Z",
+    "teams": [
+     {
+      "id": "386378",
+      "slug": "botafogo-1",
+      "name": "Ботафого",
+      "country": {
+       "slug": "brazil",
+       "name": "Бразилия",
+       "name_gen_ru": "Бразилии",
+       "iso": "BRA",
+       "logo": "https://static.scores24.live/upload/country/origin/86e/91c/029e53ed160ad0205f4b15b87a4d89f208.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/76d/0dc/4686f6fdb2246ec3ec659996d95aa05141.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_4jwq25t447vq0ve",
+      "slug": "osasco",
+      "name": "Осаско",
+      "short_name": "Osasco",
+      "country": {
+       "slug": "brazil",
+       "name": "Бразилия",
+       "name_gen_ru": "Бразилии",
+       "iso": "BRA",
+       "logo": "https://static.scores24.live/upload/country/origin/86e/91c/029e53ed160ad0205f4b15b87a4d89f208.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/48dd07f40745c2636dbfd1ed24bd5a22.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "43:44",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "29:22"
+     },
+     {
+      "type": "2",
+      "value": "14:22"
+     },
+     {
+      "type": "FT",
+      "value": "43:44"
+     }
+    ],
+    "slug": "23-12-2026-botafogo-osasco",
+    "sport_slug": "basketball",
+    "league_slug": "brazil-nbb",
+    "unique_tournament_name": "Чемпионат Бразилии",
+    "unique_tournament": {
+     "name": "Чемпионат Бразилии",
+     "short_name": "Чемпионат Бразилии",
+     "slug": "brazil-nbb",
+     "logo": "https://static.scores24.live/static/bk/froala/409/74c/128231323ffb9ae72be49d30b5202023f5.webp",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "brazil",
+      "name": "Бразилия",
+      "name_gen_ru": "Бразилии",
+      "iso": "BRA",
+      "logo": "https://static.scores24.live/upload/country/origin/86e/91c/029e53ed160ad0205f4b15b87a4d89f208.png"
+     }
+    },
+    "country": {
+     "slug": "brazil",
+     "name": "Бразилия",
+     "name_gen_ru": "Бразилии",
+     "iso": "BRA",
+     "logo": "https://static.scores24.live/upload/country/origin/86e/91c/029e53ed160ad0205f4b15b87a4d89f208.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 3,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ba_13640296": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Виталий Крохмаль - Oleksii Rodin",
+   "first_seen": "2026-12-23T23:55:09Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T23:55:09Z",
+     "score": "2:2",
+     "sets": [
+      "9:11",
+      "11:4",
+      "10:12",
+      "11:7",
+      "9:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13640296",
+    "match_date": "2026-12-23T23:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1278109",
+      "slug": "vitalii-krokhmal",
+      "name": "Виталий Крохмаль",
+      "short_name": "Крохмаль",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1264438",
+      "slug": "oleksii-rodin",
+      "name": "Oleksii Rodin",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "11:4"
+     },
+     {
+      "type": "3",
+      "value": "10:12"
+     },
+     {
+      "type": "4",
+      "value": "11:7"
+     },
+     {
+      "type": "5",
+      "value": "9:7"
+     }
+    ],
+    "slug": "23-12-2026-vitalii-krokhmal-oleksii-rodin",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -207502,7 +208319,8 @@
   "ts_ednm9kt23115ryo|6925aa6a128a3c5ce74dd57c3a27e063": 1797983174,
   "ts_vjxm8xt5zn8yq6o|ecc7f88292a62f730d0f57048c7a7351": 1797995000,
   "ts_y0or5gtzvxz7qwz|fac4a1e86430a9bd4426426aa9016079": 1797997815,
-  "ts_x7lm73t314n3r2w|6e9e03fbbea00b0f61033a838285fcd0": 1798061495
+  "ts_x7lm73t314n3r2w|6e9e03fbbea00b0f61033a838285fcd0": 1798061495,
+  "ts_318q6nt65561mo9|d3e39fc2d3978be62970fead74fc52a6": 1798070111
  },
  "prev_odd": {
   "ts_23xmv1tpn749mg8|7b7fbc4060d11a2ddb1c0415e5b6eaf4": 1.64,
@@ -207618,18 +208436,19 @@
   "ts_y0or5gtzvxz7qwz|fac4a1e86430a9bd4426426aa9016079": 1.77,
   "ts_y39mp4t0221pmoj|39e3262a7961f457941e16871cd6b9d8": 1.76,
   "ts_y39mp4t0221pmoj|53bc7980f34518f84759ef2a8c47db98": 1.89,
-  "ts_x7lm73t314n3r2w|6e9e03fbbea00b0f61033a838285fcd0": 1.91
+  "ts_x7lm73t314n3r2w|6e9e03fbbea00b0f61033a838285fcd0": 1.91,
+  "ts_318q6nt65561mo9|d3e39fc2d3978be62970fead74fc52a6": 1.71
  },
  "stats": {
   "alive": 15,
-  "dead": 2315,
-  "other": 99,
+  "dead": 2321,
+  "other": 100,
   "fulfilled": 39,
   "late": 320,
   "ghost": 126,
   "verify_ok": 0,
-  "verify_fail": 98,
-  "cycles": 284,
+  "verify_fail": 99,
+  "cycles": 285,
   "broken": 8,
   "tennis_dead": 0
  },
@@ -207912,6 +208731,10 @@
   },
   "ts_x7lm73t314n3r2w": {
    "ts": 1798061493,
+   "facts": null
+  },
+  "ts_318q6nt65561mo9": {
+   "ts": 1798070109,
    "facts": null
   }
  }
