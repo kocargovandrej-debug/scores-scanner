@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798024806
+  "last": 1798027122
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -197104,6 +197104,690 @@
      ]
     }
    }
+  },
+  "ts_l7oqd0t9pdpwm51": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Адам Косацки - Михал Брожек",
+   "first_seen": "2026-12-23T11:58:42Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T11:58:42Z",
+     "score": "0:1",
+     "sets": [
+      "4:11",
+      "1:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l7oqd0t9pdpwm51",
+    "match_date": "2026-12-23T11:50:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_jw2r0ltv8pjrz84",
+      "slug": "adam-kosacky-4",
+      "name": "Адам Косацки",
+      "short_name": "Косацки",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_dn1m1vtg5wlmoep",
+      "slug": "brozek-michal",
+      "name": "Михал Брожек",
+      "short_name": "Брожек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "4:11"
+     },
+     {
+      "type": "2",
+      "value": "1:4"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "23-12-2026-adam-kosacky-michal-brozek",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13640125": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Леон Колман - Вит Херрманн",
+   "first_seen": "2026-12-23T11:58:42Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T11:58:42Z",
+     "score": "1:1",
+     "sets": [
+      "13:11",
+      "6:11",
+      "6:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13640125",
+    "match_date": "2026-12-23T11:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1115062",
+      "slug": "leon-kolman",
+      "name": "Леон Колман",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_732519",
+      "slug": "vit-herrmann",
+      "name": "Вит Херрманн",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "13:11"
+     },
+     {
+      "type": "2",
+      "value": "6:11"
+     },
+     {
+      "type": "3",
+      "value": "6:3"
+     }
+    ],
+    "slug": "23-12-2026-leon-kolman-vit-herrmann",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_dn1m1vtgj7lpmoe": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Вацлав Хейда - Мирослав Сохор",
+   "first_seen": "2026-12-23T11:58:42Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T11:58:42Z",
+     "score": "2:0",
+     "sets": [
+      "11:7",
+      "11:7",
+      "5:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dn1m1vtgj7lpmoe",
+    "match_date": "2026-12-23T11:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_jw2r0ltge0lrz84",
+      "slug": "vaclav-jr-hejda-",
+      "name": "Вацлав Хейда",
+      "short_name": "Хейда",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "884915",
+      "slug": "miroslav-sochor",
+      "name": "Мирослав Сохор",
+      "short_name": "Сохор",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     },
+     {
+      "type": "3",
+      "value": "5:6"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "23-12-2026-vaclav-jr-hejda-miroslav-sochor",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_x7lm7wt26n10q2w": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Adam Kanak - Радек Бенеш",
+   "first_seen": "2026-12-23T11:58:42Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T11:58:42Z",
+     "score": "1:2",
+     "sets": [
+      "10:12",
+      "9:11",
+      "11:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_x7lm7wt26n10q2w",
+    "match_date": "2026-12-23T11:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_l5erg0ton30lq8k",
+      "slug": "adam-kanak",
+      "name": "Adam Kanak",
+      "short_name": "A.Kanak",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_y0or53t2xlnmwzv",
+      "slug": "benes-radek",
+      "name": "Радек Бенеш",
+      "short_name": "Бенеш",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "10:12"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "11:7"
+     },
+     {
+      "type": "FT",
+      "value": "1:2"
+     }
+    ],
+    "slug": "23-12-2026-adam-kanak-radek-benes",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_zp5rz4tdk0l2q82": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Петер Хвойка - Йокиэл Патрик",
+   "first_seen": "2026-12-23T11:58:42Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T11:58:42Z",
+     "score": "1:2",
+     "sets": [
+      "4:11",
+      "11:8",
+      "5:11",
+      "7:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_zp5rz4tdk0l2q82",
+    "match_date": "2026-12-23T11:40:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_ednm97t3kggqyox",
+      "slug": "chvojka-peter",
+      "name": "Петер Хвойка",
+      "short_name": "Хвойка",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_768336",
+      "slug": "jokiel-patrik",
+      "name": "Йокиэл Патрик",
+      "short_name": "Патрик",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "4:11"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     },
+     {
+      "type": "3",
+      "value": "5:11"
+     },
+     {
+      "type": "4",
+      "value": "7:7"
+     },
+     {
+      "type": "FT",
+      "value": "1:2"
+     }
+    ],
+    "slug": "23-12-2026-peter-chvojka-patrik-jokiel",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y0or5gtn44jxqwz": {
+   "sport": "basketball",
+   "league": "Кубок Греции, женщины",
+   "teams": "Панатинаикос (Ж) - Пансерраикос (Ж)",
+   "first_seen": "2026-12-23T11:58:42Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T11:58:42Z",
+     "score": "56:29",
+     "sets": [
+      "26:13",
+      "28:13",
+      "2:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or5gtn44jxqwz",
+    "match_date": "2026-12-23T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "297372",
+      "slug": "panathinaikos-athens",
+      "name": "Панатинаикос (Ж)",
+      "short_name": "Панатинаикос (Ж)",
+      "country": {
+       "slug": "greece",
+       "name": "Греция",
+       "name_gen_ru": "Греции",
+       "iso": "GRC",
+       "logo": "https://static.scores24.live/upload/country/origin/e5d/4de/fa334ecb4bfbe3dcb5d4c23383c227789f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/32b/83b/897671b51967a9eba90cd38f5a2504835b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "363844",
+      "slug": "mgs-panseraikos",
+      "name": "Пансерраикос (Ж)",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/0d6/625/4cebd10b49b406ccbf8c1796585ead8398.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "56:29",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "26:13"
+     },
+     {
+      "type": "2",
+      "value": "28:13"
+     },
+     {
+      "type": "3",
+      "value": "2:3"
+     },
+     {
+      "type": "FT",
+      "value": "56:29"
+     }
+    ],
+    "slug": "23-12-2026-panathinaikos-women-panseraikos-women",
+    "sport_slug": "basketball",
+    "league_slug": "greece-women-s-basketball-cup",
+    "unique_tournament_name": "Кубок Греции, женщины",
+    "unique_tournament": {
+     "name": "Кубок Греции, женщины",
+     "short_name": "WGBC",
+     "slug": "greece-women-s-basketball-cup",
+     "isActual": false,
+     "country": {
+      "slug": "greece",
+      "name": "Греция",
+      "name_gen_ru": "Греции",
+      "iso": "GRC",
+      "logo": "https://static.scores24.live/upload/country/origin/e5d/4de/fa334ecb4bfbe3dcb5d4c23383c227789f.png"
+     }
+    },
+    "country": {
+     "slug": "greece",
+     "name": "Греция",
+     "name_gen_ru": "Греции",
+     "iso": "GRC",
+     "logo": "https://static.scores24.live/upload/country/origin/e5d/4de/fa334ecb4bfbe3dcb5d4c23383c227789f.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "08:06",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -197273,14 +197957,14 @@
  },
  "stats": {
   "alive": 14,
-  "dead": 2165,
+  "dead": 2171,
   "other": 99,
   "fulfilled": 38,
   "late": 301,
   "ghost": 120,
   "verify_ok": 0,
   "verify_fail": 97,
-  "cycles": 269,
+  "cycles": 270,
   "broken": 8,
   "tennis_dead": 0
  },
