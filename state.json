@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798003622
+  "last": 1798006405
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -191738,114 +191738,6 @@
     }
    }
   },
-  "ba_13636328": {
-   "sport": "table-tennis",
-   "league": "Сетка Кап",
-   "teams": "Tymur Ponomarenko - Олександр Наида",
-   "first_seen": "2026-12-23T05:27:02Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-23T05:27:02Z",
-     "score": "2:1",
-     "sets": [
-      "9:11",
-      "11:7",
-      "11:9",
-      "8:11"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ba_13636328",
-    "match_date": "2026-12-23T05:05:00.000000Z",
-    "teams": [
-     {
-      "id": "ba_1247350",
-      "slug": "tymur-ponomarenko",
-      "name": "Tymur Ponomarenko",
-      "country": {
-       "slug": "world",
-       "name": "Мир",
-       "iso": "WLD"
-      },
-      "temporarily_qualified": false,
-      "national_team": false
-     },
-     {
-      "id": "ba_329976",
-      "slug": "oleksandr-naida",
-      "name": "Олександр Наида",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "2:1",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "9:11"
-     },
-     {
-      "type": "2",
-      "value": "11:7"
-     },
-     {
-      "type": "3",
-      "value": "11:9"
-     },
-     {
-      "type": "4",
-      "value": "8:11"
-     }
-    ],
-    "slug": "23-12-2026-tymur-ponomarenko-oleksandr-naida",
-    "sport_slug": "table-tennis",
-    "league_slug": "setka-cup-0",
-    "unique_tournament_name": "Сетка Кап",
-    "unique_tournament": {
-     "name": "Сетка Кап",
-     "short_name": "",
-     "slug": "setka-cup-0",
-     "sport_slug": "table-tennis",
-     "country": {
-      "slug": "ukraine",
-      "name": "Украина",
-      "iso": "UKR"
-     }
-    },
-    "country": {
-     "slug": "ukraine",
-     "name": "Украина",
-     "iso": "UKR",
-     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-    },
-    "status": {
-     "code": 11,
-     "name": "4-ый сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
-     "set1": []
-    }
-   }
-  },
   "gs_5_2657705": {
    "sport": "tennis",
    "league": "ITF Индия W35 Пуна",
@@ -191858,6 +191750,16 @@
      "sets": [
       "7:5",
       "0:4"
+     ],
+     "live": true
+    },
+    {
+     "ts": "2026-12-23T06:13:25Z",
+     "score": "1:1",
+     "sets": [
+      "7:5",
+      "1:6",
+      "5:2"
      ],
      "live": true
     }
@@ -191900,7 +191802,7 @@
       "gender": "F"
      }
     ],
-    "result_score": "1:0",
+    "result_score": "1:1",
     "result_scores": [
      {
       "type": "1",
@@ -191908,7 +191810,11 @@
      },
      {
       "type": "2",
-      "value": "0:4"
+      "value": "1:6"
+     },
+     {
+      "type": "3",
+      "value": "5:2"
      }
     ],
     "slug": "23-12-2026-v-chaudhari-h-kuwata-1",
@@ -191934,8 +191840,8 @@
      "iso": "T_ITWS"
     },
     "status": {
-     "code": 9,
-     "name": "2-ой сет"
+     "code": 10,
+     "name": "3-ий сет"
     },
     "is_live": true,
     "is_finished": false,
@@ -191944,118 +191850,6 @@
     "has_prediction": false,
     "expected_prediction": false,
     "serving": "home",
-    "lang_slug": "ru",
-    "batting_team": null,
-    "game_state": {
-     "home_score": "0",
-     "away_score": "15"
-    },
-    "type": "singles",
-    "statistic": {
-     "total": [],
-     "set1": []
-    }
-   }
-  },
-  "gs_5_2657708": {
-   "sport": "tennis",
-   "league": "ITF Индия W35 Пуна",
-   "teams": "Озеки Мичика  - Шривалли Рашмикаа Бхамидипати",
-   "first_seen": "2026-12-23T05:27:02Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-23T05:27:02Z",
-     "score": "0:1",
-     "sets": [
-      "3:6",
-      "2:5"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "gs_5_2657708",
-    "match_date": "2026-12-23T04:10:00.000000Z",
-    "teams": [
-     {
-      "id": "72634",
-      "slug": "ozeki-michika",
-      "name": "Озеки Мичика ",
-      "short_name": "Мичика ",
-      "country": {
-       "slug": "japan",
-       "name": "Япония",
-       "name_gen_ru": "Японии",
-       "iso": "JPN",
-       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/028/a89/a01f7ce9520dbb1f7f787373d3b158da11.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "F"
-     },
-     {
-      "id": "395740",
-      "slug": "shrivalli-rashmikaa-bhamidipaty-4",
-      "name": "Шривалли Рашмикаа Бхамидипати",
-      "short_name": "Бхамидипати",
-      "country": {
-       "slug": "india",
-       "name": "Индия",
-       "name_gen_ru": "Индии",
-       "iso": "IND",
-       "logo": "https://static.scores24.live/upload/country/origin/882/69b/1ab52fd616a4dac1cd65b7609eec6d4d8c.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/f27/ed2/823bd623896fc0123b043dbc2e37744911.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "F"
-     }
-    ],
-    "result_score": "0:1",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "3:6"
-     },
-     {
-      "type": "2",
-      "value": "2:5"
-     }
-    ],
-    "slug": "23-12-2026-m-ozeki-s-r-bhamidipaty-1",
-    "sport_slug": "tennis",
-    "league_slug": "itf-w35-pune-india-women-singles",
-    "unique_tournament_name": "ITF Индия W35 Пуна",
-    "unique_tournament": {
-     "name": "ITF Индия W35 Пуна",
-     "short_name": "ITF Индия W35 Пуна",
-     "slug": "itf-w35-pune-india-women-singles",
-     "logo": "https://static.scores24.live/static/bk/froala/efa/18d/d4be97707a5402ec67b6de52ec7f2b9874.webp",
-     "surface": "hardcourt_outdoor",
-     "isActual": false,
-     "country": {
-      "slug": "itf-women-singles",
-      "name": "ITF женщины",
-      "iso": "T_ITWS"
-     }
-    },
-    "country": {
-     "slug": "itf-women-singles",
-     "name": "ITF женщины",
-     "iso": "T_ITWS"
-    },
-    "status": {
-     "code": 9,
-     "name": "2-ой сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "serving": "away",
     "lang_slug": "ru",
     "batting_team": null,
     "game_state": {
@@ -192069,92 +191863,302 @@
     }
    }
   },
-  "ts_y39mp4t0l4jemoj": {
-   "sport": "basketball",
-   "league": "НБА",
-   "teams": "Голден Стэйт Уорриорз - Даллас Маверикс",
-   "first_seen": "2026-12-23T05:27:02Z",
+  "ba_13639738": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Назар Данилиук - Олександр Бондарчук",
+   "first_seen": "2026-12-23T06:13:25Z",
    "snapshots": [
     {
-     "ts": "2026-12-23T05:27:02Z",
-     "score": "88:98",
+     "ts": "2026-12-23T06:13:25Z",
+     "score": "1:0",
      "sets": [
-      "32:34",
-      "26:32",
-      "30:32"
+      "11:5",
+      "7:8"
      ],
      "live": true
     }
    ],
    "last": {
-    "id": "ts_y39mp4t0l4jemoj",
-    "match_date": "2026-12-23T03:30:00.000000Z",
+    "id": "ba_13639738",
+    "match_date": "2026-12-23T06:05:00.000000Z",
     "teams": [
      {
-      "id": "3428",
-      "slug": "golden-state-warriors",
-      "name": "Голден Стэйт Уорриорз",
-      "short_name": "Голден Стэйт",
+      "id": "ba_641657",
+      "slug": "nazar-danyliuk",
+      "name": "Назар Данилиук",
       "country": {
-       "slug": "usa",
-       "name": "США",
-       "name_gen_ru": "США",
-       "iso": "USA",
-       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
       },
-      "logo": "https://static.scores24.live/upload/team/origin/202/75b/84d1cc2e5f28e50a66e57dfe2650f553c7.png",
       "temporarily_qualified": false,
       "national_team": false,
       "gender": "M"
      },
      {
-      "id": "3411",
-      "slug": "dallas-mavericks",
-      "name": "Даллас Маверикс",
-      "short_name": "Даллас",
+      "id": "ba_375462",
+      "slug": "oleksandr-bondarchuk",
+      "name": "Олександр Бондарчук",
       "country": {
-       "slug": "usa",
-       "name": "США",
-       "name_gen_ru": "США",
-       "iso": "USA",
-       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
       },
-      "logo": "https://static.scores24.live/upload/team/origin/65a/bdc/73cbabed60bf78445eba8a2894ccd8d365.png",
       "temporarily_qualified": false,
       "national_team": false,
       "gender": "M"
      }
     ],
-    "result_score": "88:98",
+    "result_score": "1:0",
     "result_scores": [
      {
       "type": "1",
-      "value": "32:34"
+      "value": "11:5"
      },
      {
       "type": "2",
-      "value": "26:32"
+      "value": "7:8"
+     }
+    ],
+    "slug": "23-12-2026-nazar-danyliuk-oleksandr-bondarchuk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_n54qlgtw09gjrvy": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Скварский Дмитро - Ян Мастернак",
+   "first_seen": "2026-12-23T06:13:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T06:13:25Z",
+     "score": "1:1",
+     "sets": [
+      "9:11",
+      "12:10",
+      "3:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54qlgtw09gjrvy",
+    "match_date": "2026-12-23T06:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_4jwq2ot4xe8dr0v",
+      "slug": "skvarskyi-dmytro",
+      "name": "Скварский Дмитро",
+      "short_name": "Skvarskyi Dmytro",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_ednm97t4n07qyox",
+      "slug": "masternak-jan-1",
+      "name": "Ян Мастернак",
+      "short_name": "Мастернак",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "12:10"
      },
      {
       "type": "3",
-      "value": "30:32"
+      "value": "3:2"
      },
      {
       "type": "FT",
-      "value": "88:98"
+      "value": "1:1"
      }
     ],
-    "slug": "23-12-2026-golden-state-warriors-dallas-mavericks",
-    "sport_slug": "basketball",
-    "league_slug": "usa-nba",
-    "unique_tournament_name": "НБА",
+    "slug": "23-12-2026-skvarskyi-dmytro-jan-masternak",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
     "unique_tournament": {
-     "name": "НБА",
-     "short_name": "НБА",
-     "slug": "usa-nba",
-     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
-     "level": 1,
-     "isActual": true,
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_318q6nt659g5mo9": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Гавайи Рэйнбоу Уорриорс - Алабама Стэйт Хорнетс",
+   "first_seen": "2026-12-23T06:13:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T06:13:25Z",
+     "score": "41:30",
+     "sets": [
+      "39:28",
+      "2:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6nt659g5mo9",
+    "match_date": "2026-12-23T04:59:00.000000Z",
+    "teams": [
+     {
+      "id": "87198",
+      "slug": "hawaii-rainbow-warriors",
+      "name": "Гавайи Рэйнбоу Уорриорс",
+      "short_name": "Гавайи",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/357/2f6/8e364aae0c16b180881996b8d5efa7b35c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "34592",
+      "slug": "alabama-state-hornets-567",
+      "name": "Алабама Стэйт Хорнетс",
+      "short_name": "Алабама Стэйт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/629/571/6ca6ed279249a437d4975e68895ff33a23.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "41:30",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "39:28"
+     },
+     {
+      "type": "2",
+      "value": "2:2"
+     },
+     {
+      "type": "FT",
+      "value": "41:30"
+     }
+    ],
+    "slug": "23-12-2026-hawaii-rainbow-warriors-alabama-state-hornets",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
      "country": {
       "slug": "usa",
       "name": "США",
@@ -192171,32 +192175,26 @@
      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
     },
     "status": {
-     "code": 15,
-     "name": "3-я четверть"
+     "code": 14,
+     "name": "2-ая четверть"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "01:35",
+    "minute": "17:50",
     "has_trends": true,
     "has_prediction": true,
-    "expected_prediction": false,
+    "expected_prediction": true,
     "lang_slug": "ru",
     "batting_team": null,
     "statistic": {
      "total": [
       {
        "type": "fouls",
-       "teamA": 13,
-       "teamB": 9
+       "teamA": 7,
+       "teamB": 14
       }
      ],
-     "set1": [
-      {
-       "type": "fouls",
-       "teamA": 4,
-       "teamB": 3
-      }
-     ]
+     "set1": []
     }
    }
   }
@@ -192375,7 +192373,7 @@
   "ghost": 120,
   "verify_ok": 0,
   "verify_fail": 97,
-  "cycles": 262,
+  "cycles": 263,
   "broken": 8,
   "tennis_dead": 0
  },
