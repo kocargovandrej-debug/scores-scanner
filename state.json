@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798039318
+  "last": 1798047086
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -201025,6 +201025,826 @@
      "set1": []
     }
    }
+  },
+  "ts_965mk8t26legm1g": {
+   "sport": "basketball",
+   "league": "Лига чемпионов",
+   "teams": "Бней Герцлия - Ховентуд Бадалона",
+   "first_seen": "2026-12-23T17:31:26Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T17:31:26Z",
+     "score": "52:55",
+     "sets": [
+      "26:34",
+      "26:21"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mk8t26legm1g",
+    "match_date": "2026-12-23T16:45:00.000000Z",
+    "teams": [
+     {
+      "id": "24087",
+      "slug": "bnei-herzelia",
+      "name": "Бней Герцлия",
+      "short_name": "Бней Герцлия",
+      "country": {
+       "slug": "israel",
+       "name": "Израиль",
+       "name_gen_ru": "Израиля",
+       "iso": "ISR",
+       "logo": "https://static.scores24.live/upload/country/origin/20d/c81/04ff0e6bdbdec2b59d7c0ab332e0d5a532.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ae7/cce/aefdfb7ebb55034f087c7c894d938a37ba.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3544",
+      "slug": "divina-seguros-joventut",
+      "name": "Ховентуд Бадалона",
+      "short_name": "Ховентуд",
+      "country": {
+       "slug": "spain",
+       "name": "Испания",
+       "name_gen_ru": "Испании",
+       "iso": "ESP",
+       "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f28/3d4/67c9712d79487481f2b1f66020d0dae074.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "52:55",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "26:34"
+     },
+     {
+      "type": "2",
+      "value": "26:21"
+     },
+     {
+      "type": "FT",
+      "value": "52:55"
+     }
+    ],
+    "slug": "23-12-2026-bnei-herzliya-basket-joventut-badalona",
+    "sport_slug": "basketball",
+    "league_slug": "international-champions-league",
+    "unique_tournament_name": "Лига чемпионов",
+    "unique_tournament": {
+     "name": "Лига чемпионов",
+     "short_name": "Лига чемпионов",
+     "slug": "international-champions-league",
+     "logo": "https://static.scores24.live/static/bk/froala/7bc/1d5/6ac5a5d69127c8741a0a25002242107c5d.webp",
+     "isActual": true,
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 11
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 2,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "73072920": {
+   "sport": "volleyball",
+   "league": "А1, женщины",
+   "teams": "Паниониос (Ж) - АСП Тетис (Ж)",
+   "first_seen": "2026-12-23T17:31:26Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T17:31:26Z",
+     "score": "1:0",
+     "sets": [
+      "25:17",
+      "1:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "73072920",
+    "match_date": "2026-12-23T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "342898",
+      "slug": "gs-panionios",
+      "name": "Паниониос (Ж)",
+      "short_name": "Паниониос",
+      "country": {
+       "slug": "greece",
+       "name": "Греция",
+       "name_gen_ru": "Греции",
+       "iso": "GRC",
+       "logo": "https://static.scores24.live/upload/country/origin/e5d/4de/fa334ecb4bfbe3dcb5d4c23383c227789f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9e3/201/6564e49731a5e5edfe955c954fd2bdf80e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "274927",
+      "slug": "asp-thetis",
+      "name": "АСП Тетис (Ж)",
+      "short_name": "АСП Тетис",
+      "country": {
+       "slug": "greece",
+       "name": "Греция",
+       "name_gen_ru": "Греции",
+       "iso": "GRC",
+       "logo": "https://static.scores24.live/upload/country/origin/e5d/4de/fa334ecb4bfbe3dcb5d4c23383c227789f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/863/7f0/46e8f2ad43292095ccb648e68c307b0ad1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "25:17"
+     },
+     {
+      "type": "2",
+      "value": "1:2"
+     }
+    ],
+    "slug": "23-12-2026-gs-panionios-asp-thetis",
+    "sport_slug": "volleyball",
+    "league_slug": "greece-a1-women",
+    "unique_tournament_name": "А1, женщины",
+    "unique_tournament": {
+     "name": "А1, женщины",
+     "short_name": "А1, женщины",
+     "slug": "greece-a1-women",
+     "sport_slug": "volleyball",
+     "level": 1,
+     "country": {
+      "slug": "greece",
+      "name": "Греция",
+      "iso": "GRC"
+     }
+    },
+    "country": {
+     "slug": "greece",
+     "name": "Греция",
+     "iso": "GRC",
+     "logo": "https://static.scores24.live/upload/country/origin/e5d/4de/fa334ecb4bfbe3dcb5d4c23383c227789f.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": [],
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y39mp4t0l143moj": {
+   "sport": "basketball",
+   "league": "Чемпионат Польши",
+   "teams": "Чарни Cлупск - Старт Люблин",
+   "first_seen": "2026-12-23T17:31:26Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T17:31:26Z",
+     "score": "43:40",
+     "sets": [
+      "20:23",
+      "23:17"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mp4t0l143moj",
+    "match_date": "2026-12-23T16:30:00.000000Z",
+    "teams": [
+     {
+      "id": "504932",
+      "slug": "stk-czarni-slupsk",
+      "name": "Чарни Cлупск",
+      "short_name": "Чарни Cлупск",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/34f/418/7e990563a5f64035e585342a784448a89a.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "173652",
+      "slug": "wikana-start-lublin",
+      "name": "Старт Люблин",
+      "short_name": "Старт Люблин",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/349/a0b/d94c1f3a0c642b5bbba2f761d3581e30d5.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "43:40",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "20:23"
+     },
+     {
+      "type": "2",
+      "value": "23:17"
+     },
+     {
+      "type": "FT",
+      "value": "43:40"
+     }
+    ],
+    "slug": "23-12-2026-energa-czarni-slupsk-mks-start-lublin",
+    "sport_slug": "basketball",
+    "league_slug": "poland-plk",
+    "unique_tournament_name": "Чемпионат Польши",
+    "unique_tournament": {
+     "name": "Чемпионат Польши",
+     "short_name": "Чемпионат Польши",
+     "slug": "poland-plk",
+     "logo": "https://static.scores24.live/upload/tournament/origin/079/c16/557f0e4fd9d40114ba60c53da21b889d15.png",
+     "level": 1,
+     "country": {
+      "slug": "poland",
+      "name": "Польша",
+      "name_gen_ru": "Польши",
+      "iso": "POL",
+      "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+     }
+    },
+    "country": {
+     "slug": "poland",
+     "name": "Польша",
+     "name_gen_ru": "Польши",
+     "iso": "POL",
+     "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 11
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "ts_x7lm73t3ljyer2w": {
+   "sport": "basketball",
+   "league": "Еврокубок",
+   "teams": "Шауляй - Тюрк Телеком",
+   "first_seen": "2026-12-23T17:31:26Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T17:31:26Z",
+     "score": "41:40",
+     "sets": [
+      "19:14",
+      "17:24",
+      "5:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_x7lm73t3ljyer2w",
+    "match_date": "2026-12-23T16:30:00.000000Z",
+    "teams": [
+     {
+      "id": "25759",
+      "slug": "bc-siauliai",
+      "name": "Шауляй",
+      "short_name": "Шауляй",
+      "country": {
+       "slug": "lithuania",
+       "name": "Литва",
+       "name_gen_ru": "Литвы",
+       "iso": "LTU",
+       "logo": "https://static.scores24.live/upload/country/origin/1a6/f5e/c77995e712dad43b90e1be593641e9eb47.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a7b/997/9461d6c2aba5f77570fc3a7cde9bd58a58.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "24085",
+      "slug": "turk-telekom",
+      "name": "Тюрк Телеком",
+      "short_name": "Телеком",
+      "country": {
+       "slug": "turkey",
+       "name": "Турция",
+       "name_gen_ru": "Турции",
+       "iso": "TUR",
+       "logo": "https://static.scores24.live/upload/country/origin/124/31c/ad073acb732f71f8ec8c531dd3fd4e7e4e.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/673/4bf/4436d6eedbb26a64111cedc580ee2f06d5.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "41:40",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "19:14"
+     },
+     {
+      "type": "2",
+      "value": "17:24"
+     },
+     {
+      "type": "3",
+      "value": "5:2"
+     },
+     {
+      "type": "FT",
+      "value": "41:40"
+     }
+    ],
+    "slug": "23-12-2026-siauliai-turk-telekom",
+    "sport_slug": "basketball",
+    "league_slug": "international-eurocup",
+    "unique_tournament_name": "Еврокубок",
+    "unique_tournament": {
+     "name": "Еврокубок",
+     "short_name": "Еврокубок",
+     "slug": "international-eurocup",
+     "logo": "https://static.scores24.live/upload/tournament/origin/6ae/d38/e11d7cf90a6eab51ba6f93a3acc6b23568.png",
+     "isActual": true,
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "08:40",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 3,
+       "teamB": 3
+      }
+     ]
+    }
+   }
+  },
+  "ts_8yomovtgd9wvq0j": {
+   "sport": "basketball",
+   "league": "Кубок Европы ФИБА",
+   "teams": "Нефтчи ИК - Локомотив Пловдив",
+   "first_seen": "2026-12-23T17:31:26Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T17:31:26Z",
+     "score": "70:40",
+     "sets": [
+      "38:11",
+      "29:27",
+      "3:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomovtgd9wvq0j",
+    "match_date": "2026-12-23T16:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_1l4rjztzzjwm7vx",
+      "slug": "neftchi-ik",
+      "name": "Нефтчи ИК",
+      "short_name": "",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/2cb47308c7fd91878a58cdedc919bc70.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l7oqd4t4424q510",
+      "slug": "lokomotiv-plovdiv-3",
+      "name": "Локомотив Пловдив",
+      "short_name": "Локомотив",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f31/6ec/69a2b269724c5fef697f287b168098b748.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "70:40",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "38:11"
+     },
+     {
+      "type": "2",
+      "value": "29:27"
+     },
+     {
+      "type": "3",
+      "value": "3:2"
+     },
+     {
+      "type": "FT",
+      "value": "70:40"
+     }
+    ],
+    "slug": "23-12-2026-neftchi-ik-lokomotiv-plovdiv",
+    "sport_slug": "basketball",
+    "league_slug": "international-europe-cup",
+    "unique_tournament_name": "Кубок Европы ФИБА",
+    "unique_tournament": {
+     "name": "Кубок Европы ФИБА",
+     "short_name": "Кубок Европы ФИБА",
+     "slug": "international-europe-cup",
+     "logo": "https://static.scores24.live/upload/tournament/origin/949/cba/a776d98dc8cce2e6a4bbc85b08730b97e8.png",
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "07:25",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 7
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 1,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ba_13640090": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Александр Тимофеев - Олех Карпенко",
+   "first_seen": "2026-12-23T17:31:26Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T17:31:26Z",
+     "score": "2:2",
+     "sets": [],
+     "live": false
+    }
+   ],
+   "last": {
+    "id": "ba_13640090",
+    "match_date": "2026-12-23T16:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_728888",
+      "slug": "oleksandr-tymofeev",
+      "name": "Александр Тимофеев",
+      "short_name": "Тимофеев",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_355911",
+      "slug": "oleh-karpenko-3",
+      "name": "Олех Карпенко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [],
+    "slug": "23-12-2026-oleksandr-tymofeev-oleh-karpenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 0,
+     "name": "не_начался"
+    },
+    "is_live": false,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13640271": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Виктор Кукала - Милан Цуба",
+   "first_seen": "2026-12-23T17:31:26Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T17:31:26Z",
+     "score": "2:2",
+     "sets": [
+      "11:8",
+      "11:4",
+      "12:14",
+      "6:11",
+      "9:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13640271",
+    "match_date": "2026-12-23T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_725432",
+      "slug": "viktor-kucala",
+      "name": "Виктор Кукала",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_682965",
+      "slug": "milan-cuba-3",
+      "name": "Милан Цуба",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "11:4"
+     },
+     {
+      "type": "3",
+      "value": "12:14"
+     },
+     {
+      "type": "4",
+      "value": "6:11"
+     },
+     {
+      "type": "5",
+      "value": "9:11"
+     }
+    ],
+    "slug": "23-12-2026-viktor-kucala-milan-cuba",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -201194,14 +202014,14 @@
  },
  "stats": {
   "alive": 14,
-  "dead": 2201,
+  "dead": 2211,
   "other": 99,
   "fulfilled": 39,
   "late": 307,
   "ghost": 122,
   "verify_ok": 0,
   "verify_fail": 97,
-  "cycles": 274,
+  "cycles": 275,
   "broken": 8,
   "tennis_dead": 0
  },
