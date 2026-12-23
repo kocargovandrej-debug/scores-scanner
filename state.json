@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798059576
+  "last": 1798061493
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -204335,140 +204335,6 @@
     }
    }
   },
-  "ts_x7lm78bvy497q2w": {
-   "sport": "ice-hockey",
-   "league": "Вторая Бундеслига",
-   "teams": "\tРегенсбург - Ландсхут Каннибалс",
-   "first_seen": "2026-12-23T19:44:49Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-23T19:44:49Z",
-     "score": "0:1",
-     "sets": [
-      "0:1"
-     ],
-     "live": true
-    },
-    {
-     "ts": "2026-12-23T20:59:36Z",
-     "score": "1:1",
-     "sets": [
-      "0:1",
-      "1:0",
-      "0:0"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ts_x7lm78bvy497q2w",
-    "match_date": "2026-12-23T19:00:00.000000Z",
-    "teams": [
-     {
-      "id": "5427",
-      "slug": "eisbaren-regensburg-1",
-      "name": "\tРегенсбург",
-      "short_name": "Регенсбург",
-      "country": {
-       "slug": "germany",
-       "name": "Германия",
-       "name_gen_ru": "Германии",
-       "iso": "DEU",
-       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/00a/85e/845a36ce2a65d745d57c600ce974eb4d99.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "5428",
-      "slug": "ev-landshut-1",
-      "name": "Ландсхут Каннибалс",
-      "short_name": "Ландсхут ",
-      "country": {
-       "slug": "germany",
-       "name": "Германия",
-       "name_gen_ru": "Германии",
-       "iso": "DEU",
-       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/546/c2e/0316e6264cc69082bc438fdbb39a9aa3ae.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "1:1",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "0:1"
-     },
-     {
-      "type": "2",
-      "value": "1:0"
-     },
-     {
-      "type": "3",
-      "value": "0:0"
-     },
-     {
-      "type": "FT",
-      "value": "1:1"
-     }
-    ],
-    "slug": "23-12-2026-eisbaren-regensburg-landshut",
-    "sport_slug": "ice-hockey",
-    "league_slug": "germany-del-2-",
-    "unique_tournament_name": "Вторая Бундеслига",
-    "unique_tournament": {
-     "name": "Вторая Бундеслига",
-     "short_name": "Немецкая хоккейная лига 2",
-     "slug": "germany-del-2-",
-     "logo": "https://static.scores24.live/upload/tournament/origin/ec2/158/a60db1a345b4af49b78628b615d781e3c6.png",
-     "level": 2,
-     "country": {
-      "slug": "germany",
-      "name": "Германия",
-      "iso": "DEU"
-     }
-    },
-    "country": {
-     "slug": "germany",
-     "name": "Германия",
-     "iso": "DEU"
-    },
-    "status": {
-     "code": 3,
-     "name": "3-ий период"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": "960",
-    "has_trends": true,
-    "has_prediction": true,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [
-      {
-       "type": "shots_on_target",
-       "teamA": 12,
-       "teamB": 14
-      }
-     ],
-     "set1": [
-      {
-       "type": "shots_on_target",
-       "teamA": 5,
-       "teamB": 11
-      }
-     ]
-    }
-   }
-  },
   "ba_13640465": {
    "sport": "table-tennis",
    "league": "Сетка Кап",
@@ -205655,6 +205521,15 @@
       "41:20"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-23T21:31:33Z",
+     "score": "56:32",
+     "sets": [
+      "41:20",
+      "15:12"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -205696,15 +205571,19 @@
       "gender": "M"
      }
     ],
-    "result_score": "41:20",
+    "result_score": "56:32",
     "result_scores": [
      {
       "type": "1",
       "value": "41:20"
      },
      {
+      "type": "2",
+      "value": "15:12"
+     },
+     {
       "type": "FT",
-      "value": "41:20"
+      "value": "56:32"
      }
     ],
     "slug": "23-12-2026-uconn-huskies-georgetown-hoyas",
@@ -205734,12 +205613,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
     },
     "status": {
-     "code": 30,
-     "name": "Перерыв"
+     "code": 14,
+     "name": "2-ая четверть"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "0",
+    "minute": "13:14",
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": true,
@@ -205749,8 +205628,8 @@
      "total": [
       {
        "type": "fouls",
-       "teamA": 10,
-       "teamB": 11
+       "teamA": 15,
+       "teamB": 15
       }
      ],
      "set1": []
@@ -205769,6 +205648,17 @@
      "sets": [
       "28:17",
       "21:20"
+     ],
+     "live": true
+    },
+    {
+     "ts": "2026-12-23T21:31:33Z",
+     "score": "70:55",
+     "sets": [
+      "28:17",
+      "21:20",
+      "19:18",
+      "2:0"
      ],
      "live": true
     }
@@ -205812,7 +205702,7 @@
       "gender": "M"
      }
     ],
-    "result_score": "49:37",
+    "result_score": "70:55",
     "result_scores": [
      {
       "type": "1",
@@ -205823,8 +205713,16 @@
       "value": "21:20"
      },
      {
+      "type": "3",
+      "value": "19:18"
+     },
+     {
+      "type": "4",
+      "value": "2:0"
+     },
+     {
       "type": "FT",
-      "value": "49:37"
+      "value": "70:55"
      }
     ],
     "slug": "23-12-2026-la-laguna-tenerife-fraport-skyliners",
@@ -205853,12 +205751,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
     },
     "status": {
-     "code": 30,
-     "name": "Перерыв"
+     "code": 16,
+     "name": "4-я четверть"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "10:00",
+    "minute": "08:46",
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": false,
@@ -205868,8 +205766,8 @@
      "total": [
       {
        "type": "fouls",
-       "teamA": 11,
-       "teamB": 10
+       "teamA": 16,
+       "teamB": 17
       }
      ],
      "set1": [
@@ -206117,6 +206015,121 @@
      "set1": []
     }
    }
+  },
+  "ts_x7lm73t314n3r2w": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Нью-Мексико Лобос - Боис Стэйт Бронкос",
+   "first_seen": "2026-12-23T21:31:33Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T21:31:33Z",
+     "score": "33:23",
+     "sets": [
+      "33:23"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_x7lm73t314n3r2w",
+    "match_date": "2026-12-23T20:30:00.000000Z",
+    "teams": [
+     {
+      "id": "41214",
+      "slug": "new-mexico-lobos-158",
+      "name": "Нью-Мексико Лобос",
+      "short_name": "Нью-Мексико",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/03c/931/18f55eddaf288e2454735012c272928ab5.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "86842",
+      "slug": "boise-state-broncos-1222",
+      "name": "Боис Стэйт Бронкос",
+      "short_name": "Боис Стэйт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a63/266/01921227855f593f63a30f200328e5665f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "33:23",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "33:23"
+     },
+     {
+      "type": "FT",
+      "value": "33:23"
+     }
+    ],
+    "slug": "23-12-2026-new-mexico-lobos-boise-state-broncos",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 11
+      }
+     ],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -206167,7 +206180,8 @@
   "ts_ednm9kt23115ryo|e50fed025f059fb792fed488e12f0536": 1797983172,
   "ts_ednm9kt23115ryo|6925aa6a128a3c5ce74dd57c3a27e063": 1797983174,
   "ts_vjxm8xt5zn8yq6o|ecc7f88292a62f730d0f57048c7a7351": 1797995000,
-  "ts_y0or5gtzvxz7qwz|fac4a1e86430a9bd4426426aa9016079": 1797997815
+  "ts_y0or5gtzvxz7qwz|fac4a1e86430a9bd4426426aa9016079": 1797997815,
+  "ts_x7lm73t314n3r2w|6e9e03fbbea00b0f61033a838285fcd0": 1798061495
  },
  "prev_odd": {
   "ts_23xmv1tpn749mg8|7b7fbc4060d11a2ddb1c0415e5b6eaf4": 1.64,
@@ -206282,18 +206296,19 @@
   "ts_l5ergytl91dzr8k|51f7931808125909ae742596068eda91": 1.89,
   "ts_y0or5gtzvxz7qwz|fac4a1e86430a9bd4426426aa9016079": 1.77,
   "ts_y39mp4t0221pmoj|39e3262a7961f457941e16871cd6b9d8": 1.76,
-  "ts_y39mp4t0221pmoj|53bc7980f34518f84759ef2a8c47db98": 1.89
+  "ts_y39mp4t0221pmoj|53bc7980f34518f84759ef2a8c47db98": 1.89,
+  "ts_x7lm73t314n3r2w|6e9e03fbbea00b0f61033a838285fcd0": 1.91
  },
  "stats": {
-  "alive": 14,
+  "alive": 15,
   "dead": 2306,
   "other": 99,
   "fulfilled": 39,
-  "late": 317,
-  "ghost": 124,
+  "late": 320,
+  "ghost": 126,
   "verify_ok": 0,
-  "verify_fail": 97,
-  "cycles": 280,
+  "verify_fail": 98,
+  "cycles": 281,
   "broken": 8,
   "tennis_dead": 0
  },
@@ -206572,6 +206587,10 @@
   },
   "ts_y39mp4t0221pmoj": {
    "ts": 1797997813,
+   "facts": null
+  },
+  "ts_x7lm73t314n3r2w": {
+   "ts": 1798061493,
    "facts": null
   }
  }
