@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798057229
+  "last": 1798059576
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -204348,6 +204348,16 @@
       "0:1"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-23T20:59:36Z",
+     "score": "1:1",
+     "sets": [
+      "0:1",
+      "1:0",
+      "0:0"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -204389,15 +204399,23 @@
       "gender": "M"
      }
     ],
-    "result_score": "0:1",
+    "result_score": "1:1",
     "result_scores": [
      {
       "type": "1",
       "value": "0:1"
      },
      {
+      "type": "2",
+      "value": "1:0"
+     },
+     {
+      "type": "3",
+      "value": "0:0"
+     },
+     {
       "type": "FT",
-      "value": "0:1"
+      "value": "1:1"
      }
     ],
     "slug": "23-12-2026-eisbaren-regensburg-landshut",
@@ -204422,12 +204440,12 @@
      "iso": "DEU"
     },
     "status": {
-     "code": 30,
-     "name": "Перерыв"
+     "code": 3,
+     "name": "3-ий период"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": null,
+    "minute": "960",
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": false,
@@ -204437,8 +204455,8 @@
      "total": [
       {
        "type": "shots_on_target",
-       "teamA": 5,
-       "teamB": 11
+       "teamA": 12,
+       "teamB": 14
       }
      ],
      "set1": [
@@ -205623,6 +205641,482 @@
      "set1": []
     }
    }
+  },
+  "ts_y39mp4t0225jmoj": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Коннектикут Хаскис - Джорджтаун Хойяс",
+   "first_seen": "2026-12-23T20:59:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T20:59:36Z",
+     "score": "41:20",
+     "sets": [
+      "41:20"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mp4t0225jmoj",
+    "match_date": "2026-12-23T20:00:00.000000Z",
+    "teams": [
+     {
+      "id": "34598",
+      "slug": "connecticut-huskies-8082",
+      "name": "Коннектикут Хаскис",
+      "short_name": "Коннектикут",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/876/fb6/fa75487f9360c9f72e780b1ffd896b9436.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "41211",
+      "slug": "georgetown-hoyas-1263",
+      "name": "Джорджтаун Хойяс",
+      "short_name": "Джорджтаун",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/df0/b4e/ac387d1926dd598fbd2613938d48e019c5.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "41:20",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "41:20"
+     },
+     {
+      "type": "FT",
+      "value": "41:20"
+     }
+    ],
+    "slug": "23-12-2026-uconn-huskies-georgetown-hoyas",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 11
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_2y8m4ptw25o6ml0": {
+   "sport": "basketball",
+   "league": "Еврокубок",
+   "teams": "Тенерифе - Франкфурт Скайлайнерс",
+   "first_seen": "2026-12-23T20:59:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T20:59:36Z",
+     "score": "49:37",
+     "sets": [
+      "28:17",
+      "21:20"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m4ptw25o6ml0",
+    "match_date": "2026-12-23T20:00:00.000000Z",
+    "teams": [
+     {
+      "id": "78043",
+      "slug": "iberostar-tenerife",
+      "name": "Тенерифе",
+      "short_name": "Тенерифе",
+      "country": {
+       "slug": "spain",
+       "name": "Испания",
+       "name_gen_ru": "Испании",
+       "iso": "ESP",
+       "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f04/270/b75a484f8f65f156e802723c941295b934.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3530",
+      "slug": "fraport-skyliners",
+      "name": "Франкфурт Скайлайнерс",
+      "short_name": "Скайлайнерс",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ab4/f93/3467299c495e1b0a25130cb54326bc3e0d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "49:37",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "28:17"
+     },
+     {
+      "type": "2",
+      "value": "21:20"
+     },
+     {
+      "type": "FT",
+      "value": "49:37"
+     }
+    ],
+    "slug": "23-12-2026-la-laguna-tenerife-fraport-skyliners",
+    "sport_slug": "basketball",
+    "league_slug": "international-eurocup",
+    "unique_tournament_name": "Еврокубок",
+    "unique_tournament": {
+     "name": "Еврокубок",
+     "short_name": "Еврокубок",
+     "slug": "international-eurocup",
+     "logo": "https://static.scores24.live/upload/tournament/origin/6ae/d38/e11d7cf90a6eab51ba6f93a3acc6b23568.png",
+     "isActual": true,
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "ts_dn1m17tpjyg4moe": {
+   "sport": "basketball",
+   "league": "Серия A2",
+   "teams": "Реал Себастьяни Риети - Авеллино",
+   "first_seen": "2026-12-23T20:59:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T20:59:36Z",
+     "score": "36:36",
+     "sets": [
+      "16:12",
+      "20:24"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dn1m17tpjyg4moe",
+    "match_date": "2026-12-23T20:00:00.000000Z",
+    "teams": [
+     {
+      "id": "756139",
+      "slug": "real-sebastiani-rieti",
+      "name": "Реал Себастьяни Риети",
+      "short_name": "Риети",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/630/b52/89c1a4bc8bab5871664ffd909ff49913c8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "929853",
+      "slug": "asd-del-fes-avellino",
+      "name": "Авеллино",
+      "short_name": "Авеллино",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b81/186/a38ffaf77d659145c4e5c7bd8f591896bf.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "36:36",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "16:12"
+     },
+     {
+      "type": "2",
+      "value": "20:24"
+     },
+     {
+      "type": "FT",
+      "value": "36:36"
+     }
+    ],
+    "slug": "23-12-2026-real-sebastiani-rieti-asd-del-fes-avellino",
+    "sport_slug": "basketball",
+    "league_slug": "italy-serie-a2-gold",
+    "unique_tournament_name": "Серия A2",
+    "unique_tournament": {
+     "name": "Серия A2",
+     "short_name": "Серия A2",
+     "slug": "italy-serie-a2-gold",
+     "logo": "https://static.scores24.live/upload/tournament/origin/19f/739/a8d63025d3abea15d2839a1122bce893b3.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "italy",
+      "name": "Италия",
+      "name_gen_ru": "Италии",
+      "iso": "ITA",
+      "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+     }
+    },
+    "country": {
+     "slug": "italy",
+     "name": "Италия",
+     "name_gen_ru": "Италии",
+     "iso": "ITA",
+     "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 10
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_318q6nt6ey1zmo9": {
+   "sport": "basketball",
+   "league": "Серия A2",
+   "teams": "Элахем Виджевано - Джемини Местре",
+   "first_seen": "2026-12-23T20:59:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T20:59:36Z",
+     "score": "39:49",
+     "sets": [
+      "14:27",
+      "25:22"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6nt6ey1zmo9",
+    "match_date": "2026-12-23T20:00:00.000000Z",
+    "teams": [
+     {
+      "id": "521180",
+      "slug": "elachem-vigevano-1955-",
+      "name": "Элахем Виджевано",
+      "short_name": "Виджевано",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9f2/bac/b1ec83c4dbf0d46ad2a5e1e8bd80b513df.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_6ypq3kt5d06md7o",
+      "slug": "gemini-mestre",
+      "name": "Джемини Местре",
+      "short_name": "Gemini Mestre",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/073f0c9a2f6c7c66ad989d012cd64615.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "39:49",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "14:27"
+     },
+     {
+      "type": "2",
+      "value": "25:22"
+     },
+     {
+      "type": "FT",
+      "value": "39:49"
+     }
+    ],
+    "slug": "23-12-2026-elachem-vigevano-1955-gemini-mestre",
+    "sport_slug": "basketball",
+    "league_slug": "italy-serie-a2-gold",
+    "unique_tournament_name": "Серия A2",
+    "unique_tournament": {
+     "name": "Серия A2",
+     "short_name": "Серия A2",
+     "slug": "italy-serie-a2-gold",
+     "logo": "https://static.scores24.live/upload/tournament/origin/19f/739/a8d63025d3abea15d2839a1122bce893b3.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "italy",
+      "name": "Италия",
+      "name_gen_ru": "Италии",
+      "iso": "ITA",
+      "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+     }
+    },
+    "country": {
+     "slug": "italy",
+     "name": "Италия",
+     "name_gen_ru": "Италии",
+     "iso": "ITA",
+     "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "09:46",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 9
+      }
+     ],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -205792,14 +206286,14 @@
  },
  "stats": {
   "alive": 14,
-  "dead": 2288,
+  "dead": 2306,
   "other": 99,
   "fulfilled": 39,
-  "late": 311,
-  "ghost": 123,
+  "late": 317,
+  "ghost": 124,
   "verify_ok": 0,
   "verify_fail": 97,
-  "cycles": 279,
+  "cycles": 280,
   "broken": 8,
   "tennis_dead": 0
  },
