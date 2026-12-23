@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798052512
+  "last": 1798055089
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -203880,6 +203880,677 @@
      ]
     }
    }
+  },
+  "ba_13640254": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Олександр Шишман - Здробылко Богдан",
+   "first_seen": "2026-12-23T19:44:49Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T19:44:49Z",
+     "score": "0:1",
+     "sets": [
+      "7:11",
+      "5:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13640254",
+    "match_date": "2026-12-23T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_981715",
+      "slug": "oleksandr-shyshman",
+      "name": "Олександр Шишман",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "727491",
+      "slug": "zdrobylko-bohdan",
+      "name": "Здробылко Богдан",
+      "short_name": "Здробылко",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "5:5"
+     }
+    ],
+    "slug": "23-12-2026-oleksandr-shyshman-bohdan-zaika",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4jwq25tz3vxjq0v": {
+   "sport": "basketball",
+   "league": "Лига Про А",
+   "teams": "Лимож - Гравелин",
+   "first_seen": "2026-12-23T19:44:49Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T19:44:49Z",
+     "score": "47:42",
+     "sets": [
+      "21:15",
+      "26:27"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq25tz3vxjq0v",
+    "match_date": "2026-12-23T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "44238",
+      "slug": "limoges-csp",
+      "name": "Лимож",
+      "short_name": "Лимож",
+      "country": {
+       "slug": "france",
+       "name": "Франция",
+       "name_gen_ru": "Франции",
+       "iso": "FRA",
+       "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c6c/ea4/e35106fc9a8921fa8d2b81049881c968e0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3532",
+      "slug": "bcm-gravelines-dunkerque",
+      "name": "Гравелин",
+      "short_name": "Гравелин",
+      "country": {
+       "slug": "france",
+       "name": "Франция",
+       "name_gen_ru": "Франции",
+       "iso": "FRA",
+       "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a2e/131/6cd75a6660224a2cb4f2c7167b450b0a01.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "47:42",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "21:15"
+     },
+     {
+      "type": "2",
+      "value": "26:27"
+     },
+     {
+      "type": "FT",
+      "value": "47:42"
+     }
+    ],
+    "slug": "22-12-2026-limoges-csp-bcm-gravelines-dunkerque",
+    "sport_slug": "basketball",
+    "league_slug": "france-pro-a",
+    "unique_tournament_name": "Лига Про А",
+    "unique_tournament": {
+     "name": "Лига Про А",
+     "short_name": "Лига Про А",
+     "slug": "france-pro-a",
+     "logo": "https://static.scores24.live/static/bk/froala/082/47c/e6eefa70e9997472096c3c42fc6f6298ed.webp",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "france",
+      "name": "Франция",
+      "name_gen_ru": "Франции",
+      "iso": "FRA",
+      "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+     }
+    },
+    "country": {
+     "slug": "france",
+     "name": "Франция",
+     "name_gen_ru": "Франции",
+     "iso": "FRA",
+     "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 2,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ba_13639866": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап, Женщины",
+   "teams": "Анна Горчакова - Маргарита Гордиец",
+   "first_seen": "2026-12-23T19:44:49Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T19:44:49Z",
+     "score": "0:1",
+     "sets": [
+      "7:11",
+      "6:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13639866",
+    "match_date": "2026-12-23T19:35:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1197447",
+      "slug": "anna-gorchakova",
+      "name": "Анна Горчакова",
+      "short_name": "Горчакова",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ba_993950",
+      "slug": "margarita-gordeets",
+      "name": "Маргарита Гордиец",
+      "short_name": "Гордиец",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "6:9"
+     }
+    ],
+    "slug": "23-12-2026-anna-gorchakova-margarita-gordeets",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-women-3",
+    "unique_tournament_name": "Сетка Кап, Женщины",
+    "unique_tournament": {
+     "name": "Сетка Кап, Женщины",
+     "short_name": "",
+     "slug": "setka-cup-women-3",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_6ypq3kt794wkmd7": {
+   "sport": "basketball",
+   "league": "БеНе Лига",
+   "teams": "Шутерс Ден Босх - Лейден",
+   "first_seen": "2026-12-23T19:44:49Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T19:44:49Z",
+     "score": "39:34",
+     "sets": [
+      "13:19",
+      "26:15"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3kt794wkmd7",
+    "match_date": "2026-12-23T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "6681",
+      "slug": "shoeters-den-bosch",
+      "name": "Шутерс Ден Босх",
+      "short_name": "Heroes Den Bosch",
+      "country": {
+       "slug": "netherlands",
+       "name": "Нидерланды",
+       "name_gen_ru": "Нидерландов",
+       "iso": "NLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b7c/60c/517a7b53ada43c487aa31fcc793f19cff1.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/dc6/a10/aa1d89149b7f8924879012b83f0a5845e0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_9dn1m17ty6nmoep",
+      "slug": "leiden-21986",
+      "name": "Лейден",
+      "short_name": "Лейден",
+      "country": {
+       "slug": "netherlands",
+       "name": "Нидерланды",
+       "name_gen_ru": "Нидерландов",
+       "iso": "NLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b7c/60c/517a7b53ada43c487aa31fcc793f19cff1.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/7fb0fe92750fc7d1128f827319433756.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "39:34",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "13:19"
+     },
+     {
+      "type": "2",
+      "value": "26:15"
+     },
+     {
+      "type": "FT",
+      "value": "39:34"
+     }
+    ],
+    "slug": "23-12-2026-heroes-den-bosch-aris-leeuwarden-2",
+    "sport_slug": "basketball",
+    "league_slug": "bnxt-league",
+    "unique_tournament_name": "БеНе Лига",
+    "unique_tournament": {
+     "name": "БеНе Лига",
+     "short_name": "",
+     "slug": "bnxt-league",
+     "logo": "https://static.scores24.live/static/bk/froala/24b/27b/9debc42c904f6087d4871dbc17720f9399.webp",
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ts_x7lm78bvy497q2w": {
+   "sport": "ice-hockey",
+   "league": "Вторая Бундеслига",
+   "teams": "\tРегенсбург - Ландсхут Каннибалс",
+   "first_seen": "2026-12-23T19:44:49Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T19:44:49Z",
+     "score": "0:1",
+     "sets": [
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_x7lm78bvy497q2w",
+    "match_date": "2026-12-23T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "5427",
+      "slug": "eisbaren-regensburg-1",
+      "name": "\tРегенсбург",
+      "short_name": "Регенсбург",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/00a/85e/845a36ce2a65d745d57c600ce974eb4d99.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "5428",
+      "slug": "ev-landshut-1",
+      "name": "Ландсхут Каннибалс",
+      "short_name": "Ландсхут ",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/546/c2e/0316e6264cc69082bc438fdbb39a9aa3ae.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "23-12-2026-eisbaren-regensburg-landshut",
+    "sport_slug": "ice-hockey",
+    "league_slug": "germany-del-2-",
+    "unique_tournament_name": "Вторая Бундеслига",
+    "unique_tournament": {
+     "name": "Вторая Бундеслига",
+     "short_name": "Немецкая хоккейная лига 2",
+     "slug": "germany-del-2-",
+     "logo": "https://static.scores24.live/upload/tournament/origin/ec2/158/a60db1a345b4af49b78628b615d781e3c6.png",
+     "level": 2,
+     "country": {
+      "slug": "germany",
+      "name": "Германия",
+      "iso": "DEU"
+     }
+    },
+    "country": {
+     "slug": "germany",
+     "name": "Германия",
+     "iso": "DEU"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 5,
+       "teamB": 11
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 5,
+       "teamB": 11
+      }
+     ]
+    }
+   }
+  },
+  "ba_13640465": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Виталий Жарский - Виктор Слозка",
+   "first_seen": "2026-12-23T19:44:49Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-23T19:44:49Z",
+     "score": "0:1",
+     "sets": [
+      "6:11",
+      "8:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13640465",
+    "match_date": "2026-12-23T19:35:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_336048",
+      "slug": "vitaliy-zharskiy-3",
+      "name": "Виталий Жарский",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_628267",
+      "slug": "viktor-slozka",
+      "name": "Виктор Слозка",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:11"
+     },
+     {
+      "type": "2",
+      "value": "8:8"
+     }
+    ],
+    "slug": "23-12-2026-vitaliy-zharskiy-viktor-slozka-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -204049,14 +204720,14 @@
  },
  "stats": {
   "alive": 14,
-  "dead": 2237,
+  "dead": 2262,
   "other": 99,
   "fulfilled": 39,
   "late": 310,
   "ghost": 122,
   "verify_ok": 0,
   "verify_fail": 97,
-  "cycles": 277,
+  "cycles": 278,
   "broken": 8,
   "tennis_dead": 0
  },
