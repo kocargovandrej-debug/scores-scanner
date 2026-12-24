@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798139578
+  "last": 1798141864
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -217410,109 +217410,6 @@
     }
    }
   },
-  "ba_13644608": {
-   "sport": "table-tennis",
-   "league": "Сетка Кап",
-   "teams": "Виталий Крохмаль - Ярослав Ворсуляк",
-   "first_seen": "2026-12-24T19:12:58Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-24T19:12:58Z",
-     "score": "0:1",
-     "sets": [
-      "11:13",
-      "3:4"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ba_13644608",
-    "match_date": "2026-12-24T19:05:00.000000Z",
-    "teams": [
-     {
-      "id": "ba_1278109",
-      "slug": "vitalii-krokhmal",
-      "name": "Виталий Крохмаль",
-      "short_name": "Крохмаль",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "691165",
-      "slug": "yaroslav-vorsulyak",
-      "name": "Ярослав Ворсуляк",
-      "short_name": "Ворсуляк",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "0:1",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "11:13"
-     },
-     {
-      "type": "2",
-      "value": "3:4"
-     }
-    ],
-    "slug": "24-12-2026-vitalii-krokhmal-yaroslav-vorsuliak",
-    "sport_slug": "table-tennis",
-    "league_slug": "setka-cup-0",
-    "unique_tournament_name": "Сетка Кап",
-    "unique_tournament": {
-     "name": "Сетка Кап",
-     "short_name": "",
-     "slug": "setka-cup-0",
-     "sport_slug": "table-tennis",
-     "country": {
-      "slug": "ukraine",
-      "name": "Украина",
-      "iso": "UKR"
-     }
-    },
-    "country": {
-     "slug": "ukraine",
-     "name": "Украина",
-     "iso": "UKR",
-     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-    },
-    "status": {
-     "code": 9,
-     "name": "2-ой сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": false,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
-     "set1": []
-    }
-   }
-  },
   "ba_13648647": {
    "sport": "table-tennis",
    "league": "Сетка Кап",
@@ -218287,6 +218184,578 @@
      "set1": []
     }
    }
+  },
+  "ts_y0or5gtzp049qwz": {
+   "sport": "basketball",
+   "league": "АБА Лига 2",
+   "teams": "Войводина - Морнар",
+   "first_seen": "2026-12-24T19:51:04Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T19:51:04Z",
+     "score": "47:27",
+     "sets": [
+      "23:12",
+      "24:15"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or5gtzp049qwz",
+    "match_date": "2026-12-24T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "6640",
+      "slug": "kk-vojvodina",
+      "name": "Войводина",
+      "country": {
+       "slug": "serbia",
+       "name": "Сербия",
+       "name_gen_ru": "Сербии",
+       "iso": "SRB",
+       "logo": "https://static.scores24.live/upload/country/origin/bed/553/23b66fdd9333d406e9a13b93012f918058.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/d2a/bf7/6c0a7e3db066a7e989ce8bbc0235ee3a7f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "183585",
+      "slug": "mornar",
+      "name": "Морнар",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a63/fe1/a0b2b9faef9ae7b359ddc7e9728e444d34.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "47:27",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "23:12"
+     },
+     {
+      "type": "2",
+      "value": "24:15"
+     },
+     {
+      "type": "FT",
+      "value": "47:27"
+     }
+    ],
+    "slug": "24-12-2026-vojvodina-mornar-bascet",
+    "sport_slug": "basketball",
+    "league_slug": "aba-liga-2--28",
+    "unique_tournament_name": "АБА Лига 2",
+    "unique_tournament": {
+     "name": "АБА Лига 2",
+     "short_name": "АБА Лига 2",
+     "slug": "aba-liga-2--28",
+     "logo": "https://static.scores24.live/upload/tournament/origin/62c/902/7fde72c5488a0fca785ef4cdfecb735a9d.png",
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 11
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ba_13644525": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Ivan Yelfimov - Виктор Шарпей",
+   "first_seen": "2026-12-24T19:51:04Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T19:51:04Z",
+     "score": "2:1",
+     "sets": [
+      "10:12",
+      "11:3",
+      "11:9",
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13644525",
+    "match_date": "2026-12-24T19:35:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1331887",
+      "slug": "ivan-yelfimov",
+      "name": "Ivan Yelfimov",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "749635",
+      "slug": "viktor-sharpay",
+      "name": "Виктор Шарпей",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "10:12"
+     },
+     {
+      "type": "2",
+      "value": "11:3"
+     },
+     {
+      "type": "3",
+      "value": "11:9"
+     },
+     {
+      "type": "4",
+      "value": "0:1"
+     }
+    ],
+    "slug": "24-12-2026-ivan-yelfimov-viktor-sharpai",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13644311": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Максим Мрых - Vsevolod Lytvyn",
+   "first_seen": "2026-12-24T19:51:04Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T19:51:04Z",
+     "score": "1:2",
+     "sets": [
+      "8:11",
+      "3:11",
+      "11:9",
+      "12:14"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13644311",
+    "match_date": "2026-12-24T19:35:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_326189",
+      "slug": "maksym-mrykh-3",
+      "name": "Максим Мрых",
+      "short_name": "Мрых",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1342925",
+      "slug": "vsevolod-lytvyn",
+      "name": "Vsevolod Lytvyn",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "3:11"
+     },
+     {
+      "type": "3",
+      "value": "11:9"
+     },
+     {
+      "type": "4",
+      "value": "12:14"
+     }
+    ],
+    "slug": "24-12-2026-maksym-mrykh-vsevolod-lytvyn",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13644231": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Володимир Кузмич - Avraham Nazrin",
+   "first_seen": "2026-12-24T19:51:04Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T19:51:04Z",
+     "score": "0:2",
+     "sets": [
+      "8:11",
+      "7:11",
+      "13:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13644231",
+    "match_date": "2026-12-24T19:35:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_376999",
+      "slug": "volodymyr-kuzmych-4",
+      "name": "Володимир Кузмич",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_355710",
+      "slug": "avraham-nazrin",
+      "name": "Avraham Nazrin",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "7:11"
+     },
+     {
+      "type": "3",
+      "value": "13:11"
+     }
+    ],
+    "slug": "24-12-2026-volodymyr-kuzmych-avraham-nazrin",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_n54qlgtw0110rvy": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Лукас Мартинак - Петр Гейл мл.",
+   "first_seen": "2026-12-24T19:51:04Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T19:51:04Z",
+     "score": "2:2",
+     "sets": [
+      "11:3",
+      "11:5",
+      "11:13",
+      "7:11",
+      "3:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54qlgtw0110rvy",
+    "match_date": "2026-12-24T19:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_686799",
+      "slug": "lukas-martinak",
+      "name": "Лукас Мартинак",
+      "short_name": "Мартинак",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_n54qlgt2jzo4rvy",
+      "slug": "hejl-petr-junior",
+      "name": "Петр Гейл мл.",
+      "short_name": "Гейл",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:3"
+     },
+     {
+      "type": "2",
+      "value": "11:5"
+     },
+     {
+      "type": "3",
+      "value": "11:13"
+     },
+     {
+      "type": "4",
+      "value": "7:11"
+     },
+     {
+      "type": "5",
+      "value": "3:6"
+     },
+     {
+      "type": "FT",
+      "value": "2:2"
+     }
+    ],
+    "slug": "24-12-2026-lukas-martinak-petr-junior-hejl",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -218460,14 +218929,14 @@
  },
  "stats": {
   "alive": 15,
-  "dead": 2450,
+  "dead": 2456,
   "other": 100,
   "fulfilled": 40,
-  "late": 364,
+  "late": 365,
   "ghost": 130,
   "verify_ok": 0,
   "verify_fail": 99,
-  "cycles": 309,
+  "cycles": 310,
   "broken": 8,
   "tennis_dead": 0
  },
