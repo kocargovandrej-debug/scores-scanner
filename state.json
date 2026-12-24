@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798141864
+  "last": 1798143954
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -218199,6 +218199,17 @@
       "24:15"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-24T20:25:54Z",
+     "score": "61:38",
+     "sets": [
+      "23:12",
+      "24:15",
+      "14:8",
+      "0:3"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -218237,7 +218248,7 @@
       "gender": "M"
      }
     ],
-    "result_score": "47:27",
+    "result_score": "61:38",
     "result_scores": [
      {
       "type": "1",
@@ -218248,8 +218259,16 @@
       "value": "24:15"
      },
      {
+      "type": "3",
+      "value": "14:8"
+     },
+     {
+      "type": "4",
+      "value": "0:3"
+     },
+     {
       "type": "FT",
-      "value": "47:27"
+      "value": "61:38"
      }
     ],
     "slug": "24-12-2026-vojvodina-mornar-bascet",
@@ -218277,12 +218296,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
     },
     "status": {
-     "code": 30,
-     "name": "Перерыв"
+     "code": 16,
+     "name": "4-я четверть"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "600",
+    "minute": "09:06",
     "has_trends": true,
     "has_prediction": false,
     "expected_prediction": false,
@@ -218292,8 +218311,8 @@
      "total": [
       {
        "type": "fouls",
-       "teamA": 10,
-       "teamB": 11
+       "teamA": 15,
+       "teamB": 16
       }
      ],
      "set1": [
@@ -218303,117 +218322,6 @@
        "teamB": 5
       }
      ]
-    }
-   }
-  },
-  "ba_13644525": {
-   "sport": "table-tennis",
-   "league": "Сетка Кап",
-   "teams": "Ivan Yelfimov - Виктор Шарпей",
-   "first_seen": "2026-12-24T19:51:04Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-24T19:51:04Z",
-     "score": "2:1",
-     "sets": [
-      "10:12",
-      "11:3",
-      "11:9",
-      "0:1"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ba_13644525",
-    "match_date": "2026-12-24T19:35:00.000000Z",
-    "teams": [
-     {
-      "id": "ba_1331887",
-      "slug": "ivan-yelfimov",
-      "name": "Ivan Yelfimov",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "749635",
-      "slug": "viktor-sharpay",
-      "name": "Виктор Шарпей",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "2:1",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "10:12"
-     },
-     {
-      "type": "2",
-      "value": "11:3"
-     },
-     {
-      "type": "3",
-      "value": "11:9"
-     },
-     {
-      "type": "4",
-      "value": "0:1"
-     }
-    ],
-    "slug": "24-12-2026-ivan-yelfimov-viktor-sharpai",
-    "sport_slug": "table-tennis",
-    "league_slug": "setka-cup-0",
-    "unique_tournament_name": "Сетка Кап",
-    "unique_tournament": {
-     "name": "Сетка Кап",
-     "short_name": "",
-     "slug": "setka-cup-0",
-     "sport_slug": "table-tennis",
-     "country": {
-      "slug": "ukraine",
-      "name": "Украина",
-      "iso": "UKR"
-     }
-    },
-    "country": {
-     "slug": "ukraine",
-     "name": "Украина",
-     "iso": "UKR",
-     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-    },
-    "status": {
-     "code": 11,
-     "name": "4-ый сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
-     "set1": []
     }
    }
   },
@@ -218756,6 +218664,130 @@
      "set1": []
     }
    }
+  },
+  "ts_6ypq3jtp9egkrd7": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Далимил Мачандер - Лукас Мартинак",
+   "first_seen": "2026-12-24T20:25:54Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T20:25:54Z",
+     "score": "2:2",
+     "sets": [
+      "5:11",
+      "11:6",
+      "11:5",
+      "3:11",
+      "8:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3jtp9egkrd7",
+    "match_date": "2026-12-24T20:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_vjxm88tz8l1m6od",
+      "slug": "machander-dalimil",
+      "name": "Далимил Мачандер",
+      "short_name": "Мачандер",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_686799",
+      "slug": "lukas-martinak",
+      "name": "Лукас Мартинак",
+      "short_name": "Мартинак",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "5:11"
+     },
+     {
+      "type": "2",
+      "value": "11:6"
+     },
+     {
+      "type": "3",
+      "value": "11:5"
+     },
+     {
+      "type": "4",
+      "value": "3:11"
+     },
+     {
+      "type": "5",
+      "value": "8:8"
+     },
+     {
+      "type": "FT",
+      "value": "2:2"
+     }
+    ],
+    "slug": "24-12-2026-dalimil-machander-lukas-martinak",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -218932,11 +218964,11 @@
   "dead": 2456,
   "other": 100,
   "fulfilled": 40,
-  "late": 365,
+  "late": 367,
   "ghost": 130,
   "verify_ok": 0,
   "verify_fail": 99,
-  "cycles": 310,
+  "cycles": 311,
   "broken": 8,
   "tennis_dead": 0
  },
