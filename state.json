@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798150540
+  "last": 1798152943
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -219102,112 +219102,6 @@
     }
    }
   },
-  "ba_13644290": {
-   "sport": "table-tennis",
-   "league": "Сетка Кап",
-   "teams": "Микола Полисинскии - Андрии Перетиатко",
-   "first_seen": "2026-12-24T22:15:40Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-24T22:15:40Z",
-     "score": "0:2",
-     "sets": [
-      "2:11",
-      "1:11",
-      "4:11"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ba_13644290",
-    "match_date": "2026-12-24T22:05:00.000000Z",
-    "teams": [
-     {
-      "id": "ba_364348",
-      "slug": "mykola-polysynskyi-3",
-      "name": "Микола Полисинскии",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "ba_329042",
-      "slug": "andrii-peretiatko-4",
-      "name": "Андрии Перетиатко",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "0:2",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "2:11"
-     },
-     {
-      "type": "2",
-      "value": "1:11"
-     },
-     {
-      "type": "3",
-      "value": "4:11"
-     }
-    ],
-    "slug": "24-12-2026-mykola-polysynskyi-andrii-peretiatko",
-    "sport_slug": "table-tennis",
-    "league_slug": "setka-cup-0",
-    "unique_tournament_name": "Сетка Кап",
-    "unique_tournament": {
-     "name": "Сетка Кап",
-     "short_name": "",
-     "slug": "setka-cup-0",
-     "sport_slug": "table-tennis",
-     "country": {
-      "slug": "ukraine",
-      "name": "Украина",
-      "iso": "UKR"
-     }
-    },
-    "country": {
-     "slug": "ukraine",
-     "name": "Украина",
-     "iso": "UKR",
-     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-    },
-    "status": {
-     "code": 10,
-     "name": "3-ий сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
-     "set1": []
-    }
-   }
-  },
   "ba_13644452": {
    "sport": "table-tennis",
    "league": "Сетка Кап",
@@ -219217,6 +219111,12 @@
     {
      "ts": "2026-12-24T22:15:40Z",
      "score": "2:0",
+     "sets": [],
+     "live": false
+    },
+    {
+     "ts": "2026-12-24T22:55:43Z",
+     "score": "3:0",
      "sets": [],
      "live": false
     }
@@ -219258,7 +219158,7 @@
       "gender": "M"
      }
     ],
-    "result_score": "2:0",
+    "result_score": "3:0",
     "result_scores": [],
     "slug": "24-12-2026-denys-shcherbak-dmytro-neborak",
     "sport_slug": "table-tennis",
@@ -219286,6 +219186,225 @@
      "name": "не_начался"
     },
     "is_live": false,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13644360": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Дмитрий Палий - Владислав Ковальчук",
+   "first_seen": "2026-12-24T22:55:43Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T22:55:43Z",
+     "score": "1:1",
+     "sets": [
+      "9:11",
+      "11:9",
+      "2:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13644360",
+    "match_date": "2026-12-24T22:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_499803",
+      "slug": "dmytro-palii",
+      "name": "Дмитрий Палий",
+      "short_name": "Палий",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_974511",
+      "slug": "vladyslav-kovalchuk",
+      "name": "Владислав Ковальчук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "11:9"
+     },
+     {
+      "type": "3",
+      "value": "2:5"
+     }
+    ],
+    "slug": "24-12-2026-dmytro-palii-vladyslav-kovalchuk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13644414": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Серхии Рак - Назар Ковальчук",
+   "first_seen": "2026-12-24T22:55:43Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T22:55:43Z",
+     "score": "1:2",
+     "sets": [
+      "10:12",
+      "9:11",
+      "11:8",
+      "4:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13644414",
+    "match_date": "2026-12-24T22:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_376783",
+      "slug": "serhii-rak",
+      "name": "Серхии Рак",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "690363",
+      "slug": "nazar-kovalchuk",
+      "name": "Назар Ковальчук",
+      "short_name": "Ковальчук",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "10:12"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "11:8"
+     },
+     {
+      "type": "4",
+      "value": "4:11"
+     }
+    ],
+    "slug": "24-12-2026-serhii-rak-nazar-kovalchuk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
     "is_finished": false,
     "minute": null,
     "has_trends": true,
@@ -219478,7 +219597,7 @@
   "ghost": 130,
   "verify_ok": 0,
   "verify_fail": 99,
-  "cycles": 314,
+  "cycles": 315,
   "broken": 8,
   "tennis_dead": 0
  },
