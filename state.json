@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798114776
+  "last": 1798118698
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -215493,6 +215493,568 @@
      "set1": []
     }
    }
+  },
+  "ts_y0or5gtzp7n3qwz": {
+   "sport": "basketball",
+   "league": "Суперлига",
+   "teams": "Новосибирск - Темп-СУМЗ",
+   "first_seen": "2026-12-24T13:24:58Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T13:24:58Z",
+     "score": "38:42",
+     "sets": [
+      "17:19",
+      "21:23"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or5gtzp7n3qwz",
+    "match_date": "2026-12-24T12:30:00.000000Z",
+    "teams": [
+     {
+      "id": "134126",
+      "slug": "bc-novosibirsk",
+      "name": "Новосибирск",
+      "short_name": "Новосибирск",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b10/2c4/a3c58340ad8e1628e4783ec9fb08cf5615.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "388160",
+      "slug": "temp-sumz-revda",
+      "name": "Темп-СУМЗ",
+      "short_name": "Темп-СУМЗ",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/162/6d3/c187eb1b8c8282665ddc80e97f5cd2c32c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "38:42",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "17:19"
+     },
+     {
+      "type": "2",
+      "value": "21:23"
+     },
+     {
+      "type": "FT",
+      "value": "38:42"
+     }
+    ],
+    "slug": "24-12-2026-novosibirsk-temp-sumz-revda",
+    "sport_slug": "basketball",
+    "league_slug": "basketball-super-league-1--184",
+    "unique_tournament_name": "Суперлига",
+    "unique_tournament": {
+     "name": "Суперлига",
+     "short_name": "Super League",
+     "slug": "basketball-super-league-1--184",
+     "logo": "https://static.scores24.live/static/bk/froala/e1f/bbc/56d56cadacec5e177d7b84d606f4947cd0.webp",
+     "isActual": false,
+     "country": {
+      "slug": "russia",
+      "name": "Россия",
+      "name_gen_ru": "России",
+      "iso": "RUS",
+      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+     }
+    },
+    "country": {
+     "slug": "russia",
+     "name": "Россия",
+     "name_gen_ru": "России",
+     "iso": "RUS",
+     "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 17,
+       "teamB": 12
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_vjxm88t71wk8m6o": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Франтишек Халоупка - Ян Крупник",
+   "first_seen": "2026-12-24T13:24:58Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T13:24:58Z",
+     "score": "0:2",
+     "sets": [
+      "8:11",
+      "7:11",
+      "4:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm88t71wk8m6o",
+    "match_date": "2026-12-24T13:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_dn1m1vtw373moep",
+      "slug": "chaloupka-frantisek",
+      "name": "Франтишек Халоупка",
+      "short_name": "Халоупка",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l7oqd0t512xm510",
+      "slug": "krupnik-jan",
+      "name": "Ян Крупник",
+      "short_name": "Крупник",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "7:11"
+     },
+     {
+      "type": "3",
+      "value": "4:7"
+     },
+     {
+      "type": "FT",
+      "value": "0:2"
+     }
+    ],
+    "slug": "24-12-2026-frantisek-chaloupka-jan-krupnik",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13643895": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап, Женщины",
+   "teams": "Олена Налисниковска - Улана Дронова",
+   "first_seen": "2026-12-24T13:24:58Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T13:24:58Z",
+     "score": "1:1",
+     "sets": [
+      "9:11",
+      "11:4",
+      "11:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13643895",
+    "match_date": "2026-12-24T13:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_350879",
+      "slug": "olena-nalisnykovska",
+      "name": "Олена Налисниковска",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ba_1022264",
+      "slug": "ulana-dronova",
+      "name": "Улана Дронова",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "11:4"
+     },
+     {
+      "type": "3",
+      "value": "11:5"
+     }
+    ],
+    "slug": "24-12-2026-olena-nalisnykovska-ulana-dronova",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-women-3",
+    "unique_tournament_name": "Сетка Кап, Женщины",
+    "unique_tournament": {
+     "name": "Сетка Кап, Женщины",
+     "short_name": "",
+     "slug": "setka-cup-women-3",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13644420": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Олександр Лайпико - Серхии Соломко",
+   "first_seen": "2026-12-24T13:24:58Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T13:24:58Z",
+     "score": "2:1",
+     "sets": [
+      "7:11",
+      "11:8",
+      "11:9",
+      "3:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13644420",
+    "match_date": "2026-12-24T13:05:00.000000Z",
+    "teams": [
+     {
+      "id": "878965",
+      "slug": "oleksandr-lipeiko",
+      "name": "Олександр Лайпико",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_326136",
+      "slug": "serhii-solomko-3",
+      "name": "Серхии Соломко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     },
+     {
+      "type": "3",
+      "value": "11:9"
+     },
+     {
+      "type": "4",
+      "value": "3:1"
+     }
+    ],
+    "slug": "24-12-2026-oleksandr-lipeiko-serhii-solomko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13644425": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Виталий Крохмаль - Avraham Nazrin",
+   "first_seen": "2026-12-24T13:24:58Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T13:24:58Z",
+     "score": "2:1",
+     "sets": [
+      "14:12",
+      "4:11",
+      "11:3",
+      "7:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13644425",
+    "match_date": "2026-12-24T13:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1278109",
+      "slug": "vitalii-krokhmal",
+      "name": "Виталий Крохмаль",
+      "short_name": "Крохмаль",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_355710",
+      "slug": "avraham-nazrin",
+      "name": "Avraham Nazrin",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "14:12"
+     },
+     {
+      "type": "2",
+      "value": "4:11"
+     },
+     {
+      "type": "3",
+      "value": "11:3"
+     },
+     {
+      "type": "4",
+      "value": "7:11"
+     }
+    ],
+    "slug": "24-12-2026-vitalii-krokhmal-avraham-nazrin",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -215666,14 +216228,14 @@
  },
  "stats": {
   "alive": 15,
-  "dead": 2412,
+  "dead": 2418,
   "other": 100,
   "fulfilled": 40,
   "late": 339,
-  "ghost": 126,
+  "ghost": 127,
   "verify_ok": 0,
   "verify_fail": 99,
-  "cycles": 300,
+  "cycles": 301,
   "broken": 8,
   "tennis_dead": 0
  },
