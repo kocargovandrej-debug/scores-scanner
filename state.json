@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798079247
+  "last": 1798082140
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -209085,112 +209085,6 @@
     }
    }
   },
-  "ba_13640346": {
-   "sport": "table-tennis",
-   "league": "Сетка Кап",
-   "teams": "Владислав Ковальчук - Денис Малцев",
-   "first_seen": "2026-12-24T02:27:27Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-24T02:27:27Z",
-     "score": "1:1",
-     "sets": [
-      "9:11",
-      "11:8",
-      "4:5"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ba_13640346",
-    "match_date": "2026-12-24T02:15:00.000000Z",
-    "teams": [
-     {
-      "id": "ba_974511",
-      "slug": "vladyslav-kovalchuk",
-      "name": "Владислав Ковальчук",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "ba_661146",
-      "slug": "denys-maltsev",
-      "name": "Денис Малцев",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "1:1",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "9:11"
-     },
-     {
-      "type": "2",
-      "value": "11:8"
-     },
-     {
-      "type": "3",
-      "value": "4:5"
-     }
-    ],
-    "slug": "24-12-2026-vladyslav-kovalchuk-denys-maltsev",
-    "sport_slug": "table-tennis",
-    "league_slug": "setka-cup-0",
-    "unique_tournament_name": "Сетка Кап",
-    "unique_tournament": {
-     "name": "Сетка Кап",
-     "short_name": "",
-     "slug": "setka-cup-0",
-     "sport_slug": "table-tennis",
-     "country": {
-      "slug": "ukraine",
-      "name": "Украина",
-      "iso": "UKR"
-     }
-    },
-    "country": {
-     "slug": "ukraine",
-     "name": "Украина",
-     "iso": "UKR",
-     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-    },
-    "status": {
-     "code": 10,
-     "name": "3-ий сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": false,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
-     "set1": []
-    }
-   }
-  },
   "ts_2y8m4ptwop83ml0": {
    "sport": "basketball",
    "league": "НБА",
@@ -210064,6 +209958,597 @@
      ]
     }
    }
+  },
+  "ts_pxwrx5tx43jjqyk": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Финикс Санз - Индиана Пэйсерс",
+   "first_seen": "2026-12-24T03:15:40Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T03:15:40Z",
+     "score": "49:50",
+     "sets": [
+      "35:20",
+      "14:30"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrx5tx43jjqyk",
+    "match_date": "2026-12-24T02:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3416",
+      "slug": "phoenix-suns",
+      "name": "Финикс Санз",
+      "short_name": "Финикс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/606/44e/cfc0431f76c5e9d2e78a4e918bcc73dc50.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3419",
+      "slug": "indiana-pacers",
+      "name": "Индиана Пэйсерс",
+      "short_name": "Индиана",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/5aa/928/94279326e119cc2a867be253930a4337cf.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "49:50",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "35:20"
+     },
+     {
+      "type": "2",
+      "value": "14:30"
+     },
+     {
+      "type": "FT",
+      "value": "49:50"
+     }
+    ],
+    "slug": "24-12-2026-phoenix-suns-indiana-pacers",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "720",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 3,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ba_13640415": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Даниил Ус - Артем Деревинскии",
+   "first_seen": "2026-12-24T03:15:40Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T03:15:40Z",
+     "score": "1:1",
+     "sets": [
+      "11:6",
+      "9:11",
+      "4:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13640415",
+    "match_date": "2026-12-24T03:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1070032",
+      "slug": "danylo-us",
+      "name": "Даниил Ус",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_328893",
+      "slug": "artem-derevinskii-1",
+      "name": "Артем Деревинскии",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:6"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "4:8"
+     }
+    ],
+    "slug": "24-12-2026-danylo-us-artem-derevinskii",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_ednm97tpn640qyo": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Томас Андрле - Chvatal, Tomas",
+   "first_seen": "2026-12-24T03:15:40Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T03:15:40Z",
+     "score": "2:1",
+     "sets": [
+      "13:11",
+      "12:10",
+      "7:11",
+      "0:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm97tpn640qyo",
+    "match_date": "2026-12-24T03:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_l7oqd0t9vl5m510",
+      "slug": "tomas-andrle-3",
+      "name": "Томас Андрле",
+      "short_name": "Андрле",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l5erg0to57v8q8k",
+      "slug": "chvatal-tomas",
+      "name": "Chvatal, Tomas",
+      "short_name": "Chvatal, Tomas",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "13:11"
+     },
+     {
+      "type": "2",
+      "value": "12:10"
+     },
+     {
+      "type": "3",
+      "value": "7:11"
+     },
+     {
+      "type": "4",
+      "value": "0:2"
+     },
+     {
+      "type": "FT",
+      "value": "2:1"
+     }
+    ],
+    "slug": "24-12-2026-tomas-andrle-tomas-chvatal",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_zp5rz4tdk0z6q82": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Ярослав Стрнад - Павел Бердых",
+   "first_seen": "2026-12-24T03:15:40Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T03:15:40Z",
+     "score": "2:1",
+     "sets": [
+      "11:7",
+      "11:9",
+      "6:11",
+      "1:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_zp5rz4tdk0z6q82",
+    "match_date": "2026-12-24T03:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_dn1m1vtd2zvmoep",
+      "slug": "strnad-jaroslav-1",
+      "name": "Ярослав Стрнад",
+      "short_name": "Стрнад",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l5erg0tgg1lq8k0",
+      "slug": "berdych-pavel",
+      "name": "Павел Бердых",
+      "short_name": "Бердых",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "11:9"
+     },
+     {
+      "type": "3",
+      "value": "6:11"
+     },
+     {
+      "type": "4",
+      "value": "1:4"
+     },
+     {
+      "type": "FT",
+      "value": "2:1"
+     }
+    ],
+    "slug": "24-12-2026-jaroslav-strnad-pavel-berdych",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y39mpptelpnzmoj": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Мартин Штефек - Ладислав Гавел",
+   "first_seen": "2026-12-24T03:15:40Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T03:15:40Z",
+     "score": "2:2",
+     "sets": [
+      "8:11",
+      "5:11",
+      "11:7",
+      "11:8",
+      "2:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mpptelpnzmoj",
+    "match_date": "2026-12-24T03:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_pxwrxet4dd7qyk0",
+      "slug": "stefek-martin",
+      "name": "Мартин Штефек",
+      "short_name": "Штефек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_dj2ry4t36nwr1zp",
+      "slug": "havel-ladislav-",
+      "name": "Ладислав Гавел",
+      "short_name": "Гавел",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "5:11"
+     },
+     {
+      "type": "3",
+      "value": "11:7"
+     },
+     {
+      "type": "4",
+      "value": "11:8"
+     },
+     {
+      "type": "5",
+      "value": "2:1"
+     },
+     {
+      "type": "FT",
+      "value": "2:2"
+     }
+    ],
+    "slug": "24-12-2026-martin-stefek-havel-ladislav-",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -210237,14 +210722,14 @@
  },
  "stats": {
   "alive": 15,
-  "dead": 2339,
+  "dead": 2343,
   "other": 100,
   "fulfilled": 39,
-  "late": 327,
+  "late": 329,
   "ghost": 126,
   "verify_ok": 0,
   "verify_fail": 99,
-  "cycles": 288,
+  "cycles": 289,
   "broken": 8,
   "tennis_dead": 0
  },
