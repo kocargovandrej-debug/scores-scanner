@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798118698
+  "last": 1798121830
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -216055,6 +216055,540 @@
      "set1": []
     }
    }
+  },
+  "ba_13644329": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Володимир Кузмич - Oleksii Rodin",
+   "first_seen": "2026-12-24T14:17:10Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T14:17:10Z",
+     "score": "0:1",
+     "sets": [
+      "6:11",
+      "11:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13644329",
+    "match_date": "2026-12-24T14:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_376999",
+      "slug": "volodymyr-kuzmych-4",
+      "name": "Володимир Кузмич",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1264438",
+      "slug": "oleksii-rodin",
+      "name": "Oleksii Rodin",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:11"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     }
+    ],
+    "slug": "24-12-2026-volodymyr-kuzmych-oleksii-rodin",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13644208": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Виктор Шарпей - Андрей Лифанов",
+   "first_seen": "2026-12-24T14:17:10Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T14:17:10Z",
+     "score": "2:0",
+     "sets": [
+      "11:3",
+      "13:11",
+      "6:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13644208",
+    "match_date": "2026-12-24T14:05:00.000000Z",
+    "teams": [
+     {
+      "id": "749635",
+      "slug": "viktor-sharpay",
+      "name": "Виктор Шарпей",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_329041",
+      "slug": "andrii-lifanov",
+      "name": "Андрей Лифанов",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:3"
+     },
+     {
+      "type": "2",
+      "value": "13:11"
+     },
+     {
+      "type": "3",
+      "value": "6:5"
+     }
+    ],
+    "slug": "24-12-2026-viktor-sharpai-andrii-lifanov",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13644306": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Иван Ефименко - Artem Zozulia",
+   "first_seen": "2026-12-24T14:17:10Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T14:17:10Z",
+     "score": "1:2",
+     "sets": [
+      "6:11",
+      "6:11",
+      "11:8",
+      "4:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13644306",
+    "match_date": "2026-12-24T14:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_327239",
+      "slug": "ivan-efimenko-4",
+      "name": "Иван Ефименко",
+      "short_name": "Ефименко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1322721",
+      "slug": "artem-zozulia",
+      "name": "Artem Zozulia",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:11"
+     },
+     {
+      "type": "2",
+      "value": "6:11"
+     },
+     {
+      "type": "3",
+      "value": "11:8"
+     },
+     {
+      "type": "4",
+      "value": "4:6"
+     }
+    ],
+    "slug": "24-12-2026-ivan-efimenko-artem-zozulia",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13644316": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Александр Сидорчук - Денис Малцев",
+   "first_seen": "2026-12-24T14:17:10Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T14:17:10Z",
+     "score": "1:2",
+     "sets": [
+      "11:13",
+      "11:9",
+      "6:11",
+      "3:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13644316",
+    "match_date": "2026-12-24T13:55:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1235155",
+      "slug": "oleksandr-sydorchuk",
+      "name": "Александр Сидорчук",
+      "short_name": "Сидорчук",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_661146",
+      "slug": "denys-maltsev",
+      "name": "Денис Малцев",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:13"
+     },
+     {
+      "type": "2",
+      "value": "11:9"
+     },
+     {
+      "type": "3",
+      "value": "6:11"
+     },
+     {
+      "type": "4",
+      "value": "3:4"
+     }
+    ],
+    "slug": "24-12-2026-oleksandr-sydorchuk-denys-maltsev",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4jwq2lb51yz2r0v": {
+   "sport": "ice-hockey",
+   "league": "Чемпионат Казахстана",
+   "teams": "Актобе - Бейбарыс",
+   "first_seen": "2026-12-24T14:17:10Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T14:17:10Z",
+     "score": "1:0",
+     "sets": [
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq2lb51yz2r0v",
+    "match_date": "2026-12-24T14:00:00.000000Z",
+    "teams": [
+     {
+      "id": "612354",
+      "slug": "hc-aktobe-3",
+      "name": "Актобе",
+      "short_name": "Актобе",
+      "country": {
+       "slug": "kazakhstan",
+       "name": "Казахстан",
+       "name_gen_ru": "Казахстана",
+       "iso": "KAZ",
+       "logo": "https://static.scores24.live/upload/country/origin/a0e/831/47ed3a24f010600f002ad00d84543cd6ee.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e73/c58/4167dd4b195c0c5e00af834070e968c2b1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "220326",
+      "slug": "hk-beibarys-atyrau-2",
+      "name": "Бейбарыс",
+      "short_name": "Бейбарыс",
+      "country": {
+       "slug": "kazakhstan",
+       "name": "Казахстан",
+       "name_gen_ru": "Казахстана",
+       "iso": "KAZ",
+       "logo": "https://static.scores24.live/upload/country/origin/a0e/831/47ed3a24f010600f002ad00d84543cd6ee.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/7de/97c/f5bafa9430e596984e32c575006834a620.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "24-12-2026-aktobe-beibarys-atyrau",
+    "sport_slug": "ice-hockey",
+    "league_slug": "vysshaya-league-2",
+    "unique_tournament_name": "Чемпионат Казахстана",
+    "unique_tournament": {
+     "name": "Чемпионат Казахстана",
+     "short_name": "Высшая лига",
+     "slug": "vysshaya-league-2",
+     "logo": "https://static.scores24.live/static/bk/froala/e44/59b/226f57f4e9390cd0ccb1d284e5f1351503.webp",
+     "isActual": false,
+     "country": {
+      "slug": "kazakhstan",
+      "name": "Казахстан",
+      "name_gen_ru": "Казахстана",
+      "iso": "KAZ"
+     }
+    },
+    "country": {
+     "slug": "kazakhstan",
+     "name": "Казахстан",
+     "name_gen_ru": "Казахстана",
+     "iso": "KAZ"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -216228,14 +216762,14 @@
  },
  "stats": {
   "alive": 15,
-  "dead": 2418,
+  "dead": 2419,
   "other": 100,
   "fulfilled": 40,
-  "late": 339,
+  "late": 341,
   "ghost": 127,
   "verify_ok": 0,
   "verify_fail": 99,
-  "cycles": 301,
+  "cycles": 302,
   "broken": 8,
   "tennis_dead": 0
  },
