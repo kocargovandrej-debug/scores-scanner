@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798132441
+  "last": 1798134660
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -216609,6 +216609,354 @@
      ]
     }
    }
+  },
+  "ts_23xmv1tp5o9xmg8": {
+   "sport": "basketball",
+   "league": "АБА Лига 2",
+   "teams": "Живинице - Приморье 1945",
+   "first_seen": "2026-12-24T17:51:00Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T17:51:00Z",
+     "score": "48:31",
+     "sets": [
+      "21:16",
+      "27:15"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_23xmv1tp5o9xmg8",
+    "match_date": "2026-12-24T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_dj2ry7ty1l9r1zp",
+      "slug": "zivinice-23",
+      "name": "Живинице",
+      "short_name": "Zivinice",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/5959a81b66e051e0bd89bf92e3534884.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "636432",
+      "slug": "kk-primorje-hn-1945-",
+      "name": "Приморье 1945",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/5b5/93d/21c601ce55b250b6f02833407fc0a8f24c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "48:31",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "21:16"
+     },
+     {
+      "type": "2",
+      "value": "27:15"
+     },
+     {
+      "type": "FT",
+      "value": "48:31"
+     }
+    ],
+    "slug": "24-12-2026-zivinice-primorje",
+    "sport_slug": "basketball",
+    "league_slug": "aba-liga-2--28",
+    "unique_tournament_name": "АБА Лига 2",
+    "unique_tournament": {
+     "name": "АБА Лига 2",
+     "short_name": "АБА Лига 2",
+     "slug": "aba-liga-2--28",
+     "logo": "https://static.scores24.live/upload/tournament/origin/62c/902/7fde72c5488a0fca785ef4cdfecb735a9d.png",
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 12
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ts_y39mp4t0xgvymoj": {
+   "sport": "basketball",
+   "league": "Премьер-лига Саудовской Аравии",
+   "teams": "Аль-Ховайльдия - Мудхар",
+   "first_seen": "2026-12-24T17:51:00Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T17:51:00Z",
+     "score": "31:22",
+     "sets": [
+      "11:10",
+      "20:12"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mp4t0xgvymoj",
+    "match_date": "2026-12-24T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "335229",
+      "slug": "al-khowaildiyah",
+      "name": "Аль-Ховайльдия",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/02d/d0a/2b7c1d83bc1de66799d8567c248dd0ea32.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_3glrwytw1ggqdyj",
+      "slug": "mudhar-3",
+      "name": "Мудхар",
+      "short_name": "Mudhar",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/a670d0f417adb56ff0aa92c65b2d9a71.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "31:22",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:10"
+     },
+     {
+      "type": "2",
+      "value": "20:12"
+     },
+     {
+      "type": "FT",
+      "value": "31:22"
+     }
+    ],
+    "slug": "24-12-2026-al-khowaidliyah-mudhar",
+    "sport_slug": "basketball",
+    "league_slug": "saudi-arabia-premier-league-74",
+    "unique_tournament_name": "Премьер-лига Саудовской Аравии",
+    "unique_tournament": {
+     "name": "Премьер-лига Саудовской Аравии",
+     "short_name": "Saudi Arabia SAPL",
+     "slug": "saudi-arabia-premier-league-74",
+     "logo": "https://static.scores24.live/static/bk/froala/bbb/38c/bc209b37056ae4ffc5752b8291ba5c8317.webp",
+     "isActual": false,
+     "country": {
+      "slug": "saudi-arabia",
+      "name": "Саудовская аравия",
+      "name_gen_ru": "Саудовской Аравии",
+      "iso": "SAU",
+      "logo": "https://static.scores24.live/upload/country/origin/4b9/8de/f2cb4fff739e3188aeba3716df33dd0861.png"
+     }
+    },
+    "country": {
+     "slug": "saudi-arabia",
+     "name": "Саудовская аравия",
+     "name_gen_ru": "Саудовской Аравии",
+     "iso": "SAU",
+     "logo": "https://static.scores24.live/upload/country/origin/4b9/8de/f2cb4fff739e3188aeba3716df33dd0861.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 6
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 2,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ba_13644396": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Vsevolod Lytvyn - Владимир Саволюк",
+   "first_seen": "2026-12-24T17:51:00Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T17:51:00Z",
+     "score": "2:0",
+     "sets": [
+      "11:8",
+      "11:7",
+      "4:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13644396",
+    "match_date": "2026-12-24T17:35:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1342925",
+      "slug": "vsevolod-lytvyn",
+      "name": "Vsevolod Lytvyn",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1047790",
+      "slug": "volodymyr-savoliuk",
+      "name": "Владимир Саволюк",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     },
+     {
+      "type": "3",
+      "value": "4:1"
+     }
+    ],
+    "slug": "24-12-2026-vsevolod-lytvyn-volodymyr-savoliuk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -216782,14 +217130,14 @@
  },
  "stats": {
   "alive": 15,
-  "dead": 2420,
+  "dead": 2430,
   "other": 100,
   "fulfilled": 40,
   "late": 362,
   "ghost": 127,
   "verify_ok": 0,
   "verify_fail": 99,
-  "cycles": 306,
+  "cycles": 307,
   "broken": 8,
   "tennis_dead": 0
  },
