@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798129767
+  "last": 1798132441
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -216609,146 +216609,6 @@
      ]
     }
    }
-  },
-  "ts_3glrwdbgo16lqdy": {
-   "sport": "ice-hockey",
-   "league": "Олимпбет ВХЛ",
-   "teams": "Ижсталь  - Нефтяник ",
-   "first_seen": "2026-12-24T15:48:01Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-24T15:48:01Z",
-     "score": "0:2",
-     "sets": [
-      "0:1",
-      "0:1"
-     ],
-     "live": true
-    },
-    {
-     "ts": "2026-12-24T16:29:27Z",
-     "score": "2:2",
-     "sets": [
-      "0:1",
-      "1:1",
-      "1:0"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ts_3glrwdbgo16lqdy",
-    "match_date": "2026-12-24T14:30:00.000000Z",
-    "teams": [
-     {
-      "id": "78183",
-      "slug": "izhstal-izhevsk-3",
-      "name": "Ижсталь ",
-      "short_name": "Ижсталь",
-      "country": {
-       "slug": "russia",
-       "name": "Россия",
-       "name_gen_ru": "России",
-       "iso": "RUS",
-       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/984/e2d/de33870c04d8c8cbc921d79d72d0f9bf9b.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "77651",
-      "slug": "neftyanik-almetyevsk-2",
-      "name": "Нефтяник ",
-      "short_name": "Нефтяник ",
-      "country": {
-       "slug": "russia",
-       "name": "Россия",
-       "name_gen_ru": "России",
-       "iso": "RUS",
-       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/501/2d3/8109f5a53f53b800ac096b6202c03baa55.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "2:2",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "0:1"
-     },
-     {
-      "type": "2",
-      "value": "1:1"
-     },
-     {
-      "type": "3",
-      "value": "1:0"
-     },
-     {
-      "type": "FT",
-      "value": "2:2"
-     }
-    ],
-    "slug": "24-12-2026-izhstal-neftjanik-",
-    "sport_slug": "ice-hockey",
-    "league_slug": "russia-vhl",
-    "unique_tournament_name": "Олимпбет ВХЛ",
-    "unique_tournament": {
-     "name": "Олимпбет ВХЛ",
-     "short_name": "ВХЛ",
-     "slug": "russia-vhl",
-     "logo": "https://static.scores24.live/static/bk/froala/638/aff/0afd3847df09ad49eed355a720ef3ca1e6.webp",
-     "level": 2,
-     "isActual": true,
-     "country": {
-      "slug": "russia",
-      "name": "Россия",
-      "name_gen_ru": "России",
-      "iso": "RUS",
-      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
-     }
-    },
-    "country": {
-     "slug": "russia",
-     "name": "Россия",
-     "name_gen_ru": "России",
-     "iso": "RUS",
-     "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
-    },
-    "status": {
-     "code": 3,
-     "name": "3-ий период"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": "540",
-    "has_trends": true,
-    "has_prediction": true,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [
-      {
-       "type": "shots_on_target",
-       "teamA": 22,
-       "teamB": 26
-      }
-     ],
-     "set1": [
-      {
-       "type": "shots_on_target",
-       "teamA": 9,
-       "teamB": 11
-      }
-     ]
-    }
-   }
   }
  },
  "sent": {
@@ -216929,7 +216789,7 @@
   "ghost": 127,
   "verify_ok": 0,
   "verify_fail": 99,
-  "cycles": 305,
+  "cycles": 306,
   "broken": 8,
   "tennis_dead": 0
  },
