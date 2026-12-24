@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798124577
+  "last": 1798127281
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -216506,6 +216506,15 @@
       "1:0"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-24T15:48:01Z",
+     "score": "2:4",
+     "sets": [
+      "1:1",
+      "1:3"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -216547,7 +216556,7 @@
       "gender": "M"
      }
     ],
-    "result_score": "2:1",
+    "result_score": "2:4",
     "result_scores": [
      {
       "type": "1",
@@ -216555,11 +216564,11 @@
      },
      {
       "type": "2",
-      "value": "1:0"
+      "value": "1:3"
      },
      {
       "type": "FT",
-      "value": "2:1"
+      "value": "2:4"
      }
     ],
     "slug": "24-12-2026-aktobe-beibarys-atyrau",
@@ -216586,477 +216595,14 @@
      "iso": "KAZ"
     },
     "status": {
-     "code": 2,
-     "name": "2-ой период"
+     "code": 30,
+     "name": "Перерыв"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "900",
+    "minute": null,
     "has_trends": true,
     "has_prediction": true,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
-     "set1": []
-    }
-   }
-  },
-  "ba_13644281": {
-   "sport": "table-tennis",
-   "league": "Сетка Кап",
-   "teams": "Виталий Крохмаль - Oleksandr Pohonov",
-   "first_seen": "2026-12-24T15:02:57Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-24T15:02:57Z",
-     "score": "1:2",
-     "sets": [
-      "8:11",
-      "9:11",
-      "12:10",
-      "6:8"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ba_13644281",
-    "match_date": "2026-12-24T14:35:00.000000Z",
-    "teams": [
-     {
-      "id": "ba_1278109",
-      "slug": "vitalii-krokhmal",
-      "name": "Виталий Крохмаль",
-      "short_name": "Крохмаль",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "ba_836252",
-      "slug": "oleksandr-pohonov",
-      "name": "Oleksandr Pohonov",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "1:2",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "8:11"
-     },
-     {
-      "type": "2",
-      "value": "9:11"
-     },
-     {
-      "type": "3",
-      "value": "12:10"
-     },
-     {
-      "type": "4",
-      "value": "6:8"
-     }
-    ],
-    "slug": "24-12-2026-vitalii-krokhmal-oleksandr-pohonov-1",
-    "sport_slug": "table-tennis",
-    "league_slug": "setka-cup-0",
-    "unique_tournament_name": "Сетка Кап",
-    "unique_tournament": {
-     "name": "Сетка Кап",
-     "short_name": "",
-     "slug": "setka-cup-0",
-     "sport_slug": "table-tennis",
-     "country": {
-      "slug": "ukraine",
-      "name": "Украина",
-      "iso": "UKR"
-     }
-    },
-    "country": {
-     "slug": "ukraine",
-     "name": "Украина",
-     "iso": "UKR",
-     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-    },
-    "status": {
-     "code": 11,
-     "name": "4-ый сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
-     "set1": []
-    }
-   }
-  },
-  "ba_13643971": {
-   "sport": "table-tennis",
-   "league": "Сетка Кап, Женщины",
-   "teams": "Олена Налисниковска - Daria Kovalova",
-   "first_seen": "2026-12-24T15:02:57Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-24T15:02:57Z",
-     "score": "1:2",
-     "sets": [
-      "11:5",
-      "8:11",
-      "15:17",
-      "5:1"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ba_13643971",
-    "match_date": "2026-12-24T14:40:00.000000Z",
-    "teams": [
-     {
-      "id": "ba_350879",
-      "slug": "olena-nalisnykovska",
-      "name": "Олена Налисниковска",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "F"
-     },
-     {
-      "id": "ba_1331607",
-      "slug": "daria-kovalova",
-      "name": "Daria Kovalova",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "F"
-     }
-    ],
-    "result_score": "1:2",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "11:5"
-     },
-     {
-      "type": "2",
-      "value": "8:11"
-     },
-     {
-      "type": "3",
-      "value": "15:17"
-     },
-     {
-      "type": "4",
-      "value": "5:1"
-     }
-    ],
-    "slug": "24-12-2026-olena-nalisnykovska-daria-kovalova",
-    "sport_slug": "table-tennis",
-    "league_slug": "setka-cup-women-3",
-    "unique_tournament_name": "Сетка Кап, Женщины",
-    "unique_tournament": {
-     "name": "Сетка Кап, Женщины",
-     "short_name": "",
-     "slug": "setka-cup-women-3",
-     "sport_slug": "table-tennis",
-     "country": {
-      "slug": "ukraine",
-      "name": "Украина",
-      "iso": "UKR"
-     }
-    },
-    "country": {
-     "slug": "ukraine",
-     "name": "Украина",
-     "iso": "UKR",
-     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-    },
-    "status": {
-     "code": 11,
-     "name": "4-ый сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": false,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
-     "set1": []
-    }
-   }
-  },
-  "ts_8yomovtgpnj2q0j": {
-   "sport": "basketball",
-   "league": "Суперлига",
-   "teams": "Университет-Югра - Десна Брянск",
-   "first_seen": "2026-12-24T15:02:57Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-24T15:02:57Z",
-     "score": "55:47",
-     "sets": [
-      "18:25",
-      "31:22",
-      "6:0"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ts_8yomovtgpnj2q0j",
-    "match_date": "2026-12-24T14:00:00.000000Z",
-    "teams": [
-     {
-      "id": "32427",
-      "slug": "university-surgut",
-      "name": "Университет-Югра",
-      "short_name": "Университет-Югра",
-      "country": {
-       "slug": "russia",
-       "name": "Россия",
-       "name_gen_ru": "России",
-       "iso": "RUS",
-       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/315/abe/1b731491a793449b410d08bf3feee2cf17.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "ts_l5ergytv0e5r8k0",
-      "slug": "desna-bryansk",
-      "name": "Десна Брянск",
-      "short_name": "",
-      "country": {
-       "slug": "world",
-       "name": "Мир",
-       "iso": "WLD",
-       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
-      },
-      "logo": "https://img.thesports.com/basketball/team/4de2729bb92b1a68bf39ad961f810d48.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "55:47",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "18:25"
-     },
-     {
-      "type": "2",
-      "value": "31:22"
-     },
-     {
-      "type": "3",
-      "value": "6:0"
-     },
-     {
-      "type": "FT",
-      "value": "55:47"
-     }
-    ],
-    "slug": "24-12-2026-university-ugra-desna-bryansk",
-    "sport_slug": "basketball",
-    "league_slug": "basketball-super-league-1--184",
-    "unique_tournament_name": "Суперлига",
-    "unique_tournament": {
-     "name": "Суперлига",
-     "short_name": "Super League",
-     "slug": "basketball-super-league-1--184",
-     "logo": "https://static.scores24.live/static/bk/froala/e1f/bbc/56d56cadacec5e177d7b84d606f4947cd0.webp",
-     "isActual": false,
-     "country": {
-      "slug": "russia",
-      "name": "Россия",
-      "name_gen_ru": "России",
-      "iso": "RUS",
-      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
-     }
-    },
-    "country": {
-     "slug": "russia",
-     "name": "Россия",
-     "name_gen_ru": "России",
-     "iso": "RUS",
-     "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
-    },
-    "status": {
-     "code": 15,
-     "name": "3-я четверть"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": "08:14",
-    "has_trends": true,
-    "has_prediction": true,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [
-      {
-       "type": "fouls",
-       "teamA": 12,
-       "teamB": 8
-      }
-     ],
-     "set1": []
-    }
-   }
-  },
-  "ba_13644332": {
-   "sport": "table-tennis",
-   "league": "Сетка Кап",
-   "teams": "Антон Яковенко - Вэйлнтин Чумак",
-   "first_seen": "2026-12-24T15:02:57Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-24T15:02:57Z",
-     "score": "2:2",
-     "sets": [
-      "10:12",
-      "11:5",
-      "11:8",
-      "7:11",
-      "7:6"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ba_13644332",
-    "match_date": "2026-12-24T14:35:00.000000Z",
-    "teams": [
-     {
-      "id": "ba_647293",
-      "slug": "anton-yakovenko-2",
-      "name": "Антон Яковенко",
-      "short_name": "Яковенко",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "ba_571392",
-      "slug": "valentyn-chumak",
-      "name": "Вэйлнтин Чумак",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "2:2",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "10:12"
-     },
-     {
-      "type": "2",
-      "value": "11:5"
-     },
-     {
-      "type": "3",
-      "value": "11:8"
-     },
-     {
-      "type": "4",
-      "value": "7:11"
-     },
-     {
-      "type": "5",
-      "value": "7:6"
-     }
-    ],
-    "slug": "24-12-2026-anton-yakovenko-valentyn-chumak",
-    "sport_slug": "table-tennis",
-    "league_slug": "setka-cup-0",
-    "unique_tournament_name": "Сетка Кап",
-    "unique_tournament": {
-     "name": "Сетка Кап",
-     "short_name": "",
-     "slug": "setka-cup-0",
-     "sport_slug": "table-tennis",
-     "country": {
-      "slug": "ukraine",
-      "name": "Украина",
-      "iso": "UKR"
-     }
-    },
-    "country": {
-     "slug": "ukraine",
-     "name": "Украина",
-     "iso": "UKR",
-     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-    },
-    "status": {
-     "code": 12,
-     "name": "5-ый сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": false,
     "expected_prediction": false,
     "lang_slug": "ru",
     "batting_team": null,
@@ -217206,6 +216752,16 @@
       "0:1"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-24T15:48:01Z",
+     "score": "1:4",
+     "sets": [
+      "1:1",
+      "0:3",
+      "0:0"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -217247,7 +216803,7 @@
       "gender": "M"
      }
     ],
-    "result_score": "1:2",
+    "result_score": "1:4",
     "result_scores": [
      {
       "type": "1",
@@ -217255,11 +216811,15 @@
      },
      {
       "type": "2",
-      "value": "0:1"
+      "value": "0:3"
+     },
+     {
+      "type": "3",
+      "value": "0:0"
      },
      {
       "type": "FT",
-      "value": "1:2"
+      "value": "1:4"
      }
     ],
     "slug": "24-12-2026-snezhnye-barsy-astana-irbis-kazan",
@@ -217289,12 +216849,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
     },
     "status": {
-     "code": 2,
-     "name": "2-ой период"
+     "code": 3,
+     "name": "3-ий период"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "720",
+    "minute": "900",
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": true,
@@ -217304,8 +216864,8 @@
      "total": [
       {
        "type": "shots_on_target",
-       "teamA": 6,
-       "teamB": 17
+       "teamA": 15,
+       "teamB": 24
       }
      ],
      "set1": [
@@ -217329,6 +216889,16 @@
      "score": "1:0",
      "sets": [
       "1:0",
+      "0:0"
+     ],
+     "live": true
+    },
+    {
+     "ts": "2026-12-24T15:48:01Z",
+     "score": "1:1",
+     "sets": [
+      "1:0",
+      "0:1",
       "0:0"
      ],
      "live": true
@@ -217373,7 +216943,7 @@
       "gender": "M"
      }
     ],
-    "result_score": "1:0",
+    "result_score": "1:1",
     "result_scores": [
      {
       "type": "1",
@@ -217381,11 +216951,15 @@
      },
      {
       "type": "2",
+      "value": "0:1"
+     },
+     {
+      "type": "3",
       "value": "0:0"
      },
      {
       "type": "FT",
-      "value": "1:0"
+      "value": "1:1"
      }
     ],
     "slug": "24-12-2026-krasnaya-armiya-krylia-sovetov",
@@ -217415,12 +216989,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
     },
     "status": {
-     "code": 2,
-     "name": "2-ой период"
+     "code": 3,
+     "name": "3-ий период"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "540",
+    "minute": "720",
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": true,
@@ -217430,8 +217004,8 @@
      "total": [
       {
        "type": "shots_on_target",
-       "teamA": 16,
-       "teamB": 7
+       "teamA": 18,
+       "teamB": 19
       }
      ],
      "set1": [
@@ -217439,6 +217013,132 @@
        "type": "shots_on_target",
        "teamA": 9,
        "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "ts_3glrwdbgo16lqdy": {
+   "sport": "ice-hockey",
+   "league": "Олимпбет ВХЛ",
+   "teams": "Ижсталь  - Нефтяник ",
+   "first_seen": "2026-12-24T15:48:01Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T15:48:01Z",
+     "score": "0:2",
+     "sets": [
+      "0:1",
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwdbgo16lqdy",
+    "match_date": "2026-12-24T14:30:00.000000Z",
+    "teams": [
+     {
+      "id": "78183",
+      "slug": "izhstal-izhevsk-3",
+      "name": "Ижсталь ",
+      "short_name": "Ижсталь",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/984/e2d/de33870c04d8c8cbc921d79d72d0f9bf9b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "77651",
+      "slug": "neftyanik-almetyevsk-2",
+      "name": "Нефтяник ",
+      "short_name": "Нефтяник ",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/501/2d3/8109f5a53f53b800ac096b6202c03baa55.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:1"
+     },
+     {
+      "type": "2",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:2"
+     }
+    ],
+    "slug": "24-12-2026-izhstal-neftjanik-",
+    "sport_slug": "ice-hockey",
+    "league_slug": "russia-vhl",
+    "unique_tournament_name": "Олимпбет ВХЛ",
+    "unique_tournament": {
+     "name": "Олимпбет ВХЛ",
+     "short_name": "ВХЛ",
+     "slug": "russia-vhl",
+     "logo": "https://static.scores24.live/static/bk/froala/638/aff/0afd3847df09ad49eed355a720ef3ca1e6.webp",
+     "level": 2,
+     "isActual": true,
+     "country": {
+      "slug": "russia",
+      "name": "Россия",
+      "name_gen_ru": "России",
+      "iso": "RUS",
+      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+     }
+    },
+    "country": {
+     "slug": "russia",
+     "name": "Россия",
+     "name_gen_ru": "России",
+     "iso": "RUS",
+     "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+    },
+    "status": {
+     "code": 2,
+     "name": "2-ой период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "240",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 13,
+       "teamB": 19
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 9,
+       "teamB": 11
       }
      ]
     }
@@ -217616,14 +217316,14 @@
  },
  "stats": {
   "alive": 15,
-  "dead": 2419,
+  "dead": 2420,
   "other": 100,
   "fulfilled": 40,
-  "late": 351,
+  "late": 362,
   "ghost": 127,
   "verify_ok": 0,
   "verify_fail": 99,
-  "cycles": 303,
+  "cycles": 304,
   "broken": 8,
   "tennis_dead": 0
  },
