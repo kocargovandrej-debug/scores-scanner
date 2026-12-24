@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798070109
+  "last": 1798072186
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -207466,6 +207466,16 @@
       "29:12"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-24T00:29:46Z",
+     "score": "68:45",
+     "sets": [
+      "25:23",
+      "31:12",
+      "12:10"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -207507,7 +207517,7 @@
       "gender": "M"
      }
     ],
-    "result_score": "54:35",
+    "result_score": "68:45",
     "result_scores": [
      {
       "type": "1",
@@ -207515,11 +207525,15 @@
      },
      {
       "type": "2",
-      "value": "29:12"
+      "value": "31:12"
+     },
+     {
+      "type": "3",
+      "value": "12:10"
      },
      {
       "type": "FT",
-      "value": "54:35"
+      "value": "68:45"
      }
     ],
     "slug": "23-12-2026-flamengo-rj-ec-pinheiros",
@@ -207549,12 +207563,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/86e/91c/029e53ed160ad0205f4b15b87a4d89f208.png"
     },
     "status": {
-     "code": 30,
-     "name": "Перерыв"
+     "code": 15,
+     "name": "3-я четверть"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "10:00",
+    "minute": "01:41",
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": true,
@@ -207564,8 +207578,8 @@
      "total": [
       {
        "type": "fouls",
-       "teamA": 11,
-       "teamB": 10
+       "teamA": 14,
+       "teamB": 15
       }
      ],
      "set1": [
@@ -207575,107 +207589,6 @@
        "teamB": 3
       }
      ]
-    }
-   }
-  },
-  "ba_13640267": {
-   "sport": "table-tennis",
-   "league": "Сетка Кап",
-   "teams": "Владислав Ковальчук - Ярослав Тебенко",
-   "first_seen": "2026-12-23T23:55:09Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-23T23:55:09Z",
-     "score": "1:0",
-     "sets": [
-      "11:8",
-      "12:10"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ba_13640267",
-    "match_date": "2026-12-23T23:45:00.000000Z",
-    "teams": [
-     {
-      "id": "ba_974511",
-      "slug": "vladyslav-kovalchuk",
-      "name": "Владислав Ковальчук",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "ba_355265",
-      "slug": "yaroslav-tebenko",
-      "name": "Ярослав Тебенко",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "1:0",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "11:8"
-     },
-     {
-      "type": "2",
-      "value": "12:10"
-     }
-    ],
-    "slug": "23-12-2026-vladyslav-kovalchuk-yaroslav-tebenko",
-    "sport_slug": "table-tennis",
-    "league_slug": "setka-cup-0",
-    "unique_tournament_name": "Сетка Кап",
-    "unique_tournament": {
-     "name": "Сетка Кап",
-     "short_name": "",
-     "slug": "setka-cup-0",
-     "sport_slug": "table-tennis",
-     "country": {
-      "slug": "ukraine",
-      "name": "Украина",
-      "iso": "UKR"
-     }
-    },
-    "country": {
-     "slug": "ukraine",
-     "name": "Украина",
-     "iso": "UKR",
-     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-    },
-    "status": {
-     "code": 9,
-     "name": "2-ой сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
-     "set1": []
     }
    }
   },
@@ -207690,6 +207603,15 @@
      "score": "32:38",
      "sets": [
       "32:38"
+     ],
+     "live": true
+    },
+    {
+     "ts": "2026-12-24T00:29:46Z",
+     "score": "48:54",
+     "sets": [
+      "32:38",
+      "16:16"
      ],
      "live": true
     }
@@ -207733,15 +207655,19 @@
       "gender": "M"
      }
     ],
-    "result_score": "32:38",
+    "result_score": "48:54",
     "result_scores": [
      {
       "type": "1",
       "value": "32:38"
      },
      {
+      "type": "2",
+      "value": "16:16"
+     },
+     {
       "type": "FT",
-      "value": "32:38"
+      "value": "48:54"
      }
     ],
     "slug": "23-12-2026-butler-bulldogs-marquette-golden-eagles",
@@ -207771,12 +207697,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
     },
     "status": {
-     "code": 30,
-     "name": "Перерыв"
+     "code": 14,
+     "name": "2-ая четверть"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "0",
+    "minute": "11:50",
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": true,
@@ -207786,243 +207712,10 @@
      "total": [
       {
        "type": "fouls",
-       "teamA": 5,
-       "teamB": 8
+       "teamA": 8,
+       "teamB": 10
       }
      ],
-     "set1": []
-    }
-   }
-  },
-  "ts_6ypq3jtp9g1grd7": {
-   "sport": "table-tennis",
-   "league": "Лига Про",
-   "teams": "Петр Пичек - Томас Андрле",
-   "first_seen": "2026-12-23T23:55:09Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-23T23:55:09Z",
-     "score": "1:1",
-     "sets": [
-      "13:15",
-      "11:6",
-      "9:8"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ts_6ypq3jtp9g1grd7",
-    "match_date": "2026-12-23T23:30:00.000000Z",
-    "teams": [
-     {
-      "id": "935547",
-      "slug": "petr-picek",
-      "name": "Петр Пичек",
-      "short_name": "Пичек",
-      "country": {
-       "slug": "czech-republic",
-       "name": "Чехия",
-       "name_gen_ru": "Чехии",
-       "iso": "CZE",
-       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "ts_l7oqd0t9vl5m510",
-      "slug": "tomas-andrle-3",
-      "name": "Томас Андрле",
-      "short_name": "Андрле",
-      "country": {
-       "slug": "czech-republic",
-       "name": "Чехия",
-       "name_gen_ru": "Чехии",
-       "iso": "CZE",
-       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "1:1",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "13:15"
-     },
-     {
-      "type": "2",
-      "value": "11:6"
-     },
-     {
-      "type": "3",
-      "value": "9:8"
-     },
-     {
-      "type": "FT",
-      "value": "1:1"
-     }
-    ],
-    "slug": "23-12-2026-petr-picek-tomas-andrle",
-    "sport_slug": "table-tennis",
-    "league_slug": "czech-liga-pro-1",
-    "unique_tournament_name": "Лига Про",
-    "unique_tournament": {
-     "name": "Лига Про",
-     "short_name": "Лига Про",
-     "slug": "czech-liga-pro-1",
-     "sport_slug": "table-tennis",
-     "isActual": false,
-     "country": {
-      "slug": "czech-republic",
-      "name": "Чехия",
-      "iso": "CZE"
-     }
-    },
-    "country": {
-     "slug": "czech-republic",
-     "name": "Чехия",
-     "iso": "CZE",
-     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
-    },
-    "status": {
-     "code": 10,
-     "name": "3-ий сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "serving": "home",
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
-     "set1": []
-    }
-   }
-  },
-  "ts_n54qlgtw0958rvy": {
-   "sport": "table-tennis",
-   "league": "Лига Про",
-   "teams": "Мартин Новак - Ярослав Стрнад",
-   "first_seen": "2026-12-23T23:55:09Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-23T23:55:09Z",
-     "score": "2:1",
-     "sets": [
-      "12:10",
-      "9:11",
-      "11:8",
-      "2:3"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ts_n54qlgtw0958rvy",
-    "match_date": "2026-12-23T23:30:00.000000Z",
-    "teams": [
-     {
-      "id": "ts_vjxm88t63w4m6od",
-      "slug": "martin-novak-4",
-      "name": "Мартин Новак",
-      "short_name": "Новак ",
-      "country": {
-       "slug": "czech-republic",
-       "name": "Чехия",
-       "name_gen_ru": "Чехии",
-       "iso": "CZE",
-       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "ts_dn1m1vtd2zvmoep",
-      "slug": "strnad-jaroslav-1",
-      "name": "Ярослав Стрнад",
-      "short_name": "Стрнад",
-      "country": {
-       "slug": "czech-republic",
-       "name": "Чехия",
-       "name_gen_ru": "Чехии",
-       "iso": "CZE",
-       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "2:1",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "12:10"
-     },
-     {
-      "type": "2",
-      "value": "9:11"
-     },
-     {
-      "type": "3",
-      "value": "11:8"
-     },
-     {
-      "type": "4",
-      "value": "2:3"
-     },
-     {
-      "type": "FT",
-      "value": "2:1"
-     }
-    ],
-    "slug": "23-12-2026-martin-novak-jaroslav-strnad",
-    "sport_slug": "table-tennis",
-    "league_slug": "czech-liga-pro-1",
-    "unique_tournament_name": "Лига Про",
-    "unique_tournament": {
-     "name": "Лига Про",
-     "short_name": "Лига Про",
-     "slug": "czech-liga-pro-1",
-     "sport_slug": "table-tennis",
-     "isActual": false,
-     "country": {
-      "slug": "czech-republic",
-      "name": "Чехия",
-      "iso": "CZE"
-     }
-    },
-    "country": {
-     "slug": "czech-republic",
-     "name": "Чехия",
-     "iso": "CZE",
-     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
-    },
-    "status": {
-     "code": 11,
-     "name": "4-ый сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "serving": "away",
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
      "set1": []
     }
    }
@@ -208268,6 +207961,355 @@
      "set1": []
     }
    }
+  },
+  "ba_13640489": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Владимир Коробко - Денис Малцев",
+   "first_seen": "2026-12-24T00:29:46Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T00:29:46Z",
+     "score": "2:1",
+     "sets": [
+      "11:5",
+      "4:11",
+      "11:7",
+      "11:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13640489",
+    "match_date": "2026-12-24T00:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_377353",
+      "slug": "volodymyr-korobko-4",
+      "name": "Владимир Коробко",
+      "short_name": "Коробко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_661146",
+      "slug": "denys-maltsev",
+      "name": "Денис Малцев",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:5"
+     },
+     {
+      "type": "2",
+      "value": "4:11"
+     },
+     {
+      "type": "3",
+      "value": "11:7"
+     },
+     {
+      "type": "4",
+      "value": "11:7"
+     }
+    ],
+    "slug": "24-12-2026-volodymyr-korobko-denys-maltsev",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13640384": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Ярослав Ворсуляк - Oleksandr Pohonov",
+   "first_seen": "2026-12-24T00:29:46Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T00:29:46Z",
+     "score": "2:2",
+     "sets": [
+      "9:11",
+      "11:9",
+      "5:11",
+      "13:11",
+      "10:12"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13640384",
+    "match_date": "2026-12-24T00:00:00.000000Z",
+    "teams": [
+     {
+      "id": "691165",
+      "slug": "yaroslav-vorsulyak",
+      "name": "Ярослав Ворсуляк",
+      "short_name": "Ворсуляк",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_836252",
+      "slug": "oleksandr-pohonov",
+      "name": "Oleksandr Pohonov",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "11:9"
+     },
+     {
+      "type": "3",
+      "value": "5:11"
+     },
+     {
+      "type": "4",
+      "value": "13:11"
+     },
+     {
+      "type": "5",
+      "value": "10:12"
+     }
+    ],
+    "slug": "24-12-2026-yaroslav-vorsuliak-oleksandr-pohonov",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_1l4rjztjwvg1m7v": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Орегон Стэйт Биверс - Санта-Клара Бронкос",
+   "first_seen": "2026-12-24T00:29:46Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T00:29:46Z",
+     "score": "60:51",
+     "sets": [
+      "46:37",
+      "14:14"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_1l4rjztjwvg1m7v",
+    "match_date": "2026-12-23T23:00:00.000000Z",
+    "teams": [
+     {
+      "id": "87428",
+      "slug": "oregon-beavers-938",
+      "name": "Орегон Стэйт Биверс",
+      "short_name": "Орегон Стэйт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a25/fd2/0634790d9fafe7812a73a54c49b90a2585.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "86632",
+      "slug": "santa-clara-broncos-843",
+      "name": "Санта-Клара Бронкос",
+      "short_name": "Санта-Клара",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a03/24c/6f5089f00387f2a4e50e1f96bf389fbca4.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "60:51",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "46:37"
+     },
+     {
+      "type": "2",
+      "value": "14:14"
+     },
+     {
+      "type": "FT",
+      "value": "60:51"
+     }
+    ],
+    "slug": "23-12-2026-oregon-state-beavers-santa-clara-broncos",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "14:25",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 14
+      }
+     ],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -208444,11 +208486,11 @@
   "dead": 2321,
   "other": 100,
   "fulfilled": 39,
-  "late": 320,
+  "late": 323,
   "ghost": 126,
   "verify_ok": 0,
   "verify_fail": 99,
-  "cycles": 285,
+  "cycles": 286,
   "broken": 8,
   "tennis_dead": 0
  },
