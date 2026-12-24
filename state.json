@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798087984
+  "last": 1798090620
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -210437,117 +210437,6 @@
     }
    }
   },
-  "ba_13640544": {
-   "sport": "table-tennis",
-   "league": "Сетка Кап",
-   "teams": "Иевхении Соколцов - Mykhailo Skliar",
-   "first_seen": "2026-12-24T04:53:04Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-24T04:53:04Z",
-     "score": "1:2",
-     "sets": [
-      "9:11",
-      "11:4",
-      "10:12",
-      "9:11"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ba_13640544",
-    "match_date": "2026-12-24T04:35:00.000000Z",
-    "teams": [
-     {
-      "id": "ba_331339",
-      "slug": "yevhenii-sokoltsov-4",
-      "name": "Иевхении Соколцов",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "ba_1290301",
-      "slug": "mykhailo-skliar",
-      "name": "Mykhailo Skliar",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "1:2",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "9:11"
-     },
-     {
-      "type": "2",
-      "value": "11:4"
-     },
-     {
-      "type": "3",
-      "value": "10:12"
-     },
-     {
-      "type": "4",
-      "value": "9:11"
-     }
-    ],
-    "slug": "24-12-2026-yevhenii-sokoltsov-mykhailo-skliar",
-    "sport_slug": "table-tennis",
-    "league_slug": "setka-cup-0",
-    "unique_tournament_name": "Сетка Кап",
-    "unique_tournament": {
-     "name": "Сетка Кап",
-     "short_name": "",
-     "slug": "setka-cup-0",
-     "sport_slug": "table-tennis",
-     "country": {
-      "slug": "ukraine",
-      "name": "Украина",
-      "iso": "UKR"
-     }
-    },
-    "country": {
-     "slug": "ukraine",
-     "name": "Украина",
-     "iso": "UKR",
-     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-    },
-    "status": {
-     "code": 11,
-     "name": "4-ый сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
-     "set1": []
-    }
-   }
-  },
   "ts_x7lm73t367w5r2w": {
    "sport": "basketball",
    "league": "НБА",
@@ -210561,6 +210450,17 @@
       "30:22",
       "28:24",
       "0:0"
+     ],
+     "live": true
+    },
+    {
+     "ts": "2026-12-24T05:37:00Z",
+     "score": "96:86",
+     "sets": [
+      "30:22",
+      "28:24",
+      "31:26",
+      "7:14"
      ],
      "live": true
     }
@@ -210604,7 +210504,7 @@
       "gender": "M"
      }
     ],
-    "result_score": "58:46",
+    "result_score": "96:86",
     "result_scores": [
      {
       "type": "1",
@@ -210616,11 +210516,15 @@
      },
      {
       "type": "3",
-      "value": "0:0"
+      "value": "31:26"
+     },
+     {
+      "type": "4",
+      "value": "7:14"
      },
      {
       "type": "FT",
-      "value": "58:46"
+      "value": "96:86"
      }
     ],
     "slug": "24-12-2026-los-angeles-clippers-golden-state-warriors",
@@ -210650,12 +210554,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
     },
     "status": {
-     "code": 15,
-     "name": "3-я четверть"
+     "code": 16,
+     "name": "4-я четверть"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "720",
+    "minute": "08:20",
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": false,
@@ -210665,8 +210569,8 @@
      "total": [
       {
        "type": "fouls",
-       "teamA": 9,
-       "teamB": 8
+       "teamA": 15,
+       "teamB": 14
       }
      ],
      "set1": [
@@ -210676,128 +210580,6 @@
        "teamB": 4
       }
      ]
-    }
-   }
-  },
-  "ts_k82reytjkxeeqep": {
-   "sport": "table-tennis",
-   "league": "Лига Про",
-   "teams": "Chvatal, Tomas - Томас Андрле",
-   "first_seen": "2026-12-24T04:53:04Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-24T04:53:04Z",
-     "score": "2:2",
-     "sets": [
-      "6:11",
-      "6:11",
-      "12:10",
-      "11:6",
-      "10:10"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ts_k82reytjkxeeqep",
-    "match_date": "2026-12-24T04:30:00.000000Z",
-    "teams": [
-     {
-      "id": "ts_l5erg0to57v8q8k",
-      "slug": "chvatal-tomas",
-      "name": "Chvatal, Tomas",
-      "short_name": "Chvatal, Tomas",
-      "country": {
-       "slug": "world",
-       "name": "Мир",
-       "iso": "WLD"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "ts_l7oqd0t9vl5m510",
-      "slug": "tomas-andrle-3",
-      "name": "Томас Андрле",
-      "short_name": "Андрле",
-      "country": {
-       "slug": "czech-republic",
-       "name": "Чехия",
-       "name_gen_ru": "Чехии",
-       "iso": "CZE",
-       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "2:2",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "6:11"
-     },
-     {
-      "type": "2",
-      "value": "6:11"
-     },
-     {
-      "type": "3",
-      "value": "12:10"
-     },
-     {
-      "type": "4",
-      "value": "11:6"
-     },
-     {
-      "type": "5",
-      "value": "10:10"
-     },
-     {
-      "type": "FT",
-      "value": "2:2"
-     }
-    ],
-    "slug": "24-12-2026-tomas-chvatal-tomas-andrle",
-    "sport_slug": "table-tennis",
-    "league_slug": "czech-liga-pro-1",
-    "unique_tournament_name": "Лига Про",
-    "unique_tournament": {
-     "name": "Лига Про",
-     "short_name": "Лига Про",
-     "slug": "czech-liga-pro-1",
-     "sport_slug": "table-tennis",
-     "isActual": false,
-     "country": {
-      "slug": "czech-republic",
-      "name": "Чехия",
-      "iso": "CZE"
-     }
-    },
-    "country": {
-     "slug": "czech-republic",
-     "name": "Чехия",
-     "iso": "CZE",
-     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
-    },
-    "status": {
-     "code": 12,
-     "name": "5-ый сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": false,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "serving": "home",
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
-     "set1": []
     }
    }
   },
@@ -211062,6 +210844,553 @@
      ]
     }
    }
+  },
+  "ba_13640580": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Серхии Хандецкии - Дмитро Деревинскии",
+   "first_seen": "2026-12-24T05:37:00Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T05:37:00Z",
+     "score": "0:2",
+     "sets": [
+      "10:12",
+      "4:11",
+      "2:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13640580",
+    "match_date": "2026-12-24T05:25:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_330070",
+      "slug": "serhii-khandetskyi",
+      "name": "Серхии Хандецкии",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_332697",
+      "slug": "dmytro-derevynskyi",
+      "name": "Дмитро Деревинскии",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "10:12"
+     },
+     {
+      "type": "2",
+      "value": "4:11"
+     },
+     {
+      "type": "3",
+      "value": "2:4"
+     }
+    ],
+    "slug": "24-12-2026-serhii-khandetskyi-dmytro-derevynskyi",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "gs_5_2657856": {
+   "sport": "tennis",
+   "league": "ITF Индия W35 Пуна",
+   "teams": "Элла Зайдель - Икуми Ямадзаки",
+   "first_seen": "2026-12-24T05:37:00Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T05:37:00Z",
+     "score": "1:0",
+     "sets": [
+      "6:4",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "gs_5_2657856",
+    "match_date": "2026-12-24T04:35:00.000000Z",
+    "teams": [
+     {
+      "id": "762762",
+      "slug": "seidel-ella-1",
+      "name": "Элла Зайдель",
+      "short_name": "Зайдель",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/aa9/4ad/4c9d7f66c33c8c265a6b27976054287e3d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "496378",
+      "slug": "ikumi-yamazaki",
+      "name": "Икуми Ямадзаки",
+      "short_name": "Ямадзаки",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/75d/b8d/a5d534edaba82596d290b38a517ec536c1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:4"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "24-12-2026-e-seidel-i-yamazaki",
+    "sport_slug": "tennis",
+    "league_slug": "itf-w35-pune-india-women-singles",
+    "unique_tournament_name": "ITF Индия W35 Пуна",
+    "unique_tournament": {
+     "name": "ITF Индия W35 Пуна",
+     "short_name": "ITF Индия W35 Пуна",
+     "slug": "itf-w35-pune-india-women-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/efa/18d/d4be97707a5402ec67b6de52ec7f2b9874.webp",
+     "surface": "hardcourt_outdoor",
+     "isActual": false,
+     "country": {
+      "slug": "itf-women-singles",
+      "name": "ITF женщины",
+      "iso": "T_ITWS"
+     }
+    },
+    "country": {
+     "slug": "itf-women-singles",
+     "name": "ITF женщины",
+     "iso": "T_ITWS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "30",
+     "away_score": "30"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "gs_5_2657849": {
+   "sport": "tennis",
+   "league": "ITF Индия W35 Пуна",
+   "teams": "Шривалли Рашмикаа Бхамидипати - Далила Якупович",
+   "first_seen": "2026-12-24T05:37:00Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T05:37:00Z",
+     "score": "1:0",
+     "sets": [
+      "6:1",
+      "3:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "gs_5_2657849",
+    "match_date": "2026-12-24T04:40:00.000000Z",
+    "teams": [
+     {
+      "id": "395740",
+      "slug": "shrivalli-rashmikaa-bhamidipaty-4",
+      "name": "Шривалли Рашмикаа Бхамидипати",
+      "short_name": "Бхамидипати",
+      "country": {
+       "slug": "india",
+       "name": "Индия",
+       "name_gen_ru": "Индии",
+       "iso": "IND",
+       "logo": "https://static.scores24.live/upload/country/origin/882/69b/1ab52fd616a4dac1cd65b7609eec6d4d8c.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f27/ed2/823bd623896fc0123b043dbc2e37744911.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "52533",
+      "slug": "jakupovic-dalila",
+      "name": "Далила Якупович",
+      "short_name": "Якупович",
+      "country": {
+       "slug": "slovenia",
+       "name": "Словения",
+       "name_gen_ru": "Словении",
+       "iso": "SVN",
+       "logo": "https://static.scores24.live/upload/country/origin/962/547/4448c669607cbe66b2224800061126503f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a71/95f/ea5c30658b759d2c85b8b35f85463bc888.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:1"
+     },
+     {
+      "type": "2",
+      "value": "3:2"
+     }
+    ],
+    "slug": "24-12-2026-s-r-bhamidipaty-d-jakupovic",
+    "sport_slug": "tennis",
+    "league_slug": "itf-w35-pune-india-women-singles",
+    "unique_tournament_name": "ITF Индия W35 Пуна",
+    "unique_tournament": {
+     "name": "ITF Индия W35 Пуна",
+     "short_name": "ITF Индия W35 Пуна",
+     "slug": "itf-w35-pune-india-women-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/efa/18d/d4be97707a5402ec67b6de52ec7f2b9874.webp",
+     "surface": "hardcourt_outdoor",
+     "isActual": false,
+     "country": {
+      "slug": "itf-women-singles",
+      "name": "ITF женщины",
+      "iso": "T_ITWS"
+     }
+    },
+    "country": {
+     "slug": "itf-women-singles",
+     "name": "ITF женщины",
+     "iso": "T_ITWS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "gs_5_2657850": {
+   "sport": "tennis",
+   "league": "ITF Индия W35 Пуна",
+   "teams": "Сахайя Ямалапалли - Камилла Бартоне",
+   "first_seen": "2026-12-24T05:37:00Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T05:37:00Z",
+     "score": "1:0",
+     "sets": [
+      "6:1",
+      "2:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "gs_5_2657850",
+    "match_date": "2026-12-24T04:40:00.000000Z",
+    "teams": [
+     {
+      "id": "831262",
+      "slug": "yamalapalli-sahaja-1",
+      "name": "Сахайя Ямалапалли",
+      "short_name": "Ямалапалли",
+      "country": {
+       "slug": "india",
+       "name": "Индия",
+       "name_gen_ru": "Индии",
+       "iso": "IND",
+       "logo": "https://static.scores24.live/upload/country/origin/882/69b/1ab52fd616a4dac1cd65b7609eec6d4d8c.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/0af/66f/8d2afe40b531d58b2e78b6c4ad2232c0f2.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "299258",
+      "slug": "bartone-kamilla",
+      "name": "Камилла Бартоне",
+      "short_name": "Бартоне",
+      "country": {
+       "slug": "latvia",
+       "name": "Латвия",
+       "name_gen_ru": "Латвии",
+       "iso": "LVA",
+       "logo": "https://static.scores24.live/upload/country/origin/bac/d69/af5c4cc49f94b6176a2172588787eda1ff.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:1"
+     },
+     {
+      "type": "2",
+      "value": "2:1"
+     }
+    ],
+    "slug": "24-12-2026-s-yamalapalli-k-bartone",
+    "sport_slug": "tennis",
+    "league_slug": "itf-w35-pune-india-women-singles",
+    "unique_tournament_name": "ITF Индия W35 Пуна",
+    "unique_tournament": {
+     "name": "ITF Индия W35 Пуна",
+     "short_name": "ITF Индия W35 Пуна",
+     "slug": "itf-w35-pune-india-women-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/efa/18d/d4be97707a5402ec67b6de52ec7f2b9874.webp",
+     "surface": "hardcourt_outdoor",
+     "isActual": false,
+     "country": {
+      "slug": "itf-women-singles",
+      "name": "ITF женщины",
+      "iso": "T_ITWS"
+     }
+    },
+    "country": {
+     "slug": "itf-women-singles",
+     "name": "ITF женщины",
+     "iso": "T_ITWS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "15",
+     "away_score": "15"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "gs_5_2657785": {
+   "sport": "tennis",
+   "league": "ITF Индия W35 Пуна",
+   "teams": "Маико Ухиийма - Виктория Милованова",
+   "first_seen": "2026-12-24T05:37:00Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-24T05:37:00Z",
+     "score": "0:1",
+     "sets": [
+      "2:6",
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "gs_5_2657785",
+    "match_date": "2026-12-24T04:40:00.000000Z",
+    "teams": [
+     {
+      "id": "1020373",
+      "slug": "uchijima-maiko",
+      "name": "Маико Ухиийма",
+      "short_name": "Ухиийма",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "1203225",
+      "slug": "milovanova-victoria",
+      "name": "Виктория Милованова",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/bf9/243/c1a7ce6ac021011badbd4d83c0e9a2485d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:6"
+     },
+     {
+      "type": "2",
+      "value": "1:0"
+     }
+    ],
+    "slug": "24-12-2026-m-uchijima-v-milovanova",
+    "sport_slug": "tennis",
+    "league_slug": "itf-w35-pune-india-women-singles",
+    "unique_tournament_name": "ITF Индия W35 Пуна",
+    "unique_tournament": {
+     "name": "ITF Индия W35 Пуна",
+     "short_name": "ITF Индия W35 Пуна",
+     "slug": "itf-w35-pune-india-women-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/efa/18d/d4be97707a5402ec67b6de52ec7f2b9874.webp",
+     "surface": "hardcourt_outdoor",
+     "isActual": false,
+     "country": {
+      "slug": "itf-women-singles",
+      "name": "ITF женщины",
+      "iso": "T_ITWS"
+     }
+    },
+    "country": {
+     "slug": "itf-women-singles",
+     "name": "ITF женщины",
+     "iso": "T_ITWS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "40",
+     "away_score": "A"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -211235,14 +211564,14 @@
  },
  "stats": {
   "alive": 15,
-  "dead": 2345,
+  "dead": 2347,
   "other": 100,
   "fulfilled": 39,
-  "late": 329,
+  "late": 331,
   "ghost": 126,
   "verify_ok": 0,
   "verify_fail": 99,
-  "cycles": 291,
+  "cycles": 292,
   "broken": 8,
   "tennis_dead": 0
  },
