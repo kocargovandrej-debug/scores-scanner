@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798159515
+  "last": 1798163201
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -219102,107 +219102,6 @@
     }
    }
   },
-  "ba_13644429": {
-   "sport": "table-tennis",
-   "league": "Сетка Кап",
-   "teams": "Иевхении Соколцов - Дмитрий Ким",
-   "first_seen": "2026-12-25T00:45:15Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-25T00:45:15Z",
-     "score": "1:0",
-     "sets": [
-      "12:10",
-      "7:11"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ba_13644429",
-    "match_date": "2026-12-25T00:35:00.000000Z",
-    "teams": [
-     {
-      "id": "ba_331339",
-      "slug": "yevhenii-sokoltsov-4",
-      "name": "Иевхении Соколцов",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "ba_342969",
-      "slug": "dmitriy-kim-3",
-      "name": "Дмитрий Ким",
-      "short_name": "Ким",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false
-     }
-    ],
-    "result_score": "1:0",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "12:10"
-     },
-     {
-      "type": "2",
-      "value": "7:11"
-     }
-    ],
-    "slug": "25-12-2026-yevhenii-sokoltsov-dmitriy-kim",
-    "sport_slug": "table-tennis",
-    "league_slug": "setka-cup-0",
-    "unique_tournament_name": "Сетка Кап",
-    "unique_tournament": {
-     "name": "Сетка Кап",
-     "short_name": "",
-     "slug": "setka-cup-0",
-     "sport_slug": "table-tennis",
-     "country": {
-      "slug": "ukraine",
-      "name": "Украина",
-      "iso": "UKR"
-     }
-    },
-    "country": {
-     "slug": "ukraine",
-     "name": "Украина",
-     "iso": "UKR",
-     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-    },
-    "status": {
-     "code": 9,
-     "name": "2-ой сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
-     "set1": []
-    }
-   }
-  },
   "ba_13644433": {
    "sport": "table-tennis",
    "league": "Сетка Кап",
@@ -219667,6 +219566,231 @@
      "set1": []
     }
    }
+  },
+  "ba_13644368": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Дмитрий Ким - Mykhailo Skliar",
+   "first_seen": "2026-12-25T01:46:41Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T01:46:41Z",
+     "score": "1:1",
+     "sets": [
+      "11:8",
+      "9:11",
+      "2:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13644368",
+    "match_date": "2026-12-25T01:35:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_342969",
+      "slug": "dmitriy-kim-3",
+      "name": "Дмитрий Ким",
+      "short_name": "Ким",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_1290301",
+      "slug": "mykhailo-skliar",
+      "name": "Mykhailo Skliar",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "2:3"
+     }
+    ],
+    "slug": "25-12-2026-dmitriy-kim-mykhailo-skliar",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_8yomopt6px51q0j": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Михал Вондрак - Патрик Пиха",
+   "first_seen": "2026-12-25T01:46:41Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T01:46:41Z",
+     "score": "1:2",
+     "sets": [
+      "11:9",
+      "8:11",
+      "12:14",
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomopt6px51q0j",
+    "match_date": "2026-12-25T01:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_n54qlgt22ke2rvy",
+      "slug": "vondrak-michal",
+      "name": "Михал Вондрак",
+      "short_name": "Vondrak, Michal",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "788512",
+      "slug": "patrik-pycha",
+      "name": "Патрик Пиха",
+      "short_name": "Пиха",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "8:11"
+     },
+     {
+      "type": "3",
+      "value": "12:14"
+     },
+     {
+      "type": "4",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:2"
+     }
+    ],
+    "slug": "25-12-2026-michal-vondrak-patrik-pycha-",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -219847,7 +219971,7 @@
   "ghost": 130,
   "verify_ok": 0,
   "verify_fail": 99,
-  "cycles": 318,
+  "cycles": 319,
   "broken": 8,
   "tennis_dead": 0
  },
