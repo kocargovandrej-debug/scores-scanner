@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798187965
+  "last": 1798190689
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -222334,6 +222334,575 @@
      ]
     }
    }
+  },
+  "ts_23xmv1tp175dmg8": {
+   "sport": "basketball",
+   "league": "НБЛ",
+   "teams": "Сидней Кингс - Иллаварра Хоукс",
+   "first_seen": "2026-12-25T09:24:49Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T09:24:49Z",
+     "score": "52:54",
+     "sets": [
+      "23:24",
+      "29:30"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_23xmv1tp175dmg8",
+    "match_date": "2026-12-25T08:30:00.000000Z",
+    "teams": [
+     {
+      "id": "3614",
+      "slug": "sydney-kings",
+      "name": "Сидней Кингс",
+      "short_name": "Сидней",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "name_gen_ru": "Австралии",
+       "iso": "AUS",
+       "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/50e/982/8ec70baef434cb96bcd3c20b2b8afd6d6e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3613",
+      "slug": "illawarra-hawks",
+      "name": "Иллаварра Хоукс",
+      "short_name": "Иллаварра Хоукс",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "name_gen_ru": "Австралии",
+       "iso": "AUS",
+       "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e9d/69c/2af2352ef1c5d83e9736a3337174dafdbe.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "52:54",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "23:24"
+     },
+     {
+      "type": "2",
+      "value": "29:30"
+     },
+     {
+      "type": "FT",
+      "value": "52:54"
+     }
+    ],
+    "slug": "25-12-2026-sydney-kings-illawarra-hawks",
+    "sport_slug": "basketball",
+    "league_slug": "australia-nbl",
+    "unique_tournament_name": "НБЛ",
+    "unique_tournament": {
+     "name": "НБЛ",
+     "short_name": "НБЛ",
+     "slug": "australia-nbl",
+     "logo": "https://static.scores24.live/static/bk/froala/2a8/93b/1bd06022a8fad7fb170778592ba7dabd5f.webp",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "australia",
+      "name": "Австралия",
+      "name_gen_ru": "Австралии",
+      "iso": "AUS",
+      "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+     }
+    },
+    "country": {
+     "slug": "australia",
+     "name": "Австралия",
+     "name_gen_ru": "Австралии",
+     "iso": "AUS",
+     "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 5
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 2,
+       "teamB": 2
+      }
+     ]
+    }
+   }
+  },
+  "ts_y39mpptel023moj": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Алеш Чижек - Ян Крупник",
+   "first_seen": "2026-12-25T09:24:49Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T09:24:49Z",
+     "score": "1:1",
+     "sets": [
+      "11:9",
+      "10:12"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mpptel023moj",
+    "match_date": "2026-12-25T09:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_jw2r0ltljjgprz8",
+      "slug": "ales-cizek",
+      "name": "Алеш Чижек",
+      "short_name": "Чижек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l7oqd0t512xm510",
+      "slug": "krupnik-jan",
+      "name": "Ян Крупник",
+      "short_name": "Крупник",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "10:12"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "25-12-2026-ales-cizek-jan-krupnik",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13649504": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап, Женщины",
+   "teams": "Наталия Плохотнюк - Daria Kovalova",
+   "first_seen": "2026-12-25T09:24:49Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T09:24:49Z",
+     "score": "2:0",
+     "sets": [
+      "11:7",
+      "11:8",
+      "9:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13649504",
+    "match_date": "2026-12-25T09:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_609844",
+      "slug": "nataliia-plokhotniuk",
+      "name": "Наталия Плохотнюк",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ba_1331607",
+      "slug": "daria-kovalova",
+      "name": "Daria Kovalova",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     },
+     {
+      "type": "3",
+      "value": "9:3"
+     }
+    ],
+    "slug": "25-12-2026-nataliia-plokhotniuk-daria-kovalova",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-women-3",
+    "unique_tournament_name": "Сетка Кап, Женщины",
+    "unique_tournament": {
+     "name": "Сетка Кап, Женщины",
+     "short_name": "",
+     "slug": "setka-cup-women-3",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_jw2r0ltgz6oprz8": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Доминик Павлик - Павел Винанский",
+   "first_seen": "2026-12-25T09:24:49Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T09:24:49Z",
+     "score": "1:2",
+     "sets": [
+      "8:11",
+      "11:8",
+      "6:11",
+      "5:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_jw2r0ltgz6oprz8",
+    "match_date": "2026-12-25T09:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_zp5rz4tjpp3oq82",
+      "slug": "dominik-pawlik",
+      "name": "Доминик Павлик",
+      "short_name": "Павлик",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_1l4rj0t6xpv4q7v",
+      "slug": "vinansky-pavel",
+      "name": "Павел Винанский",
+      "short_name": "П. Винанский",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     },
+     {
+      "type": "3",
+      "value": "6:11"
+     },
+     {
+      "type": "4",
+      "value": "5:9"
+     },
+     {
+      "type": "FT",
+      "value": "1:2"
+     }
+    ],
+    "slug": "25-12-2026-dominik-pawlik-pavel-vinansky",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13649000": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Arsenii Lobanov - Stepan Hryhorenko",
+   "first_seen": "2026-12-25T09:24:49Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T09:24:49Z",
+     "score": "1:2",
+     "sets": [
+      "9:11",
+      "9:11",
+      "11:8",
+      "6:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13649000",
+    "match_date": "2026-12-25T09:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1026121",
+      "slug": "arsenii-lobanov",
+      "name": "Arsenii Lobanov",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1259206",
+      "slug": "stepan-hryhorenko",
+      "name": "Stepan Hryhorenko",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "11:8"
+     },
+     {
+      "type": "4",
+      "value": "6:8"
+     }
+    ],
+    "slug": "25-12-2026-arsenii-lobanov-stepan-hryhorenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -222507,14 +223076,14 @@
  },
  "stats": {
   "alive": 15,
-  "dead": 2502,
+  "dead": 2509,
   "other": 100,
   "fulfilled": 40,
   "late": 373,
   "ghost": 130,
   "verify_ok": 0,
   "verify_fail": 99,
-  "cycles": 327,
+  "cycles": 328,
   "broken": 8,
   "tennis_dead": 0
  },
