@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798178225
+  "last": 1798181401
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -219581,6 +219581,17 @@
       "20:23"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-25T06:50:01Z",
+     "score": "74:71",
+     "sets": [
+      "19:23",
+      "20:23",
+      "22:14",
+      "13:11"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -219622,7 +219633,7 @@
       "gender": "M"
      }
     ],
-    "result_score": "39:46",
+    "result_score": "74:71",
     "result_scores": [
      {
       "type": "1",
@@ -219633,8 +219644,16 @@
       "value": "20:23"
      },
      {
+      "type": "3",
+      "value": "22:14"
+     },
+     {
+      "type": "4",
+      "value": "13:11"
+     },
+     {
       "type": "FT",
-      "value": "39:46"
+      "value": "74:71"
      }
     ],
     "slug": "25-12-2026-goyang-carrot-jumpers-mobis-phoebus",
@@ -219664,12 +219683,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/4f8/5bf/11708087600d95f7c5ddaec09ddb5b37b8.png"
     },
     "status": {
-     "code": 30,
-     "name": "Перерыв"
+     "code": 16,
+     "name": "4-я четверть"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "10:00",
+    "minute": "02:14",
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": false,
@@ -219679,8 +219698,8 @@
      "total": [
       {
        "type": "fouls",
-       "teamA": 10,
-       "teamB": 9
+       "teamA": 17,
+       "teamB": 12
       }
      ],
      "set1": [
@@ -220158,6 +220177,533 @@
      "set1": []
     }
    }
+  },
+  "ba_13649509": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап, Женщины",
+   "teams": "Анна Ржевская - Алина Куртенко",
+   "first_seen": "2026-12-25T06:50:01Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T06:50:01Z",
+     "score": "1:0",
+     "sets": [
+      "11:8",
+      "3:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13649509",
+    "match_date": "2026-12-25T06:40:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1029540",
+      "slug": "anna-rzhevska",
+      "name": "Анна Ржевская",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ba_329931",
+      "slug": "alina-kurtenko-2",
+      "name": "Алина Куртенко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "3:3"
+     }
+    ],
+    "slug": "25-12-2026-anna-rzhevska-alina-kurtenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-women-3",
+    "unique_tournament_name": "Сетка Кап, Женщины",
+    "unique_tournament": {
+     "name": "Сетка Кап, Женщины",
+     "short_name": "",
+     "slug": "setka-cup-women-3",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13648819": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Oleksandr Pohonov - Avraham Nazrin",
+   "first_seen": "2026-12-25T06:50:01Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T06:50:01Z",
+     "score": "0:1",
+     "sets": [
+      "9:11",
+      "5:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13648819",
+    "match_date": "2026-12-25T06:35:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_836252",
+      "slug": "oleksandr-pohonov",
+      "name": "Oleksandr Pohonov",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_355710",
+      "slug": "avraham-nazrin",
+      "name": "Avraham Nazrin",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "5:7"
+     }
+    ],
+    "slug": "25-12-2026-oleksandr-pohonov-avraham-nazrin",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13648996": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Здробылко Богдан - Андрей Троян",
+   "first_seen": "2026-12-25T06:50:01Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T06:50:01Z",
+     "score": "0:1",
+     "sets": [
+      "8:11",
+      "8:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13648996",
+    "match_date": "2026-12-25T06:35:00.000000Z",
+    "teams": [
+     {
+      "id": "727491",
+      "slug": "zdrobylko-bohdan",
+      "name": "Здробылко Богдан",
+      "short_name": "Здробылко",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_326659",
+      "slug": "andrey-troyan",
+      "name": "Андрей Троян",
+      "short_name": "Троян",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "8:5"
+     }
+    ],
+    "slug": "25-12-2026-bohdan-zaika-andrey-troyan",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_ednm97tpn2n1qyo": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Михал Мацурак - Павел Винанский",
+   "first_seen": "2026-12-25T06:50:01Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T06:50:01Z",
+     "score": "1:1",
+     "sets": [
+      "11:7",
+      "5:11",
+      "8:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm97tpn2n1qyo",
+    "match_date": "2026-12-25T06:40:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_684704",
+      "slug": "michal-macurak",
+      "name": "Михал Мацурак",
+      "short_name": "Мацурак",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_1l4rj0t6xpv4q7v",
+      "slug": "vinansky-pavel",
+      "name": "Павел Винанский",
+      "short_name": "П. Винанский",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "5:11"
+     },
+     {
+      "type": "3",
+      "value": "8:2"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "25-12-2026-michal-macurak-pavel-vinansky",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13649028": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Davyd Lysak - Volodymyr Dunas",
+   "first_seen": "2026-12-25T06:50:01Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T06:50:01Z",
+     "score": "2:2",
+     "sets": [
+      "8:11",
+      "11:8",
+      "9:11",
+      "16:14",
+      "8:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13649028",
+    "match_date": "2026-12-25T06:25:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1367857",
+      "slug": "davyd-lysak",
+      "name": "Davyd Lysak",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_1353603",
+      "slug": "volodymyr-dunas",
+      "name": "Volodymyr Dunas",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     },
+     {
+      "type": "3",
+      "value": "9:11"
+     },
+     {
+      "type": "4",
+      "value": "16:14"
+     },
+     {
+      "type": "5",
+      "value": "8:11"
+     }
+    ],
+    "slug": "25-12-2026-davyd-lysak-volodymyr-dunas",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -220331,14 +220877,14 @@
  },
  "stats": {
   "alive": 15,
-  "dead": 2482,
+  "dead": 2485,
   "other": 100,
   "fulfilled": 40,
   "late": 373,
   "ghost": 130,
   "verify_ok": 0,
   "verify_fail": 99,
-  "cycles": 324,
+  "cycles": 325,
   "broken": 8,
   "tennis_dead": 0
  },
