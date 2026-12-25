@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798205819
+  "last": 1798208622
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -227733,6 +227733,566 @@
      "set1": []
     }
    }
+  },
+  "ba_13648697": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Владимир Чернобаб - Виталий Марущак",
+   "first_seen": "2026-12-25T14:23:42Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T14:23:42Z",
+     "score": "0:1",
+     "sets": [
+      "9:11",
+      "5:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13648697",
+    "match_date": "2026-12-25T14:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_326717",
+      "slug": "vladimir-chornobab",
+      "name": "Владимир Чернобаб",
+      "short_name": "Чернобаб",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_1131605",
+      "slug": "vitalii-s-marushchak",
+      "name": "Виталий Марущак",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "5:2"
+     }
+    ],
+    "slug": "25-12-2026-vladimir-chornobab-vitalii-s-marushchak",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_23xmvetl58e3qg8": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Томаш Огроцки - Филип Мандриш",
+   "first_seen": "2026-12-25T14:23:42Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T14:23:42Z",
+     "score": "1:0",
+     "sets": [
+      "11:7",
+      "9:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_23xmvetl58e3qg8",
+    "match_date": "2026-12-25T14:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_dj2ry4tznpor1zp",
+      "slug": "ogrocki-tomas",
+      "name": "Томаш Огроцки",
+      "short_name": "Огроцки",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l7oqd0tn00x4m51",
+      "slug": "filip-mandrysz",
+      "name": "Филип Мандриш",
+      "short_name": "F.Mandrysz",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "9:10"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "25-12-2026-tomas-ogrocki-filip-mandrysz-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13648873": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Владислав Стукалов - Serhii Solovko",
+   "first_seen": "2026-12-25T14:23:42Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T14:23:42Z",
+     "score": "2:0",
+     "sets": [
+      "11:4",
+      "11:2",
+      "5:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13648873",
+    "match_date": "2026-12-25T14:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_360544",
+      "slug": "vladyslav-stukalov-3",
+      "name": "Владислав Стукалов",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1351602",
+      "slug": "serhii-solovko",
+      "name": "Serhii Solovko",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:4"
+     },
+     {
+      "type": "2",
+      "value": "11:2"
+     },
+     {
+      "type": "3",
+      "value": "5:5"
+     }
+    ],
+    "slug": "25-12-2026-vladyslav-stukalov-serhii-solovko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y39mp9be123zroj": {
+   "sport": "ice-hockey",
+   "league": "Олимпбет МХЛ",
+   "teams": "Толпар - Динамо-Шинник",
+   "first_seen": "2026-12-25T14:23:42Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T14:23:42Z",
+     "score": "1:0",
+     "sets": [
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mp9be123zroj",
+    "match_date": "2026-12-25T13:30:00.000000Z",
+    "teams": [
+     {
+      "id": "79779",
+      "slug": "tolpar-ufa-2",
+      "name": "Толпар",
+      "short_name": "Толпар",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/744/c83/8b68c592ef5d95a283924d9235f7753032.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "926415",
+      "slug": "dinamo-shinnik-bobruysk-u20",
+      "name": "Динамо-Шинник",
+      "short_name": "Динамо Шинник",
+      "country": {
+       "slug": "belarus",
+       "name": "Беларусь",
+       "name_gen_ru": "Беларуси",
+       "iso": "BLR",
+       "logo": "https://static.scores24.live/upload/country/origin/f57/c7d/dfe258ea9d2321e9063793e4982ec22b6e.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e13/40c/1f0c5437e5039011b9995ce1df97572e5c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "25-12-2026-tolpar-dinamo-shinnik-bobruysk-u20",
+    "sport_slug": "ice-hockey",
+    "league_slug": "russia-mhl",
+    "unique_tournament_name": "Олимпбет МХЛ",
+    "unique_tournament": {
+     "name": "Олимпбет МХЛ",
+     "short_name": "МХЛ",
+     "slug": "russia-mhl",
+     "logo": "https://static.scores24.live/static/bk/froala/611/91e/081f3f599ab91904ab7ca509f3817fdf0b.png",
+     "level": 3,
+     "isActual": true,
+     "country": {
+      "slug": "russia",
+      "name": "Россия",
+      "name_gen_ru": "России",
+      "iso": "RUS",
+      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+     }
+    },
+    "country": {
+     "slug": "russia",
+     "name": "Россия",
+     "name_gen_ru": "России",
+     "iso": "RUS",
+     "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 13,
+       "teamB": 7
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 13,
+       "teamB": 7
+      }
+     ]
+    }
+   }
+  },
+  "ts_ednm95bpe9xpryo": {
+   "sport": "ice-hockey",
+   "league": "Олимпбет ВХЛ",
+   "teams": "Челмет - СКА‑ВМФ",
+   "first_seen": "2026-12-25T14:23:42Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T14:23:42Z",
+     "score": "1:0",
+     "sets": [
+      "1:0",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm95bpe9xpryo",
+    "match_date": "2026-12-25T13:30:00.000000Z",
+    "teams": [
+     {
+      "id": "79807",
+      "slug": "chelmet-chelyabinsk",
+      "name": "Челмет",
+      "short_name": "Челмет",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/24b/b31/f50c61a51e322b9407e2f4de8c5ed4ec83.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "78181",
+      "slug": "ska-neva-saint-petersburg-2",
+      "name": "СКА‑ВМФ",
+      "short_name": "СКА ВМФ",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/242/d90/8cb462f7799a08e472280b211fdfd7d68d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "25-12-2026-chelmet-ska-neva",
+    "sport_slug": "ice-hockey",
+    "league_slug": "russia-vhl",
+    "unique_tournament_name": "Олимпбет ВХЛ",
+    "unique_tournament": {
+     "name": "Олимпбет ВХЛ",
+     "short_name": "ВХЛ",
+     "slug": "russia-vhl",
+     "logo": "https://static.scores24.live/static/bk/froala/638/aff/0afd3847df09ad49eed355a720ef3ca1e6.webp",
+     "level": 2,
+     "isActual": true,
+     "country": {
+      "slug": "russia",
+      "name": "Россия",
+      "name_gen_ru": "России",
+      "iso": "RUS",
+      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+     }
+    },
+    "country": {
+     "slug": "russia",
+     "name": "Россия",
+     "name_gen_ru": "России",
+     "iso": "RUS",
+     "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+    },
+    "status": {
+     "code": 2,
+     "name": "2-ой период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "1020",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 9,
+       "teamB": 14
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 9,
+       "teamB": 14
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -227906,14 +228466,14 @@
  },
  "stats": {
   "alive": 15,
-  "dead": 2546,
+  "dead": 2556,
   "other": 100,
   "fulfilled": 40,
-  "late": 383,
+  "late": 384,
   "ghost": 134,
   "verify_ok": 0,
   "verify_fail": 99,
-  "cycles": 334,
+  "cycles": 335,
   "broken": 8,
   "tennis_dead": 0
  },
