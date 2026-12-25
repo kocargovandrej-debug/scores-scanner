@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798218010
+  "last": 1798220018
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -230100,140 +230100,6 @@
     }
    }
   },
-  "ts_pxwrx0b0v1evryk": {
-   "sport": "ice-hockey",
-   "league": "Олимпбет ВХЛ",
-   "teams": "Дизель - Рязань-ВДВ",
-   "first_seen": "2026-12-25T16:22:28Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-25T16:22:28Z",
-     "score": "1:1",
-     "sets": [
-      "1:1"
-     ],
-     "live": true
-    },
-    {
-     "ts": "2026-12-25T17:00:10Z",
-     "score": "2:1",
-     "sets": [
-      "1:1",
-      "1:0"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ts_pxwrx0b0v1evryk",
-    "match_date": "2026-12-25T16:00:00.000000Z",
-    "teams": [
-     {
-      "id": "78169",
-      "slug": "dizel-penza",
-      "name": "Дизель",
-      "short_name": "Дизель",
-      "country": {
-       "slug": "russia",
-       "name": "Россия",
-       "name_gen_ru": "России",
-       "iso": "RUS",
-       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/f50/24d/27d47b3b57f7db63ba80267615e70e25f8.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "78177",
-      "slug": "hk-ryazan-2",
-      "name": "Рязань-ВДВ",
-      "short_name": "Рязань",
-      "country": {
-       "slug": "russia",
-       "name": "Россия",
-       "name_gen_ru": "России",
-       "iso": "RUS",
-       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/735/5a8/2d50353473af84bcf0e918855b90dfde1c.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "2:1",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "1:1"
-     },
-     {
-      "type": "2",
-      "value": "1:0"
-     },
-     {
-      "type": "FT",
-      "value": "2:1"
-     }
-    ],
-    "slug": "25-12-2026-dizel-ryazan",
-    "sport_slug": "ice-hockey",
-    "league_slug": "russia-vhl",
-    "unique_tournament_name": "Олимпбет ВХЛ",
-    "unique_tournament": {
-     "name": "Олимпбет ВХЛ",
-     "short_name": "ВХЛ",
-     "slug": "russia-vhl",
-     "logo": "https://static.scores24.live/static/bk/froala/638/aff/0afd3847df09ad49eed355a720ef3ca1e6.webp",
-     "level": 2,
-     "isActual": true,
-     "country": {
-      "slug": "russia",
-      "name": "Россия",
-      "name_gen_ru": "России",
-      "iso": "RUS",
-      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
-     }
-    },
-    "country": {
-     "slug": "russia",
-     "name": "Россия",
-     "name_gen_ru": "России",
-     "iso": "RUS",
-     "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
-    },
-    "status": {
-     "code": 2,
-     "name": "2-ой период"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": "900",
-    "has_trends": true,
-    "has_prediction": true,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [
-      {
-       "type": "shots_on_target",
-       "teamA": 14,
-       "teamB": 13
-      }
-     ],
-     "set1": [
-      {
-       "type": "shots_on_target",
-       "teamA": 10,
-       "teamB": 11
-      }
-     ]
-    }
-   }
-  },
   "ts_zp5rzybd174gq82": {
    "sport": "ice-hockey",
    "league": "Олимпбет ВХЛ",
@@ -231087,6 +230953,638 @@
      ]
     }
    }
+  },
+  "ts_6ypq3jtp9n91rd7": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Ян Дзида - Ондрей Парил",
+   "first_seen": "2026-12-25T17:33:38Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T17:33:38Z",
+     "score": "0:1",
+     "sets": [
+      "7:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3jtp9n91rd7",
+    "match_date": "2026-12-25T17:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_pxwrxetkp2oqyk0",
+      "slug": "dzida-jan",
+      "name": "Ян Дзида",
+      "short_name": "Дзида",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l7oqd0tp73om510",
+      "slug": "paril-ondrej",
+      "name": "Ондрей Парил",
+      "short_name": "Парил",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "25-12-2026-dzida-jan-paril-ondrej",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_n54qlgtw0z67rvy": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Франтишек Бриза - Томас Нохейл",
+   "first_seen": "2026-12-25T17:33:38Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T17:33:38Z",
+     "score": "0:1",
+     "sets": [
+      "4:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54qlgtw0z67rvy",
+    "match_date": "2026-12-25T17:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_807181",
+      "slug": "frantisek-briza",
+      "name": "Франтишек Бриза",
+      "short_name": "Бриза",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "922367",
+      "slug": "tomas-nohejl-2",
+      "name": "Томас Нохейл",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "4:11"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "25-12-2026-frantisek-briza-tomas-nohejl-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13648832": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Александр Духовенко - Евгений Криворотко",
+   "first_seen": "2026-12-25T17:33:38Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T17:33:38Z",
+     "score": "0:1",
+     "sets": [
+      "9:11",
+      "3:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13648832",
+    "match_date": "2026-12-25T17:25:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_329031",
+      "slug": "oleksandr-dukhovenko",
+      "name": "Александр Духовенко",
+      "short_name": "Духовенко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_387004",
+      "slug": "yevhenii-kryvorotko",
+      "name": "Евгений Криворотко",
+      "country": {
+       "name": "ua"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "3:8"
+     }
+    ],
+    "slug": "25-12-2026-oleksandr-dukhovenko-yevhenii-kryvorotko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13649036": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Серхии Прус - Александр Сидорчук",
+   "first_seen": "2026-12-25T17:33:38Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T17:33:38Z",
+     "score": "0:1",
+     "sets": [
+      "3:11",
+      "7:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13649036",
+    "match_date": "2026-12-25T17:25:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_377084",
+      "slug": "serhii-prus",
+      "name": "Серхии Прус",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1235155",
+      "slug": "oleksandr-sydorchuk",
+      "name": "Александр Сидорчук",
+      "short_name": "Сидорчук",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "3:11"
+     },
+     {
+      "type": "2",
+      "value": "7:7"
+     }
+    ],
+    "slug": "25-12-2026-serhii-prus-oleksandr-sydorchuk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13649056": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Дмитро Кунчуров - Serhii Solovko",
+   "first_seen": "2026-12-25T17:33:38Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T17:33:38Z",
+     "score": "1:2",
+     "sets": [
+      "13:11",
+      "4:11",
+      "2:11",
+      "8:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13649056",
+    "match_date": "2026-12-25T17:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_324012",
+      "slug": "dmytro-kunchurov",
+      "name": "Дмитро Кунчуров",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1351602",
+      "slug": "serhii-solovko",
+      "name": "Serhii Solovko",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "13:11"
+     },
+     {
+      "type": "2",
+      "value": "4:11"
+     },
+     {
+      "type": "3",
+      "value": "2:11"
+     },
+     {
+      "type": "4",
+      "value": "8:4"
+     }
+    ],
+    "slug": "25-12-2026-dmytro-kunchurov-serhii-solovko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_dn1m1vtgjp57moe": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Радек Седлачек - Радек Бенеш",
+   "first_seen": "2026-12-25T17:33:38Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T17:33:38Z",
+     "score": "2:2",
+     "sets": [
+      "10:12",
+      "11:7",
+      "10:12",
+      "12:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dn1m1vtgjp57moe",
+    "match_date": "2026-12-25T17:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_6ypq3jtj654rd7o",
+      "slug": "sedlacek-radek",
+      "name": "Радек Седлачек",
+      "short_name": "Седлачек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_y0or53t2xlnmwzv",
+      "slug": "benes-radek",
+      "name": "Радек Бенеш",
+      "short_name": "Бенеш",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "10:12"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     },
+     {
+      "type": "3",
+      "value": "10:12"
+     },
+     {
+      "type": "4",
+      "value": "12:10"
+     },
+     {
+      "type": "FT",
+      "value": "2:2"
+     }
+    ],
+    "slug": "25-12-2026-radek-sedlacek-radek-benes",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -231260,14 +231758,14 @@
  },
  "stats": {
   "alive": 15,
-  "dead": 2576,
+  "dead": 2579,
   "other": 100,
   "fulfilled": 41,
   "late": 396,
-  "ghost": 136,
+  "ghost": 138,
   "verify_ok": 0,
   "verify_fail": 99,
-  "cycles": 339,
+  "cycles": 340,
   "broken": 9,
   "tennis_dead": 0
  },
