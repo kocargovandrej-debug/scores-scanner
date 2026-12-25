@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798208622
+  "last": 1798210978
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -228293,6 +228293,337 @@
      ]
     }
    }
+  },
+  "ts_318q6wb3kywkmo9": {
+   "sport": "ice-hockey",
+   "league": "Чемпионат Казахстана",
+   "teams": "Алматы - Арлан Кокшетау",
+   "first_seen": "2026-12-25T15:02:58Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T15:02:58Z",
+     "score": "2:0",
+     "sets": [
+      "2:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6wb3kywkmo9",
+    "match_date": "2026-12-25T14:30:00.000000Z",
+    "teams": [
+     {
+      "id": "388878",
+      "slug": "hc-almaty-2",
+      "name": "Алматы",
+      "short_name": "Алматы",
+      "country": {
+       "slug": "kazakhstan",
+       "name": "Казахстан",
+       "name_gen_ru": "Казахстана",
+       "iso": "KAZ",
+       "logo": "https://static.scores24.live/upload/country/origin/a0e/831/47ed3a24f010600f002ad00d84543cd6ee.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9b7/5fc/df86b1272d5d44f9c332e9da81b6c68533.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "364208",
+      "slug": "hk-arlan-kokschetau-2",
+      "name": "Арлан Кокшетау",
+      "short_name": "Арлан",
+      "country": {
+       "slug": "kazakhstan",
+       "name": "Казахстан",
+       "name_gen_ru": "Казахстана",
+       "iso": "KAZ",
+       "logo": "https://static.scores24.live/upload/country/origin/a0e/831/47ed3a24f010600f002ad00d84543cd6ee.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9d3/291/ab816d1af58f6dc5da597250eb4d900570.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:0"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "25-12-2026-hc-almaty-arlan-kokschetau",
+    "sport_slug": "ice-hockey",
+    "league_slug": "vysshaya-league-2",
+    "unique_tournament_name": "Чемпионат Казахстана",
+    "unique_tournament": {
+     "name": "Чемпионат Казахстана",
+     "short_name": "Высшая лига",
+     "slug": "vysshaya-league-2",
+     "logo": "https://static.scores24.live/static/bk/froala/e44/59b/226f57f4e9390cd0ccb1d284e5f1351503.webp",
+     "isActual": false,
+     "country": {
+      "slug": "kazakhstan",
+      "name": "Казахстан",
+      "name_gen_ru": "Казахстана",
+      "iso": "KAZ"
+     }
+    },
+    "country": {
+     "slug": "kazakhstan",
+     "name": "Казахстан",
+     "name_gen_ru": "Казахстана",
+     "iso": "KAZ"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13648775": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Павел Плакущий - Олег Гаврилюк",
+   "first_seen": "2026-12-25T15:02:58Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T15:02:58Z",
+     "score": "0:1",
+     "sets": [
+      "8:11",
+      "11:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13648775",
+    "match_date": "2026-12-25T14:55:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_734390",
+      "slug": "pavel-plakushchyi",
+      "name": "Павел Плакущий",
+      "short_name": "Плакущий",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "688677",
+      "slug": "oleg-gavrilyuk",
+      "name": "Олег Гаврилюк",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     }
+    ],
+    "slug": "25-12-2026-pavel-plakushchyi-oleg-gavryshko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_318q6xt3e69vqo9": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Далибор Велки мл. - Радек Бенеш",
+   "first_seen": "2026-12-25T15:02:58Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T15:02:58Z",
+     "score": "2:2",
+     "sets": [
+      "8:11",
+      "11:4",
+      "8:11",
+      "11:6",
+      "2:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6xt3e69vqo9",
+    "match_date": "2026-12-25T14:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_688190",
+      "slug": "dalibor-velky-jnr",
+      "name": "Далибор Велки мл.",
+      "short_name": "Велки",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_y0or53t2xlnmwzv",
+      "slug": "benes-radek",
+      "name": "Радек Бенеш",
+      "short_name": "Бенеш",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "11:4"
+     },
+     {
+      "type": "3",
+      "value": "8:11"
+     },
+     {
+      "type": "4",
+      "value": "11:6"
+     },
+     {
+      "type": "5",
+      "value": "2:3"
+     },
+     {
+      "type": "FT",
+      "value": "2:2"
+     }
+    ],
+    "slug": "25-12-2026-dalibor-velky-junior-radek-benes",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -228466,14 +228797,14 @@
  },
  "stats": {
   "alive": 15,
-  "dead": 2556,
+  "dead": 2572,
   "other": 100,
   "fulfilled": 40,
-  "late": 384,
+  "late": 385,
   "ghost": 134,
   "verify_ok": 0,
   "verify_fail": 99,
-  "cycles": 335,
+  "cycles": 336,
   "broken": 8,
   "tennis_dead": 0
  },
