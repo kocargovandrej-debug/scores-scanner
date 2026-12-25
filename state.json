@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798239316
+  "last": 1798240989
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -234725,107 +234725,326 @@
     }
    }
   },
-  "ts_965mk0t0vke0q1g": {
-   "sport": "table-tennis",
-   "league": "Кубок TT",
-   "teams": "Любомир Вана - Давид Гонс",
-   "first_seen": "2026-12-25T22:55:16Z",
+  "ts_pxwrx5tx4eg6qyk": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Лос-Анджелес Лейкерс - Филадельфия Севенти Сиксерс",
+   "first_seen": "2026-12-25T23:23:09Z",
    "snapshots": [
     {
-     "ts": "2026-12-25T22:55:16Z",
-     "score": "0:1",
+     "ts": "2026-12-25T23:23:09Z",
+     "score": "61:63",
      "sets": [
-      "4:11",
-      "2:1"
+      "39:26",
+      "22:37"
      ],
      "live": true
     }
    ],
    "last": {
-    "id": "ts_965mk0t0vke0q1g",
-    "match_date": "2026-12-25T22:50:00.000000Z",
+    "id": "ts_pxwrx5tx4eg6qyk",
+    "match_date": "2026-12-25T22:00:00.000000Z",
     "teams": [
      {
-      "id": "ba_793383",
-      "slug": "lubomir-vana",
-      "name": "Любомир Вана",
-      "short_name": "Вана",
+      "id": "3427",
+      "slug": "los-angeles-lakers",
+      "name": "Лос-Анджелес Лейкерс",
+      "short_name": "Лейкерс",
       "country": {
-       "slug": "czech-republic",
-       "name": "Чехия",
-       "name_gen_ru": "Чехии",
-       "iso": "CZE",
-       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
       },
+      "logo": "https://static.scores24.live/upload/team/origin/295/e3d/efa11e3298a4ade83fc52ff08674b39933.png",
       "temporarily_qualified": false,
       "national_team": false,
       "gender": "M"
      },
      {
-      "id": "ts_ednm97tkklxwqyo",
-      "slug": "hons-david",
-      "name": "Давид Гонс",
-      "short_name": "Hons, David",
+      "id": "3420",
+      "slug": "philadelphia-76ers",
+      "name": "Филадельфия Севенти Сиксерс",
+      "short_name": "Филадельфия",
       "country": {
-       "slug": "czech-republic",
-       "name": "Чехия",
-       "name_gen_ru": "Чехии",
-       "iso": "CZE",
-       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
       },
+      "logo": "https://static.scores24.live/upload/team/origin/f8c/45f/1760180f3827bb2eb28350dfa2c5b6a4a0.png",
       "temporarily_qualified": false,
       "national_team": false,
       "gender": "M"
      }
     ],
-    "result_score": "0:1",
+    "result_score": "61:63",
     "result_scores": [
      {
       "type": "1",
-      "value": "4:11"
+      "value": "39:26"
      },
      {
       "type": "2",
-      "value": "2:1"
+      "value": "22:37"
      },
      {
       "type": "FT",
-      "value": "0:1"
+      "value": "61:63"
      }
     ],
-    "slug": "25-12-2026-lubomir-vana-david-hons",
-    "sport_slug": "table-tennis",
-    "league_slug": "international-tt-cup",
-    "unique_tournament_name": "Кубок TT",
+    "slug": "25-12-2026-los-angeles-lakers-philadelphia-76ers",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
     "unique_tournament": {
-     "name": "Кубок TT",
-     "short_name": "TT Cup",
-     "slug": "international-tt-cup",
-     "sport_slug": "table-tennis",
-     "isActual": false,
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
      "country": {
-      "slug": "czech-republic",
-      "name": "Чехия",
-      "iso": "CZE"
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
      }
     },
     "country": {
-     "slug": "czech-republic",
-     "name": "Чехия",
-     "iso": "CZE",
-     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
     },
     "status": {
-     "code": 9,
-     "name": "2-ой сет"
+     "code": 30,
+     "name": "Перерыв"
     },
     "is_live": true,
+    "is_finished": false,
+    "minute": "720",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 18,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ba_13648966": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Вэйлнтин Лобас - Александр Гомилко",
+   "first_seen": "2026-12-25T23:23:09Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T23:23:09Z",
+     "score": "1:2",
+     "sets": [
+      "11:8",
+      "5:11",
+      "8:11",
+      "9:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13648966",
+    "match_date": "2026-12-25T23:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_387101",
+      "slug": "valentyn-lobas",
+      "name": "Вэйлнтин Лобас",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_339326",
+      "slug": "oleksandr-gomilko-3",
+      "name": "Александр Гомилко",
+      "short_name": "Гомилко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "5:11"
+     },
+     {
+      "type": "3",
+      "value": "8:11"
+     },
+     {
+      "type": "4",
+      "value": "9:3"
+     }
+    ],
+    "slug": "25-12-2026-valentyn-lobas-oleksandr-gomilko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13648853": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Орест Хура - Денис Пестерников",
+   "first_seen": "2026-12-25T23:23:09Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T23:23:09Z",
+     "score": "1:3",
+     "sets": [],
+     "live": false
+    }
+   ],
+   "last": {
+    "id": "ba_13648853",
+    "match_date": "2026-12-25T22:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_807874",
+      "slug": "orest-hura",
+      "name": "Орест Хура",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_330959",
+      "slug": "denys-pesternikov-4",
+      "name": "Денис Пестерников",
+      "short_name": "Пестерников",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:3",
+    "result_scores": [],
+    "slug": "25-12-2026-orest-hura-denys-pesternikov",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 0,
+     "name": "не_начался"
+    },
+    "is_live": false,
     "is_finished": false,
     "minute": null,
     "has_trends": false,
     "has_prediction": false,
     "expected_prediction": false,
-    "serving": "home",
     "lang_slug": "ru",
     "batting_team": null,
     "statistic": {
@@ -235006,14 +235225,14 @@
  },
  "stats": {
   "alive": 15,
-  "dead": 2592,
+  "dead": 2598,
   "other": 100,
   "fulfilled": 41,
   "late": 396,
   "ghost": 139,
   "verify_ok": 0,
   "verify_fail": 99,
-  "cycles": 349,
+  "cycles": 350,
   "broken": 9,
   "tennis_dead": 0
  },
