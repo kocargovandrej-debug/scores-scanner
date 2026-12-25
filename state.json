@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798215748
+  "last": 1798218010
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -230113,6 +230113,15 @@
       "1:1"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-25T17:00:10Z",
+     "score": "2:1",
+     "sets": [
+      "1:1",
+      "1:0"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -230154,15 +230163,19 @@
       "gender": "M"
      }
     ],
-    "result_score": "1:1",
+    "result_score": "2:1",
     "result_scores": [
      {
       "type": "1",
       "value": "1:1"
      },
      {
+      "type": "2",
+      "value": "1:0"
+     },
+     {
       "type": "FT",
-      "value": "1:1"
+      "value": "2:1"
      }
     ],
     "slug": "25-12-2026-dizel-ryazan",
@@ -230192,12 +230205,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
     },
     "status": {
-     "code": 1,
-     "name": "1-ый период"
+     "code": 2,
+     "name": "2-ой период"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "480",
+    "minute": "900",
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": false,
@@ -230207,15 +230220,15 @@
      "total": [
       {
        "type": "shots_on_target",
-       "teamA": 5,
-       "teamB": 6
+       "teamA": 14,
+       "teamB": 13
       }
      ],
      "set1": [
       {
        "type": "shots_on_target",
-       "teamA": 5,
-       "teamB": 6
+       "teamA": 10,
+       "teamB": 11
       }
      ]
     }
@@ -230342,6 +230355,734 @@
        "type": "shots_on_target",
        "teamA": 8,
        "teamB": 14
+      }
+     ]
+    }
+   }
+  },
+  "ts_y39mp9be95wnroj": {
+   "sport": "ice-hockey",
+   "league": "Олимпбет ВХЛ",
+   "teams": "Буран - Калуга",
+   "first_seen": "2026-12-25T17:00:10Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T17:00:10Z",
+     "score": "0:1",
+     "sets": [
+      "0:0",
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mp9be95wnroj",
+    "match_date": "2026-12-25T16:00:00.000000Z",
+    "teams": [
+     {
+      "id": "79815",
+      "slug": "buran-voronezh",
+      "name": "Буран",
+      "short_name": "Буран",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c12/a64/7356d06bb3c2a6a217aa518613184f06cc.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_318q6wbojvgvmo9",
+      "slug": "hc-kaluga",
+      "name": "Калуга",
+      "short_name": "Калуга",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/747/54c/9c5598a4c3953507ecae759a7c142c5f45.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:0"
+     },
+     {
+      "type": "2",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "25-12-2026-buran-hc-kaluga",
+    "sport_slug": "ice-hockey",
+    "league_slug": "russia-vhl",
+    "unique_tournament_name": "Олимпбет ВХЛ",
+    "unique_tournament": {
+     "name": "Олимпбет ВХЛ",
+     "short_name": "ВХЛ",
+     "slug": "russia-vhl",
+     "logo": "https://static.scores24.live/static/bk/froala/638/aff/0afd3847df09ad49eed355a720ef3ca1e6.webp",
+     "level": 2,
+     "isActual": true,
+     "country": {
+      "slug": "russia",
+      "name": "Россия",
+      "name_gen_ru": "России",
+      "iso": "RUS",
+      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+     }
+    },
+    "country": {
+     "slug": "russia",
+     "name": "Россия",
+     "name_gen_ru": "России",
+     "iso": "RUS",
+     "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+    },
+    "status": {
+     "code": 2,
+     "name": "2-ой период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "780",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 17,
+       "teamB": 18
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 15,
+       "teamB": 13
+      }
+     ]
+    }
+   }
+  },
+  "ts_y39mpptel0x9moj": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Далибор Велки мл. - Жан Скврна",
+   "first_seen": "2026-12-25T17:00:10Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T17:00:10Z",
+     "score": "1:2",
+     "sets": [
+      "6:11",
+      "11:9",
+      "10:12",
+      "8:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mpptel0x9moj",
+    "match_date": "2026-12-25T16:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_688190",
+      "slug": "dalibor-velky-jnr",
+      "name": "Далибор Велки мл.",
+      "short_name": "Велки",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "934463",
+      "slug": "jan-skvrna",
+      "name": "Жан Скврна",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:11"
+     },
+     {
+      "type": "2",
+      "value": "11:9"
+     },
+     {
+      "type": "3",
+      "value": "10:12"
+     },
+     {
+      "type": "4",
+      "value": "8:9"
+     },
+     {
+      "type": "FT",
+      "value": "1:2"
+     }
+    ],
+    "slug": "25-12-2026-dalibor-velky-junior-jan-skvrna",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13648729": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Сергей Скаченко - Роман Гноевой",
+   "first_seen": "2026-12-25T17:00:10Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T17:00:10Z",
+     "score": "1:2",
+     "sets": [
+      "11:8",
+      "13:15",
+      "10:12",
+      "11:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13648729",
+    "match_date": "2026-12-25T16:35:00.000000Z",
+    "teams": [
+     {
+      "id": "691445",
+      "slug": "serhii-skachenko",
+      "name": "Сергей Скаченко",
+      "short_name": "Скаченко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_336698",
+      "slug": "roman-gnoevoy",
+      "name": "Роман Гноевой",
+      "short_name": "Гноевой",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "13:15"
+     },
+     {
+      "type": "3",
+      "value": "10:12"
+     },
+     {
+      "type": "4",
+      "value": "11:8"
+     }
+    ],
+    "slug": "25-12-2026-serhii-skachenko-roman-gnoevoy",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_k82re8t0k1jgrep": {
+   "sport": "basketball",
+   "league": "Суперлига",
+   "teams": "Бахчешехир Окуллари - Трабзонспор",
+   "first_seen": "2026-12-25T17:00:10Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T17:00:10Z",
+     "score": "63:39",
+     "sets": [
+      "26:20",
+      "37:17",
+      "0:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_k82re8t0k1jgrep",
+    "match_date": "2026-12-25T16:00:00.000000Z",
+    "teams": [
+     {
+      "id": "370520",
+      "slug": "bahcesehir-okullari",
+      "name": "Бахчешехир Окуллари",
+      "short_name": "Бахчешехир",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a35/eeb/1f5f0852123ef4568024dfcd4d59c645db.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "45022",
+      "slug": "trabzonspor-medical-park",
+      "name": "Трабзонспор",
+      "short_name": "Трабзонспор",
+      "country": {
+       "slug": "turkey",
+       "name": "Турция",
+       "name_gen_ru": "Турции",
+       "iso": "TUR",
+       "logo": "https://static.scores24.live/upload/country/origin/124/31c/ad073acb732f71f8ec8c531dd3fd4e7e4e.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ce1/f58/aae7f6d0c657f8cb420df8f6d7339061ef.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "63:39",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "26:20"
+     },
+     {
+      "type": "2",
+      "value": "37:17"
+     },
+     {
+      "type": "3",
+      "value": "0:2"
+     },
+     {
+      "type": "FT",
+      "value": "63:39"
+     }
+    ],
+    "slug": "25-12-2026-bahcesehir-okullari-trabzonspor-medical-park",
+    "sport_slug": "basketball",
+    "league_slug": "turkey-tbsl",
+    "unique_tournament_name": "Суперлига",
+    "unique_tournament": {
+     "name": "Суперлига",
+     "short_name": "Суперлига",
+     "slug": "turkey-tbsl",
+     "logo": "https://static.scores24.live/static/bk/froala/361/4d8/8971ad3e9f1cdab38939db6f37b4d172e2.webp",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "turkey",
+      "name": "Турция",
+      "name_gen_ru": "Турции",
+      "iso": "TUR",
+      "logo": "https://static.scores24.live/upload/country/origin/124/31c/ad073acb732f71f8ec8c531dd3fd4e7e4e.png"
+     }
+    },
+    "country": {
+     "slug": "turkey",
+     "name": "Турция",
+     "name_gen_ru": "Турции",
+     "iso": "TUR",
+     "logo": "https://static.scores24.live/upload/country/origin/124/31c/ad073acb732f71f8ec8c531dd3fd4e7e4e.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "08:38",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 3,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ba_13648999": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Серхии Чухаи - Андрей Лущик",
+   "first_seen": "2026-12-25T17:00:10Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T17:00:10Z",
+     "score": "2:2",
+     "sets": [
+      "13:11",
+      "9:11",
+      "10:12",
+      "11:8",
+      "11:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13648999",
+    "match_date": "2026-12-25T16:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_701777",
+      "slug": "serhii-chuhai",
+      "name": "Серхии Чухаи",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_663821",
+      "slug": "andrii-lushchyk-4",
+      "name": "Андрей Лущик",
+      "short_name": "Лущик",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "13:11"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "10:12"
+     },
+     {
+      "type": "4",
+      "value": "11:8"
+     },
+     {
+      "type": "5",
+      "value": "11:7"
+     }
+    ],
+    "slug": "25-12-2026-serhii-chuhai-andrii-lushchyk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y0or5xb5kl7dmwz": {
+   "sport": "ice-hockey",
+   "league": "КХЛ",
+   "teams": "Нефтехимик - Ак Барс",
+   "first_seen": "2026-12-25T17:00:10Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T17:00:10Z",
+     "score": "0:2",
+     "sets": [
+      "0:2",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or5xb5kl7dmwz",
+    "match_date": "2026-12-25T16:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3951",
+      "slug": "neftekhimik-nizhnekamsk",
+      "name": "Нефтехимик",
+      "short_name": "Нефтехимик",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/efb/dda/794d0b6e5bf9e5e4a02f71c769e6f9df82.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3947",
+      "slug": "ak-bars-kazan",
+      "name": "Ак Барс",
+      "short_name": "Ак Барс",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/2d6/252/7bb8ed4098e07d25fdf30509beb59db7b1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:2"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "0:2"
+     }
+    ],
+    "slug": "25-12-2026-neftekhimik-nizhnekamsk-ak-bars-kazan",
+    "sport_slug": "ice-hockey",
+    "league_slug": "russia-khl",
+    "unique_tournament_name": "КХЛ",
+    "unique_tournament": {
+     "name": "КХЛ",
+     "short_name": "КХЛ",
+     "slug": "russia-khl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/38f/8be/c990c54c92189e34541dcf903b5f6d8e7d.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "russia",
+      "name": "Россия",
+      "name_gen_ru": "России",
+      "iso": "RUS",
+      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+     }
+    },
+    "country": {
+     "slug": "russia",
+     "name": "Россия",
+     "name_gen_ru": "России",
+     "iso": "RUS",
+     "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+    },
+    "status": {
+     "code": 2,
+     "name": "2-ой период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "1028",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 4,
+       "teamB": 13
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 4,
+       "teamB": 12
       }
      ]
     }
@@ -230522,11 +231263,11 @@
   "dead": 2576,
   "other": 100,
   "fulfilled": 41,
-  "late": 387,
-  "ghost": 135,
+  "late": 396,
+  "ghost": 136,
   "verify_ok": 0,
   "verify_fail": 99,
-  "cycles": 338,
+  "cycles": 339,
   "broken": 9,
   "tennis_dead": 0
  },
