@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798240989
+  "last": 1798242775
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -234739,6 +234739,16 @@
       "22:37"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-25T23:52:55Z",
+     "score": "79:72",
+     "sets": [
+      "39:26",
+      "22:37",
+      "18:9"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -234780,7 +234790,7 @@
       "gender": "M"
      }
     ],
-    "result_score": "61:63",
+    "result_score": "79:72",
     "result_scores": [
      {
       "type": "1",
@@ -234791,8 +234801,12 @@
       "value": "22:37"
      },
      {
+      "type": "3",
+      "value": "18:9"
+     },
+     {
       "type": "FT",
-      "value": "61:63"
+      "value": "79:72"
      }
     ],
     "slug": "25-12-2026-los-angeles-lakers-philadelphia-76ers",
@@ -234822,12 +234836,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
     },
     "status": {
-     "code": 30,
-     "name": "Перерыв"
+     "code": 15,
+     "name": "3-я четверть"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "720",
+    "minute": "06:38",
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": false,
@@ -234837,8 +234851,8 @@
      "total": [
       {
        "type": "fouls",
-       "teamA": 18,
-       "teamB": 9
+       "teamA": 20,
+       "teamB": 13
       }
      ],
      "set1": [
@@ -234848,118 +234862,6 @@
        "teamB": 5
       }
      ]
-    }
-   }
-  },
-  "ba_13648966": {
-   "sport": "table-tennis",
-   "league": "Сетка Кап",
-   "teams": "Вэйлнтин Лобас - Александр Гомилко",
-   "first_seen": "2026-12-25T23:23:09Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-25T23:23:09Z",
-     "score": "1:2",
-     "sets": [
-      "11:8",
-      "5:11",
-      "8:11",
-      "9:3"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ba_13648966",
-    "match_date": "2026-12-25T23:05:00.000000Z",
-    "teams": [
-     {
-      "id": "ba_387101",
-      "slug": "valentyn-lobas",
-      "name": "Вэйлнтин Лобас",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "ba_339326",
-      "slug": "oleksandr-gomilko-3",
-      "name": "Александр Гомилко",
-      "short_name": "Гомилко",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "1:2",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "11:8"
-     },
-     {
-      "type": "2",
-      "value": "5:11"
-     },
-     {
-      "type": "3",
-      "value": "8:11"
-     },
-     {
-      "type": "4",
-      "value": "9:3"
-     }
-    ],
-    "slug": "25-12-2026-valentyn-lobas-oleksandr-gomilko",
-    "sport_slug": "table-tennis",
-    "league_slug": "setka-cup-0",
-    "unique_tournament_name": "Сетка Кап",
-    "unique_tournament": {
-     "name": "Сетка Кап",
-     "short_name": "",
-     "slug": "setka-cup-0",
-     "sport_slug": "table-tennis",
-     "country": {
-      "slug": "ukraine",
-      "name": "Украина",
-      "iso": "UKR"
-     }
-    },
-    "country": {
-     "slug": "ukraine",
-     "name": "Украина",
-     "iso": "UKR",
-     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-    },
-    "status": {
-     "code": 11,
-     "name": "4-ый сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
-     "set1": []
     }
    }
   },
@@ -235045,6 +234947,123 @@
     "has_trends": false,
     "has_prediction": false,
     "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_k82reytjkgo4qep": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Война Даниэл - Maxim Truchlik",
+   "first_seen": "2026-12-25T23:52:55Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T23:52:55Z",
+     "score": "1:2",
+     "sets": [
+      "11:9",
+      "4:11",
+      "11:13",
+      "5:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_k82reytjkgo4qep",
+    "match_date": "2026-12-25T23:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_1l4rj0t74j8q7vx",
+      "slug": "vojna-daniel",
+      "name": "Война Даниэл",
+      "short_name": "Даниэл",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_n54qlgt2k31orvy",
+      "slug": "maxim-truchlik",
+      "name": "Maxim Truchlik",
+      "short_name": "M.Truchlik",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "4:11"
+     },
+     {
+      "type": "3",
+      "value": "11:13"
+     },
+     {
+      "type": "4",
+      "value": "5:7"
+     },
+     {
+      "type": "FT",
+      "value": "1:2"
+     }
+    ],
+    "slug": "25-12-2026-vojna-daniel-maxim-truchlik",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
     "lang_slug": "ru",
     "batting_team": null,
     "statistic": {
@@ -235232,7 +235251,7 @@
   "ghost": 139,
   "verify_ok": 0,
   "verify_fail": 99,
-  "cycles": 350,
+  "cycles": 351,
   "broken": 9,
   "tennis_dead": 0
  },
