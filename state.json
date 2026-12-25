@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798224544
+  "last": 1798227018
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -232683,6 +232683,117 @@
      "set1": []
     }
    }
+  },
+  "ba_13648944": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Serhii Solovko - Pavlo Bohdan",
+   "first_seen": "2026-12-25T19:30:18Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-25T19:30:18Z",
+     "score": "1:2",
+     "sets": [
+      "5:11",
+      "11:7",
+      "7:11",
+      "9:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13648944",
+    "match_date": "2026-12-25T19:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1351602",
+      "slug": "serhii-solovko",
+      "name": "Serhii Solovko",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1349276",
+      "slug": "pavlo-bohdan",
+      "name": "Pavlo Bohdan",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "5:11"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     },
+     {
+      "type": "3",
+      "value": "7:11"
+     },
+     {
+      "type": "4",
+      "value": "9:11"
+     }
+    ],
+    "slug": "25-12-2026-serhii-solovko-pavlo-bohdan",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -232863,7 +232974,7 @@
   "ghost": 139,
   "verify_ok": 0,
   "verify_fail": 99,
-  "cycles": 342,
+  "cycles": 343,
   "broken": 9,
   "tennis_dead": 0
  },
