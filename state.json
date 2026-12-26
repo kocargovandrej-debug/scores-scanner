@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798248498
+  "last": 1798251278
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -234934,43 +234934,405 @@
     }
    }
   },
-  "ba_13648728": {
-   "sport": "table-tennis",
-   "league": "Сетка Кап",
-   "teams": "Максим Хоменко - Иван Фашчевскии",
-   "first_seen": "2026-12-26T01:28:18Z",
+  "ts_6ypq3kt79e0jmd7": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Миннесота Тимбервулвз - Оклахома-Сити Тандер",
+   "first_seen": "2026-12-26T02:14:38Z",
    "snapshots": [
     {
-     "ts": "2026-12-26T01:28:18Z",
-     "score": "1:1",
+     "ts": "2026-12-26T02:14:38Z",
+     "score": "56:52",
      "sets": [
-      "11:9",
-      "7:11",
-      "5:8"
+      "35:26",
+      "21:26"
      ],
      "live": true
     }
    ],
    "last": {
-    "id": "ba_13648728",
-    "match_date": "2026-12-26T01:15:00.000000Z",
+    "id": "ts_6ypq3kt79e0jmd7",
+    "match_date": "2026-12-26T01:00:00.000000Z",
     "teams": [
      {
-      "id": "ba_1048920",
-      "slug": "maksym-khomenko",
-      "name": "Максим Хоменко",
+      "id": "3426",
+      "slug": "minnesota-timberwolves",
+      "name": "Миннесота Тимбервулвз",
+      "short_name": "Миннесота",
       "country": {
-       "slug": "world",
-       "name": "Мир",
-       "iso": "WLD"
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
       },
+      "logo": "https://static.scores24.live/upload/team/origin/5cf/c05/4bf63d8e8978752085a67e518494de09f5.png",
       "temporarily_qualified": false,
-      "national_team": false
+      "national_team": false,
+      "gender": "M"
      },
      {
-      "id": "ba_328888",
-      "slug": "ivan-fashchevskyi",
-      "name": "Иван Фашчевскии",
+      "id": "3418",
+      "slug": "oklahoma-city-thunder",
+      "name": "Оклахома-Сити Тандер",
+      "short_name": "Оклахома",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/431/0e0/984c3fcd80a2b345c2362f969e2f3d4ed8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "56:52",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "35:26"
+     },
+     {
+      "type": "2",
+      "value": "21:26"
+     },
+     {
+      "type": "FT",
+      "value": "56:52"
+     }
+    ],
+    "slug": "26-12-2026-minnesota-timberwolves-oklahoma-city-thunder",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "12:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 7
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 2,
+       "teamB": 3
+      }
+     ]
+    }
+   }
+  },
+  "ts_pxwrxet043k5qyk": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Витек Дворак - Денис Хофман",
+   "first_seen": "2026-12-26T02:14:38Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T02:14:38Z",
+     "score": "1:1",
+     "sets": [
+      "10:12",
+      "11:9",
+      "8:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrxet043k5qyk",
+    "match_date": "2026-12-26T02:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_955815",
+      "slug": "vitek-dvorak",
+      "name": "Витек Дворак",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_600584",
+      "slug": "denis-hofman-2",
+      "name": "Денис Хофман",
+      "short_name": "Хофман",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "10:12"
+     },
+     {
+      "type": "2",
+      "value": "11:9"
+     },
+     {
+      "type": "3",
+      "value": "8:10"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "26-12-2026-vitek-dvorak-denis-hofman",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4wyrn0t53l1gm86": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Вацлав Долезал - Томас Андрле",
+   "first_seen": "2026-12-26T02:14:38Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T02:14:38Z",
+     "score": "2:1",
+     "sets": [
+      "11:8",
+      "11:8",
+      "8:11",
+      "2:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn0t53l1gm86",
+    "match_date": "2026-12-26T02:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_4jwq2ot449dpr0v",
+      "slug": "dolezal-vaclav",
+      "name": "Вацлав Долезал",
+      "short_name": "Dolezal, Vaclav",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l7oqd0t9vl5m510",
+      "slug": "tomas-andrle-3",
+      "name": "Томас Андрле",
+      "short_name": "Андрле",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     },
+     {
+      "type": "3",
+      "value": "8:11"
+     },
+     {
+      "type": "4",
+      "value": "2:0"
+     },
+     {
+      "type": "FT",
+      "value": "2:1"
+     }
+    ],
+    "slug": "26-12-2026-vaclav-dolezal-tomas-andrle",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13648963": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Роман Черевко - Иевхен Маско",
+   "first_seen": "2026-12-26T02:14:38Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T02:14:38Z",
+     "score": "1:2",
+     "sets": [
+      "8:11",
+      "11:8",
+      "10:12",
+      "9:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13648963",
+    "match_date": "2026-12-26T01:55:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_324248",
+      "slug": "roman-cherevko-3",
+      "name": "Роман Черевко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_338246",
+      "slug": "yevhen-masko-3",
+      "name": "Иевхен Маско",
       "country": {
        "slug": "ukraine",
        "name": "Украина",
@@ -234983,22 +235345,26 @@
       "gender": "M"
      }
     ],
-    "result_score": "1:1",
+    "result_score": "1:2",
     "result_scores": [
      {
       "type": "1",
-      "value": "11:9"
+      "value": "8:11"
      },
      {
       "type": "2",
-      "value": "7:11"
+      "value": "11:8"
      },
      {
       "type": "3",
-      "value": "5:8"
+      "value": "10:12"
+     },
+     {
+      "type": "4",
+      "value": "9:9"
      }
     ],
-    "slug": "26-12-2026-maksym-khomenko-ivan-fashchevskyi",
+    "slug": "26-12-2026-roman-cherevko-yevhen-masko",
     "sport_slug": "table-tennis",
     "league_slug": "setka-cup-0",
     "unique_tournament_name": "Сетка Кап",
@@ -235020,8 +235386,8 @@
      "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
     },
     "status": {
-     "code": 10,
-     "name": "3-ий сет"
+     "code": 11,
+     "name": "4-ый сет"
     },
     "is_live": true,
     "is_finished": false,
@@ -235209,14 +235575,14 @@
  },
  "stats": {
   "alive": 15,
-  "dead": 2599,
+  "dead": 2603,
   "other": 100,
   "fulfilled": 41,
   "late": 396,
   "ghost": 139,
   "verify_ok": 0,
   "verify_fail": 99,
-  "cycles": 353,
+  "cycles": 354,
   "broken": 9,
   "tennis_dead": 0
  },
