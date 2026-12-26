@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798296534
+  "last": 1798298219
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -249536,6 +249536,565 @@
      "set1": []
     }
    }
+  },
+  "ts_4jwq2lbwdd1dr0v": {
+   "sport": "ice-hockey",
+   "league": "Финская высшая лига",
+   "teams": "Киекко-Эспоо - Пеликанс Лахти",
+   "first_seen": "2026-12-26T15:16:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T15:16:59Z",
+     "score": "0:1",
+     "sets": [
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq2lbwdd1dr0v",
+    "match_date": "2026-12-26T15:00:00.000000Z",
+    "teams": [
+     {
+      "id": "552575",
+      "slug": "kiekko-espoo-4",
+      "name": "Киекко-Эспоо",
+      "short_name": "Киекко-Эспоо",
+      "country": {
+       "slug": "finland",
+       "name": "Финляндия",
+       "name_gen_ru": "Финляндии",
+       "iso": "FIN",
+       "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/1fd/577/a27d4857f7f513258e1d215fa6d42474f2.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3844",
+      "slug": "pelicans-lahti",
+      "name": "Пеликанс Лахти",
+      "short_name": "Пеликанс ",
+      "country": {
+       "slug": "finland",
+       "name": "Финляндия",
+       "name_gen_ru": "Финляндии",
+       "iso": "FIN",
+       "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/2bd/08c/226b177938cf396e7bc9db500cfa8b284c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "26-12-2026-k-espoo-pelicans-lahti",
+    "sport_slug": "ice-hockey",
+    "league_slug": "finland-liiga",
+    "unique_tournament_name": "Финская высшая лига",
+    "unique_tournament": {
+     "name": "Финская высшая лига",
+     "short_name": "Финская хоккейная лига",
+     "slug": "finland-liiga",
+     "logo": "https://static.scores24.live/upload/tournament/origin/194/fed/f8ad483a158e1c40a3ffe7bcbaf71eeef1.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "finland",
+      "name": "Финляндия",
+      "name_gen_ru": "Финляндии",
+      "iso": "FIN",
+      "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+     }
+    },
+    "country": {
+     "slug": "finland",
+     "name": "Финляндия",
+     "name_gen_ru": "Финляндии",
+     "iso": "FIN",
+     "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "567",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 6,
+       "teamB": 2
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 6,
+       "teamB": 2
+      }
+     ]
+    }
+   }
+  },
+  "ts_zp5rz4tdkgx5q82": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Филип Мандриш - Якуб Вольный",
+   "first_seen": "2026-12-26T15:16:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T15:16:59Z",
+     "score": "1:0",
+     "sets": [
+      "11:6",
+      "9:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_zp5rz4tdkgx5q82",
+    "match_date": "2026-12-26T15:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_l7oqd0tn00x4m51",
+      "slug": "filip-mandrysz",
+      "name": "Филип Мандриш",
+      "short_name": "F.Mandrysz",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_y0or53tl33wdmwz",
+      "slug": "volny-jakub",
+      "name": "Якуб Вольный",
+      "short_name": "Volny, Jakub",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:6"
+     },
+     {
+      "type": "2",
+      "value": "9:6"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "26-12-2026-filip-mandrysz-jakub-volny",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13652373": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Орест Хура - Руслан Хайсенюк",
+   "first_seen": "2026-12-26T15:16:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T15:16:59Z",
+     "score": "0:1",
+     "sets": [
+      "6:11",
+      "9:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13652373",
+    "match_date": "2026-12-26T15:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_807874",
+      "slug": "orest-hura",
+      "name": "Орест Хура",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1026206",
+      "slug": "ruslan-haiseniuk",
+      "name": "Руслан Хайсенюк",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:11"
+     },
+     {
+      "type": "2",
+      "value": "9:7"
+     }
+    ],
+    "slug": "26-12-2026-orest-hura-ruslan-haiseniuk-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_jw2r0ltgzkw8rz8": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Доминик Ленгал - Мартин Мастера",
+   "first_seen": "2026-12-26T15:16:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T15:16:59Z",
+     "score": "1:1",
+     "sets": [
+      "6:11",
+      "11:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_jw2r0ltgzkw8rz8",
+    "match_date": "2026-12-26T15:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_4wyrn0t3g1ym86p",
+      "slug": "lengal-dominik",
+      "name": "Доминик Ленгал",
+      "short_name": "Ленгал",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_vjxm88t1n29m6od",
+      "slug": "mastera-martin",
+      "name": "Мартин Мастера",
+      "short_name": "Мастера",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:11"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "26-12-2026-dominik-lengal-martin-mastera",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_n54ql0b3yyo8qvy": {
+   "sport": "ice-hockey",
+   "league": "Финская высшая лига",
+   "teams": "Ваасан Спорт - Лукко Раума",
+   "first_seen": "2026-12-26T15:16:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T15:16:59Z",
+     "score": "1:0",
+     "sets": [
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54ql0b3yyo8qvy",
+    "match_date": "2026-12-26T15:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3823",
+      "slug": "vaasan-sport",
+      "name": "Ваасан Спорт",
+      "short_name": "Ваасан Спорт",
+      "country": {
+       "slug": "finland",
+       "name": "Финляндия",
+       "name_gen_ru": "Финляндии",
+       "iso": "FIN",
+       "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b08/072/0c8f3d6bb270e8ea8b9573bd8872344705.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3843",
+      "slug": "lukko-rauma",
+      "name": "Лукко Раума",
+      "short_name": "Лукко ",
+      "country": {
+       "slug": "finland",
+       "name": "Финляндия",
+       "name_gen_ru": "Финляндии",
+       "iso": "FIN",
+       "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/125/1f1/2e2df6e6e2f333c50466c4e3b4e78b16ab.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "26-12-2026-vaasan-sport-lukko-rauma",
+    "sport_slug": "ice-hockey",
+    "league_slug": "finland-liiga",
+    "unique_tournament_name": "Финская высшая лига",
+    "unique_tournament": {
+     "name": "Финская высшая лига",
+     "short_name": "Финская хоккейная лига",
+     "slug": "finland-liiga",
+     "logo": "https://static.scores24.live/upload/tournament/origin/194/fed/f8ad483a158e1c40a3ffe7bcbaf71eeef1.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "finland",
+      "name": "Финляндия",
+      "name_gen_ru": "Финляндии",
+      "iso": "FIN",
+      "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+     }
+    },
+    "country": {
+     "slug": "finland",
+     "name": "Финляндия",
+     "name_gen_ru": "Финляндии",
+     "iso": "FIN",
+     "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "707",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 6,
+       "teamB": 2
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 6,
+       "teamB": 2
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -249588,7 +250147,8 @@
   "ts_vjxm8xt5zn8yq6o|ecc7f88292a62f730d0f57048c7a7351": 1797995000,
   "ts_y0or5gtzvxz7qwz|fac4a1e86430a9bd4426426aa9016079": 1797997815,
   "ts_x7lm73t314n3r2w|6e9e03fbbea00b0f61033a838285fcd0": 1798061495,
-  "ts_318q6nt65561mo9|d3e39fc2d3978be62970fead74fc52a6": 1798070111
+  "ts_318q6nt65561mo9|d3e39fc2d3978be62970fead74fc52a6": 1798070111,
+  "ts_n54ql0b3yyo8qvy|4964d6588a81b7f7a088517fef89df05": 1798298221
  },
  "prev_odd": {
   "ts_23xmv1tpn749mg8|7b7fbc4060d11a2ddb1c0415e5b6eaf4": 1.64,
@@ -249705,18 +250265,19 @@
   "ts_y39mp4t0221pmoj|39e3262a7961f457941e16871cd6b9d8": 1.76,
   "ts_y39mp4t0221pmoj|53bc7980f34518f84759ef2a8c47db98": 1.89,
   "ts_x7lm73t314n3r2w|6e9e03fbbea00b0f61033a838285fcd0": 1.91,
-  "ts_318q6nt65561mo9|d3e39fc2d3978be62970fead74fc52a6": 1.71
+  "ts_318q6nt65561mo9|d3e39fc2d3978be62970fead74fc52a6": 1.71,
+  "ts_n54ql0b3yyo8qvy|4964d6588a81b7f7a088517fef89df05": 1.69
  },
  "stats": {
-  "alive": 15,
-  "dead": 2769,
+  "alive": 16,
+  "dead": 2771,
   "other": 100,
-  "fulfilled": 46,
+  "fulfilled": 48,
   "late": 412,
   "ghost": 140,
   "verify_ok": 0,
-  "verify_fail": 99,
-  "cycles": 374,
+  "verify_fail": 100,
+  "cycles": 375,
   "broken": 9,
   "tennis_dead": 0
  },
@@ -250003,6 +250564,10 @@
   },
   "ts_318q6nt65561mo9": {
    "ts": 1798070109,
+   "facts": null
+  },
+  "ts_n54ql0b3yyo8qvy": {
+   "ts": 1798298219,
    "facts": null
   }
  }
