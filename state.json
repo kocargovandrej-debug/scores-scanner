@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798323475
+  "last": 1798325375
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -259250,67 +259250,69 @@
     }
    }
   },
-  "ba_13656302": {
+  "ba_13652592": {
    "sport": "table-tennis",
    "league": "Сетка Кап",
-   "teams": "Якуб Немечек Старший - Карел Йироусек",
-   "first_seen": "2026-12-26T22:17:55Z",
+   "teams": "Денис Немченко - Максим Марчук",
+   "first_seen": "2026-12-26T22:49:35Z",
    "snapshots": [
     {
-     "ts": "2026-12-26T22:17:55Z",
-     "score": "1:0",
+     "ts": "2026-12-26T22:49:35Z",
+     "score": "0:1",
      "sets": [
-      "11:9",
-      "4:3"
+      "13:15",
+      "10:10"
      ],
      "live": true
     }
    ],
    "last": {
-    "id": "ba_13656302",
-    "match_date": "2026-12-26T22:08:27.000000Z",
+    "id": "ba_13652592",
+    "match_date": "2026-12-26T22:35:00.000000Z",
     "teams": [
      {
-      "id": "ba_819397",
-      "slug": "jakub-nemecek-snr-1",
-      "name": "Якуб Немечек Старший",
-      "short_name": "Немечек",
+      "id": "ba_763521",
+      "slug": "denys-nemchenko",
+      "name": "Денис Немченко",
       "country": {
-       "slug": "czech-republic",
-       "name": "Чехия",
-       "name_gen_ru": "Чехии",
-       "iso": "CZE",
-       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
       },
       "temporarily_qualified": false,
       "national_team": false,
       "gender": "M"
      },
      {
-      "id": "ba_1107826",
-      "slug": "karel-jirousek",
-      "name": "Карел Йироусек",
+      "id": "ba_335273",
+      "slug": "maxim-marchuk",
+      "name": "Максим Марчук",
       "country": {
-       "slug": "world",
-       "name": "Мир",
-       "iso": "WLD"
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
       },
       "temporarily_qualified": false,
-      "national_team": false
+      "national_team": false,
+      "gender": "M"
      }
     ],
-    "result_score": "1:0",
+    "result_score": "0:1",
     "result_scores": [
      {
       "type": "1",
-      "value": "11:9"
+      "value": "13:15"
      },
      {
       "type": "2",
-      "value": "4:3"
+      "value": "10:10"
      }
     ],
-    "slug": "26-12-2026-jakub-nemecek-snr-karel-jirousek",
+    "slug": "26-12-2026-denys-nemchenko-maxim-marchuk",
     "sport_slug": "table-tennis",
     "league_slug": "setka-cup-0",
     "unique_tournament_name": "Сетка Кап",
@@ -259338,7 +259340,7 @@
     "is_live": true,
     "is_finished": false,
     "minute": null,
-    "has_trends": false,
+    "has_trends": true,
     "has_prediction": false,
     "expected_prediction": false,
     "lang_slug": "ru",
@@ -259349,32 +259351,32 @@
     }
    }
   },
-  "ts_1l4rj0td7ngkq7v": {
+  "ts_jw2r0ltgz533rz8": {
    "sport": "table-tennis",
    "league": "Лига Про",
-   "teams": "Иржи Пожарски - Витек Дворак",
-   "first_seen": "2026-12-26T22:17:55Z",
+   "teams": "Милан Фисера - Милан Колар",
+   "first_seen": "2026-12-26T22:49:35Z",
    "snapshots": [
     {
-     "ts": "2026-12-26T22:17:55Z",
-     "score": "0:2",
+     "ts": "2026-12-26T22:49:35Z",
+     "score": "1:1",
      "sets": [
-      "10:12",
-      "9:11",
-      "4:6"
+      "3:11",
+      "11:4",
+      "10:8"
      ],
      "live": true
     }
    ],
    "last": {
-    "id": "ts_1l4rj0td7ngkq7v",
-    "match_date": "2026-12-26T22:00:00.000000Z",
+    "id": "ts_jw2r0ltgz533rz8",
+    "match_date": "2026-12-26T22:30:00.000000Z",
     "teams": [
      {
-      "id": "ts_4jwq2ot58vzr0ve",
-      "slug": "jiri-pozarsky-5",
-      "name": "Иржи Пожарски",
-      "short_name": "Пожарски",
+      "id": "ba_781022",
+      "slug": "milan-fisera-2",
+      "name": "Милан Фисера",
+      "short_name": "Фисера",
       "country": {
        "slug": "czech-republic",
        "name": "Чехия",
@@ -259387,9 +259389,10 @@
       "gender": "M"
      },
      {
-      "id": "ba_955815",
-      "slug": "vitek-dvorak",
-      "name": "Витек Дворак",
+      "id": "ts_6ypq3jtp2e1rd7o",
+      "slug": "kolar-milan-2",
+      "name": "Милан Колар",
+      "short_name": "Колар",
       "country": {
        "slug": "czech-republic",
        "name": "Чехия",
@@ -259402,26 +259405,26 @@
       "gender": "M"
      }
     ],
-    "result_score": "0:2",
+    "result_score": "1:1",
     "result_scores": [
      {
       "type": "1",
-      "value": "10:12"
+      "value": "3:11"
      },
      {
       "type": "2",
-      "value": "9:11"
+      "value": "11:4"
      },
      {
       "type": "3",
-      "value": "4:6"
+      "value": "10:8"
      },
      {
       "type": "FT",
-      "value": "0:2"
+      "value": "1:1"
      }
     ],
-    "slug": "26-12-2026-jiri-pozarsky-vitek-dvorak-1",
+    "slug": "26-12-2026-milan-fisera-milan-kolar-1",
     "sport_slug": "table-tennis",
     "league_slug": "czech-liga-pro-1",
     "unique_tournament_name": "Лига Про",
@@ -259462,32 +259465,33 @@
     }
    }
   },
-  "ts_ednm97tpn5odqyo": {
+  "ts_k82reytjk2exqep": {
    "sport": "table-tennis",
    "league": "Лига Про",
-   "teams": "Лукас Величка - Hrabec, Jan",
-   "first_seen": "2026-12-26T22:17:55Z",
+   "teams": "Марек Волны - Патрик Ганел",
+   "first_seen": "2026-12-26T22:49:35Z",
    "snapshots": [
     {
-     "ts": "2026-12-26T22:17:55Z",
-     "score": "2:1",
+     "ts": "2026-12-26T22:49:35Z",
+     "score": "1:2",
      "sets": [
-      "11:5",
-      "11:4",
-      "13:15"
+      "6:11",
+      "11:8",
+      "8:11",
+      "9:9"
      ],
      "live": true
     }
    ],
    "last": {
-    "id": "ts_ednm97tpn5odqyo",
-    "match_date": "2026-12-26T22:00:00.000000Z",
+    "id": "ts_k82reytjk2exqep",
+    "match_date": "2026-12-26T22:30:00.000000Z",
     "teams": [
      {
-      "id": "ts_318q6xto4ky1qo9",
-      "slug": "lukas-velicka",
-      "name": "Лукас Величка",
-      "short_name": "Л. Величка",
+      "id": "ts_y0or53t2668mwzv",
+      "slug": "volny-marek",
+      "name": "Марек Волны",
+      "short_name": "Волны",
       "country": {
        "slug": "czech-republic",
        "name": "Чехия",
@@ -259500,10 +259504,10 @@
       "gender": "M"
      },
      {
-      "id": "ts_zp5rz4tjpg0jq82",
-      "slug": "hrabec-jan",
-      "name": "Hrabec, Jan",
-      "short_name": "Hrabec, Jan",
+      "id": "ts_4wyrn0t84n5km86",
+      "slug": "patrik-hanel",
+      "name": "Патрик Ганел",
+      "short_name": "P.Hanel",
       "country": {
        "slug": "czech-republic",
        "name": "Чехия",
@@ -259516,26 +259520,30 @@
       "gender": "M"
      }
     ],
-    "result_score": "2:1",
+    "result_score": "1:2",
     "result_scores": [
      {
       "type": "1",
-      "value": "11:5"
+      "value": "6:11"
      },
      {
       "type": "2",
-      "value": "11:4"
+      "value": "11:8"
      },
      {
       "type": "3",
-      "value": "13:15"
+      "value": "8:11"
+     },
+     {
+      "type": "4",
+      "value": "9:9"
      },
      {
       "type": "FT",
-      "value": "2:1"
+      "value": "1:2"
      }
     ],
-    "slug": "26-12-2026-lukas-velicka-jan-hrabec",
+    "slug": "26-12-2026-marek-volny-patrik-hanel",
     "sport_slug": "table-tennis",
     "league_slug": "czech-liga-pro-1",
     "unique_tournament_name": "Лига Про",
@@ -259564,7 +259572,131 @@
     "is_live": true,
     "is_finished": false,
     "minute": null,
-    "has_trends": false,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y39mppteldowmoj": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Ян Дзида - Opanasiuk, Dmytro",
+   "first_seen": "2026-12-26T22:49:35Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T22:49:35Z",
+     "score": "2:2",
+     "sets": [
+      "8:11",
+      "11:2",
+      "3:11",
+      "15:13",
+      "11:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mppteldowmoj",
+    "match_date": "2026-12-26T22:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_pxwrxetkp2oqyk0",
+      "slug": "dzida-jan",
+      "name": "Ян Дзида",
+      "short_name": "Дзида",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_k82reytvo47lqep",
+      "slug": "opanasiuk-dmytro",
+      "name": "Opanasiuk, Dmytro",
+      "short_name": "Opanasiuk, Dmytro",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "11:2"
+     },
+     {
+      "type": "3",
+      "value": "3:11"
+     },
+     {
+      "type": "4",
+      "value": "15:13"
+     },
+     {
+      "type": "5",
+      "value": "11:10"
+     },
+     {
+      "type": "FT",
+      "value": "2:2"
+     }
+    ],
+    "slug": "26-12-2026-dzida-jan-dmytro-opanasiuk",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
     "has_prediction": false,
     "expected_prediction": false,
     "serving": "home",
@@ -259750,14 +259882,14 @@
  },
  "stats": {
   "alive": 16,
-  "dead": 2922,
+  "dead": 2923,
   "other": 100,
   "fulfilled": 49,
   "late": 435,
   "ghost": 145,
   "verify_ok": 0,
   "verify_fail": 100,
-  "cycles": 388,
+  "cycles": 389,
   "broken": 9,
   "tennis_dead": 0
  },
