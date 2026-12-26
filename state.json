@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798282356
+  "last": 1798283749
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -243399,6 +243399,873 @@
      ]
     }
    }
+  },
+  "ba_13652272": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Ярослав Ковшун - Виталии Виетров",
+   "first_seen": "2026-12-26T11:15:49Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T11:15:49Z",
+     "score": "0:1",
+     "sets": [
+      "3:11",
+      "5:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13652272",
+    "match_date": "2026-12-26T11:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_573427",
+      "slug": "yaroslav-kovshun",
+      "name": "Ярослав Ковшун",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_326412",
+      "slug": "vitalii-vietrov-2",
+      "name": "Виталии Виетров",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "3:11"
+     },
+     {
+      "type": "2",
+      "value": "5:3"
+     }
+    ],
+    "slug": "26-12-2026-yaroslav-kovshun-vitalii-vietrov",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_318q6xt3ex08qo9": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Франтишек Халоупка - Даниэль Витасек",
+   "first_seen": "2026-12-26T11:15:49Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T11:15:49Z",
+     "score": "1:0",
+     "sets": [
+      "11:4",
+      "5:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6xt3ex08qo9",
+    "match_date": "2026-12-26T11:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_dn1m1vtw373moep",
+      "slug": "chaloupka-frantisek",
+      "name": "Франтишек Халоупка",
+      "short_name": "Халоупка",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_3glrwetwyyg4rdy",
+      "slug": "daniel-vitasek",
+      "name": "Даниэль Витасек",
+      "short_name": "D.Vitasek",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:4"
+     },
+     {
+      "type": "2",
+      "value": "5:2"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "26-12-2026-frantisek-chaloupka-daniel-vitasek",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13652353": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Игорь Бурак - Volodymyr Varchenko",
+   "first_seen": "2026-12-26T11:15:49Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T11:15:49Z",
+     "score": "0:2",
+     "sets": [
+      "8:11",
+      "3:11",
+      "1:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13652353",
+    "match_date": "2026-12-26T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1232650",
+      "slug": "ihor-burak",
+      "name": "Игорь Бурак",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_326143",
+      "slug": "volodymyr-varchenko",
+      "name": "Volodymyr Varchenko",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "3:11"
+     },
+     {
+      "type": "3",
+      "value": "1:10"
+     }
+    ],
+    "slug": "26-12-2026-ihor-burak-volodymyr-varchenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_x7lm7wt26z0oq2w": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Мартин Тацинец - Мартин Вилхан",
+   "first_seen": "2026-12-26T11:15:49Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T11:15:49Z",
+     "score": "1:1",
+     "sets": [
+      "11:8",
+      "6:11",
+      "8:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_x7lm7wt26z0oq2w",
+    "match_date": "2026-12-26T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "892395",
+      "slug": "martin-tacinec",
+      "name": "Мартин Тацинец",
+      "short_name": "Тацинец",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "973859",
+      "slug": "martin-vilhan",
+      "name": "Мартин Вилхан",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "6:11"
+     },
+     {
+      "type": "3",
+      "value": "8:6"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "26-12-2026-martin-tacinec-martin-vilhan",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13652334": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Ладислав Хендрич - Мартин Ворел",
+   "first_seen": "2026-12-26T11:15:49Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T11:15:49Z",
+     "score": "1:1",
+     "sets": [
+      "14:12",
+      "13:15",
+      "2:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13652334",
+    "match_date": "2026-12-26T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_808530",
+      "slug": "ladislav-hendrych",
+      "name": "Ладислав Хендрич",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_942464",
+      "slug": "martin-vorel",
+      "name": "Мартин Ворел",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "14:12"
+     },
+     {
+      "type": "2",
+      "value": "13:15"
+     },
+     {
+      "type": "3",
+      "value": "2:3"
+     }
+    ],
+    "slug": "26-12-2026-ladislav-hendrych-martin-vorel",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13652283": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Денис Ковтанюк - Oleksandr Kolos",
+   "first_seen": "2026-12-26T11:15:49Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T11:15:49Z",
+     "score": "2:0",
+     "sets": [
+      "13:11",
+      "11:8",
+      "7:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13652283",
+    "match_date": "2026-12-26T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "946035",
+      "slug": "denys-kovtanyuk",
+      "name": "Денис Ковтанюк",
+      "short_name": "Ковтанюк",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1105161",
+      "slug": "oleksandr-kolos-3",
+      "name": "Oleksandr Kolos",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "13:11"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     },
+     {
+      "type": "3",
+      "value": "7:5"
+     }
+    ],
+    "slug": "26-12-2026-denis-aldayev-oleksandr-kolos",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_965mk0t0vy7nq1g": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Роман Гуляк - Kamak, Zdenko",
+   "first_seen": "2026-12-26T11:15:49Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T11:15:49Z",
+     "score": "2:1",
+     "sets": [
+      "11:6",
+      "3:11",
+      "11:9",
+      "6:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mk0t0vy7nq1g",
+    "match_date": "2026-12-26T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_l5erg0tovxjdq8k",
+      "slug": "guliak-roman",
+      "name": "Роман Гуляк",
+      "short_name": "Guliak, Roman",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_pxwrxetgv86yqyk",
+      "slug": "kamak-zdenko",
+      "name": "Kamak, Zdenko",
+      "short_name": "Zdenko Kamak",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:6"
+     },
+     {
+      "type": "2",
+      "value": "3:11"
+     },
+     {
+      "type": "3",
+      "value": "11:9"
+     },
+     {
+      "type": "4",
+      "value": "6:9"
+     },
+     {
+      "type": "FT",
+      "value": "2:1"
+     }
+    ],
+    "slug": "26-12-2026-roman-guliak-zdenko-kamak",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4jwq2ot52eovr0v": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Лукас Мартинак - Дэвид Хечко",
+   "first_seen": "2026-12-26T11:15:49Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T11:15:49Z",
+     "score": "2:1",
+     "sets": [
+      "11:5",
+      "11:13",
+      "11:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq2ot52eovr0v",
+    "match_date": "2026-12-26T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_686799",
+      "slug": "lukas-martinak",
+      "name": "Лукас Мартинак",
+      "short_name": "Мартинак",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_23xmvet3d2o6qg8",
+      "slug": "heczko-david",
+      "name": "Дэвид Хечко",
+      "short_name": "Heczko, David",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:5"
+     },
+     {
+      "type": "2",
+      "value": "11:13"
+     },
+     {
+      "type": "3",
+      "value": "11:6"
+     },
+     {
+      "type": "FT",
+      "value": "2:1"
+     }
+    ],
+    "slug": "26-12-2026-lukas-martinak-david-heczko",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -243572,14 +244439,14 @@
  },
  "stats": {
   "alive": 15,
-  "dead": 2684,
+  "dead": 2693,
   "other": 100,
   "fulfilled": 43,
-  "late": 404,
+  "late": 406,
   "ghost": 139,
   "verify_ok": 0,
   "verify_fail": 99,
-  "cycles": 367,
+  "cycles": 368,
   "broken": 9,
   "tennis_dead": 0
  },
