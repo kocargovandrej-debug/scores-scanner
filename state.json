@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798251278
+  "last": 1798253813
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -234948,6 +234948,17 @@
       "21:26"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-26T02:56:53Z",
+     "score": "78:80",
+     "sets": [
+      "35:26",
+      "21:26",
+      "22:28",
+      "0:0"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -234989,7 +235000,7 @@
       "gender": "M"
      }
     ],
-    "result_score": "56:52",
+    "result_score": "78:80",
     "result_scores": [
      {
       "type": "1",
@@ -235000,8 +235011,16 @@
       "value": "21:26"
      },
      {
+      "type": "3",
+      "value": "22:28"
+     },
+     {
+      "type": "4",
+      "value": "0:0"
+     },
+     {
       "type": "FT",
-      "value": "56:52"
+      "value": "78:80"
      }
     ],
     "slug": "26-12-2026-minnesota-timberwolves-oklahoma-city-thunder",
@@ -235031,8 +235050,8 @@
      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
     },
     "status": {
-     "code": 30,
-     "name": "Перерыв"
+     "code": 16,
+     "name": "4-я четверть"
     },
     "is_live": true,
     "is_finished": false,
@@ -235046,8 +235065,8 @@
      "total": [
       {
        "type": "fouls",
-       "teamA": 6,
-       "teamB": 7
+       "teamA": 10,
+       "teamB": 11
       }
      ],
      "set1": [
@@ -235060,53 +235079,52 @@
     }
    }
   },
-  "ts_pxwrxet043k5qyk": {
+  "ba_13648795": {
    "sport": "table-tennis",
-   "league": "Лига Про",
-   "teams": "Витек Дворак - Денис Хофман",
-   "first_seen": "2026-12-26T02:14:38Z",
+   "league": "Сетка Кап",
+   "teams": "Александр Стороженко - Иван Фашчевскии",
+   "first_seen": "2026-12-26T02:56:53Z",
    "snapshots": [
     {
-     "ts": "2026-12-26T02:14:38Z",
+     "ts": "2026-12-26T02:56:53Z",
      "score": "1:1",
      "sets": [
-      "10:12",
-      "11:9",
-      "8:10"
+      "7:11",
+      "11:5",
+      "8:8"
      ],
      "live": true
     }
    ],
    "last": {
-    "id": "ts_pxwrxet043k5qyk",
-    "match_date": "2026-12-26T02:00:00.000000Z",
+    "id": "ba_13648795",
+    "match_date": "2026-12-26T02:45:00.000000Z",
     "teams": [
      {
-      "id": "ba_955815",
-      "slug": "vitek-dvorak",
-      "name": "Витек Дворак",
+      "id": "ba_1252880",
+      "slug": "oleksandr-storozhenko",
+      "name": "Александр Стороженко",
       "country": {
-       "slug": "czech-republic",
-       "name": "Чехия",
-       "name_gen_ru": "Чехии",
-       "iso": "CZE",
-       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
       },
       "temporarily_qualified": false,
       "national_team": false,
       "gender": "M"
      },
      {
-      "id": "ba_600584",
-      "slug": "denis-hofman-2",
-      "name": "Денис Хофман",
-      "short_name": "Хофман",
+      "id": "ba_328888",
+      "slug": "ivan-fashchevskyi",
+      "name": "Иван Фашчевскии",
       "country": {
-       "slug": "czech-republic",
-       "name": "Чехия",
-       "name_gen_ru": "Чехии",
-       "iso": "CZE",
-       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
       },
       "temporarily_qualified": false,
       "national_team": false,
@@ -235117,254 +235135,18 @@
     "result_scores": [
      {
       "type": "1",
-      "value": "10:12"
+      "value": "7:11"
      },
      {
       "type": "2",
-      "value": "11:9"
+      "value": "11:5"
      },
      {
       "type": "3",
-      "value": "8:10"
-     },
-     {
-      "type": "FT",
-      "value": "1:1"
+      "value": "8:8"
      }
     ],
-    "slug": "26-12-2026-vitek-dvorak-denis-hofman",
-    "sport_slug": "table-tennis",
-    "league_slug": "czech-liga-pro-1",
-    "unique_tournament_name": "Лига Про",
-    "unique_tournament": {
-     "name": "Лига Про",
-     "short_name": "Лига Про",
-     "slug": "czech-liga-pro-1",
-     "sport_slug": "table-tennis",
-     "isActual": false,
-     "country": {
-      "slug": "czech-republic",
-      "name": "Чехия",
-      "iso": "CZE"
-     }
-    },
-    "country": {
-     "slug": "czech-republic",
-     "name": "Чехия",
-     "iso": "CZE",
-     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
-    },
-    "status": {
-     "code": 10,
-     "name": "4-ый сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "serving": "home",
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
-     "set1": []
-    }
-   }
-  },
-  "ts_4wyrn0t53l1gm86": {
-   "sport": "table-tennis",
-   "league": "Лига Про",
-   "teams": "Вацлав Долезал - Томас Андрле",
-   "first_seen": "2026-12-26T02:14:38Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-26T02:14:38Z",
-     "score": "2:1",
-     "sets": [
-      "11:8",
-      "11:8",
-      "8:11",
-      "2:0"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ts_4wyrn0t53l1gm86",
-    "match_date": "2026-12-26T02:00:00.000000Z",
-    "teams": [
-     {
-      "id": "ts_4jwq2ot449dpr0v",
-      "slug": "dolezal-vaclav",
-      "name": "Вацлав Долезал",
-      "short_name": "Dolezal, Vaclav",
-      "country": {
-       "slug": "czech-republic",
-       "name": "Чехия",
-       "name_gen_ru": "Чехии",
-       "iso": "CZE",
-       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "ts_l7oqd0t9vl5m510",
-      "slug": "tomas-andrle-3",
-      "name": "Томас Андрле",
-      "short_name": "Андрле",
-      "country": {
-       "slug": "czech-republic",
-       "name": "Чехия",
-       "name_gen_ru": "Чехии",
-       "iso": "CZE",
-       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "2:1",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "11:8"
-     },
-     {
-      "type": "2",
-      "value": "11:8"
-     },
-     {
-      "type": "3",
-      "value": "8:11"
-     },
-     {
-      "type": "4",
-      "value": "2:0"
-     },
-     {
-      "type": "FT",
-      "value": "2:1"
-     }
-    ],
-    "slug": "26-12-2026-vaclav-dolezal-tomas-andrle",
-    "sport_slug": "table-tennis",
-    "league_slug": "czech-liga-pro-1",
-    "unique_tournament_name": "Лига Про",
-    "unique_tournament": {
-     "name": "Лига Про",
-     "short_name": "Лига Про",
-     "slug": "czech-liga-pro-1",
-     "sport_slug": "table-tennis",
-     "isActual": false,
-     "country": {
-      "slug": "czech-republic",
-      "name": "Чехия",
-      "iso": "CZE"
-     }
-    },
-    "country": {
-     "slug": "czech-republic",
-     "name": "Чехия",
-     "iso": "CZE",
-     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
-    },
-    "status": {
-     "code": 11,
-     "name": "4-ый сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "serving": "home",
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
-     "set1": []
-    }
-   }
-  },
-  "ba_13648963": {
-   "sport": "table-tennis",
-   "league": "Сетка Кап",
-   "teams": "Роман Черевко - Иевхен Маско",
-   "first_seen": "2026-12-26T02:14:38Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-26T02:14:38Z",
-     "score": "1:2",
-     "sets": [
-      "8:11",
-      "11:8",
-      "10:12",
-      "9:9"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ba_13648963",
-    "match_date": "2026-12-26T01:55:00.000000Z",
-    "teams": [
-     {
-      "id": "ba_324248",
-      "slug": "roman-cherevko-3",
-      "name": "Роман Черевко",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "ba_338246",
-      "slug": "yevhen-masko-3",
-      "name": "Иевхен Маско",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "1:2",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "8:11"
-     },
-     {
-      "type": "2",
-      "value": "11:8"
-     },
-     {
-      "type": "3",
-      "value": "10:12"
-     },
-     {
-      "type": "4",
-      "value": "9:9"
-     }
-    ],
-    "slug": "26-12-2026-roman-cherevko-yevhen-masko",
+    "slug": "26-12-2026-oleksandr-storozhenko-ivan-fashchevskyi",
     "sport_slug": "table-tennis",
     "league_slug": "setka-cup-0",
     "unique_tournament_name": "Сетка Кап",
@@ -235386,8 +235168,8 @@
      "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
     },
     "status": {
-     "code": 11,
-     "name": "4-ый сет"
+     "code": 10,
+     "name": "3-ий сет"
     },
     "is_live": true,
     "is_finished": false,
@@ -235397,6 +235179,240 @@
     "expected_prediction": false,
     "lang_slug": "ru",
     "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_vjxm88t71wzkm6o": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Михал Регнер - Виктор Вейвода",
+   "first_seen": "2026-12-26T02:56:53Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T02:56:53Z",
+     "score": "2:2",
+     "sets": [
+      "14:16",
+      "11:8",
+      "11:6",
+      "5:11",
+      "4:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm88t71wzkm6o",
+    "match_date": "2026-12-26T02:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_355559",
+      "slug": "michal-regner-2",
+      "name": "Михал Регнер",
+      "short_name": "Регнер",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_dj2ry4tkvo64r1z",
+      "slug": "vejvoda-viktor",
+      "name": "Виктор Вейвода",
+      "short_name": "Вейвода",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "14:16"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     },
+     {
+      "type": "3",
+      "value": "11:6"
+     },
+     {
+      "type": "4",
+      "value": "5:11"
+     },
+     {
+      "type": "5",
+      "value": "4:5"
+     },
+     {
+      "type": "FT",
+      "value": "2:2"
+     }
+    ],
+    "slug": "26-12-2026-michal-regner-viktor-vejvoda",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78169534": {
+   "sport": "tennis",
+   "league": "UTR PTT Hyogo Women 02",
+   "teams": "Танака, Рена - Дзюнри Намигата",
+   "first_seen": "2026-12-26T02:56:53Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T02:56:53Z",
+     "score": "1:0",
+     "sets": [
+      "6:0",
+      "3:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78169534",
+    "match_date": "2026-12-26T01:45:00.000000Z",
+    "teams": [
+     {
+      "id": "1038743",
+      "slug": "tanaka-rena",
+      "name": "Танака, Рена",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "18978",
+      "slug": "namigata-junri",
+      "name": "Дзюнри Намигата",
+      "short_name": "Намигата",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:0"
+     },
+     {
+      "type": "2",
+      "value": "3:2"
+     }
+    ],
+    "slug": "26-12-2026-tanaka-rena-namigata-junri",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-hyogo-women-02-",
+    "unique_tournament_name": "UTR PTT Hyogo Women 02",
+    "unique_tournament": {
+     "name": "UTR PTT Hyogo Women 02",
+     "short_name": "",
+     "slug": "utr-ptt-hyogo-women-02-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "15",
+     "away_score": "15"
+    },
+    "type": "singles",
     "statistic": {
      "total": [],
      "set1": []
@@ -235578,11 +235594,11 @@
   "dead": 2603,
   "other": 100,
   "fulfilled": 41,
-  "late": 396,
+  "late": 398,
   "ghost": 139,
   "verify_ok": 0,
   "verify_fail": 99,
-  "cycles": 354,
+  "cycles": 355,
   "broken": 9,
   "tennis_dead": 0
  },
