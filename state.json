@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798314951
+  "last": 1798316440
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -256549,6 +256549,1182 @@
      ]
     }
    }
+  },
+  "ts_8yomopt6p152q0j": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Bartolomej Jonas - Йокиэл Патрик",
+   "first_seen": "2026-12-26T20:20:40Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T20:20:40Z",
+     "score": "1:0",
+     "sets": [
+      "12:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomopt6p152q0j",
+    "match_date": "2026-12-26T20:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_1l4rj0t6xk24q7v",
+      "slug": "bartolomej-jonas",
+      "name": "Bartolomej Jonas",
+      "short_name": "B.Jonas",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_768336",
+      "slug": "jokiel-patrik",
+      "name": "Йокиэл Патрик",
+      "short_name": "Патрик",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:10"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "26-12-2026-bartolomej-jonas-patrik-jokiel",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 331,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_x7lm73t365oer2w": {
+   "sport": "basketball",
+   "league": "БеНе Лига",
+   "teams": "Окапи Алстар - Антверп Джайэнтс",
+   "first_seen": "2026-12-26T20:20:40Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T20:20:40Z",
+     "score": "43:47",
+     "sets": [
+      "22:17",
+      "21:30"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_x7lm73t365oer2w",
+    "match_date": "2026-12-26T19:30:00.000000Z",
+    "teams": [
+     {
+      "id": "38672",
+      "slug": "okapi-aalstar",
+      "name": "Окапи Алстар",
+      "country": {
+       "slug": "belgium",
+       "name": "Бельгия",
+       "name_gen_ru": "Бельгии",
+       "iso": "BEL",
+       "logo": "https://static.scores24.live/upload/country/origin/569/c63/d9c55be2cd6ed0fb0c441c7f2728e3d1c7.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/dea/435/51e1b26e2b26f5b2945d5e4aae1bc1add7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "35339",
+      "slug": "port-of-antwerp-giants",
+      "name": "Антверп Джайэнтс",
+      "short_name": "Антверп",
+      "country": {
+       "slug": "belgium",
+       "name": "Бельгия",
+       "name_gen_ru": "Бельгии",
+       "iso": "BEL",
+       "logo": "https://static.scores24.live/upload/country/origin/569/c63/d9c55be2cd6ed0fb0c441c7f2728e3d1c7.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/23c/08e/5762fb089955be6c28eae59e9dc9d1cfea.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "43:47",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "22:17"
+     },
+     {
+      "type": "2",
+      "value": "21:30"
+     },
+     {
+      "type": "FT",
+      "value": "43:47"
+     }
+    ],
+    "slug": "26-12-2026-okapi-aalst-antwerp-giants-2",
+    "sport_slug": "basketball",
+    "league_slug": "bnxt-league",
+    "unique_tournament_name": "БеНе Лига",
+    "unique_tournament": {
+     "name": "БеНе Лига",
+     "short_name": "",
+     "slug": "bnxt-league",
+     "logo": "https://static.scores24.live/static/bk/froala/24b/27b/9debc42c904f6087d4871dbc17720f9399.webp",
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 11
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 3,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_8yomovtgp579q0j": {
+   "sport": "basketball",
+   "league": "БеНе Лига",
+   "teams": "Белгаком Баскет Льеж - Белфус Монс-Эно",
+   "first_seen": "2026-12-26T20:20:40Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T20:20:40Z",
+     "score": "46:32",
+     "sets": [
+      "23:18",
+      "23:14"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomovtgp579q0j",
+    "match_date": "2026-12-26T19:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_v2y8m4ptd9kml07",
+      "slug": "belgacom-liege-basket",
+      "name": "Белгаком Баскет Льеж",
+      "short_name": "Belgacom",
+      "country": {
+       "slug": "belgium",
+       "name": "Бельгия",
+       "name_gen_ru": "Бельгии",
+       "iso": "BEL",
+       "logo": "https://static.scores24.live/upload/country/origin/569/c63/d9c55be2cd6ed0fb0c441c7f2728e3d1c7.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/90460ba6f7bcf042726d1c3825eddfb4.jpg",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "6680",
+      "slug": "belfius-mons-hainaut",
+      "name": "Белфус Монс-Эно",
+      "short_name": "Belfius",
+      "country": {
+       "slug": "belgium",
+       "name": "Бельгия",
+       "name_gen_ru": "Бельгии",
+       "iso": "BEL",
+       "logo": "https://static.scores24.live/upload/country/origin/569/c63/d9c55be2cd6ed0fb0c441c7f2728e3d1c7.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/424/60d/28b3f331e9b7def5ce3d07d0f99b8c0c06.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "46:32",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "23:18"
+     },
+     {
+      "type": "2",
+      "value": "23:14"
+     },
+     {
+      "type": "FT",
+      "value": "46:32"
+     }
+    ],
+    "slug": "26-12-2026-belgacom-liege-basket-belfius-mons-hainaut-2",
+    "sport_slug": "basketball",
+    "league_slug": "bnxt-league",
+    "unique_tournament_name": "БеНе Лига",
+    "unique_tournament": {
+     "name": "БеНе Лига",
+     "short_name": "",
+     "slug": "bnxt-league",
+     "logo": "https://static.scores24.live/static/bk/froala/24b/27b/9debc42c904f6087d4871dbc17720f9399.webp",
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 7
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 3
+      }
+     ]
+    }
+   }
+  },
+  "ts_jw2r02t6oxwxqz8": {
+   "sport": "basketball",
+   "league": "Лига Про А",
+   "teams": "АСВЕЛ - Дижон Бургон",
+   "first_seen": "2026-12-26T20:20:40Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T20:20:40Z",
+     "score": "40:41",
+     "sets": [
+      "25:19",
+      "15:22"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_jw2r02t6oxwxqz8",
+    "match_date": "2026-12-26T19:30:00.000000Z",
+    "teams": [
+     {
+      "id": "3536",
+      "slug": "asvel-basket",
+      "name": "АСВЕЛ",
+      "short_name": "АСВЕЛ",
+      "country": {
+       "slug": "france",
+       "name": "Франция",
+       "name_gen_ru": "Франции",
+       "iso": "FRA",
+       "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/2d0/034/11f6b6a641f8e0b8a2ddaebfb650bdb05a.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "5627",
+      "slug": "dijon-bourgogne",
+      "name": "Дижон Бургон",
+      "short_name": "Дижон ",
+      "country": {
+       "slug": "france",
+       "name": "Франция",
+       "name_gen_ru": "Франции",
+       "iso": "FRA",
+       "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/379/62c/88fd34b14bd4c7e4f67846cfc6940ff69f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "40:41",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "25:19"
+     },
+     {
+      "type": "2",
+      "value": "15:22"
+     },
+     {
+      "type": "FT",
+      "value": "40:41"
+     }
+    ],
+    "slug": "27-12-2026-asvel-lyon-villeurbanne-jda-dijon-basket",
+    "sport_slug": "basketball",
+    "league_slug": "france-pro-a",
+    "unique_tournament_name": "Лига Про А",
+    "unique_tournament": {
+     "name": "Лига Про А",
+     "short_name": "Лига Про А",
+     "slug": "france-pro-a",
+     "logo": "https://static.scores24.live/static/bk/froala/082/47c/e6eefa70e9997472096c3c42fc6f6298ed.webp",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "france",
+      "name": "Франция",
+      "name_gen_ru": "Франции",
+      "iso": "FRA",
+      "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+     }
+    },
+    "country": {
+     "slug": "france",
+     "name": "Франция",
+     "name_gen_ru": "Франции",
+     "iso": "FRA",
+     "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "ts_jw2r02t6zpj9qz8": {
+   "sport": "basketball",
+   "league": "БеНе Лига",
+   "teams": "Теленет Остенде - Шутерс Ден Босх",
+   "first_seen": "2026-12-26T20:20:40Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T20:20:40Z",
+     "score": "49:31",
+     "sets": [
+      "30:25",
+      "19:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_jw2r02t6zpj9qz8",
+    "match_date": "2026-12-26T19:30:00.000000Z",
+    "teams": [
+     {
+      "id": "6683",
+      "slug": "telnet-bc-oostende",
+      "name": "Теленет Остенде",
+      "short_name": "Остенде",
+      "country": {
+       "slug": "belgium",
+       "name": "Бельгия",
+       "name_gen_ru": "Бельгии",
+       "iso": "BEL",
+       "logo": "https://static.scores24.live/upload/country/origin/569/c63/d9c55be2cd6ed0fb0c441c7f2728e3d1c7.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/0d6/c77/352d95909b3a10ef8feb146098826f0b62.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "6681",
+      "slug": "shoeters-den-bosch",
+      "name": "Шутерс Ден Босх",
+      "short_name": "Heroes Den Bosch",
+      "country": {
+       "slug": "netherlands",
+       "name": "Нидерланды",
+       "name_gen_ru": "Нидерландов",
+       "iso": "NLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b7c/60c/517a7b53ada43c487aa31fcc793f19cff1.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/dc6/a10/aa1d89149b7f8924879012b83f0a5845e0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "49:31",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "30:25"
+     },
+     {
+      "type": "2",
+      "value": "19:6"
+     },
+     {
+      "type": "FT",
+      "value": "49:31"
+     }
+    ],
+    "slug": "26-12-2026-tel-net-oostende-heroes-den-bosch-2",
+    "sport_slug": "basketball",
+    "league_slug": "bnxt-league",
+    "unique_tournament_name": "БеНе Лига",
+    "unique_tournament": {
+     "name": "БеНе Лига",
+     "short_name": "",
+     "slug": "bnxt-league",
+     "logo": "https://static.scores24.live/static/bk/froala/24b/27b/9debc42c904f6087d4871dbc17720f9399.webp",
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 12
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ts_l7oqd0t9pgeym51": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Радомир Бенеш - Томаш Огроцки",
+   "first_seen": "2026-12-26T20:20:40Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T20:20:40Z",
+     "score": "1:1",
+     "sets": [
+      "12:10",
+      "7:11",
+      "3:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l7oqd0t9pgeym51",
+    "match_date": "2026-12-26T20:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_6ypq3jtj604rd7o",
+      "slug": "benesz-radomir",
+      "name": "Радомир Бенеш",
+      "short_name": "Бенеш",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_dj2ry4tznpor1zp",
+      "slug": "ogrocki-tomas",
+      "name": "Томаш Огроцки",
+      "short_name": "Огроцки",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:10"
+     },
+     {
+      "type": "2",
+      "value": "7:11"
+     },
+     {
+      "type": "3",
+      "value": "3:6"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "26-12-2026-radomir-benesz-tomas-ogrocki",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_vjxm8xt5z6lkq6o": {
+   "sport": "basketball",
+   "league": "Серия А",
+   "teams": "Тезенис Верона - Рейер Венеция",
+   "first_seen": "2026-12-26T20:20:40Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T20:20:40Z",
+     "score": "51:36",
+     "sets": [
+      "20:19",
+      "31:17"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm8xt5z6lkq6o",
+    "match_date": "2026-12-26T19:30:00.000000Z",
+    "teams": [
+     {
+      "id": "3563",
+      "slug": "tezenis-verona",
+      "name": "Тезенис Верона",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/eb8/c4a/125462fad195409d12d10cb5c0c6c91e21.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "24510",
+      "slug": "umana-venezia-1",
+      "name": "Рейер Венеция",
+      "short_name": "Рейер ",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/fff/9d9/6d92e194ef22dc8be0af04a9fe4af36f54.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "51:36",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "20:19"
+     },
+     {
+      "type": "2",
+      "value": "31:17"
+     },
+     {
+      "type": "FT",
+      "value": "51:36"
+     }
+    ],
+    "slug": "26-12-2026-scaligera-basket-verona-umana-venezia",
+    "sport_slug": "basketball",
+    "league_slug": "basketball-italy-serie-a",
+    "unique_tournament_name": "Серия А",
+    "unique_tournament": {
+     "name": "Серия А",
+     "short_name": "Серия А",
+     "slug": "basketball-italy-serie-a",
+     "logo": "https://static.scores24.live/upload/tournament/origin/39a/4c2/1a8154e63ceb3f3a0d429132e9af4c743c.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "italy",
+      "name": "Италия",
+      "name_gen_ru": "Италии",
+      "iso": "ITA",
+      "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+     }
+    },
+    "country": {
+     "slug": "italy",
+     "name": "Италия",
+     "name_gen_ru": "Италии",
+     "iso": "ITA",
+     "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 3,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_n54ql0bwk5gxqvy": {
+   "sport": "ice-hockey",
+   "league": "Альпийская хоккейная лига",
+   "teams": "Кортина - Риттен Спорт",
+   "first_seen": "2026-12-26T20:20:40Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T20:20:40Z",
+     "score": "0:0",
+     "sets": [
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54ql0bwk5gxqvy",
+    "match_date": "2026-12-26T19:30:00.000000Z",
+    "teams": [
+     {
+      "id": "24952",
+      "slug": "sg-cortina-1",
+      "name": "Кортина",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/cd6/e59/1810039dd98051c39d6265220248bff71f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "24951",
+      "slug": "ritten-sport-1",
+      "name": "Риттен Спорт",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f28/ffe/154424b19e821b2d35bebc9930e876be15.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "0:0"
+     }
+    ],
+    "slug": "26-12-2026-sg-cortina-ritten-sport",
+    "sport_slug": "ice-hockey",
+    "league_slug": "international-alps-hockey-league",
+    "unique_tournament_name": "Альпийская хоккейная лига",
+    "unique_tournament": {
+     "name": "Альпийская хоккейная лига",
+     "short_name": "Альпийская хоккейная лига",
+     "slug": "international-alps-hockey-league",
+     "logo": "https://static.scores24.live/upload/tournament/origin/66a/f3b/8efee265eb3af8a8cacf8f2b427f1f9bbb.png",
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13652374": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Давид Сабука - Якуб Немечек Старший",
+   "first_seen": "2026-12-26T20:20:40Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T20:20:40Z",
+     "score": "1:2",
+     "sets": [
+      "11:13",
+      "9:11",
+      "11:5",
+      "0:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13652374",
+    "match_date": "2026-12-26T20:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_686937",
+      "slug": "david-sabuka-5",
+      "name": "Давид Сабука",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_819397",
+      "slug": "jakub-nemecek-snr-1",
+      "name": "Якуб Немечек Старший",
+      "short_name": "Немечек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:13"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "11:5"
+     },
+     {
+      "type": "4",
+      "value": "0:2"
+     }
+    ],
+    "slug": "26-12-2026-david-sabuka-jakub-nemecek-snr",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_n54qlgtw075vrvy": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Томас Яната - Якуб Штолфа",
+   "first_seen": "2026-12-26T20:20:40Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T20:20:40Z",
+     "score": "2:1",
+     "sets": [
+      "9:11",
+      "11:5",
+      "11:4",
+      "8:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54qlgtw075vrvy",
+    "match_date": "2026-12-26T20:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_8yomoptd08wq0j6",
+      "slug": "janata-tomas",
+      "name": "Томас Яната",
+      "short_name": "Яната",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_jw2r0ltv4knrz84",
+      "slug": "stolfa-jakub",
+      "name": "Якуб Штолфа",
+      "short_name": "Штолфа",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "11:5"
+     },
+     {
+      "type": "3",
+      "value": "11:4"
+     },
+     {
+      "type": "4",
+      "value": "8:9"
+     },
+     {
+      "type": "FT",
+      "value": "2:1"
+     }
+    ],
+    "slug": "26-12-2026-tomas-janata-stolfa-jakub",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -256724,14 +257900,14 @@
  },
  "stats": {
   "alive": 16,
-  "dead": 2891,
+  "dead": 2921,
   "other": 100,
   "fulfilled": 49,
   "late": 422,
   "ghost": 144,
   "verify_ok": 0,
   "verify_fail": 100,
-  "cycles": 383,
+  "cycles": 384,
   "broken": 9,
   "tennis_dead": 0
  },
