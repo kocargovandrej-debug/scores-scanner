@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798301865
+  "last": 1798305474
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -250748,6 +250748,1036 @@
      "set1": []
     }
    }
+  },
+  "ts_y0or5gtzpg6dqwz": {
+   "sport": "basketball",
+   "league": "БСЛ",
+   "teams": "Райффайзен Велс - Сванс Гмунден",
+   "first_seen": "2026-12-26T17:17:54Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T17:17:54Z",
+     "score": "48:51",
+     "sets": [
+      "22:19",
+      "26:32"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or5gtzpg6dqwz",
+    "match_date": "2026-12-26T16:30:00.000000Z",
+    "teams": [
+     {
+      "id": "5684",
+      "slug": "flyers-wels-1",
+      "name": "Райффайзен Велс",
+      "short_name": "Райффайзен Велс",
+      "country": {
+       "slug": "austria",
+       "name": "Австрия",
+       "name_gen_ru": "Австрии",
+       "iso": "AUT",
+       "logo": "https://static.scores24.live/upload/country/origin/dec/1a0/21e64ae54e4ea29827ca052d097d75b036.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a1c/61b/9be72bd277518f02e8eccf6436a32547b0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "5681",
+      "slug": "swans-gmunden-46340",
+      "name": "Сванс Гмунден",
+      "short_name": "Сванс Гмунден",
+      "country": {
+       "slug": "austria",
+       "name": "Австрия",
+       "name_gen_ru": "Австрии",
+       "iso": "AUT",
+       "logo": "https://static.scores24.live/upload/country/origin/dec/1a0/21e64ae54e4ea29827ca052d097d75b036.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ce6/53b/5b45585a0db2e240f8cf3c8f6d9eeddc66.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "48:51",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "22:19"
+     },
+     {
+      "type": "2",
+      "value": "26:32"
+     },
+     {
+      "type": "FT",
+      "value": "48:51"
+     }
+    ],
+    "slug": "26-12-2026-flyers-wels-swans-gmunden",
+    "sport_slug": "basketball",
+    "league_slug": "austria-abl",
+    "unique_tournament_name": "БСЛ",
+    "unique_tournament": {
+     "name": "БСЛ",
+     "short_name": "БСЛ",
+     "slug": "austria-abl",
+     "logo": "https://static.scores24.live/static/bk/froala/b95/1bf/151f2adeed6e52e74fbae21c67a765dede.webp",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "austria",
+      "name": "Австрия",
+      "iso": "AUT"
+     }
+    },
+    "country": {
+     "slug": "austria",
+     "name": "Австрия",
+     "iso": "AUT"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 3,
+       "teamB": 3
+      }
+     ]
+    }
+   }
+  },
+  "ts_l5ergytl1ex8r8k": {
+   "sport": "basketball",
+   "league": "Чемпионат Польши",
+   "teams": "Тварде Перники Торун - Анвил Влоцлавек",
+   "first_seen": "2026-12-26T17:17:54Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T17:17:54Z",
+     "score": "50:37",
+     "sets": [
+      "28:18",
+      "22:19"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5ergytl1ex8r8k",
+    "match_date": "2026-12-26T16:30:00.000000Z",
+    "teams": [
+     {
+      "id": "173658",
+      "slug": "siden-polski-cukier-torun",
+      "name": "Тварде Перники Торун",
+      "short_name": "Торун",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/fd1/9d0/02bb4d0a6eafdbb740cf688fa79cfc4d91.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "6674",
+      "slug": "anwil-wloclawek",
+      "name": "Анвил Влоцлавек",
+      "short_name": "Анвил ",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a3e/874/d34795114dbfd9c9fb705fa8390767b51f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "50:37",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "28:18"
+     },
+     {
+      "type": "2",
+      "value": "22:19"
+     },
+     {
+      "type": "FT",
+      "value": "50:37"
+     }
+    ],
+    "slug": "26-12-2026-twarde-pierniki-torun-anwil-wloclawek",
+    "sport_slug": "basketball",
+    "league_slug": "poland-plk",
+    "unique_tournament_name": "Чемпионат Польши",
+    "unique_tournament": {
+     "name": "Чемпионат Польши",
+     "short_name": "Чемпионат Польши",
+     "slug": "poland-plk",
+     "logo": "https://static.scores24.live/upload/tournament/origin/079/c16/557f0e4fd9d40114ba60c53da21b889d15.png",
+     "level": 1,
+     "country": {
+      "slug": "poland",
+      "name": "Польша",
+      "name_gen_ru": "Польши",
+      "iso": "POL",
+      "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+     }
+    },
+    "country": {
+     "slug": "poland",
+     "name": "Польша",
+     "name_gen_ru": "Польши",
+     "iso": "POL",
+     "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 11
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 7
+      }
+     ]
+    }
+   }
+  },
+  "ts_6ypq3vbp1431rd7": {
+   "sport": "ice-hockey",
+   "league": "Эрсте Лига",
+   "teams": "Корона Брашов - Чиксереда",
+   "first_seen": "2026-12-26T17:17:54Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T17:17:54Z",
+     "score": "6:1",
+     "sets": [
+      "6:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3vbp1431rd7",
+    "match_date": "2026-12-26T16:30:00.000000Z",
+    "teams": [
+     {
+      "id": "124118",
+      "slug": "corona-brasov",
+      "name": "Корона Брашов",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/14d/4c0/e85c392ff0e895b954d85d5403e5a0223e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "124112",
+      "slug": "hsc-csikszereda",
+      "name": "Чиксереда",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e60/bcc/66deb34ab20f8f72ca01b29fb81de7aebf.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "6:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:1"
+     },
+     {
+      "type": "FT",
+      "value": "6:1"
+     }
+    ],
+    "slug": "26-12-2026-corona-brasov-hsc-csikszereda",
+    "sport_slug": "ice-hockey",
+    "league_slug": "international-mol-liga",
+    "unique_tournament_name": "Эрсте Лига",
+    "unique_tournament": {
+     "name": "Эрсте Лига",
+     "short_name": "",
+     "slug": "international-mol-liga",
+     "logo": "https://static.scores24.live/static/bk/froala/bcc/0ed/dffa632cfa0370c95df89493b0fe3eec2f.webp",
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_965mk0t0vkn0q1g": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Якуб Вольный - Йокиэл Патрик",
+   "first_seen": "2026-12-26T17:17:54Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T17:17:54Z",
+     "score": "0:1",
+     "sets": [
+      "8:11",
+      "9:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mk0t0vkn0q1g",
+    "match_date": "2026-12-26T17:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_y0or53tl33wdmwz",
+      "slug": "volny-jakub",
+      "name": "Якуб Вольный",
+      "short_name": "Volny, Jakub",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_768336",
+      "slug": "jokiel-patrik",
+      "name": "Йокиэл Патрик",
+      "short_name": "Патрик",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "9:9"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "26-12-2026-jakub-volny-patrik-jokiel",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_2y8m4ptwkgz1ml0": {
+   "sport": "basketball",
+   "league": "Лига Про А",
+   "teams": "Страсбург - Слук Нанси",
+   "first_seen": "2026-12-26T17:17:54Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T17:17:54Z",
+     "score": "44:41",
+     "sets": [
+      "15:27",
+      "29:14"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m4ptwkgz1ml0",
+    "match_date": "2026-12-26T16:30:00.000000Z",
+    "teams": [
+     {
+      "id": "3535",
+      "slug": "strasbourg-ig",
+      "name": "Страсбург",
+      "short_name": "Страсбург",
+      "country": {
+       "slug": "france",
+       "name": "Франция",
+       "name_gen_ru": "Франции",
+       "iso": "FRA",
+       "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/685/d46/ae6a9c52b857997e787123d6ac50015e2e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "5632",
+      "slug": "sluc-nancy-basket",
+      "name": "Слук Нанси",
+      "short_name": "Нанси",
+      "country": {
+       "slug": "france",
+       "name": "Франция",
+       "name_gen_ru": "Франции",
+       "iso": "FRA",
+       "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/0a5/b6f/af70a77475c196d3bb75b2de16f2b465a4.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "44:41",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "15:27"
+     },
+     {
+      "type": "2",
+      "value": "29:14"
+     },
+     {
+      "type": "FT",
+      "value": "44:41"
+     }
+    ],
+    "slug": "27-12-2026-sig-strasbourg-sluc-nancy-basket",
+    "sport_slug": "basketball",
+    "league_slug": "france-pro-a",
+    "unique_tournament_name": "Лига Про А",
+    "unique_tournament": {
+     "name": "Лига Про А",
+     "short_name": "Лига Про А",
+     "slug": "france-pro-a",
+     "logo": "https://static.scores24.live/static/bk/froala/082/47c/e6eefa70e9997472096c3c42fc6f6298ed.webp",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "france",
+      "name": "Франция",
+      "name_gen_ru": "Франции",
+      "iso": "FRA",
+      "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+     }
+    },
+    "country": {
+     "slug": "france",
+     "name": "Франция",
+     "name_gen_ru": "Франции",
+     "iso": "FRA",
+     "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 3
+      }
+     ]
+    }
+   }
+  },
+  "ts_2y8m42teo51jql0": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Доминик Ленгал - Jan Rambousek",
+   "first_seen": "2026-12-26T17:17:54Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T17:17:54Z",
+     "score": "1:1",
+     "sets": [
+      "11:7",
+      "4:11",
+      "7:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m42teo51jql0",
+    "match_date": "2026-12-26T17:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_4wyrn0t3g1ym86p",
+      "slug": "lengal-dominik",
+      "name": "Доминик Ленгал",
+      "short_name": "Ленгал",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_8yomopt704d5q0j",
+      "slug": "jan-rambousek",
+      "name": "Jan Rambousek",
+      "short_name": "J.Rambousek",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "4:11"
+     },
+     {
+      "type": "3",
+      "value": "7:8"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "26-12-2026-dominik-lengal-jan-rambousek",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_965mknbwj7ykm1g": {
+   "sport": "ice-hockey",
+   "league": "Австрийская хоккейная лига",
+   "teams": "Вена Кэпиталз - Ференцварош",
+   "first_seen": "2026-12-26T17:17:54Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T17:17:54Z",
+     "score": "2:0",
+     "sets": [
+      "2:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mknbwj7ykm1g",
+    "match_date": "2026-12-26T16:30:00.000000Z",
+    "teams": [
+     {
+      "id": "3914",
+      "slug": "vienna-capitals",
+      "name": "Вена Кэпиталз",
+      "short_name": "Вена Кэпиталз",
+      "country": {
+       "slug": "austria",
+       "name": "Австрия",
+       "name_gen_ru": "Австрии",
+       "iso": "AUT",
+       "logo": "https://static.scores24.live/upload/country/origin/dec/1a0/21e64ae54e4ea29827ca052d097d75b036.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/744/9ad/8b03bff21f387e60fa7640bb9fab565c61.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "124116",
+      "slug": "ferencvaros-esmtk",
+      "name": "Ференцварош",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/441/d66/7f996c41a78903b615b7222e8db2fa0f8c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:0"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "26-12-2026-vienna-capitals-ftc-telekom",
+    "sport_slug": "ice-hockey",
+    "league_slug": "austria-ehl",
+    "unique_tournament_name": "Австрийская хоккейная лига",
+    "unique_tournament": {
+     "name": "Австрийская хоккейная лига",
+     "short_name": "Австрийская хоккейная лига",
+     "slug": "austria-ehl",
+     "logo": "https://static.scores24.live/static/bk/froala/bac/368/9a35d9b4828102aba7408cdeb5a8e8cc12.webp",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "austria",
+      "name": "Австрия",
+      "iso": "AUT"
+     }
+    },
+    "country": {
+     "slug": "austria",
+     "name": "Австрия",
+     "iso": "AUT"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 9,
+       "teamB": 7
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 9,
+       "teamB": 7
+      }
+     ]
+    }
+   }
+  },
+  "ts_2y8m43b7lnk1rl0": {
+   "sport": "ice-hockey",
+   "league": "1 Лига",
+   "teams": "Скалица - Трнава",
+   "first_seen": "2026-12-26T17:17:54Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T17:17:54Z",
+     "score": "2:0",
+     "sets": [
+      "2:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m43b7lnk1rl0",
+    "match_date": "2026-12-26T16:30:00.000000Z",
+    "teams": [
+     {
+      "id": "322407",
+      "slug": "hk-36-skalica-2",
+      "name": "Скалица",
+      "short_name": "Скалица",
+      "country": {
+       "slug": "slovakia",
+       "name": "Словакия",
+       "name_gen_ru": "Словакии",
+       "iso": "SVK",
+       "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/0d6/a84/3ba383f470194dbde0c679900abd1658bc.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "122996",
+      "slug": "hk-gladiators-trnava",
+      "name": "Трнава",
+      "country": {
+       "slug": "slovakia",
+       "name": "Словакия",
+       "name_gen_ru": "Словакии",
+       "iso": "SVK",
+       "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/585/828/9d2d92df417313fc02248b88779544ae6a.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:0"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "26-12-2026-skalica-gladiators-trnava",
+    "sport_slug": "ice-hockey",
+    "league_slug": "slovakia-1st-league",
+    "unique_tournament_name": "1 Лига",
+    "unique_tournament": {
+     "name": "1 Лига",
+     "short_name": "1 Лига",
+     "slug": "slovakia-1st-league",
+     "logo": "https://static.scores24.live/static/bk/froala/b1f/ff3/6c1f1a1ba790f19bdc1710e19025ca4eba.webp",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "slovakia",
+      "name": "Словакия",
+      "name_gen_ru": "Словакии",
+      "iso": "SVK",
+      "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+     }
+    },
+    "country": {
+     "slug": "slovakia",
+     "name": "Словакия",
+     "name_gen_ru": "Словакии",
+     "iso": "SVK",
+     "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y0or5xb57j28mwz": {
+   "sport": "ice-hockey",
+   "league": "1 Лига",
+   "teams": "Мартин - Спартак Дубница",
+   "first_seen": "2026-12-26T17:17:54Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T17:17:54Z",
+     "score": "1:0",
+     "sets": [
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or5xb57j28mwz",
+    "match_date": "2026-12-26T16:30:00.000000Z",
+    "teams": [
+     {
+      "id": "401275",
+      "slug": "hk-martin",
+      "name": "Мартин",
+      "short_name": "Мартин",
+      "country": {
+       "slug": "slovakia",
+       "name": "Словакия",
+       "name_gen_ru": "Словакии",
+       "iso": "SVK",
+       "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/4ac/df6/fe93f944d0c29912d0acef20d8e6d724f7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "35351",
+      "slug": "hk-spartak-dubnica-1",
+      "name": "Спартак Дубница",
+      "short_name": "Дубница",
+      "country": {
+       "slug": "slovakia",
+       "name": "Словакия",
+       "name_gen_ru": "Словакии",
+       "iso": "SVK",
+       "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a61/8ac/b6af2b8e1a8466a730acabde881fa38095.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "26-12-2026-martin-spartak-dubnica",
+    "sport_slug": "ice-hockey",
+    "league_slug": "slovakia-1st-league",
+    "unique_tournament_name": "1 Лига",
+    "unique_tournament": {
+     "name": "1 Лига",
+     "short_name": "1 Лига",
+     "slug": "slovakia-1st-league",
+     "logo": "https://static.scores24.live/static/bk/froala/b1f/ff3/6c1f1a1ba790f19bdc1710e19025ca4eba.webp",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "slovakia",
+      "name": "Словакия",
+      "name_gen_ru": "Словакии",
+      "iso": "SVK",
+      "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+     }
+    },
+    "country": {
+     "slug": "slovakia",
+     "name": "Словакия",
+     "name_gen_ru": "Словакии",
+     "iso": "SVK",
+     "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -250923,14 +251953,14 @@
  },
  "stats": {
   "alive": 16,
-  "dead": 2797,
+  "dead": 2818,
   "other": 100,
   "fulfilled": 49,
-  "late": 420,
+  "late": 421,
   "ghost": 140,
   "verify_ok": 0,
   "verify_fail": 100,
-  "cycles": 377,
+  "cycles": 378,
   "broken": 9,
   "tennis_dead": 0
  },
