@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798307258
+  "last": 1798308841
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -252711,6 +252711,14 @@
       "0:3"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-26T18:14:01Z",
+     "score": "0:4",
+     "sets": [
+      "0:4"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -252752,15 +252760,15 @@
       "gender": "M"
      }
     ],
-    "result_score": "0:3",
+    "result_score": "0:4",
     "result_scores": [
      {
       "type": "1",
-      "value": "0:3"
+      "value": "0:4"
      },
      {
       "type": "FT",
-      "value": "0:3"
+      "value": "0:4"
      }
     ],
     "slug": "26-12-2026-memmingen-indians-freiburg",
@@ -252785,12 +252793,12 @@
      "iso": "DEU"
     },
     "status": {
-     "code": 1,
-     "name": "1-ый период"
+     "code": 30,
+     "name": "Перерыв"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "720",
+    "minute": null,
     "has_trends": true,
     "has_prediction": false,
     "expected_prediction": false,
@@ -252800,15 +252808,15 @@
      "total": [
       {
        "type": "shots_on_target",
-       "teamA": 0,
-       "teamB": 4
+       "teamA": 6,
+       "teamB": 9
       }
      ],
      "set1": [
       {
        "type": "shots_on_target",
-       "teamA": 0,
-       "teamB": 4
+       "teamA": 6,
+       "teamB": 9
       }
      ]
     }
@@ -253033,6 +253041,682 @@
      "set1": []
     }
    }
+  },
+  "ba_13652500": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Максим Губенко - Александр Сыкса",
+   "first_seen": "2026-12-26T18:14:01Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T18:14:01Z",
+     "score": "1:1",
+     "sets": [
+      "12:14",
+      "11:7",
+      "3:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13652500",
+    "match_date": "2026-12-26T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_712999",
+      "slug": "maksym-hubenko",
+      "name": "Максим Губенко",
+      "short_name": "Губенко",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_617972",
+      "slug": "oleksandr-syksa",
+      "name": "Александр Сыкса",
+      "short_name": "Сыкса",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:14"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     },
+     {
+      "type": "3",
+      "value": "3:4"
+     }
+    ],
+    "slug": "26-12-2026-maksym-hubenko-oleksandr-syksa",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_pxwrx0bn8d5wryk": {
+   "sport": "ice-hockey",
+   "league": "Вторая Бундеслига",
+   "teams": "Бад Наугейм - \tРегенсбург",
+   "first_seen": "2026-12-26T18:14:01Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T18:14:01Z",
+     "score": "1:1",
+     "sets": [
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrx0bn8d5wryk",
+    "match_date": "2026-12-26T17:30:00.000000Z",
+    "teams": [
+     {
+      "id": "33898",
+      "slug": "ec-bad-nauheim",
+      "name": "Бад Наугейм",
+      "short_name": "Бад Наугейм",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6f3/fac/5f702e48238174cfef3872d29e7ca73e4a.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "5427",
+      "slug": "eisbaren-regensburg-1",
+      "name": "\tРегенсбург",
+      "short_name": "Регенсбург",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/00a/85e/845a36ce2a65d745d57c600ce974eb4d99.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "26-12-2026-bad-nauheim-eisbaren-regensburg",
+    "sport_slug": "ice-hockey",
+    "league_slug": "germany-del-2-",
+    "unique_tournament_name": "Вторая Бундеслига",
+    "unique_tournament": {
+     "name": "Вторая Бундеслига",
+     "short_name": "Немецкая хоккейная лига 2",
+     "slug": "germany-del-2-",
+     "logo": "https://static.scores24.live/upload/tournament/origin/ec2/158/a60db1a345b4af49b78628b615d781e3c6.png",
+     "level": 2,
+     "country": {
+      "slug": "germany",
+      "name": "Германия",
+      "iso": "DEU"
+     }
+    },
+    "country": {
+     "slug": "germany",
+     "name": "Германия",
+     "iso": "DEU"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 4,
+       "teamB": 7
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 4,
+       "teamB": 7
+      }
+     ]
+    }
+   }
+  },
+  "ts_3glrwdb92d0nqdy": {
+   "sport": "ice-hockey",
+   "league": "Вторая Бундеслига",
+   "teams": "Ревенсбург - Дюссельдорфер",
+   "first_seen": "2026-12-26T18:14:01Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T18:14:01Z",
+     "score": "0:0",
+     "sets": [
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwdb92d0nqdy",
+    "match_date": "2026-12-26T17:30:00.000000Z",
+    "teams": [
+     {
+      "id": "6278",
+      "slug": "ravensburg-towerstars-2",
+      "name": "Ревенсбург",
+      "short_name": "Ревенсбург",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/0f6/128/bd34cec7d4a8cadf7191bb0c58dd2ee0bb.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3862",
+      "slug": "dusseldorfer-eg",
+      "name": "Дюссельдорфер",
+      "short_name": "Дюссельдорфер",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/0fa/99c/f86a99a52c160a5bed707c99cf5fc3a3cf.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "0:0"
+     }
+    ],
+    "slug": "26-12-2026-ravensburg-towerstars-dusseldorfer-eg",
+    "sport_slug": "ice-hockey",
+    "league_slug": "germany-del-2-",
+    "unique_tournament_name": "Вторая Бундеслига",
+    "unique_tournament": {
+     "name": "Вторая Бундеслига",
+     "short_name": "Немецкая хоккейная лига 2",
+     "slug": "germany-del-2-",
+     "logo": "https://static.scores24.live/upload/tournament/origin/ec2/158/a60db1a345b4af49b78628b615d781e3c6.png",
+     "level": 2,
+     "country": {
+      "slug": "germany",
+      "name": "Германия",
+      "iso": "DEU"
+     }
+    },
+    "country": {
+     "slug": "germany",
+     "name": "Германия",
+     "iso": "DEU"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 2,
+       "teamB": 5
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 2,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ba_13652520": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Алекс Леоненко - Серхии Соломко",
+   "first_seen": "2026-12-26T18:14:01Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T18:14:01Z",
+     "score": "1:2",
+     "sets": [
+      "7:11",
+      "11:4",
+      "7:11",
+      "4:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13652520",
+    "match_date": "2026-12-26T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_328434",
+      "slug": "oleksandr-leonenko",
+      "name": "Алекс Леоненко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_326136",
+      "slug": "serhii-solomko-3",
+      "name": "Серхии Соломко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "11:4"
+     },
+     {
+      "type": "3",
+      "value": "7:11"
+     },
+     {
+      "type": "4",
+      "value": "4:4"
+     }
+    ],
+    "slug": "26-12-2026-oleksandr-leonenko-serhii-solomko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13652479": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Иевхен Маско - Александер Тужилин",
+   "first_seen": "2026-12-26T18:14:01Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T18:14:01Z",
+     "score": "0:2",
+     "sets": [
+      "7:11",
+      "8:11",
+      "7:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13652479",
+    "match_date": "2026-12-26T17:55:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_338246",
+      "slug": "yevhen-masko-3",
+      "name": "Иевхен Маско",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_341285",
+      "slug": "alexander-tuzhylin-4",
+      "name": "Александер Тужилин",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "8:11"
+     },
+     {
+      "type": "3",
+      "value": "7:11"
+     }
+    ],
+    "slug": "26-12-2026-yevhen-masko-alexander-tuzhylin",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_dj2ry7teo185r1z": {
+   "sport": "basketball",
+   "league": "Чемпионат Литвы",
+   "teams": "Таураге - Шауляй",
+   "first_seen": "2026-12-26T18:14:01Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T18:14:01Z",
+     "score": "45:52",
+     "sets": [
+      "29:25",
+      "16:27"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dj2ry7teo185r1z",
+    "match_date": "2026-12-26T17:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_318q6ntvkzomo9j",
+      "slug": "taurage-43541",
+      "name": "Таураге",
+      "short_name": "Таураге",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/80d/acc/7536108dc3dd364115d3869099aa25a33d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "25759",
+      "slug": "bc-siauliai",
+      "name": "Шауляй",
+      "short_name": "Шауляй",
+      "country": {
+       "slug": "lithuania",
+       "name": "Литва",
+       "name_gen_ru": "Литвы",
+       "iso": "LTU",
+       "logo": "https://static.scores24.live/upload/country/origin/1a6/f5e/c77995e712dad43b90e1be593641e9eb47.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a7b/997/9461d6c2aba5f77570fc3a7cde9bd58a58.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "45:52",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "29:25"
+     },
+     {
+      "type": "2",
+      "value": "16:27"
+     },
+     {
+      "type": "FT",
+      "value": "45:52"
+     }
+    ],
+    "slug": "26-12-2026-taurage-siauliai",
+    "sport_slug": "basketball",
+    "league_slug": "lithuania-lkl",
+    "unique_tournament_name": "Чемпионат Литвы",
+    "unique_tournament": {
+     "name": "Чемпионат Литвы",
+     "short_name": "Чемпионат Литвы",
+     "slug": "lithuania-lkl",
+     "logo": "https://static.scores24.live/static/bk/froala/48d/b44/bb8225cd24298447f93eef36b9853ae7ab.webp",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "lithuania",
+      "name": "Литва",
+      "iso": "LTU"
+     }
+    },
+    "country": {
+     "slug": "lithuania",
+     "name": "Литва",
+     "iso": "LTU"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 14
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 8
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -253208,14 +253892,14 @@
  },
  "stats": {
   "alive": 16,
-  "dead": 2827,
+  "dead": 2843,
   "other": 100,
   "fulfilled": 49,
-  "late": 421,
-  "ghost": 141,
+  "late": 422,
+  "ghost": 143,
   "verify_ok": 0,
   "verify_fail": 100,
-  "cycles": 379,
+  "cycles": 380,
   "broken": 9,
   "tennis_dead": 0
  },
