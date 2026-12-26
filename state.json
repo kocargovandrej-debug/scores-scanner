@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798242775
+  "last": 1798244522
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -234749,6 +234749,17 @@
       "18:9"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-26T00:22:02Z",
+     "score": "91:109",
+     "sets": [
+      "39:26",
+      "22:37",
+      "27:32",
+      "3:14"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -234790,7 +234801,7 @@
       "gender": "M"
      }
     ],
-    "result_score": "79:72",
+    "result_score": "91:109",
     "result_scores": [
      {
       "type": "1",
@@ -234802,11 +234813,15 @@
      },
      {
       "type": "3",
-      "value": "18:9"
+      "value": "27:32"
+     },
+     {
+      "type": "4",
+      "value": "3:14"
      },
      {
       "type": "FT",
-      "value": "79:72"
+      "value": "91:109"
      }
     ],
     "slug": "25-12-2026-los-angeles-lakers-philadelphia-76ers",
@@ -234836,12 +234851,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
     },
     "status": {
-     "code": 15,
-     "name": "3-я четверть"
+     "code": 16,
+     "name": "4-я четверть"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "06:38",
+    "minute": "07:46",
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": false,
@@ -234851,8 +234866,8 @@
      "total": [
       {
        "type": "fouls",
-       "teamA": 20,
-       "teamB": 13
+       "teamA": 22,
+       "teamB": 15
       }
      ],
      "set1": [
@@ -234955,33 +234970,247 @@
     }
    }
   },
-  "ts_k82reytjkgo4qep": {
+  "ba_13648789": {
    "sport": "table-tennis",
-   "league": "Кубок TT",
-   "teams": "Война Даниэл - Maxim Truchlik",
-   "first_seen": "2026-12-25T23:52:55Z",
+   "league": "Сетка Кап",
+   "teams": "Владислав Ковальчук - Денис Кантаревич",
+   "first_seen": "2026-12-26T00:22:02Z",
    "snapshots": [
     {
-     "ts": "2026-12-25T23:52:55Z",
-     "score": "1:2",
+     "ts": "2026-12-26T00:22:02Z",
+     "score": "0:1",
      "sets": [
-      "11:9",
-      "4:11",
-      "11:13",
-      "5:7"
+      "7:11",
+      "3:4"
      ],
      "live": true
     }
    ],
    "last": {
-    "id": "ts_k82reytjkgo4qep",
-    "match_date": "2026-12-25T23:30:00.000000Z",
+    "id": "ba_13648789",
+    "match_date": "2026-12-26T00:15:00.000000Z",
     "teams": [
      {
-      "id": "ts_1l4rj0t74j8q7vx",
-      "slug": "vojna-daniel",
-      "name": "Война Даниэл",
-      "short_name": "Даниэл",
+      "id": "ba_974511",
+      "slug": "vladyslav-kovalchuk",
+      "name": "Владислав Ковальчук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1142035",
+      "slug": "denys-kantarevych",
+      "name": "Денис Кантаревич",
+      "short_name": "Кантаревич",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "3:4"
+     }
+    ],
+    "slug": "26-12-2026-vladyslav-kovalchuk-denys-kantarevych",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13648825": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Александр Гомилко - Денис Немченко",
+   "first_seen": "2026-12-26T00:22:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T00:22:02Z",
+     "score": "2:1",
+     "sets": [
+      "11:4",
+      "8:11",
+      "11:2",
+      "6:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13648825",
+    "match_date": "2026-12-26T00:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_339326",
+      "slug": "oleksandr-gomilko-3",
+      "name": "Александр Гомилко",
+      "short_name": "Гомилко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_763521",
+      "slug": "denys-nemchenko",
+      "name": "Денис Немченко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:4"
+     },
+     {
+      "type": "2",
+      "value": "8:11"
+     },
+     {
+      "type": "3",
+      "value": "11:2"
+     },
+     {
+      "type": "4",
+      "value": "6:11"
+     }
+    ],
+    "slug": "26-12-2026-oleksandr-gomilko-denys-nemchenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l5erg0t714vzq8k": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Радек Бартунек - Юлиус Диди",
+   "first_seen": "2026-12-26T00:22:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T00:22:02Z",
+     "score": "1:2",
+     "sets": [
+      "10:12",
+      "12:10",
+      "7:11",
+      "7:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5erg0t714vzq8k",
+    "match_date": "2026-12-26T00:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_jw2r0ltv6e3rz84",
+      "slug": "bartunek-radek",
+      "name": "Радек Бартунек",
+      "short_name": "Бартунек",
       "country": {
        "slug": "czech-republic",
        "name": "Чехия",
@@ -234994,14 +235223,16 @@
       "gender": "M"
      },
      {
-      "id": "ts_n54qlgt2k31orvy",
-      "slug": "maxim-truchlik",
-      "name": "Maxim Truchlik",
-      "short_name": "M.Truchlik",
+      "id": "ts_318q6xto0kyxqo9",
+      "slug": "didi-julius",
+      "name": "Юлиус Диди",
+      "short_name": "Диди",
       "country": {
-       "slug": "world",
-       "name": "Мир",
-       "iso": "WLD"
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
       },
       "temporarily_qualified": false,
       "national_team": false,
@@ -235012,33 +235243,33 @@
     "result_scores": [
      {
       "type": "1",
-      "value": "11:9"
+      "value": "10:12"
      },
      {
       "type": "2",
-      "value": "4:11"
+      "value": "12:10"
      },
      {
       "type": "3",
-      "value": "11:13"
+      "value": "7:11"
      },
      {
       "type": "4",
-      "value": "5:7"
+      "value": "7:6"
      },
      {
       "type": "FT",
       "value": "1:2"
      }
     ],
-    "slug": "25-12-2026-vojna-daniel-maxim-truchlik",
+    "slug": "26-12-2026-radek-bartunek-julius-didi",
     "sport_slug": "table-tennis",
-    "league_slug": "international-tt-cup",
-    "unique_tournament_name": "Кубок TT",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
     "unique_tournament": {
-     "name": "Кубок TT",
-     "short_name": "TT Cup",
-     "slug": "international-tt-cup",
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
      "sport_slug": "table-tennis",
      "isActual": false,
      "country": {
@@ -235063,7 +235294,7 @@
     "has_trends": false,
     "has_prediction": false,
     "expected_prediction": false,
-    "serving": "away",
+    "serving": "home",
     "lang_slug": "ru",
     "batting_team": null,
     "statistic": {
@@ -235244,14 +235475,14 @@
  },
  "stats": {
   "alive": 15,
-  "dead": 2598,
+  "dead": 2599,
   "other": 100,
   "fulfilled": 41,
   "late": 396,
   "ghost": 139,
   "verify_ok": 0,
   "verify_fail": 99,
-  "cycles": 351,
+  "cycles": 352,
   "broken": 9,
   "tennis_dead": 0
  },
