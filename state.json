@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798313154
+  "last": 1798314951
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -255590,6 +255590,965 @@
      ]
     }
    }
+  },
+  "ts_x7lm73t36dvpr2w": {
+   "sport": "basketball",
+   "league": "Бундеслига",
+   "teams": "Раста Фехта - Телеком Баскет Бонн",
+   "first_seen": "2026-12-26T19:55:51Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T19:55:51Z",
+     "score": "39:45",
+     "sets": [
+      "12:25",
+      "27:20"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_x7lm73t36dvpr2w",
+    "match_date": "2026-12-26T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "80759",
+      "slug": "rasta-vechta",
+      "name": "Раста Фехта",
+      "short_name": "Раста ",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/1cc/c95/a59cdf5a4cf104a33cdbc5ecd51508400c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3529",
+      "slug": "telekom-baskets-bonn",
+      "name": "Телеком Баскет Бонн",
+      "short_name": "Баскет Бонн",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/93b/b64/c46d0bfd523647a2ab93e67700c94c0eba.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "39:45",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:25"
+     },
+     {
+      "type": "2",
+      "value": "27:20"
+     },
+     {
+      "type": "FT",
+      "value": "39:45"
+     }
+    ],
+    "slug": "26-12-2026-rasta-vechta-telekom-baskets-bonn",
+    "sport_slug": "basketball",
+    "league_slug": "germany-bbl",
+    "unique_tournament_name": "Бундеслига",
+    "unique_tournament": {
+     "name": "Бундеслига",
+     "short_name": "Бундеслига",
+     "slug": "germany-bbl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/af0/e0a/97a8d36c71a2a76878a7256ac917b6085d.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "germany",
+      "name": "Германия",
+      "name_gen_ru": "Германии",
+      "iso": "DEU",
+      "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+     }
+    },
+    "country": {
+     "slug": "germany",
+     "name": "Германия",
+     "name_gen_ru": "Германии",
+     "iso": "DEU",
+     "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 13,
+       "teamB": 12
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ba_13655590": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Серхии Аристархов - Олег Куриленко",
+   "first_seen": "2026-12-26T19:55:51Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T19:55:51Z",
+     "score": "1:1",
+     "sets": [
+      "11:9",
+      "2:11",
+      "2:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13655590",
+    "match_date": "2026-12-26T19:44:04.000000Z",
+    "teams": [
+     {
+      "id": "ba_695588",
+      "slug": "serhii-aristarkhov",
+      "name": "Серхии Аристархов",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_695589",
+      "slug": "oleh-kurylenko",
+      "name": "Олег Куриленко",
+      "short_name": "Куриленко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "2:11"
+     },
+     {
+      "type": "3",
+      "value": "2:6"
+     }
+    ],
+    "slug": "26-12-2026-serhii-aristarkhov-oleh-kurylenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_pxwrx5txko55qyk": {
+   "sport": "basketball",
+   "league": "Серия А",
+   "teams": "Виртус Болонья - Дертона Баскет",
+   "first_seen": "2026-12-26T19:55:51Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T19:55:51Z",
+     "score": "57:44",
+     "sets": [
+      "24:27",
+      "33:17"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrx5txko55qyk",
+    "match_date": "2026-12-26T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "5621",
+      "slug": "granarolo-bologna",
+      "name": "Виртус Болонья",
+      "short_name": "Виртус",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/d8f/4f9/00964174dfc8e650477b17d0a05afe4de5.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "174558",
+      "slug": "derthona-basket",
+      "name": "Дертона Баскет",
+      "short_name": "Дертона ",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/42d/561/6f95b3e834fe345f024ead7f6b9dc6335d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "57:44",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "24:27"
+     },
+     {
+      "type": "2",
+      "value": "33:17"
+     },
+     {
+      "type": "FT",
+      "value": "57:44"
+     }
+    ],
+    "slug": "26-12-2026-virtus-bologna-derthona-basket",
+    "sport_slug": "basketball",
+    "league_slug": "basketball-italy-serie-a",
+    "unique_tournament_name": "Серия А",
+    "unique_tournament": {
+     "name": "Серия А",
+     "short_name": "Серия А",
+     "slug": "basketball-italy-serie-a",
+     "logo": "https://static.scores24.live/upload/tournament/origin/39a/4c2/1a8154e63ceb3f3a0d429132e9af4c743c.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "italy",
+      "name": "Италия",
+      "name_gen_ru": "Италии",
+      "iso": "ITA",
+      "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+     }
+    },
+    "country": {
+     "slug": "italy",
+     "name": "Италия",
+     "name_gen_ru": "Италии",
+     "iso": "ITA",
+     "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ba_13652438": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Мирослав Хайек - Леон Колман",
+   "first_seen": "2026-12-26T19:55:51Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T19:55:51Z",
+     "score": "1:1",
+     "sets": [
+      "5:11",
+      "11:5",
+      "8:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13652438",
+    "match_date": "2026-12-26T19:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_671801",
+      "slug": "miroslav-hajek-3",
+      "name": "Мирослав Хайек",
+      "short_name": "Хайек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1115062",
+      "slug": "leon-kolman",
+      "name": "Леон Колман",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "5:11"
+     },
+     {
+      "type": "2",
+      "value": "11:5"
+     },
+     {
+      "type": "3",
+      "value": "8:6"
+     }
+    ],
+    "slug": "26-12-2026-miroslav-hajek-leon-kolman",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_1l4rj1bdenw5r7v": {
+   "sport": "ice-hockey",
+   "league": "Элитная Лига",
+   "teams": "Манчестер Сторм - Гилфорд Флеймс",
+   "first_seen": "2026-12-26T19:55:51Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T19:55:51Z",
+     "score": "0:1",
+     "sets": [
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_1l4rj1bdenw5r7v",
+    "match_date": "2026-12-26T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "223838",
+      "slug": "manchester-storm",
+      "name": "Манчестер Сторм",
+      "short_name": "Манчестер",
+      "country": {
+       "slug": "england",
+       "name": "Англия",
+       "name_gen_ru": "Англии",
+       "iso": "ENG",
+       "logo": "https://static.scores24.live/upload/country/origin/de5/f2a/593768b7c83bb9b80d223d191b1363c420.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f7c/1f5/b0518acfcb038ff910073b72bc3c126bad.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "374124",
+      "slug": "guildford-flames-28835",
+      "name": "Гилфорд Флеймс",
+      "short_name": "Гилфорд Флеймс",
+      "country": {
+       "slug": "england",
+       "name": "Англия",
+       "name_gen_ru": "Англии",
+       "iso": "ENG",
+       "logo": "https://static.scores24.live/upload/country/origin/de5/f2a/593768b7c83bb9b80d223d191b1363c420.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/d6b/f25/ac651de7d1d89a9270309f9a1735cc33c5.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "26-12-2026-manchester-storm-guildford-flames",
+    "sport_slug": "ice-hockey",
+    "league_slug": "england-elite-league",
+    "unique_tournament_name": "Элитная Лига",
+    "unique_tournament": {
+     "name": "Элитная Лига",
+     "short_name": "Элитная Лига",
+     "slug": "england-elite-league",
+     "logo": "https://static.scores24.live/upload/tournament/origin/496/76d/1593363244a41262dc2d3680fe6d8f632b.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "great-britain",
+      "name": "Великобритания",
+      "name_gen_ru": "Великобритании",
+      "iso": "GBR",
+      "logo": "https://static.scores24.live/upload/country/origin/6b5/17b/7b8dd37dab1edf459b7a31c8df0bd4cb7f.png"
+     }
+    },
+    "country": {
+     "slug": "great-britain",
+     "name": "Великобритания",
+     "name_gen_ru": "Великобритании",
+     "iso": "GBR",
+     "logo": "https://static.scores24.live/upload/country/origin/6b5/17b/7b8dd37dab1edf459b7a31c8df0bd4cb7f.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 17,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 17,
+       "teamB": 8
+      }
+     ]
+    }
+   }
+  },
+  "ts_n54ql0bwd4odqvy": {
+   "sport": "ice-hockey",
+   "league": "Элитная Лига",
+   "teams": "Файф Флайерс - Данди Старс",
+   "first_seen": "2026-12-26T19:55:51Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T19:55:51Z",
+     "score": "1:0",
+     "sets": [
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54ql0bwd4odqvy",
+    "match_date": "2026-12-26T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "118954",
+      "slug": "fife-flyers",
+      "name": "Файф Флайерс",
+      "short_name": "Файф",
+      "country": {
+       "slug": "england",
+       "name": "Англия",
+       "name_gen_ru": "Англии",
+       "iso": "ENG",
+       "logo": "https://static.scores24.live/upload/country/origin/de5/f2a/593768b7c83bb9b80d223d191b1363c420.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e85/1e3/5aba6021cfcae3795c4fbe848ac2f54465.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "118944",
+      "slug": "dundee-stars",
+      "name": "Данди Старс",
+      "short_name": "Данди",
+      "country": {
+       "slug": "england",
+       "name": "Англия",
+       "name_gen_ru": "Англии",
+       "iso": "ENG",
+       "logo": "https://static.scores24.live/upload/country/origin/de5/f2a/593768b7c83bb9b80d223d191b1363c420.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6b4/2de/489fb0675c2d8c668f244d04b9c109db1e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "26-12-2026-fife-flyers-dundee-stars",
+    "sport_slug": "ice-hockey",
+    "league_slug": "england-elite-league",
+    "unique_tournament_name": "Элитная Лига",
+    "unique_tournament": {
+     "name": "Элитная Лига",
+     "short_name": "Элитная Лига",
+     "slug": "england-elite-league",
+     "logo": "https://static.scores24.live/upload/tournament/origin/496/76d/1593363244a41262dc2d3680fe6d8f632b.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "great-britain",
+      "name": "Великобритания",
+      "name_gen_ru": "Великобритании",
+      "iso": "GBR",
+      "logo": "https://static.scores24.live/upload/country/origin/6b5/17b/7b8dd37dab1edf459b7a31c8df0bd4cb7f.png"
+     }
+    },
+    "country": {
+     "slug": "great-britain",
+     "name": "Великобритания",
+     "name_gen_ru": "Великобритании",
+     "iso": "GBR",
+     "logo": "https://static.scores24.live/upload/country/origin/6b5/17b/7b8dd37dab1edf459b7a31c8df0bd4cb7f.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 17,
+       "teamB": 12
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 17,
+       "teamB": 12
+      }
+     ]
+    }
+   }
+  },
+  "ts_pxwrx5tx41dnqyk": {
+   "sport": "basketball",
+   "league": "Чемпионат Польши",
+   "teams": "Шленск Вроцлав - Легия Варшава",
+   "first_seen": "2026-12-26T19:55:51Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T19:55:51Z",
+     "score": "34:36",
+     "sets": [
+      "11:19",
+      "23:17"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrx5tx41dnqyk",
+    "match_date": "2026-12-26T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "745225",
+      "slug": "wks-slask-ii-wroclaw",
+      "name": "Шленск Вроцлав",
+      "short_name": "Шленск",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/199/cbd/4c02b556ea4744f605b2bed5e1073f44db.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "380340",
+      "slug": "legia-warszawa",
+      "name": "Легия Варшава",
+      "short_name": "Легия Варшава",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/d3e/269/c664d4ff2168376864a3f65880a85c7a5d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "34:36",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:19"
+     },
+     {
+      "type": "2",
+      "value": "23:17"
+     },
+     {
+      "type": "FT",
+      "value": "34:36"
+     }
+    ],
+    "slug": "26-12-2026-wks-slask-ii-wroclaw-legia-warszawa",
+    "sport_slug": "basketball",
+    "league_slug": "poland-plk",
+    "unique_tournament_name": "Чемпионат Польши",
+    "unique_tournament": {
+     "name": "Чемпионат Польши",
+     "short_name": "Чемпионат Польши",
+     "slug": "poland-plk",
+     "logo": "https://static.scores24.live/upload/tournament/origin/079/c16/557f0e4fd9d40114ba60c53da21b889d15.png",
+     "level": 1,
+     "country": {
+      "slug": "poland",
+      "name": "Польша",
+      "name_gen_ru": "Польши",
+      "iso": "POL",
+      "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+     }
+    },
+    "country": {
+     "slug": "poland",
+     "name": "Польша",
+     "name_gen_ru": "Польши",
+     "iso": "POL",
+     "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 7
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_x7lm73t36dxkr2w": {
+   "sport": "basketball",
+   "league": "Бундеслига",
+   "teams": "Миттельдойчер - Хемниц",
+   "first_seen": "2026-12-26T19:55:51Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-26T19:55:51Z",
+     "score": "36:41",
+     "sets": [
+      "22:19",
+      "14:22"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_x7lm73t36dxkr2w",
+    "match_date": "2026-12-26T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3525",
+      "slug": "mitteldeutscher-bc",
+      "name": "Миттельдойчер",
+      "short_name": "Миттельдойчер",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/590/5e3/f15fbc8e3bc0fd01966c8cc2004ee4d982.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "26070",
+      "slug": "bv-chemnitz-99-",
+      "name": "Хемниц",
+      "short_name": "Хемниц",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/69c/f38/f4db3f12024de55ec478014979fb840453.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "36:41",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "22:19"
+     },
+     {
+      "type": "2",
+      "value": "14:22"
+     },
+     {
+      "type": "FT",
+      "value": "36:41"
+     }
+    ],
+    "slug": "26-12-2026-mitteldeutscher-bv-chemnitz-99-",
+    "sport_slug": "basketball",
+    "league_slug": "germany-bbl",
+    "unique_tournament_name": "Бундеслига",
+    "unique_tournament": {
+     "name": "Бундеслига",
+     "short_name": "Бундеслига",
+     "slug": "germany-bbl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/af0/e0a/97a8d36c71a2a76878a7256ac917b6085d.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "germany",
+      "name": "Германия",
+      "name_gen_ru": "Германии",
+      "iso": "DEU",
+      "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+     }
+    },
+    "country": {
+     "slug": "germany",
+     "name": "Германия",
+     "name_gen_ru": "Германии",
+     "iso": "DEU",
+     "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 5
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -255765,14 +256724,14 @@
  },
  "stats": {
   "alive": 16,
-  "dead": 2874,
+  "dead": 2891,
   "other": 100,
   "fulfilled": 49,
   "late": 422,
   "ghost": 144,
   "verify_ok": 0,
   "verify_fail": 100,
-  "cycles": 382,
+  "cycles": 383,
   "broken": 9,
   "tennis_dead": 0
  },
