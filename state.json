@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798336500
+  "last": 1798338882
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -262123,113 +262123,6 @@
     }
    }
   },
-  "ba_13652406": {
-   "sport": "table-tennis",
-   "league": "Сетка Кап",
-   "teams": "Роман Конкуловский - Iurii Hrekh",
-   "first_seen": "2026-12-27T01:55:00Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-27T01:55:00Z",
-     "score": "0:2",
-     "sets": [
-      "5:11",
-      "8:11",
-      "3:2"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ba_13652406",
-    "match_date": "2026-12-27T01:45:00.000000Z",
-    "teams": [
-     {
-      "id": "ba_634047",
-      "slug": "roman-konkulovskyi",
-      "name": "Роман Конкуловский",
-      "short_name": "Конкуловский",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "ba_1258340",
-      "slug": "iurii-hrekh",
-      "name": "Iurii Hrekh",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "0:2",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "5:11"
-     },
-     {
-      "type": "2",
-      "value": "8:11"
-     },
-     {
-      "type": "3",
-      "value": "3:2"
-     }
-    ],
-    "slug": "27-12-2026-roman-konkulovskyi-iurii-hrekh",
-    "sport_slug": "table-tennis",
-    "league_slug": "setka-cup-0",
-    "unique_tournament_name": "Сетка Кап",
-    "unique_tournament": {
-     "name": "Сетка Кап",
-     "short_name": "",
-     "slug": "setka-cup-0",
-     "sport_slug": "table-tennis",
-     "country": {
-      "slug": "ukraine",
-      "name": "Украина",
-      "iso": "UKR"
-     }
-    },
-    "country": {
-     "slug": "ukraine",
-     "name": "Украина",
-     "iso": "UKR",
-     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-    },
-    "status": {
-     "code": 10,
-     "name": "3-ий сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
-     "set1": []
-    }
-   }
-  },
   "ts_8yomodb8pwl9q0j": {
    "sport": "ice-hockey",
    "league": "НХЛ",
@@ -262242,6 +262135,15 @@
      "sets": [
       "1:3",
       "0:0"
+     ],
+     "live": true
+    },
+    {
+     "ts": "2026-12-27T02:34:42Z",
+     "score": "5:3",
+     "sets": [
+      "1:3",
+      "4:0"
      ],
      "live": true
     }
@@ -262285,7 +262187,7 @@
       "gender": "M"
      }
     ],
-    "result_score": "1:3",
+    "result_score": "5:3",
     "result_scores": [
      {
       "type": "1",
@@ -262293,11 +262195,11 @@
      },
      {
       "type": "2",
-      "value": "0:0"
+      "value": "4:0"
      },
      {
       "type": "FT",
-      "value": "1:3"
+      "value": "5:3"
      }
     ],
     "slug": "26-12-2026-washington-capitals-columbus-blue-jackets",
@@ -262327,12 +262229,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
     },
     "status": {
-     "code": 30,
-     "name": "Перерыв"
+     "code": 2,
+     "name": "2-ой период"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": null,
+    "minute": "245",
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": false,
@@ -262342,141 +262244,17 @@
      "total": [
       {
        "type": "shots_on_target",
-       "teamA": 12,
-       "teamB": 9
+       "teamA": 21,
+       "teamB": 14
       }
      ],
      "set1": [
       {
        "type": "shots_on_target",
        "teamA": 12,
-       "teamB": 9
+       "teamB": 10
       }
      ]
-    }
-   }
-  },
-  "ts_jw2r0ltgz2wdrz8": {
-   "sport": "table-tennis",
-   "league": "Лига Про",
-   "teams": "Любор Сулава - Ростислав Хасманда",
-   "first_seen": "2026-12-27T01:55:00Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-27T01:55:00Z",
-     "score": "2:2",
-     "sets": [
-      "14:12",
-      "2:11",
-      "5:11",
-      "11:3",
-      "5:4"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ts_jw2r0ltgz2wdrz8",
-    "match_date": "2026-12-27T01:30:00.000000Z",
-    "teams": [
-     {
-      "id": "881785",
-      "slug": "lubor-sulava",
-      "name": "Любор Сулава",
-      "short_name": "Сулава",
-      "country": {
-       "slug": "czech-republic",
-       "name": "Чехия",
-       "name_gen_ru": "Чехии",
-       "iso": "CZE",
-       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "788460",
-      "slug": "rotislav-hasmanda",
-      "name": "Ростислав Хасманда",
-      "short_name": "Хасманда",
-      "country": {
-       "slug": "world",
-       "name": "Мир",
-       "name_gen_ru": "Мира",
-       "iso": "WLD",
-       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "2:2",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "14:12"
-     },
-     {
-      "type": "2",
-      "value": "2:11"
-     },
-     {
-      "type": "3",
-      "value": "5:11"
-     },
-     {
-      "type": "4",
-      "value": "11:3"
-     },
-     {
-      "type": "5",
-      "value": "5:4"
-     },
-     {
-      "type": "FT",
-      "value": "2:2"
-     }
-    ],
-    "slug": "27-12-2026-lubor-sulava-rotislav-hasmanda",
-    "sport_slug": "table-tennis",
-    "league_slug": "czech-liga-pro-1",
-    "unique_tournament_name": "Лига Про",
-    "unique_tournament": {
-     "name": "Лига Про",
-     "short_name": "Лига Про",
-     "slug": "czech-liga-pro-1",
-     "sport_slug": "table-tennis",
-     "isActual": false,
-     "country": {
-      "slug": "czech-republic",
-      "name": "Чехия",
-      "iso": "CZE"
-     }
-    },
-    "country": {
-     "slug": "czech-republic",
-     "name": "Чехия",
-     "iso": "CZE",
-     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
-    },
-    "status": {
-     "code": 12,
-     "name": "5-ый сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "serving": "away",
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
-     "set1": []
     }
    }
   },
@@ -262606,6 +262384,591 @@
        "type": "fouls",
        "teamA": 4,
        "teamB": 3
+      }
+     ]
+    }
+   }
+  },
+  "ts_ednm97tpn7gxqyo": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Давид Мютл - Vojtech Stach",
+   "first_seen": "2026-12-27T02:34:42Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T02:34:42Z",
+     "score": "1:0",
+     "sets": [
+      "11:4",
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm97tpn7gxqyo",
+    "match_date": "2026-12-27T02:30:00.000000Z",
+    "teams": [
+     {
+      "id": "828370",
+      "slug": "david-mutl",
+      "name": "Давид Мютл",
+      "short_name": "Мютл",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_y0or53tleod1mwz",
+      "slug": "vojtech-stach",
+      "name": "Vojtech Stach",
+      "short_name": "V.Stach",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:4"
+     },
+     {
+      "type": "2",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "27-12-2026-david-mutl-vojtech-stach",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13652527": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Евгений Криворотко - Александр Духовенко",
+   "first_seen": "2026-12-27T02:34:42Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T02:34:42Z",
+     "score": "0:1",
+     "sets": [
+      "9:11",
+      "2:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13652527",
+    "match_date": "2026-12-27T02:25:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_387004",
+      "slug": "yevhenii-kryvorotko",
+      "name": "Евгений Криворотко",
+      "country": {
+       "name": "ua"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_329031",
+      "slug": "oleksandr-dukhovenko",
+      "name": "Александр Духовенко",
+      "short_name": "Духовенко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "2:11"
+     }
+    ],
+    "slug": "27-12-2026-yevhenii-kryvorotko-oleksandr-dukhovenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_965mknb0g111m1g": {
+   "sport": "ice-hockey",
+   "league": "Чемпионат мира до 20 лет",
+   "teams": "США до 20 - Германия до 20",
+   "first_seen": "2026-12-27T02:34:42Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T02:34:42Z",
+     "score": "2:0",
+     "sets": [
+      "2:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mknb0g111m1g",
+    "match_date": "2026-12-27T01:30:00.000000Z",
+    "teams": [
+     {
+      "id": "39515",
+      "slug": "usa-4",
+      "name": "США до 20",
+      "short_name": "США до 20",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a72/ed8/b52141e5405b13cc6abdba48c9bbed08bf.png",
+      "temporarily_qualified": false,
+      "national_team": true,
+      "gender": "M"
+     },
+     {
+      "id": "43405",
+      "slug": "germany-4",
+      "name": "Германия до 20",
+      "short_name": "Германия до 20",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/d6d/001/9dfa05455210c4c0b37bb6d26d09f5dd5a.png",
+      "temporarily_qualified": false,
+      "national_team": true,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:0"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "26-12-2026-usa-u20-germany-u20",
+    "sport_slug": "ice-hockey",
+    "league_slug": "international-u20-world-championship",
+    "unique_tournament_name": "Чемпионат мира до 20 лет",
+    "unique_tournament": {
+     "name": "Чемпионат мира до 20 лет",
+     "short_name": "Чемпионат мира до 20 лет",
+     "slug": "international-u20-world-championship",
+     "logo": "https://static.scores24.live/static/bk/froala/c9b/ad1/b1e13a3839816e2ff63ef3a6a69699d430.webp",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD",
+      "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 19,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 19,
+       "teamB": 8
+      }
+     ]
+    }
+   }
+  },
+  "ts_4jwq25tz29xnq0v": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Чикаго Буллз - Детройт Пистонс",
+   "first_seen": "2026-12-27T02:34:42Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T02:34:42Z",
+     "score": "62:66",
+     "sets": [
+      "30:36",
+      "28:27",
+      "4:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq25tz29xnq0v",
+    "match_date": "2026-12-27T01:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3409",
+      "slug": "chicago-bulls",
+      "name": "Чикаго Буллз",
+      "short_name": "Чикаго",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/0c2/fa3/b4e384e8c341e3867825096a5e8ae321f5.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3424",
+      "slug": "detroit-pistons",
+      "name": "Детройт Пистонс",
+      "short_name": "Детройт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/64e/192/85f0a15ae7f21caa1aeadeb942126db13a.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "62:66",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "30:36"
+     },
+     {
+      "type": "2",
+      "value": "28:27"
+     },
+     {
+      "type": "3",
+      "value": "4:3"
+     },
+     {
+      "type": "FT",
+      "value": "62:66"
+     }
+    ],
+    "slug": "27-12-2026-chicago-bulls-detroit-pistons",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "09:14",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 17
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 3,
+       "teamB": 10
+      }
+     ]
+    }
+   }
+  },
+  "ts_ednm9kt2n0v5ryo": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Даллас Маверикс - Финикс Санз",
+   "first_seen": "2026-12-27T02:34:42Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T02:34:42Z",
+     "score": "63:70",
+     "sets": [
+      "29:29",
+      "23:26",
+      "11:15"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm9kt2n0v5ryo",
+    "match_date": "2026-12-27T01:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3411",
+      "slug": "dallas-mavericks",
+      "name": "Даллас Маверикс",
+      "short_name": "Даллас",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/65a/bdc/73cbabed60bf78445eba8a2894ccd8d365.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3416",
+      "slug": "phoenix-suns",
+      "name": "Финикс Санз",
+      "short_name": "Финикс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/606/44e/cfc0431f76c5e9d2e78a4e918bcc73dc50.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "63:70",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "29:29"
+     },
+     {
+      "type": "2",
+      "value": "23:26"
+     },
+     {
+      "type": "3",
+      "value": "11:15"
+     },
+     {
+      "type": "FT",
+      "value": "63:70"
+     }
+    ],
+    "slug": "27-12-2026-dallas-mavericks-phoenix-suns",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "07:35",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 16
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 6
       }
      ]
     }
@@ -262785,14 +263148,14 @@
  },
  "stats": {
   "alive": 16,
-  "dead": 2954,
+  "dead": 2959,
   "other": 100,
   "fulfilled": 49,
   "late": 445,
   "ghost": 145,
   "verify_ok": 0,
   "verify_fail": 100,
-  "cycles": 394,
+  "cycles": 395,
   "broken": 9,
   "tennis_dead": 0
  },
