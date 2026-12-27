@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798338882
+  "last": 1798341755
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -262123,141 +262123,6 @@
     }
    }
   },
-  "ts_8yomodb8pwl9q0j": {
-   "sport": "ice-hockey",
-   "league": "НХЛ",
-   "teams": "Вашингтон Кэпиталз - Коламбус Блю Джекетс",
-   "first_seen": "2026-12-27T01:55:00Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-27T01:55:00Z",
-     "score": "1:3",
-     "sets": [
-      "1:3",
-      "0:0"
-     ],
-     "live": true
-    },
-    {
-     "ts": "2026-12-27T02:34:42Z",
-     "score": "5:3",
-     "sets": [
-      "1:3",
-      "4:0"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ts_8yomodb8pwl9q0j",
-    "match_date": "2026-12-27T01:00:00.000000Z",
-    "teams": [
-     {
-      "id": "3691",
-      "slug": "washington-capitals",
-      "name": "Вашингтон Кэпиталз",
-      "short_name": "Вашингтон",
-      "country": {
-       "slug": "usa",
-       "name": "США",
-       "name_gen_ru": "США",
-       "iso": "USA",
-       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/b70/f4a/5c6b82b3910d5484998adc27af6f479920.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "3683",
-      "slug": "columbus-blue-jackets",
-      "name": "Коламбус Блю Джекетс",
-      "short_name": "Коламбус",
-      "country": {
-       "slug": "usa",
-       "name": "США",
-       "name_gen_ru": "США",
-       "iso": "USA",
-       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/c6e/a19/207a2704d4dbc24f14fdfa3a04b16428d4.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "5:3",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "1:3"
-     },
-     {
-      "type": "2",
-      "value": "4:0"
-     },
-     {
-      "type": "FT",
-      "value": "5:3"
-     }
-    ],
-    "slug": "26-12-2026-washington-capitals-columbus-blue-jackets",
-    "sport_slug": "ice-hockey",
-    "league_slug": "usa-nhl",
-    "unique_tournament_name": "НХЛ",
-    "unique_tournament": {
-     "name": "НХЛ",
-     "short_name": "НХЛ",
-     "slug": "usa-nhl",
-     "logo": "https://static.scores24.live/upload/tournament/origin/31f/e46/687aeaf91d3be4acbe7381d373f917e476.png",
-     "level": 1,
-     "isActual": true,
-     "country": {
-      "slug": "usa",
-      "name": "США",
-      "name_gen_ru": "США",
-      "iso": "USA",
-      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
-     }
-    },
-    "country": {
-     "slug": "usa",
-     "name": "США",
-     "name_gen_ru": "США",
-     "iso": "USA",
-     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
-    },
-    "status": {
-     "code": 2,
-     "name": "2-ой период"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": "245",
-    "has_trends": true,
-    "has_prediction": true,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [
-      {
-       "type": "shots_on_target",
-       "teamA": 21,
-       "teamB": 14
-      }
-     ],
-     "set1": [
-      {
-       "type": "shots_on_target",
-       "teamA": 12,
-       "teamB": 10
-      }
-     ]
-    }
-   }
-  },
   "ts_1l4rjztj7lx4m7v": {
    "sport": "basketball",
    "league": "НБА",
@@ -262973,6 +262838,478 @@
      ]
     }
    }
+  },
+  "ts_4wyrn0t53xvwm86": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Ян Плескот - Любор Сулава",
+   "first_seen": "2026-12-27T03:22:35Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T03:22:35Z",
+     "score": "2:2",
+     "sets": [
+      "5:11",
+      "11:6",
+      "9:11",
+      "11:9",
+      "6:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn0t53xvwm86",
+    "match_date": "2026-12-27T03:00:00.000000Z",
+    "teams": [
+     {
+      "id": "910379",
+      "slug": "jan-pleskot",
+      "name": "Ян Плескот",
+      "short_name": "Плескот",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "881785",
+      "slug": "lubor-sulava",
+      "name": "Любор Сулава",
+      "short_name": "Сулава",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "5:11"
+     },
+     {
+      "type": "2",
+      "value": "11:6"
+     },
+     {
+      "type": "3",
+      "value": "9:11"
+     },
+     {
+      "type": "4",
+      "value": "11:9"
+     },
+     {
+      "type": "5",
+      "value": "6:9"
+     },
+     {
+      "type": "FT",
+      "value": "2:2"
+     }
+    ],
+    "slug": "27-12-2026-jan-pleskot-lubor-sulava",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13652537": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Олександр В Ковалчук - Артем Чепурной",
+   "first_seen": "2026-12-27T03:22:35Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T03:22:35Z",
+     "score": "2:2",
+     "sets": [
+      "11:7",
+      "8:11",
+      "11:7",
+      "10:12",
+      "14:12"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13652537",
+    "match_date": "2026-12-27T02:55:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_395325",
+      "slug": "oleksandr-v-kovalchuk",
+      "name": "Олександр В Ковалчук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_326425",
+      "slug": "artem-chepurnyi-2",
+      "name": "Артем Чепурной",
+      "short_name": "Чепурной",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "8:11"
+     },
+     {
+      "type": "3",
+      "value": "11:7"
+     },
+     {
+      "type": "4",
+      "value": "10:12"
+     },
+     {
+      "type": "5",
+      "value": "14:12"
+     }
+    ],
+    "slug": "27-12-2026-oleksandr-v-kovalchuk-artem-chepurnyi",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_vjxm8xt5dy06q6o": {
+   "sport": "basketball",
+   "league": "ЖНБЛ",
+   "teams": "Тасмания Джуэлз (Ж) - Бендиго Спирит (Ж)",
+   "first_seen": "2026-12-27T03:22:35Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T03:22:35Z",
+     "score": "47:47",
+     "sets": [
+      "21:22",
+      "25:13",
+      "1:12"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm8xt5dy06q6o",
+    "match_date": "2026-12-27T02:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_n54ql7txjyprvy9",
+      "slug": "tasmania-jewels-w",
+      "name": "Тасмания Джуэлз (Ж)",
+      "short_name": "Тасмания (Ж)",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/901c3c708c7940dba76587f08226cb02.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "122094",
+      "slug": "bendigo-spirit",
+      "name": "Бендиго Спирит (Ж)",
+      "short_name": "Бендиго (Ж)",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "name_gen_ru": "Австралии",
+       "iso": "AUS",
+       "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/789/2ed/7a69184b2274e816319c1f4561d8742765.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "47:47",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "21:22"
+     },
+     {
+      "type": "2",
+      "value": "25:13"
+     },
+     {
+      "type": "3",
+      "value": "1:12"
+     },
+     {
+      "type": "FT",
+      "value": "47:47"
+     }
+    ],
+    "slug": "27-12-2026-tasmania-jewels-w-bendigo-spirit-w-",
+    "sport_slug": "basketball",
+    "league_slug": "australia-wnbl",
+    "unique_tournament_name": "ЖНБЛ",
+    "unique_tournament": {
+     "name": "ЖНБЛ",
+     "short_name": "ВНБЛ",
+     "slug": "australia-wnbl",
+     "logo": "https://static.scores24.live/static/bk/froala/d07/ba8/06e4ebc33cd602058a386052c7e6a1a6c0.webp",
+     "level": 2,
+     "country": {
+      "slug": "australia",
+      "name": "Австралия",
+      "iso": "AUS"
+     }
+    },
+    "country": {
+     "slug": "australia",
+     "name": "Австралия",
+     "iso": "AUS"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "05:19",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 15
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 3,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "78170260": {
+   "sport": "tennis",
+   "league": "UTR PTT Hyogo Men 03",
+   "teams": "Косуке Шибано - Wakamatsu, Taichi",
+   "first_seen": "2026-12-27T03:22:35Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T03:22:35Z",
+     "score": "1:0",
+     "sets": [
+      "6:2",
+      "1:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78170260",
+    "match_date": "2026-12-27T02:00:00.000000Z",
+    "teams": [
+     {
+      "id": "414447",
+      "slug": "kosuke-shibano",
+      "name": "Косуке Шибано",
+      "short_name": "Шибано",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1213955",
+      "slug": "wakamatsu-taichi",
+      "name": "Wakamatsu, Taichi",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "iso": "JPN"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:2"
+     },
+     {
+      "type": "2",
+      "value": "1:5"
+     }
+    ],
+    "slug": "26-12-2026-shibano-kosuke-wakamatsu-taichi",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-hyogo-men-03-",
+    "unique_tournament_name": "UTR PTT Hyogo Men 03",
+    "unique_tournament": {
+     "name": "UTR PTT Hyogo Men 03",
+     "short_name": "",
+     "slug": "utr-ptt-hyogo-men-03-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "30",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -263151,11 +263488,11 @@
   "dead": 2959,
   "other": 100,
   "fulfilled": 49,
-  "late": 445,
+  "late": 448,
   "ghost": 145,
   "verify_ok": 0,
   "verify_fail": 100,
-  "cycles": 395,
+  "cycles": 396,
   "broken": 9,
   "tennis_dead": 0
  },
