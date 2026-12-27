@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798367074
+  "last": 1798368959
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -271435,6 +271435,15 @@
       "1:0"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-27T10:55:59Z",
+     "score": "2:0",
+     "sets": [
+      "1:0",
+      "1:0"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -271476,15 +271485,19 @@
       "gender": "M"
      }
     ],
-    "result_score": "1:0",
+    "result_score": "2:0",
     "result_scores": [
      {
       "type": "1",
       "value": "1:0"
      },
      {
-      "type": "FT",
+      "type": "2",
       "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
      }
     ],
     "slug": "27-12-2026-tambov-ryazan",
@@ -271514,12 +271527,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
     },
     "status": {
-     "code": 1,
-     "name": "1-ый период"
+     "code": 2,
+     "name": "2-ой период"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "360",
+    "minute": "1080",
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": false,
@@ -271529,15 +271542,15 @@
      "total": [
       {
        "type": "shots_on_target",
-       "teamA": 4,
-       "teamB": 3
+       "teamA": 13,
+       "teamB": 6
       }
      ],
      "set1": [
       {
        "type": "shots_on_target",
-       "teamA": 4,
-       "teamB": 3
+       "teamA": 11,
+       "teamB": 5
       }
      ]
     }
@@ -272213,6 +272226,806 @@
      "set1": []
     }
    }
+  },
+  "ts_x7lm73t364enr2w": {
+   "sport": "basketball",
+   "league": "Суперлига",
+   "teams": "Купол-Родники - ЦСКА 2",
+   "first_seen": "2026-12-27T10:55:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T10:55:59Z",
+     "score": "39:24",
+     "sets": [
+      "20:13",
+      "19:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_x7lm73t364enr2w",
+    "match_date": "2026-12-27T10:00:00.000000Z",
+    "teams": [
+     {
+      "id": "385222",
+      "slug": "kupol-rodniki-izhevsk",
+      "name": "Купол-Родники",
+      "short_name": "Купол-Родники",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9a6/74f/e637bf63cedf8fe29ac841bbd50152fada.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "377646",
+      "slug": "cska-2-moscow",
+      "name": "ЦСКА 2",
+      "short_name": "ЦСКА-2",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c19/35f/9c01ec3abd5f3b26b73b6889db9e73bb53.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "39:24",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "20:13"
+     },
+     {
+      "type": "2",
+      "value": "19:11"
+     },
+     {
+      "type": "FT",
+      "value": "39:24"
+     }
+    ],
+    "slug": "27-12-2026-kupol-rodniki-izhevsk-cska-2-moscow",
+    "sport_slug": "basketball",
+    "league_slug": "basketball-super-league-1--184",
+    "unique_tournament_name": "Суперлига",
+    "unique_tournament": {
+     "name": "Суперлига",
+     "short_name": "Super League",
+     "slug": "basketball-super-league-1--184",
+     "logo": "https://static.scores24.live/static/bk/froala/e1f/bbc/56d56cadacec5e177d7b84d606f4947cd0.webp",
+     "isActual": false,
+     "country": {
+      "slug": "russia",
+      "name": "Россия",
+      "name_gen_ru": "России",
+      "iso": "RUS",
+      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+     }
+    },
+    "country": {
+     "slug": "russia",
+     "name": "Россия",
+     "name_gen_ru": "России",
+     "iso": "RUS",
+     "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 13,
+       "teamB": 11
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ba_13655848": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Йозеф Долежал - Томас Лиска",
+   "first_seen": "2026-12-27T10:55:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T10:55:59Z",
+     "score": "1:1",
+     "sets": [
+      "17:15",
+      "2:11",
+      "2:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13655848",
+    "match_date": "2026-12-27T10:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_654256",
+      "slug": "josef-dolezal",
+      "name": "Йозеф Долежал",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_678323",
+      "slug": "tomas-liska-4",
+      "name": "Томас Лиска",
+      "short_name": "Лиска",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "17:15"
+     },
+     {
+      "type": "2",
+      "value": "2:11"
+     },
+     {
+      "type": "3",
+      "value": "2:0"
+     }
+    ],
+    "slug": "27-12-2026-josef-dolezal-tomas-liska",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4wyrn0t53yx0m86": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Sobota, Martin - Jakub Walek",
+   "first_seen": "2026-12-27T10:55:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T10:55:59Z",
+     "score": "2:1",
+     "sets": [
+      "7:11",
+      "11:4",
+      "11:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn0t53yx0m86",
+    "match_date": "2026-12-27T10:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_8yomopt7vvjgq0j",
+      "slug": "sobota-martin",
+      "name": "Sobota, Martin",
+      "short_name": "Sobota, Martin",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_vjxm88t4pv73m6o",
+      "slug": "jakub-walek",
+      "name": "Jakub Walek",
+      "short_name": "J.Walek",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "11:4"
+     },
+     {
+      "type": "3",
+      "value": "11:7"
+     },
+     {
+      "type": "FT",
+      "value": "2:1"
+     }
+    ],
+    "slug": "27-12-2026-martin-sobota-jakub-walek",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 333,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y39mp4tz557ymoj": {
+   "sport": "basketball",
+   "league": "Главная баскетбольная лига",
+   "teams": "Саутерн Тайгерс - Матрикс Дирс",
+   "first_seen": "2026-12-27T10:55:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T10:55:59Z",
+     "score": "52:52",
+     "sets": [
+      "25:31",
+      "27:21"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mp4tz557ymoj",
+    "match_date": "2026-12-27T10:00:00.000000Z",
+    "teams": [
+     {
+      "id": "261033",
+      "slug": "noarlunga-city-southern-tigers",
+      "name": "Саутерн Тайгерс",
+      "short_name": "Саутерн Тайгерс",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "name_gen_ru": "Австралии",
+       "iso": "AUS",
+       "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/01d/65d/651360f7bc050cdf6dfeb3eb2c7195ed12.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_dn1m17t47y9moep",
+      "slug": "ns-matrix-deers-66",
+      "name": "Матрикс Дирс",
+      "short_name": "Матрикс Дирс",
+      "country": {
+       "slug": "malaysia",
+       "name": "Малайзия",
+       "name_gen_ru": "Малайзии",
+       "iso": "MYS",
+       "logo": "https://static.scores24.live/upload/country/origin/cac/d50/c5051bff049aa26049b81b8a4e8fdaa7e5.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/f9e6e52386cc4864c59eef677a10dcf4.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "52:52",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "25:31"
+     },
+     {
+      "type": "2",
+      "value": "27:21"
+     },
+     {
+      "type": "FT",
+      "value": "52:52"
+     }
+    ],
+    "slug": "27-12-2026-johor-southern-tiger-bc-ns-matrix-deers",
+    "sport_slug": "basketball",
+    "league_slug": "malaysia-major-basketball-league-44",
+    "unique_tournament_name": "Главная баскетбольная лига",
+    "unique_tournament": {
+     "name": "Главная баскетбольная лига",
+     "short_name": "Главная баскетбольная лига",
+     "slug": "malaysia-major-basketball-league-44",
+     "logo": "https://static.scores24.live/static/bk/froala/820/506/02f1437783c31343fe9de2be4c329c9678.webp",
+     "isActual": false,
+     "country": {
+      "slug": "malaysia",
+      "name": "Малайзия",
+      "name_gen_ru": "Малайзии",
+      "iso": "MYS",
+      "logo": "https://static.scores24.live/upload/country/origin/cac/d50/c5051bff049aa26049b81b8a4e8fdaa7e5.png"
+     }
+    },
+    "country": {
+     "slug": "malaysia",
+     "name": "Малайзия",
+     "name_gen_ru": "Малайзии",
+     "iso": "MYS",
+     "logo": "https://static.scores24.live/upload/country/origin/cac/d50/c5051bff049aa26049b81b8a4e8fdaa7e5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 15
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_y0or5gtn445oqwz": {
+   "sport": "basketball",
+   "league": "Суперлига",
+   "teams": "Блэк Фортресс - Батуми РСУ",
+   "first_seen": "2026-12-27T10:55:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T10:55:59Z",
+     "score": "56:49",
+     "sets": [
+      "30:21",
+      "26:28"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or5gtn445oqwz",
+    "match_date": "2026-12-27T10:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_965mk8t3ew2m1ge",
+      "slug": "black-fortress",
+      "name": "Блэк Фортресс",
+      "short_name": "",
+      "country": {
+       "slug": "georgia",
+       "name": "Грузия",
+       "name_gen_ru": "Грузии",
+       "iso": "GEO",
+       "logo": "https://static.scores24.live/upload/country/origin/908/17f/06ce21512af815c7759957b832b98a2e74.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/a9b2b9b09b3277a919549fe11cccfad6.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "270603",
+      "slug": "batumi-rsu",
+      "name": "Батуми РСУ",
+      "short_name": "Батуми РСУ",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/bae/d9c/10c0cc7114686cf6d025647884cc3515ce.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "56:49",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "30:21"
+     },
+     {
+      "type": "2",
+      "value": "26:28"
+     },
+     {
+      "type": "FT",
+      "value": "56:49"
+     }
+    ],
+    "slug": "27-12-2026-black-fortress-batumi-rsu",
+    "sport_slug": "basketball",
+    "league_slug": "superleague-10",
+    "unique_tournament_name": "Суперлига",
+    "unique_tournament": {
+     "name": "Суперлига",
+     "short_name": "",
+     "slug": "superleague-10",
+     "logo": "https://static.scores24.live/static/bk/froala/650/678/8acac48aa84b4042418d8e0c5bef8bc0af.png",
+     "isActual": false,
+     "country": {
+      "slug": "georgia",
+      "name": "Грузия",
+      "iso": "GEO"
+     }
+    },
+    "country": {
+     "slug": "georgia",
+     "name": "Грузия",
+     "iso": "GEO"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_6ypq3kt79x8wmd7": {
+   "sport": "basketball",
+   "league": "Суперлига",
+   "teams": "Новосибирск - Уфимец Уфа",
+   "first_seen": "2026-12-27T10:55:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T10:55:59Z",
+     "score": "47:51",
+     "sets": [
+      "23:27",
+      "24:24"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3kt79x8wmd7",
+    "match_date": "2026-12-27T10:00:00.000000Z",
+    "teams": [
+     {
+      "id": "134126",
+      "slug": "bc-novosibirsk",
+      "name": "Новосибирск",
+      "short_name": "Новосибирск",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b10/2c4/a3c58340ad8e1628e4783ec9fb08cf5615.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_yl5ergytzj4r8k0",
+      "slug": "ufimets-ufa-5",
+      "name": "Уфимец Уфа",
+      "short_name": "Ufimets Ufa",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/2cfa4c6d64a514c94fd5f705bd983ff7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "47:51",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "23:27"
+     },
+     {
+      "type": "2",
+      "value": "24:24"
+     },
+     {
+      "type": "FT",
+      "value": "47:51"
+     }
+    ],
+    "slug": "27-12-2026-novosibirsk-ufimets-ufa",
+    "sport_slug": "basketball",
+    "league_slug": "basketball-super-league-1--184",
+    "unique_tournament_name": "Суперлига",
+    "unique_tournament": {
+     "name": "Суперлига",
+     "short_name": "Super League",
+     "slug": "basketball-super-league-1--184",
+     "logo": "https://static.scores24.live/static/bk/froala/e1f/bbc/56d56cadacec5e177d7b84d606f4947cd0.webp",
+     "isActual": false,
+     "country": {
+      "slug": "russia",
+      "name": "Россия",
+      "name_gen_ru": "России",
+      "iso": "RUS",
+      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+     }
+    },
+    "country": {
+     "slug": "russia",
+     "name": "Россия",
+     "name_gen_ru": "России",
+     "iso": "RUS",
+     "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 9
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_vjxm87b7x632r6o": {
+   "sport": "ice-hockey",
+   "league": "ЖХЛ",
+   "teams": "Динамо-Нева (Ж) - Сахалин (Ж)",
+   "first_seen": "2026-12-27T10:55:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T10:55:59Z",
+     "score": "3:0",
+     "sets": [
+      "3:0",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm87b7x632r6o",
+    "match_date": "2026-12-27T10:00:00.000000Z",
+    "teams": [
+     {
+      "id": "749993",
+      "slug": "dinamo-neva-st-petersburg",
+      "name": "Динамо-Нева (Ж)",
+      "short_name": "Динамо-Нева",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ae9/16e/b62822ee9f06046b0f56e21d53edad4ab0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ts_vjxm87b4j03nr6o",
+      "slug": "sakhalin-56244",
+      "name": "Сахалин (Ж)",
+      "short_name": "Сахалин (Ж)",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/cd7/97d/4bdbbb783541238b0708e1c39865b11768.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "3:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "3:0"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "3:0"
+     }
+    ],
+    "slug": "27-12-2026-dinamo-neva-w-sakhalin-w-",
+    "sport_slug": "ice-hockey",
+    "league_slug": "whl-0",
+    "unique_tournament_name": "ЖХЛ",
+    "unique_tournament": {
+     "name": "ЖХЛ",
+     "short_name": "ЖХЛ",
+     "slug": "whl-0",
+     "logo": "https://static.scores24.live/static/bk/froala/1fa/4ef/4b05d8b834f776fe6e066ee0a481860dd5.png",
+     "isActual": false,
+     "country": {
+      "slug": "russia",
+      "name": "Россия",
+      "name_gen_ru": "России",
+      "iso": "RUS",
+      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+     }
+    },
+    "country": {
+     "slug": "russia",
+     "name": "Россия",
+     "name_gen_ru": "России",
+     "iso": "RUS",
+     "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+    },
+    "status": {
+     "code": 2,
+     "name": "2-ой период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "1020",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -272390,14 +273203,14 @@
  },
  "stats": {
   "alive": 16,
-  "dead": 3056,
+  "dead": 3075,
   "other": 101,
   "fulfilled": 49,
-  "late": 462,
+  "late": 463,
   "ghost": 145,
   "verify_ok": 0,
   "verify_fail": 101,
-  "cycles": 406,
+  "cycles": 407,
   "broken": 10,
   "tennis_dead": 0
  },
