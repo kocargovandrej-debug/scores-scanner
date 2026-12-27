@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798347483
+  "last": 1798349809
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -264504,6 +264504,998 @@
      ]
     }
    }
+  },
+  "75310274": {
+   "sport": "volleyball",
+   "league": "Чемпионат Южной Кореи",
+   "teams": "Дижон Блюфангс - Сеул Ури Кард",
+   "first_seen": "2026-12-27T05:36:49Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T05:36:49Z",
+     "score": "0:1",
+     "sets": [
+      "26:28"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "75310274",
+    "match_date": "2026-12-27T05:00:00.000000Z",
+    "teams": [
+     {
+      "id": "195564",
+      "slug": "deajeon-bluefangs",
+      "name": "Дижон Блюфангс",
+      "country": {
+       "slug": "south-korea",
+       "name": "Южная Корея",
+       "name_gen_ru": "Южной Кореи",
+       "iso": "KOR",
+       "logo": "https://static.scores24.live/upload/country/origin/4f8/5bf/11708087600d95f7c5ddaec09ddb5b37b8.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/43b/654/7bd441ec19eaab9ba07aa1282c1bdee894.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "229248",
+      "slug": "seoul-woori-card-hansae",
+      "name": "Сеул Ури Кард",
+      "short_name": "Сеул Воори",
+      "country": {
+       "slug": "south-korea",
+       "name": "Южная Корея",
+       "name_gen_ru": "Южной Кореи",
+       "iso": "KOR",
+       "logo": "https://static.scores24.live/upload/country/origin/4f8/5bf/11708087600d95f7c5ddaec09ddb5b37b8.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/d4e/97a/a18dbe94583823e89162a4746a8abe2cd3.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "26:28"
+     }
+    ],
+    "slug": "27-12-2026-daejeon-bluefangs-seoul-wooriwon",
+    "sport_slug": "volleyball",
+    "league_slug": "south-korea-v-league",
+    "unique_tournament_name": "Чемпионат Южной Кореи",
+    "unique_tournament": {
+     "name": "Чемпионат Южной Кореи",
+     "short_name": "Чемпионат Южной Кореи, мужчины",
+     "slug": "south-korea-v-league",
+     "sport_slug": "volleyball",
+     "isActual": false,
+     "country": {
+      "slug": "south-korea",
+      "name": "Южная Корея",
+      "iso": "KOR"
+     }
+    },
+    "country": {
+     "slug": "south-korea",
+     "name": "Южная Корея",
+     "iso": "KOR",
+     "logo": "https://static.scores24.live/upload/country/origin/4f8/5bf/11708087600d95f7c5ddaec09ddb5b37b8.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": [],
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13655934": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Вадим Ишчук - Иевхен Скоробахатии",
+   "first_seen": "2026-12-27T05:36:49Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T05:36:49Z",
+     "score": "1:0",
+     "sets": [
+      "11:9",
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13655934",
+    "match_date": "2026-12-27T05:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_326436",
+      "slug": "vadym-ishchuk",
+      "name": "Вадим Ишчук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_354375",
+      "slug": "yevhen-skorobahatyi-3",
+      "name": "Иевхен Скоробахатии",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "0:1"
+     }
+    ],
+    "slug": "27-12-2026-vadym-ishchuk-yevhen-skorobahatyi",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_vjxm87b7xp45r6o": {
+   "sport": "ice-hockey",
+   "league": "Азиатская хоккейная лига",
+   "teams": "Тохоку Фри Блэйдс - Ред Иглз Хоккайдо",
+   "first_seen": "2026-12-27T05:36:49Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T05:36:49Z",
+     "score": "0:2",
+     "sets": [
+      "0:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm87b7xp45r6o",
+    "match_date": "2026-12-27T05:00:00.000000Z",
+    "teams": [
+     {
+      "id": "373088",
+      "slug": "tohoku-free-blades",
+      "name": "Тохоку Фри Блэйдс",
+      "short_name": "Тохоку Фри Блэйдс",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/5d4/952/60ff4afb03574bffa040adc714e1a265e4.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "373086",
+      "slug": "oji-eagles",
+      "name": "Ред Иглз Хоккайдо",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/3c4/b0e/01c56feab1be58d1569fa875a81eaced47.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:2"
+     },
+     {
+      "type": "FT",
+      "value": "0:2"
+     }
+    ],
+    "slug": "27-12-2026-tohoku-free-blades-red-eagles-hokkaido",
+    "sport_slug": "ice-hockey",
+    "league_slug": "international-asia-league",
+    "unique_tournament_name": "Азиатская хоккейная лига",
+    "unique_tournament": {
+     "name": "Азиатская хоккейная лига",
+     "short_name": "Азиатская хоккейная лига",
+     "slug": "international-asia-league",
+     "logo": "https://static.scores24.live/upload/tournament/origin/0fa/589/b657b78c6ce05c49e15568a3be0ac9b9c4.png",
+     "country": {
+      "slug": "asia",
+      "name": "Азия",
+      "name_gen_ru": "Азии",
+      "iso": "ASI",
+      "logo": "https://static.scores24.live/upload/country/origin/a96/1f1/48368012b7be340f3044a56b869b4a4752.png"
+     }
+    },
+    "country": {
+     "slug": "asia",
+     "name": "Азия",
+     "name_gen_ru": "Азии",
+     "iso": "ASI",
+     "logo": "https://static.scores24.live/upload/country/origin/a96/1f1/48368012b7be340f3044a56b869b4a4752.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4wyrn1to357dq86": {
+   "sport": "basketball",
+   "league": "Б2 Лига",
+   "teams": "Фукусима Файр Бондс - Кошигая Альфас",
+   "first_seen": "2026-12-27T05:36:49Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T05:36:49Z",
+     "score": "50:37",
+     "sets": [
+      "29:26",
+      "21:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn1to357dq86",
+    "match_date": "2026-12-27T04:35:00.000000Z",
+    "teams": [
+     {
+      "id": "178236",
+      "slug": "fukushima-fire-bonds",
+      "name": "Фукусима Файр Бондс",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6d4/1c0/896854d8f8698500609ad5ff26f853d9a1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "577853",
+      "slug": "koshigaya-alphas",
+      "name": "Кошигая Альфас",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/551/58c/fc633d1af9ab940e805ac4e771d0497049.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "50:37",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "29:26"
+     },
+     {
+      "type": "2",
+      "value": "21:11"
+     },
+     {
+      "type": "FT",
+      "value": "50:37"
+     }
+    ],
+    "slug": "27-12-2026-fukushima-firebonds-koshigaya-alphas",
+    "sport_slug": "basketball",
+    "league_slug": "japan-b2-league-",
+    "unique_tournament_name": "Б2 Лига",
+    "unique_tournament": {
+     "name": "Б2 Лига",
+     "short_name": "Б2 Лига",
+     "slug": "japan-b2-league-",
+     "logo": "https://static.scores24.live/upload/tournament/origin/751/546/8278a2181d2cd3891bc9e63c4e591638a9.png",
+     "level": 2,
+     "country": {
+      "slug": "japan",
+      "name": "Япония",
+      "name_gen_ru": "Японии",
+      "iso": "JPN",
+      "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+     }
+    },
+    "country": {
+     "slug": "japan",
+     "name": "Япония",
+     "name_gen_ru": "Японии",
+     "iso": "JPN",
+     "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ba_13655865": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Volodymyr Dunas - Oleksandr Bolnyh",
+   "first_seen": "2026-12-27T05:36:49Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T05:36:49Z",
+     "score": "0:1",
+     "sets": [
+      "7:11",
+      "11:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13655865",
+    "match_date": "2026-12-27T05:25:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1353603",
+      "slug": "volodymyr-dunas",
+      "name": "Volodymyr Dunas",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_1233234",
+      "slug": "oleksandr-bolnyh",
+      "name": "Oleksandr Bolnyh",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "11:9"
+     }
+    ],
+    "slug": "27-12-2026-volodymyr-dunas-oleksandr-bolnyh",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "gs_5_2657998": {
+   "sport": "tennis",
+   "league": "ITF Индия W35 Пуна",
+   "teams": "Виктория Милованова - Сахайя Ямалапалли",
+   "first_seen": "2026-12-27T05:36:49Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T05:36:49Z",
+     "score": "0:1",
+     "sets": [
+      "3:6",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "gs_5_2657998",
+    "match_date": "2026-12-27T04:40:00.000000Z",
+    "teams": [
+     {
+      "id": "1203225",
+      "slug": "milovanova-victoria",
+      "name": "Виктория Милованова",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/bf9/243/c1a7ce6ac021011badbd4d83c0e9a2485d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "831262",
+      "slug": "yamalapalli-sahaja-1",
+      "name": "Сахайя Ямалапалли",
+      "short_name": "Ямалапалли",
+      "country": {
+       "slug": "india",
+       "name": "Индия",
+       "name_gen_ru": "Индии",
+       "iso": "IND",
+       "logo": "https://static.scores24.live/upload/country/origin/882/69b/1ab52fd616a4dac1cd65b7609eec6d4d8c.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/0af/66f/8d2afe40b531d58b2e78b6c4ad2232c0f2.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "3:6"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "27-12-2026-v-milovanova-s-yamalapalli",
+    "sport_slug": "tennis",
+    "league_slug": "itf-w35-pune-india-women-singles",
+    "unique_tournament_name": "ITF Индия W35 Пуна",
+    "unique_tournament": {
+     "name": "ITF Индия W35 Пуна",
+     "short_name": "ITF Индия W35 Пуна",
+     "slug": "itf-w35-pune-india-women-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/efa/18d/d4be97707a5402ec67b6de52ec7f2b9874.webp",
+     "surface": "hardcourt_outdoor",
+     "isActual": false,
+     "country": {
+      "slug": "itf-women-singles",
+      "name": "ITF женщины",
+      "iso": "T_ITWS"
+     }
+    },
+    "country": {
+     "slug": "itf-women-singles",
+     "name": "ITF женщины",
+     "iso": "T_ITWS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "15",
+     "away_score": "15"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13652540": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Павел Плакущий - Олег Гаврилюк",
+   "first_seen": "2026-12-27T05:36:49Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T05:36:49Z",
+     "score": "1:1",
+     "sets": [
+      "11:5",
+      "8:11",
+      "9:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13652540",
+    "match_date": "2026-12-27T05:25:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_734390",
+      "slug": "pavel-plakushchyi",
+      "name": "Павел Плакущий",
+      "short_name": "Плакущий",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "688677",
+      "slug": "oleg-gavrilyuk",
+      "name": "Олег Гаврилюк",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:5"
+     },
+     {
+      "type": "2",
+      "value": "8:11"
+     },
+     {
+      "type": "3",
+      "value": "9:11"
+     }
+    ],
+    "slug": "27-12-2026-pavel-plakushchyi-oleg-gavryshko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_318q6nt6e386mo9": {
+   "sport": "basketball",
+   "league": "Б-Лига",
+   "teams": "Шимане Сусаноо Мэджик - Сага Балонерс",
+   "first_seen": "2026-12-27T05:36:49Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T05:36:49Z",
+     "score": "51:40",
+     "sets": [
+      "25:21",
+      "26:19"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6nt6e386mo9",
+    "match_date": "2026-12-27T04:35:00.000000Z",
+    "teams": [
+     {
+      "id": "124600",
+      "slug": "shimane-susanoo-magic",
+      "name": "Шимане Сусаноо Мэджик",
+      "short_name": "Shimane",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9dd/e53/d1307d90abedce9f3fe9dc797107c34298.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "653425",
+      "slug": "saga-ballooners",
+      "name": "Сага Балонерс",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/107/994/a92d81e983be2a08bfad60a74f142b39f0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "51:40",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "25:21"
+     },
+     {
+      "type": "2",
+      "value": "26:19"
+     },
+     {
+      "type": "FT",
+      "value": "51:40"
+     }
+    ],
+    "slug": "27-12-2026-shimane-susanoo-magic-saga-ballooners",
+    "sport_slug": "basketball",
+    "league_slug": "japan-b-league-",
+    "unique_tournament_name": "Б-Лига",
+    "unique_tournament": {
+     "name": "Б-Лига",
+     "short_name": "Б-Лига",
+     "slug": "japan-b-league-",
+     "logo": "https://static.scores24.live/upload/tournament/origin/624/1f3/a205516f86feeaee7f83300c5843c9d07d.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "japan",
+      "name": "Япония",
+      "iso": "JPN"
+     }
+    },
+    "country": {
+     "slug": "japan",
+     "name": "Япония",
+     "iso": "JPN"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 7
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_zp5rzkt6k3p1r82": {
+   "sport": "basketball",
+   "league": "Б2 Лига",
+   "teams": "Кумамото Вортерс - Саитама Бронкос",
+   "first_seen": "2026-12-27T05:36:49Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T05:36:49Z",
+     "score": "58:66",
+     "sets": [
+      "21:25",
+      "26:28",
+      "11:13"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_zp5rzkt6k3p1r82",
+    "match_date": "2026-12-27T04:05:00.000000Z",
+    "teams": [
+     {
+      "id": "123572",
+      "slug": "kumamoto-vorters",
+      "name": "Кумамото Вортерс",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/838/eca/b272826d3914f0050471b1bd26f3fd4823.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "124584",
+      "slug": "saitama-broncos",
+      "name": "Саитама Бронкос",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e77/72e/389b7520763ce0440d91cfc9b8af4d67de.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "58:66",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "21:25"
+     },
+     {
+      "type": "2",
+      "value": "26:28"
+     },
+     {
+      "type": "3",
+      "value": "11:13"
+     },
+     {
+      "type": "FT",
+      "value": "58:66"
+     }
+    ],
+    "slug": "27-12-2026-kumamoto-volters-saitama-broncos",
+    "sport_slug": "basketball",
+    "league_slug": "japan-b2-league-",
+    "unique_tournament_name": "Б2 Лига",
+    "unique_tournament": {
+     "name": "Б2 Лига",
+     "short_name": "Б2 Лига",
+     "slug": "japan-b2-league-",
+     "logo": "https://static.scores24.live/upload/tournament/origin/751/546/8278a2181d2cd3891bc9e63c4e591638a9.png",
+     "level": 2,
+     "country": {
+      "slug": "japan",
+      "name": "Япония",
+      "name_gen_ru": "Японии",
+      "iso": "JPN",
+      "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+     }
+    },
+    "country": {
+     "slug": "japan",
+     "name": "Япония",
+     "name_gen_ru": "Японии",
+     "iso": "JPN",
+     "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "03:26",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 16,
+       "teamB": 17
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 10
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -264679,14 +265671,14 @@
  },
  "stats": {
   "alive": 16,
-  "dead": 2978,
+  "dead": 2990,
   "other": 100,
   "fulfilled": 49,
   "late": 458,
   "ghost": 145,
   "verify_ok": 0,
   "verify_fail": 100,
-  "cycles": 398,
+  "cycles": 399,
   "broken": 9,
   "tennis_dead": 0
  },
