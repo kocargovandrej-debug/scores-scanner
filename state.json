@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798413521
+  "last": 1798415352
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -291126,6 +291126,1035 @@
      "set1": []
     }
    }
+  },
+  "78166712": {
+   "sport": "tennis",
+   "league": "UTR PTT Melbourne Men 01",
+   "teams": "Флин Каруанья - Яцк Брусе-Смис",
+   "first_seen": "2026-12-27T23:49:12Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T23:49:12Z",
+     "score": "1:0",
+     "sets": [
+      "6:2",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78166712",
+    "match_date": "2026-12-27T23:00:00.000000Z",
+    "teams": [
+     {
+      "id": "1055863",
+      "slug": "caruana-flynn",
+      "name": "Флин Каруанья",
+      "short_name": "Каруанья",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "name_gen_ru": "Австралии",
+       "iso": "AUS",
+       "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "875393",
+      "slug": "jack-bruce-smith",
+      "name": "Яцк Брусе-Смис",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "name_gen_ru": "Австралии",
+       "iso": "AUS",
+       "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:2"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "27-12-2026-caruana-flynn-bruce-smith-jack",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-melbourne-men-01-",
+    "unique_tournament_name": "UTR PTT Melbourne Men 01",
+    "unique_tournament": {
+     "name": "UTR PTT Melbourne Men 01",
+     "short_name": "",
+     "slug": "utr-ptt-melbourne-men-01-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "15",
+     "away_score": "15"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_jw2r0ob3v4k3rz8": {
+   "sport": "ice-hockey",
+   "league": "Хоккейная лига Восточного побережья",
+   "teams": "Аллен Американс - Талса Ойлерс",
+   "first_seen": "2026-12-27T23:49:12Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T23:49:12Z",
+     "score": "0:1",
+     "sets": [
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_jw2r0ob3v4k3rz8",
+    "match_date": "2026-12-27T23:10:00.000000Z",
+    "teams": [
+     {
+      "id": "383034",
+      "slug": "allen-americans-30343",
+      "name": "Аллен Американс",
+      "short_name": "Аллен Американс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/4fc/a4a/c65e6931459df821719488248d76befd71.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "383074",
+      "slug": "tulsa-oilers-30343",
+      "name": "Талса Ойлерс",
+      "short_name": "Талса Ойлерс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6eb/3a9/be469c804d6c6ab7da289cf9baed327b74.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "27-12-2026-allen-americans-tulsa-oilers",
+    "sport_slug": "ice-hockey",
+    "league_slug": "echl-1",
+    "unique_tournament_name": "Хоккейная лига Восточного побережья",
+    "unique_tournament": {
+     "name": "Хоккейная лига Восточного побережья",
+     "short_name": "ECHL",
+     "slug": "echl-1",
+     "logo": "https://static.scores24.live/static/bk/froala/6cd/50f/4bd2e3485340af5921a3885315cbb796f1.png",
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_zp5rzybd1gy1q82": {
+   "sport": "ice-hockey",
+   "league": "Западная хоккейная лига",
+   "teams": "Ванкувер Джайентс - Камлупс Блэйзерс",
+   "first_seen": "2026-12-27T23:49:12Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T23:49:12Z",
+     "score": "1:0",
+     "sets": [
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_zp5rzybd1gy1q82",
+    "match_date": "2026-12-27T23:00:00.000000Z",
+    "teams": [
+     {
+      "id": "285967",
+      "slug": "vancouver-giants-53253",
+      "name": "Ванкувер Джайентс",
+      "country": {
+       "slug": "canada",
+       "name": "Канада",
+       "name_gen_ru": "Канады",
+       "iso": "CAN",
+       "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/587/ef2/fc3d93eeaad03a12d3e16988948eec2578.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "285953",
+      "slug": "kamloops-blazers-69875",
+      "name": "Камлупс Блэйзерс",
+      "country": {
+       "slug": "canada",
+       "name": "Канада",
+       "name_gen_ru": "Канады",
+       "iso": "CAN",
+       "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/833/f51/b80c9b3179ccad3b5c7f35b14e7890671e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "27-12-2026-vancouver-giants-kamloops-blazers",
+    "sport_slug": "ice-hockey",
+    "league_slug": "canada-whl",
+    "unique_tournament_name": "Западная хоккейная лига",
+    "unique_tournament": {
+     "name": "Западная хоккейная лига",
+     "short_name": "Западная хоккейная лига",
+     "slug": "canada-whl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/85b/b35/7bb1bc77a5c4524203efd9da863e358c16.png",
+     "isActual": false,
+     "country": {
+      "slug": "canada",
+      "name": "Канада",
+      "name_gen_ru": "Канады",
+      "iso": "CAN",
+      "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+     }
+    },
+    "country": {
+     "slug": "canada",
+     "name": "Канада",
+     "name_gen_ru": "Канады",
+     "iso": "CAN",
+     "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_6ypq3vb89l4vrd7": {
+   "sport": "ice-hockey",
+   "league": "АХЛ",
+   "teams": "Коачелла Вэлли - Онтарио Рэйн",
+   "first_seen": "2026-12-27T23:49:12Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T23:49:12Z",
+     "score": "2:0",
+     "sets": [
+      "2:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3vb89l4vrd7",
+    "match_date": "2026-12-27T23:00:00.000000Z",
+    "teams": [
+     {
+      "id": "923167",
+      "slug": "coachella-valley-firebirds-3",
+      "name": "Коачелла Вэлли",
+      "short_name": "Коачелла",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/aa9/743/c89b22a2a39dde6d6c00149c7343b2f337.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "45166",
+      "slug": "ontario-reign-49754",
+      "name": "Онтарио Рэйн",
+      "short_name": "Онтарио ",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/318/a8c/16879889dc4708f404adb6f1ea873dc587.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:0"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "27-12-2026-coachella-valley-firebirds-ontario-reign",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-ahl",
+    "unique_tournament_name": "АХЛ",
+    "unique_tournament": {
+     "name": "АХЛ",
+     "short_name": "АХЛ",
+     "slug": "usa-ahl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/1ee/207/f3f39bbe522a8d2529029023f87597fa62.png",
+     "level": 2,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 7,
+       "teamB": 6
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 7,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "ts_965mknbwvjd6m1g": {
+   "sport": "ice-hockey",
+   "league": "НХЛ",
+   "teams": "Коламбус Блю Джекетс - Эдмонтон Ойлерз ",
+   "first_seen": "2026-12-27T23:49:12Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T23:49:12Z",
+     "score": "1:1",
+     "sets": [
+      "1:1",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mknbwvjd6m1g",
+    "match_date": "2026-12-27T23:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3683",
+      "slug": "columbus-blue-jackets",
+      "name": "Коламбус Блю Джекетс",
+      "short_name": "Коламбус",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c6e/a19/207a2704d4dbc24f14fdfa3a04b16428d4.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3686",
+      "slug": "edmonton-oilers",
+      "name": "Эдмонтон Ойлерз ",
+      "short_name": "Эдмонтон",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/3c1/c8d/9109585360d9ed149c80c8ff4def76634d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:1"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "27-12-2026-columbus-blue-jackets-edmonton-oilers",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-nhl",
+    "unique_tournament_name": "НХЛ",
+    "unique_tournament": {
+     "name": "НХЛ",
+     "short_name": "НХЛ",
+     "slug": "usa-nhl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/31f/e46/687aeaf91d3be4acbe7381d373f917e476.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 12,
+       "teamB": 7
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 12,
+       "teamB": 7
+      }
+     ]
+    }
+   }
+  },
+  "ts_8yomodb6599lq0j": {
+   "sport": "ice-hockey",
+   "league": "Чемпионат мира до 20 лет",
+   "teams": "Швейцария до 20 - Норвегия до 20",
+   "first_seen": "2026-12-27T23:49:12Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T23:49:12Z",
+     "score": "0:0",
+     "sets": [
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomodb6599lq0j",
+    "match_date": "2026-12-27T23:00:00.000000Z",
+    "teams": [
+     {
+      "id": "7689",
+      "slug": "switzerland-u20-11",
+      "name": "Швейцария до 20",
+      "short_name": "Швейцария до 20",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ca6/ad7/6373d893acf3c0db97f5086665ecc2b24f.png",
+      "temporarily_qualified": false,
+      "national_team": true,
+      "gender": "M"
+     },
+     {
+      "id": "43406",
+      "slug": "norway-23",
+      "name": "Норвегия до 20",
+      "short_name": "Норвегия",
+      "country": {
+       "slug": "norway",
+       "name": "Норвегия",
+       "name_gen_ru": "Норвегии",
+       "iso": "NOR",
+       "logo": "https://static.scores24.live/upload/country/origin/714/d64/b0a3179f5cd4763c8c780c2d05d5f6cabb.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b78/1bd/8713a981398364cf9cfc57c188f8413d89.png",
+      "temporarily_qualified": false,
+      "national_team": true,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "0:0"
+     }
+    ],
+    "slug": "27-12-2026-switzerland-u20-norway-u20",
+    "sport_slug": "ice-hockey",
+    "league_slug": "international-u20-world-championship",
+    "unique_tournament_name": "Чемпионат мира до 20 лет",
+    "unique_tournament": {
+     "name": "Чемпионат мира до 20 лет",
+     "short_name": "Чемпионат мира до 20 лет",
+     "slug": "international-u20-world-championship",
+     "logo": "https://static.scores24.live/static/bk/froala/c9b/ad1/b1e13a3839816e2ff63ef3a6a69699d430.webp",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD",
+      "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 14,
+       "teamB": 5
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 14,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ba_13655371": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Ярослав Степанчук - Артем Деревинскии",
+   "first_seen": "2026-12-27T23:49:12Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T23:49:12Z",
+     "score": "1:1",
+     "sets": [
+      "9:11",
+      "11:9",
+      "11:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13655371",
+    "match_date": "2026-12-27T23:35:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_355060",
+      "slug": "yaroslav-stepanchuk-4",
+      "name": "Ярослав Степанчук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_328893",
+      "slug": "artem-derevinskii-1",
+      "name": "Артем Деревинскии",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "11:9"
+     },
+     {
+      "type": "3",
+      "value": "11:8"
+     }
+    ],
+    "slug": "27-12-2026-yaroslav-stepanchuk-artem-derevinskii",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13655375": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Антон Молочко - Назар Данилиук",
+   "first_seen": "2026-12-27T23:49:12Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T23:49:12Z",
+     "score": "2:1",
+     "sets": [
+      "6:11",
+      "11:8",
+      "12:10",
+      "0:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13655375",
+    "match_date": "2026-12-27T23:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_339155",
+      "slug": "anton-molochko-4",
+      "name": "Антон Молочко",
+      "short_name": "Молочко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_641657",
+      "slug": "nazar-danyliuk",
+      "name": "Назар Данилиук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:11"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     },
+     {
+      "type": "3",
+      "value": "12:10"
+     },
+     {
+      "type": "4",
+      "value": "0:4"
+     }
+    ],
+    "slug": "27-12-2026-anton-molochko-nazar-danyliuk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_zp5rz4tdkg4eq82": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Матей Нохейл - Виктор Вейвода",
+   "first_seen": "2026-12-27T23:49:12Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T23:49:12Z",
+     "score": "2:2",
+     "sets": [
+      "7:11",
+      "7:11",
+      "11:6",
+      "11:8",
+      "5:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_zp5rz4tdkg4eq82",
+    "match_date": "2026-12-27T23:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_23xmvet33866qg8",
+      "slug": "nohejl-matej",
+      "name": "Матей Нохейл",
+      "short_name": "Nohejl, Matej",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_dj2ry4tkvo64r1z",
+      "slug": "vejvoda-viktor",
+      "name": "Виктор Вейвода",
+      "short_name": "Вейвода",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "7:11"
+     },
+     {
+      "type": "3",
+      "value": "11:6"
+     },
+     {
+      "type": "4",
+      "value": "11:8"
+     },
+     {
+      "type": "5",
+      "value": "5:7"
+     },
+     {
+      "type": "FT",
+      "value": "2:2"
+     }
+    ],
+    "slug": "27-12-2026-matej-nohejl-viktor-vejvoda",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -291303,14 +292332,14 @@
  },
  "stats": {
   "alive": 16,
-  "dead": 3340,
+  "dead": 3354,
   "other": 101,
   "fulfilled": 56,
-  "late": 495,
+  "late": 497,
   "ghost": 153,
   "verify_ok": 0,
   "verify_fail": 101,
-  "cycles": 429,
+  "cycles": 430,
   "broken": 12,
   "tennis_dead": 0
  },
