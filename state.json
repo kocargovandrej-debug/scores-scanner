@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798380442
+  "last": 1798382319
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -276463,6 +276463,1139 @@
      "set1": []
     }
    }
+  },
+  "ts_4jwq2lbwj4l8r0v": {
+   "sport": "ice-hockey",
+   "league": "КХЛ",
+   "teams": "СКА - Шанхайские Драконы",
+   "first_seen": "2026-12-27T14:38:39Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T14:38:39Z",
+     "score": "2:1",
+     "sets": [
+      "2:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq2lbwj4l8r0v",
+    "match_date": "2026-12-27T14:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3941",
+      "slug": "ska-st-petersburg",
+      "name": "СКА",
+      "short_name": "СКА",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/2b9/fec/abcc8b166383bfd89a8e7ec1c73f9e83e2.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "268875",
+      "slug": "red-star-kunlun",
+      "name": "Шанхайские Драконы",
+      "short_name": "Шанхай",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/d46/626/08fbde6c7cc7f836bf4a5e8501207908fd.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:1"
+     },
+     {
+      "type": "FT",
+      "value": "2:1"
+     }
+    ],
+    "slug": "27-12-2026-ska-st-petersburg-shanghai-dragons",
+    "sport_slug": "ice-hockey",
+    "league_slug": "russia-khl",
+    "unique_tournament_name": "КХЛ",
+    "unique_tournament": {
+     "name": "КХЛ",
+     "short_name": "КХЛ",
+     "slug": "russia-khl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/38f/8be/c990c54c92189e34541dcf903b5f6d8e7d.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "russia",
+      "name": "Россия",
+      "name_gen_ru": "России",
+      "iso": "RUS",
+      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+     }
+    },
+    "country": {
+     "slug": "russia",
+     "name": "Россия",
+     "name_gen_ru": "России",
+     "iso": "RUS",
+     "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 9,
+       "teamB": 13
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 9,
+       "teamB": 13
+      }
+     ]
+    }
+   }
+  },
+  "ba_13655742": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Виктор Зиакун - Серхии Приадко",
+   "first_seen": "2026-12-27T14:38:39Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T14:38:39Z",
+     "score": "0:1",
+     "sets": [
+      "6:11",
+      "7:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13655742",
+    "match_date": "2026-12-27T14:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_697471",
+      "slug": "viktor-ziakun",
+      "name": "Виктор Зиакун",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_697472",
+      "slug": "serhii-priadko",
+      "name": "Серхии Приадко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:11"
+     },
+     {
+      "type": "2",
+      "value": "7:8"
+     }
+    ],
+    "slug": "27-12-2026-viktor-ziakun-serhii-priadko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_vjxm87b0o6dgr6o": {
+   "sport": "ice-hockey",
+   "league": "Первая лига",
+   "teams": "Горачка Тршебич - Динамо Пардубице 2",
+   "first_seen": "2026-12-27T14:38:39Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T14:38:39Z",
+     "score": "1:1",
+     "sets": [
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm87b0o6dgr6o",
+    "match_date": "2026-12-27T14:00:00.000000Z",
+    "teams": [
+     {
+      "id": "37846",
+      "slug": "horacka-trebic-1",
+      "name": "Горачка Тршебич",
+      "short_name": "Горачка ",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/12f/de4/f0bcb369dcc0b5e8e6b62f06b5a19a06d2.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "926449",
+      "slug": "hc-dynamo-pardubice-b-2",
+      "name": "Динамо Пардубице 2",
+      "short_name": "Динамо Пардубице 2",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/187/de3/3735ce8b07a944432cccd856d914df61fc.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "27-12-2026-horacka-trebic-dynamo-pardubice-b",
+    "sport_slug": "ice-hockey",
+    "league_slug": "czech-republic-1st-liga",
+    "unique_tournament_name": "Первая лига",
+    "unique_tournament": {
+     "name": "Первая лига",
+     "short_name": "Первая лига",
+     "slug": "czech-republic-1st-liga",
+     "logo": "https://static.scores24.live/static/bk/froala/72e/20a/deabe9223c5a2d04c5e11577b3f28f4fd8.webp",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 13,
+       "teamB": 14
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 13,
+       "teamB": 14
+      }
+     ]
+    }
+   }
+  },
+  "ts_23xmv0bl45z5rg8": {
+   "sport": "ice-hockey",
+   "league": "Олимпбет МХЛ",
+   "teams": "МХК Динамо Санкт-Петербург - МХК Динамо Москва",
+   "first_seen": "2026-12-27T14:38:39Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T14:38:39Z",
+     "score": "1:0",
+     "sets": [
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_23xmv0bl45z5rg8",
+    "match_date": "2026-12-27T14:00:00.000000Z",
+    "teams": [
+     {
+      "id": "116984",
+      "slug": "mhc-dinamo-saint-petersburg-2",
+      "name": "МХК Динамо Санкт-Петербург",
+      "short_name": "Динамо Санкт-Петербург",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/bcd/3ab/ea15e013b4d72be1e9972db239874ab84b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "79787",
+      "slug": "mhc-dynamo-moscow-4",
+      "name": "МХК Динамо Москва",
+      "short_name": "Динамо",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6bb/ee9/46f20b5124851ed012da1655e0ec3c912c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "27-12-2026-dinamo-st-petersburg-dinamo-moskva",
+    "sport_slug": "ice-hockey",
+    "league_slug": "russia-mhl",
+    "unique_tournament_name": "Олимпбет МХЛ",
+    "unique_tournament": {
+     "name": "Олимпбет МХЛ",
+     "short_name": "МХЛ",
+     "slug": "russia-mhl",
+     "logo": "https://static.scores24.live/static/bk/froala/611/91e/081f3f599ab91904ab7ca509f3817fdf0b.png",
+     "level": 3,
+     "isActual": true,
+     "country": {
+      "slug": "russia",
+      "name": "Россия",
+      "name_gen_ru": "России",
+      "iso": "RUS",
+      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+     }
+    },
+    "country": {
+     "slug": "russia",
+     "name": "Россия",
+     "name_gen_ru": "России",
+     "iso": "RUS",
+     "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 13,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 13,
+       "teamB": 8
+      }
+     ]
+    }
+   }
+  },
+  "ts_ednm95bolzd9ryo": {
+   "sport": "ice-hockey",
+   "league": "Аллсвенскан",
+   "teams": "Вестерос - Оскарсхамн",
+   "first_seen": "2026-12-27T14:38:39Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T14:38:39Z",
+     "score": "0:3",
+     "sets": [
+      "0:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm95bolzd9ryo",
+    "match_date": "2026-12-27T14:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3752",
+      "slug": "vik-vasteraas",
+      "name": "Вестерос",
+      "short_name": "Вестерос",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f5e/937/d008e774acfbfda4150f110b10018c34c0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3762",
+      "slug": "ik-oskarshamn",
+      "name": "Оскарсхамн",
+      "short_name": "Оскарсхамн",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/960/be3/07fec3539993f05e1a59ca625f83840354.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:3",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:3"
+     },
+     {
+      "type": "FT",
+      "value": "0:3"
+     }
+    ],
+    "slug": "26-12-2026-vik-vasteraas-oskarshamn",
+    "sport_slug": "ice-hockey",
+    "league_slug": "sweden-allsvenskan",
+    "unique_tournament_name": "Аллсвенскан",
+    "unique_tournament": {
+     "name": "Аллсвенскан",
+     "short_name": "Аллсвенскан ",
+     "slug": "sweden-allsvenskan",
+     "logo": "https://static.scores24.live/static/bk/froala/fbc/41c/7d0aba01ec0157dc95a09f4658fc8b0310.webp",
+     "level": 3,
+     "isActual": false,
+     "country": {
+      "slug": "sweden",
+      "name": "Швеция",
+      "name_gen_ru": "Швеции",
+      "iso": "SWE",
+      "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+     }
+    },
+    "country": {
+     "slug": "sweden",
+     "name": "Швеция",
+     "name_gen_ru": "Швеции",
+     "iso": "SWE",
+     "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 10,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 10,
+       "teamB": 9
+      }
+     ]
+    }
+   }
+  },
+  "ts_zp5rzyboez18q82": {
+   "sport": "ice-hockey",
+   "league": "Аллсвенскан",
+   "teams": "Нибро - Висби Рома",
+   "first_seen": "2026-12-27T14:38:39Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T14:38:39Z",
+     "score": "0:0",
+     "sets": [
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_zp5rzyboez18q82",
+    "match_date": "2026-12-27T14:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3754",
+      "slug": "nybro-vikings-if",
+      "name": "Нибро",
+      "short_name": "Нибро",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/1cc/dba/22e0444643d629c5950c0741b16c9cfbb5.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "37075",
+      "slug": "visby-roma-hk-9",
+      "name": "Висби Рома",
+      "short_name": "Висби Рома",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/4fb/9c3/d137e919c7e3bffb53c05a844c44cb5182.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "0:0"
+     }
+    ],
+    "slug": "26-12-2026-nybro-vikings-visby-roma",
+    "sport_slug": "ice-hockey",
+    "league_slug": "sweden-allsvenskan",
+    "unique_tournament_name": "Аллсвенскан",
+    "unique_tournament": {
+     "name": "Аллсвенскан",
+     "short_name": "Аллсвенскан ",
+     "slug": "sweden-allsvenskan",
+     "logo": "https://static.scores24.live/static/bk/froala/fbc/41c/7d0aba01ec0157dc95a09f4658fc8b0310.webp",
+     "level": 3,
+     "isActual": false,
+     "country": {
+      "slug": "sweden",
+      "name": "Швеция",
+      "name_gen_ru": "Швеции",
+      "iso": "SWE",
+      "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+     }
+    },
+    "country": {
+     "slug": "sweden",
+     "name": "Швеция",
+     "name_gen_ru": "Швеции",
+     "iso": "SWE",
+     "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 12,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 12,
+       "teamB": 9
+      }
+     ]
+    }
+   }
+  },
+  "ba_13655832": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Вячеслав Симчук - Юрий Зволинский",
+   "first_seen": "2026-12-27T14:38:39Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T14:38:39Z",
+     "score": "1:0",
+     "sets": [
+      "11:7",
+      "11:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13655832",
+    "match_date": "2026-12-27T14:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1107381",
+      "slug": "viacheslav-simchuk",
+      "name": "Вячеслав Симчук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1110599",
+      "slug": "yurii-zvolynskyi",
+      "name": "Юрий Зволинский",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "11:9"
+     }
+    ],
+    "slug": "27-12-2026-viacheslav-simchuk-yurii-zvolynskyi",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_n54qlgtw0w26rvy": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Витек Дворак - Патрик Пиха",
+   "first_seen": "2026-12-27T14:38:39Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T14:38:39Z",
+     "score": "1:0",
+     "sets": [
+      "11:5",
+      "9:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54qlgtw0w26rvy",
+    "match_date": "2026-12-27T14:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_955815",
+      "slug": "vitek-dvorak",
+      "name": "Витек Дворак",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "788512",
+      "slug": "patrik-pycha",
+      "name": "Патрик Пиха",
+      "short_name": "Пиха",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:5"
+     },
+     {
+      "type": "2",
+      "value": "9:7"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "27-12-2026-vitek-dvorak-patrik-pycha--1",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_8yomopt6p67gq0j": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Ян Канера - Михал Ежек",
+   "first_seen": "2026-12-27T14:38:39Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T14:38:39Z",
+     "score": "1:1",
+     "sets": [
+      "11:9",
+      "4:11",
+      "1:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomopt6p67gq0j",
+    "match_date": "2026-12-27T14:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_338943",
+      "slug": "jan-kanera",
+      "name": "Ян Канера",
+      "short_name": "Канера",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l7oqd0t97yvm510",
+      "slug": "michal-jezek-3",
+      "name": "Михал Ежек",
+      "short_name": "Ежек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "4:11"
+     },
+     {
+      "type": "3",
+      "value": "1:4"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "27-12-2026-yan-kanera-michal-jezek-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_pxwrxet040gyqyk": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Мартин Собишек - Томаш Винтер",
+   "first_seen": "2026-12-27T14:38:39Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T14:38:39Z",
+     "score": "1:0",
+     "sets": [
+      "11:6",
+      "10:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrxet040gyqyk",
+    "match_date": "2026-12-27T14:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_l7oqd0tzgp3m510",
+      "slug": "martin-sobisek-4",
+      "name": "Мартин Собишек",
+      "short_name": "Собишек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_k82reytvv4dyqep",
+      "slug": "vinter-tomas",
+      "name": "Томаш Винтер",
+      "short_name": "Vinter, Tomas",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:6"
+     },
+     {
+      "type": "2",
+      "value": "10:9"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "27-12-2026-martin-sobisek-tomas-vinter-2",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -276640,14 +277773,14 @@
  },
  "stats": {
   "alive": 16,
-  "dead": 3143,
+  "dead": 3158,
   "other": 101,
   "fulfilled": 50,
-  "late": 469,
+  "late": 470,
   "ghost": 147,
   "verify_ok": 0,
   "verify_fail": 101,
-  "cycles": 412,
+  "cycles": 413,
   "broken": 11,
   "tennis_dead": 0
  },
