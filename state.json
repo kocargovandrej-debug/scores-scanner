@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798368959
+  "last": 1798370920
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -271422,140 +271422,6 @@
     }
    }
   },
-  "ts_1l4rj1bde15nr7v": {
-   "sport": "ice-hockey",
-   "league": "Олимпбет ВХЛ",
-   "teams": "Тамбов - Рязань-ВДВ",
-   "first_seen": "2026-12-27T10:24:34Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-27T10:24:34Z",
-     "score": "1:0",
-     "sets": [
-      "1:0"
-     ],
-     "live": true
-    },
-    {
-     "ts": "2026-12-27T10:55:59Z",
-     "score": "2:0",
-     "sets": [
-      "1:0",
-      "1:0"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ts_1l4rj1bde15nr7v",
-    "match_date": "2026-12-27T10:00:00.000000Z",
-    "teams": [
-     {
-      "id": "168814",
-      "slug": "hc-tambov-3",
-      "name": "Тамбов",
-      "short_name": "Тамбов",
-      "country": {
-       "slug": "russia",
-       "name": "Россия",
-       "name_gen_ru": "России",
-       "iso": "RUS",
-       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/6e1/550/2c07f95c237bed29cd735b0b490b0d468b.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "78177",
-      "slug": "hk-ryazan-2",
-      "name": "Рязань-ВДВ",
-      "short_name": "Рязань",
-      "country": {
-       "slug": "russia",
-       "name": "Россия",
-       "name_gen_ru": "России",
-       "iso": "RUS",
-       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/735/5a8/2d50353473af84bcf0e918855b90dfde1c.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "2:0",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "1:0"
-     },
-     {
-      "type": "2",
-      "value": "1:0"
-     },
-     {
-      "type": "FT",
-      "value": "2:0"
-     }
-    ],
-    "slug": "27-12-2026-tambov-ryazan",
-    "sport_slug": "ice-hockey",
-    "league_slug": "russia-vhl",
-    "unique_tournament_name": "Олимпбет ВХЛ",
-    "unique_tournament": {
-     "name": "Олимпбет ВХЛ",
-     "short_name": "ВХЛ",
-     "slug": "russia-vhl",
-     "logo": "https://static.scores24.live/static/bk/froala/638/aff/0afd3847df09ad49eed355a720ef3ca1e6.webp",
-     "level": 2,
-     "isActual": true,
-     "country": {
-      "slug": "russia",
-      "name": "Россия",
-      "name_gen_ru": "России",
-      "iso": "RUS",
-      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
-     }
-    },
-    "country": {
-     "slug": "russia",
-     "name": "Россия",
-     "name_gen_ru": "России",
-     "iso": "RUS",
-     "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
-    },
-    "status": {
-     "code": 2,
-     "name": "2-ой период"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": "1080",
-    "has_trends": true,
-    "has_prediction": true,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [
-      {
-       "type": "shots_on_target",
-       "teamA": 13,
-       "teamB": 6
-      }
-     ],
-     "set1": [
-      {
-       "type": "shots_on_target",
-       "teamA": 11,
-       "teamB": 5
-      }
-     ]
-    }
-   }
-  },
   "ba_13655758": {
    "sport": "table-tennis",
    "league": "Сетка Кап",
@@ -273026,6 +272892,438 @@
      "set1": []
     }
    }
+  },
+  "ba_13655801": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Александр Осадчий - Василий Смык",
+   "first_seen": "2026-12-27T11:28:40Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T11:28:40Z",
+     "score": "1:0",
+     "sets": [
+      "11:7",
+      "2:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13655801",
+    "match_date": "2026-12-27T11:20:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_384386",
+      "slug": "oleksandr-osadchyi",
+      "name": "Александр Осадчий",
+      "short_name": "Осадчий",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_377709",
+      "slug": "vasiliy-smyk",
+      "name": "Василий Смык",
+      "short_name": "Смык",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "2:4"
+     }
+    ],
+    "slug": "27-12-2026-oleksandr-osadchyi-vasiliy-smyk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y0or53twp9npmwz": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Jaromir Hula - Йозеф Винтр",
+   "first_seen": "2026-12-27T11:28:40Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T11:28:40Z",
+     "score": "1:0",
+     "sets": [
+      "11:9",
+      "2:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or53twp9npmwz",
+    "match_date": "2026-12-27T11:20:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1086026",
+      "slug": "jaromir-hula",
+      "name": "Jaromir Hula",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_pxwrxetg9v2kqyk",
+      "slug": "vintr-josef",
+      "name": "Йозеф Винтр",
+      "short_name": "Винтр",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "2:2"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "27-12-2026-ondrej-hula-josef-vintr",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13655773": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Лукас Рулц - Томас Лиска",
+   "first_seen": "2026-12-27T11:28:40Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T11:28:40Z",
+     "score": "0:2",
+     "sets": [
+      "7:11",
+      "6:11",
+      "6:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13655773",
+    "match_date": "2026-12-27T11:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_659412",
+      "slug": "lukas-rulc-2",
+      "name": "Лукас Рулц",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_678323",
+      "slug": "tomas-liska-4",
+      "name": "Томас Лиска",
+      "short_name": "Лиска",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "6:11"
+     },
+     {
+      "type": "3",
+      "value": "6:5"
+     }
+    ],
+    "slug": "27-12-2026-lukas-rulc-tomas-liska",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l5erg0t71kwyq8k": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Томас Стемпак - Якуб Лисек",
+   "first_seen": "2026-12-27T11:28:40Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T11:28:40Z",
+     "score": "0:2",
+     "sets": [
+      "5:11",
+      "11:13",
+      "9:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5erg0t71kwyq8k",
+    "match_date": "2026-12-27T11:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_2y8m42t388dpql0",
+      "slug": "tomas-stempak",
+      "name": "Томас Стемпак",
+      "short_name": "T.Stempak",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_dj2ry4tkgg34r1z",
+      "slug": "jakub-lysek",
+      "name": "Якуб Лисек",
+      "short_name": "J.Lysek",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "5:11"
+     },
+     {
+      "type": "2",
+      "value": "11:13"
+     },
+     {
+      "type": "3",
+      "value": "9:9"
+     },
+     {
+      "type": "FT",
+      "value": "0:2"
+     }
+    ],
+    "slug": "27-12-2026-tomas-stempak-jakub-lysek",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -273203,14 +273501,14 @@
  },
  "stats": {
   "alive": 16,
-  "dead": 3075,
+  "dead": 3078,
   "other": 101,
   "fulfilled": 49,
   "late": 463,
   "ghost": 145,
   "verify_ok": 0,
   "verify_fail": 101,
-  "cycles": 407,
+  "cycles": 408,
   "broken": 10,
   "tennis_dead": 0
  },
