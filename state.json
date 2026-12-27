@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798399499
+  "last": 1798401373
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -285154,6 +285154,1050 @@
      "set1": []
     }
    }
+  },
+  "ts_965mk0t0v0llq1g": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Радек Земан - Зденек Дусек",
+   "first_seen": "2026-12-27T19:56:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T19:56:13Z",
+     "score": "0:1",
+     "sets": [
+      "4:11",
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mk0t0v0llq1g",
+    "match_date": "2026-12-27T19:50:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_dn1m1vt4vv49moe",
+      "slug": "zeman-radek",
+      "name": "Радек Земан",
+      "short_name": "Земан",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_965mk0t9225q1ge",
+      "slug": "zdenek-dusek-4",
+      "name": "Зденек Дусек",
+      "short_name": "Дусек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "4:11"
+     },
+     {
+      "type": "2",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "27-12-2026-radek-zeman-zdenek-dusek",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_pxwrx5tx6pveqyk": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Дюкейн Дьюкс - Кили Кугарз",
+   "first_seen": "2026-12-27T19:56:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T19:56:13Z",
+     "score": "47:43",
+     "sets": [
+      "47:43"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrx5tx6pveqyk",
+    "match_date": "2026-12-27T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "86782",
+      "slug": "duquesne-dukes-24",
+      "name": "Дюкейн Дьюкс",
+      "short_name": "Дюкейн",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/792/4c2/d53620844b568993d1f838d105e6776451.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1048537",
+      "slug": "cleary-cougars",
+      "name": "Кили Кугарз",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/bab/f39/efd4f4328bd0e4b16faeb45055ed4ebace.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "47:43",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "47:43"
+     },
+     {
+      "type": "FT",
+      "value": "47:43"
+     }
+    ],
+    "slug": "27-12-2026-duquesne-dukes-cleary-cougars",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_n54ql7tp0xkdrvy": {
+   "sport": "basketball",
+   "league": "Баскетлиган",
+   "teams": "Ямтланд Баскет - Сёдертелье Кингз",
+   "first_seen": "2026-12-27T19:56:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T19:56:13Z",
+     "score": "49:37",
+     "sets": [
+      "19:18",
+      "30:19"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54ql7tp0xkdrvy",
+    "match_date": "2026-12-27T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3597",
+      "slug": "jamtland-basket",
+      "name": "Ямтланд Баскет",
+      "short_name": "Jamtland",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/405/1e9/7506f91fd94d7d159db34584ea2692ef65.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3601",
+      "slug": "sodertelje-kings",
+      "name": "Сёдертелье Кингз",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/710/f71/6c07e56accedf7474d6f73d46a128e8cb7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "49:37",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "19:18"
+     },
+     {
+      "type": "2",
+      "value": "30:19"
+     },
+     {
+      "type": "FT",
+      "value": "49:37"
+     }
+    ],
+    "slug": "27-12-2026-jamtland-basket-sodertalje-bbk",
+    "sport_slug": "basketball",
+    "league_slug": "sweden-ligan",
+    "unique_tournament_name": "Баскетлиган",
+    "unique_tournament": {
+     "name": "Баскетлиган",
+     "short_name": "ШБЛ",
+     "slug": "sweden-ligan",
+     "logo": "https://static.scores24.live/upload/tournament/origin/930/c04/aef6c7ad9188674f3a2e5755f2444d335c.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "sweden",
+      "name": "Швеция",
+      "name_gen_ru": "Швеции",
+      "iso": "SWE",
+      "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+     }
+    },
+    "country": {
+     "slug": "sweden",
+     "name": "Швеция",
+     "name_gen_ru": "Швеции",
+     "iso": "SWE",
+     "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 12
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_8yomodb8pz1nq0j": {
+   "sport": "ice-hockey",
+   "league": "АХЛ",
+   "teams": "Торонто Марлис - Белвилл Сенаторз",
+   "first_seen": "2026-12-27T19:56:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T19:56:13Z",
+     "score": "3:2",
+     "sets": [
+      "3:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomodb8pz1nq0j",
+    "match_date": "2026-12-27T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "45178",
+      "slug": "toronto-marlies-24874",
+      "name": "Торонто Марлис",
+      "short_name": "Торонто ",
+      "country": {
+       "slug": "canada",
+       "name": "Канада",
+       "name_gen_ru": "Канады",
+       "iso": "CAN",
+       "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e79/077/19b7cb28495500d6478d6e425c177015f7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "45157",
+      "slug": "binghamton-senators",
+      "name": "Белвилл Сенаторз",
+      "short_name": "Белвилл",
+      "country": {
+       "slug": "canada",
+       "name": "Канада",
+       "name_gen_ru": "Канады",
+       "iso": "CAN",
+       "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/766/706/466b46580e4af105a2e736d26e6ffa28e4.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "3:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "3:2"
+     },
+     {
+      "type": "FT",
+      "value": "3:2"
+     }
+    ],
+    "slug": "27-12-2026-toronto-marlies-belleville-senators",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-ahl",
+    "unique_tournament_name": "АХЛ",
+    "unique_tournament": {
+     "name": "АХЛ",
+     "short_name": "АХЛ",
+     "slug": "usa-ahl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/1ee/207/f3f39bbe522a8d2529029023f87597fa62.png",
+     "level": 2,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 8,
+       "teamB": 17
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 8,
+       "teamB": 17
+      }
+     ]
+    }
+   }
+  },
+  "ts_l7oqd2b9pjxwr51": {
+   "sport": "ice-hockey",
+   "league": "Кубок Шпенглера",
+   "teams": "Давос - Сборная студенческой лиги США",
+   "first_seen": "2026-12-27T19:56:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T19:56:13Z",
+     "score": "0:2",
+     "sets": [
+      "0:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l7oqd2b9pjxwr51",
+    "match_date": "2026-12-27T19:15:00.000000Z",
+    "teams": [
+     {
+      "id": "3895",
+      "slug": "hc-davos",
+      "name": "Давос",
+      "short_name": "Давос",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/18d/092/48f79fe46b974c9278f544225940967631.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_23xmv0b3dpkorg8",
+      "slug": "us-collegiate-selects",
+      "name": "Сборная студенческой лиги США",
+      "short_name": "Сборная студенческой лиги США",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/88f/921/45da7ce3fb6c3c053c97f97c6b1b27442d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:2"
+     },
+     {
+      "type": "FT",
+      "value": "0:2"
+     }
+    ],
+    "slug": "27-12-2026-davos-us-collegiate-selects",
+    "sport_slug": "ice-hockey",
+    "league_slug": "international-spengler-cup",
+    "unique_tournament_name": "Кубок Шпенглера",
+    "unique_tournament": {
+     "name": "Кубок Шпенглера",
+     "short_name": "Кубок Шпенглера",
+     "slug": "international-spengler-cup",
+     "logo": "https://static.scores24.live/upload/tournament/origin/9ca/836/ac994f6f996d963e2ad8a872a4f5b4245f.png",
+     "isActual": false,
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4wyrn1tok4jdq86": {
+   "sport": "basketball",
+   "league": "Лига АБА",
+   "teams": "Борац Чачак - Игокеа Александровац",
+   "first_seen": "2026-12-27T19:56:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T19:56:13Z",
+     "score": "38:50",
+     "sets": [
+      "15:26",
+      "23:24"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn1tok4jdq86",
+    "match_date": "2026-12-27T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "38313",
+      "slug": "kk-borac-cacak",
+      "name": "Борац Чачак",
+      "short_name": "Борац Чачак",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b4b/586/5a739cbd482954314433617d39e445a96f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "44467",
+      "slug": "igokea-aleksandrovac",
+      "name": "Игокеа Александровац",
+      "short_name": "Игокеа",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/57f/22a/7bdbe022d03a87cc5d2b186cd49f3a0eb8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "38:50",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "15:26"
+     },
+     {
+      "type": "2",
+      "value": "23:24"
+     },
+     {
+      "type": "FT",
+      "value": "38:50"
+     }
+    ],
+    "slug": "27-12-2026-borac-cacak-igokea-aleksandrovac",
+    "sport_slug": "basketball",
+    "league_slug": "international-liga-aba",
+    "unique_tournament_name": "Лига АБА",
+    "unique_tournament": {
+     "name": "Лига АБА",
+     "short_name": "Лига АБА",
+     "slug": "international-liga-aba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b1d/729/a5e0f36252f03944240a0eb94cc4aa90e2.png",
+     "isActual": false,
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 11
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "ts_4wyrn0t53we4m86": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Ярослав Нойвирт - Радомир Бенеш",
+   "first_seen": "2026-12-27T19:56:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T19:56:13Z",
+     "score": "2:1",
+     "sets": [
+      "11:7",
+      "8:11",
+      "11:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn0t53we4m86",
+    "match_date": "2026-12-27T19:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_l7oqd0tp7y5m510",
+      "slug": "neuwirth-jr-jaroslav",
+      "name": "Ярослав Нойвирт",
+      "short_name": "Нойвирт",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_6ypq3jtj604rd7o",
+      "slug": "benesz-radomir",
+      "name": "Радомир Бенеш",
+      "short_name": "Бенеш",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "8:11"
+     },
+     {
+      "type": "3",
+      "value": "11:7"
+     },
+     {
+      "type": "FT",
+      "value": "2:1"
+     }
+    ],
+    "slug": "27-12-2026-neuwirth-jaroslav-radomir-benesz",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 333,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_1l4rjztj7xelm7v": {
+   "sport": "basketball",
+   "league": "Чемпионат Польши",
+   "teams": "Астория Быдгощ - Дзики Варшава",
+   "first_seen": "2026-12-27T19:56:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T19:56:13Z",
+     "score": "49:36",
+     "sets": [
+      "23:17",
+      "26:19"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_1l4rjztj7xelm7v",
+    "match_date": "2026-12-27T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "504924",
+      "slug": "astoria-bydgoszcz",
+      "name": "Астория Быдгощ",
+      "short_name": "Астория ",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/374/407/89abe6399bff576fa1e68280ae183cc62b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "504434",
+      "slug": "dziki-warshawa",
+      "name": "Дзики Варшава",
+      "short_name": "",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/4c9/fcc/e54b54c6843582e4f764d050e3b226cfbf.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "49:36",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "23:17"
+     },
+     {
+      "type": "2",
+      "value": "26:19"
+     },
+     {
+      "type": "FT",
+      "value": "49:36"
+     }
+    ],
+    "slug": "27-12-2026-astoria-bydgoszcz-dziki-warshawa",
+    "sport_slug": "basketball",
+    "league_slug": "poland-plk",
+    "unique_tournament_name": "Чемпионат Польши",
+    "unique_tournament": {
+     "name": "Чемпионат Польши",
+     "short_name": "Чемпионат Польши",
+     "slug": "poland-plk",
+     "logo": "https://static.scores24.live/upload/tournament/origin/079/c16/557f0e4fd9d40114ba60c53da21b889d15.png",
+     "level": 1,
+     "country": {
+      "slug": "poland",
+      "name": "Польша",
+      "name_gen_ru": "Польши",
+      "iso": "POL",
+      "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+     }
+    },
+    "country": {
+     "slug": "poland",
+     "name": "Польша",
+     "name_gen_ru": "Польши",
+     "iso": "POL",
+     "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 11
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "ts_n54qlgtw0327rvy": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Ян Гембала - Жан Скврна",
+   "first_seen": "2026-12-27T19:56:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T19:56:13Z",
+     "score": "1:2",
+     "sets": [
+      "7:11",
+      "12:14",
+      "11:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54qlgtw0327rvy",
+    "match_date": "2026-12-27T19:40:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_x7lm7wtkww22q2w",
+      "slug": "jan-gembala",
+      "name": "Ян Гембала",
+      "short_name": "J.Gembala",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "934463",
+      "slug": "jan-skvrna",
+      "name": "Жан Скврна",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "12:14"
+     },
+     {
+      "type": "3",
+      "value": "11:7"
+     },
+     {
+      "type": "FT",
+      "value": "1:2"
+     }
+    ],
+    "slug": "27-12-2026-jan-gembala-jan-skvrna",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 333,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -285331,14 +286375,14 @@
  },
  "stats": {
   "alive": 16,
-  "dead": 3266,
+  "dead": 3302,
   "other": 101,
   "fulfilled": 53,
-  "late": 479,
+  "late": 480,
   "ghost": 152,
   "verify_ok": 0,
   "verify_fail": 101,
-  "cycles": 421,
+  "cycles": 422,
   "broken": 11,
   "tennis_dead": 0
  },
