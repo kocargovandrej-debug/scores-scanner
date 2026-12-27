@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798389834
+  "last": 1798391637
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -281621,6 +281621,885 @@
      "set1": []
     }
    }
+  },
+  "ts_965mk8t2v6gpm1g": {
+   "sport": "basketball",
+   "league": "Суперлига",
+   "teams": "Хапоэль Эйлат - Хапоэль ХаЭмек",
+   "first_seen": "2026-12-27T17:13:57Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T17:13:57Z",
+     "score": "41:41",
+     "sets": [
+      "19:19",
+      "22:22"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mk8t2v6gpm1g",
+    "match_date": "2026-12-27T16:30:00.000000Z",
+    "teams": [
+     {
+      "id": "82201",
+      "slug": "hapoel-eilat",
+      "name": "Хапоэль Эйлат",
+      "short_name": "Хапоэль Эйлат",
+      "country": {
+       "slug": "israel",
+       "name": "Израиль",
+       "name_gen_ru": "Израиля",
+       "iso": "ISR",
+       "logo": "https://static.scores24.live/upload/country/origin/20d/c81/04ff0e6bdbdec2b59d7c0ab332e0d5a532.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/79e/a42/40f254d7e16ccde30378a4cdca9ce905cd.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_ednm9ktzgw2ryox",
+      "slug": "hapoel-haemek",
+      "name": "Хапоэль ХаЭмек",
+      "short_name": "Хапоэль ХаЭмек",
+      "country": {
+       "slug": "israel",
+       "name": "Израиль",
+       "name_gen_ru": "Израиля",
+       "iso": "ISR",
+       "logo": "https://static.scores24.live/upload/country/origin/20d/c81/04ff0e6bdbdec2b59d7c0ab332e0d5a532.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/8fe/56d/c8e7a079a9e041684dfdee32b8fc802d14.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "41:41",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "19:19"
+     },
+     {
+      "type": "2",
+      "value": "22:22"
+     },
+     {
+      "type": "FT",
+      "value": "41:41"
+     }
+    ],
+    "slug": "27-12-2026-hapoel-eilat-hapoel-haemek",
+    "sport_slug": "basketball",
+    "league_slug": "israel-super-league",
+    "unique_tournament_name": "Суперлига",
+    "unique_tournament": {
+     "name": "Суперлига",
+     "short_name": "Суперлига",
+     "slug": "israel-super-league",
+     "logo": "https://static.scores24.live/upload/tournament/origin/22a/7b1/223c39259f68c75ebcc176295a281e3363.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "israel",
+      "name": "Израиль",
+      "name_gen_ru": "Израиля",
+      "iso": "ISR",
+      "logo": "https://static.scores24.live/upload/country/origin/20d/c81/04ff0e6bdbdec2b59d7c0ab332e0d5a532.png"
+     }
+    },
+    "country": {
+     "slug": "israel",
+     "name": "Израиль",
+     "name_gen_ru": "Израиля",
+     "iso": "ISR",
+     "logo": "https://static.scores24.live/upload/country/origin/20d/c81/04ff0e6bdbdec2b59d7c0ab332e0d5a532.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 12
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 3,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ba_13655655": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Максим Хоменко - Володимир Кузмич",
+   "first_seen": "2026-12-27T17:13:57Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T17:13:57Z",
+     "score": "0:1",
+     "sets": [
+      "5:11",
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13655655",
+    "match_date": "2026-12-27T17:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1048920",
+      "slug": "maksym-khomenko",
+      "name": "Максим Хоменко",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_376999",
+      "slug": "volodymyr-kuzmych-4",
+      "name": "Володимир Кузмич",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "5:11"
+     },
+     {
+      "type": "2",
+      "value": "0:1"
+     }
+    ],
+    "slug": "27-12-2026-maksym-khomenko-volodymyr-kuzmych",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_zp5rz4tdkdykq82": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Сзимон Радло - Бартломей Молка",
+   "first_seen": "2026-12-27T17:13:57Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T17:13:57Z",
+     "score": "1:0",
+     "sets": [
+      "11:7",
+      "8:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_zp5rz4tdkdykq82",
+    "match_date": "2026-12-27T17:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_688986",
+      "slug": "szymon-radlo-2",
+      "name": "Сзимон Радло",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_1l4rj0tow9kq7vx",
+      "slug": "bart-omiej-molka-1",
+      "name": "Бартломей Молка",
+      "short_name": "Молка",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "8:7"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "27-12-2026-szymon-radlo-bartlomiej-molka",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13655641": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Александр Мыцык - Олександр Овсиенко",
+   "first_seen": "2026-12-27T17:13:57Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T17:13:57Z",
+     "score": "1:0",
+     "sets": [
+      "11:4",
+      "12:14"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13655641",
+    "match_date": "2026-12-27T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_326130",
+      "slug": "oleksandr-mytsyk",
+      "name": "Александр Мыцык",
+      "short_name": "Мыцык",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_1157317",
+      "slug": "oleksandr-ovsiienko",
+      "name": "Олександр Овсиенко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:4"
+     },
+     {
+      "type": "2",
+      "value": "12:14"
+     }
+    ],
+    "slug": "27-12-2026-oleksandr-mytsyk-oleksandr-ovsiienko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13655591": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Андрей Федорченко - Серхии Приадко",
+   "first_seen": "2026-12-27T17:13:57Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T17:13:57Z",
+     "score": "1:1",
+     "sets": [
+      "12:10",
+      "9:11",
+      "4:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13655591",
+    "match_date": "2026-12-27T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "688627",
+      "slug": "andriy-fedorchenko",
+      "name": "Андрей Федорченко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_697472",
+      "slug": "serhii-priadko",
+      "name": "Серхии Приадко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:10"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "4:10"
+     }
+    ],
+    "slug": "27-12-2026-andrii-fastov-serhii-priadko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_1l4rj1bgpz3yr7v": {
+   "sport": "ice-hockey",
+   "league": "Аллсвенскан",
+   "teams": "АИК - Лександ",
+   "first_seen": "2026-12-27T17:13:57Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T17:13:57Z",
+     "score": "0:1",
+     "sets": [
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_1l4rj1bgpz3yr7v",
+    "match_date": "2026-12-27T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3738",
+      "slug": "aik-stockholm",
+      "name": "АИК",
+      "short_name": "АИК",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/edc/384/511135270b73afed8a33fa62c13f66bb29.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3739",
+      "slug": "leksands-if",
+      "name": "Лександ",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f63/1e8/69a48c161e2215c3d5651e9621b5f4b7e8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "26-12-2026-aik-stockholm-leksands",
+    "sport_slug": "ice-hockey",
+    "league_slug": "sweden-allsvenskan",
+    "unique_tournament_name": "Аллсвенскан",
+    "unique_tournament": {
+     "name": "Аллсвенскан",
+     "short_name": "Аллсвенскан ",
+     "slug": "sweden-allsvenskan",
+     "logo": "https://static.scores24.live/static/bk/froala/fbc/41c/7d0aba01ec0157dc95a09f4658fc8b0310.webp",
+     "level": 3,
+     "isActual": false,
+     "country": {
+      "slug": "sweden",
+      "name": "Швеция",
+      "name_gen_ru": "Швеции",
+      "iso": "SWE",
+      "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+     }
+    },
+    "country": {
+     "slug": "sweden",
+     "name": "Швеция",
+     "name_gen_ru": "Швеции",
+     "iso": "SWE",
+     "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "780",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 4,
+       "teamB": 3
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 4,
+       "teamB": 3
+      }
+     ]
+    }
+   }
+  },
+  "ba_13655722": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Вэйлнтин Курлиук - Павло Шульгачик",
+   "first_seen": "2026-12-27T17:13:57Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T17:13:57Z",
+     "score": "0:2",
+     "sets": [
+      "9:11",
+      "8:11",
+      "5:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13655722",
+    "match_date": "2026-12-27T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_893168",
+      "slug": "valentyn-kurliuk",
+      "name": "Вэйлнтин Курлиук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1085777",
+      "slug": "pavlo-shulhachyk",
+      "name": "Павло Шульгачик",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "8:11"
+     },
+     {
+      "type": "3",
+      "value": "5:11"
+     }
+    ],
+    "slug": "27-12-2026-valentyn-kurliuk-pavlo-shulhachyk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4jwq2ot52nnor0v": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Мирослав Барта - Павел Бердых",
+   "first_seen": "2026-12-27T17:13:57Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T17:13:57Z",
+     "score": "2:1",
+     "sets": [
+      "11:8",
+      "10:12",
+      "11:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq2ot52nnor0v",
+    "match_date": "2026-12-27T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "883641",
+      "slug": "miroslav-barta",
+      "name": "Мирослав Барта",
+      "short_name": "Барта",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l5erg0tgg1lq8k0",
+      "slug": "berdych-pavel",
+      "name": "Павел Бердых",
+      "short_name": "Бердых",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "10:12"
+     },
+     {
+      "type": "3",
+      "value": "11:2"
+     },
+     {
+      "type": "FT",
+      "value": "2:1"
+     }
+    ],
+    "slug": "27-12-2026-miroslav-barta-pavel-berdych",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -281798,14 +282677,14 @@
  },
  "stats": {
   "alive": 16,
-  "dead": 3194,
+  "dead": 3200,
   "other": 101,
   "fulfilled": 51,
   "late": 474,
   "ghost": 150,
   "verify_ok": 0,
   "verify_fail": 101,
-  "cycles": 417,
+  "cycles": 418,
   "broken": 11,
   "tennis_dead": 0
  },
