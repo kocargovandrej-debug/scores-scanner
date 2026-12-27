@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798384213
+  "last": 1798385961
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -278690,6 +278690,883 @@
      ]
     }
    }
+  },
+  "ts_6ypq3jtp9vnerd7": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Либор Прикаский - Лукас Велебиль",
+   "first_seen": "2026-12-27T15:39:21Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T15:39:21Z",
+     "score": "0:1",
+     "sets": [
+      "13:15",
+      "2:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3jtp9vnerd7",
+    "match_date": "2026-12-27T15:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_23xmvet3kd9dqg8",
+      "slug": "prikasky-libor",
+      "name": "Либор Прикаский",
+      "short_name": "Прикаский",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_vjxm88t48l5dm6o",
+      "slug": "velebil-lukas",
+      "name": "Лукас Велебиль",
+      "short_name": "Велебил",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "13:15"
+     },
+     {
+      "type": "2",
+      "value": "2:0"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "27-12-2026-libor-prikasky-lukas-velebil",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13655644": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Андрей Федорченко - Виктор Зиакун",
+   "first_seen": "2026-12-27T15:39:21Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T15:39:21Z",
+     "score": "1:0",
+     "sets": [
+      "13:11",
+      "7:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13655644",
+    "match_date": "2026-12-27T15:30:00.000000Z",
+    "teams": [
+     {
+      "id": "688627",
+      "slug": "andriy-fedorchenko",
+      "name": "Андрей Федорченко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_697471",
+      "slug": "viktor-ziakun",
+      "name": "Виктор Зиакун",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "13:11"
+     },
+     {
+      "type": "2",
+      "value": "7:11"
+     }
+    ],
+    "slug": "27-12-2026-andrii-fastov-viktor-ziakun",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13655632": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Юрий Зволинский - Павло Шульгачик",
+   "first_seen": "2026-12-27T15:39:21Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T15:39:21Z",
+     "score": "0:1",
+     "sets": [
+      "6:11",
+      "8:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13655632",
+    "match_date": "2026-12-27T15:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1110599",
+      "slug": "yurii-zvolynskyi",
+      "name": "Юрий Зволинский",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1085777",
+      "slug": "pavlo-shulhachyk",
+      "name": "Павло Шульгачик",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:11"
+     },
+     {
+      "type": "2",
+      "value": "8:11"
+     }
+    ],
+    "slug": "27-12-2026-yurii-zvolynskyi-pavlo-shulhachyk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13655731": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Петер Мали - Петр Котрбэйск",
+   "first_seen": "2026-12-27T15:39:21Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T15:39:21Z",
+     "score": "1:0",
+     "sets": [
+      "11:6",
+      "9:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13655731",
+    "match_date": "2026-12-27T15:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1105785",
+      "slug": "petr-maly",
+      "name": "Петер Мали",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_807870",
+      "slug": "petr-kotrbacek",
+      "name": "Петр Котрбэйск",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:6"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     }
+    ],
+    "slug": "27-12-2026-petr-maly-petr-kotrbacek",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_2y8m4ptwo486ml0": {
+   "sport": "basketball",
+   "league": "БеНе Лига",
+   "teams": "Лейден - Кортрийк Сперс",
+   "first_seen": "2026-12-27T15:39:21Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T15:39:21Z",
+     "score": "48:38",
+     "sets": [
+      "21:22",
+      "27:16"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m4ptwo486ml0",
+    "match_date": "2026-12-27T14:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_9dn1m17ty6nmoep",
+      "slug": "leiden-21986",
+      "name": "Лейден",
+      "short_name": "Лейден",
+      "country": {
+       "slug": "netherlands",
+       "name": "Нидерланды",
+       "name_gen_ru": "Нидерландов",
+       "iso": "NLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b7c/60c/517a7b53ada43c487aa31fcc793f19cff1.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/7fb0fe92750fc7d1128f827319433756.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "607310",
+      "slug": "kortrijk-spurs-hse-a",
+      "name": "Кортрийк Сперс",
+      "short_name": "Кортрийк Сперс",
+      "country": {
+       "slug": "belgium",
+       "name": "Бельгия",
+       "name_gen_ru": "Бельгии",
+       "iso": "BEL",
+       "logo": "https://static.scores24.live/upload/country/origin/569/c63/d9c55be2cd6ed0fb0c441c7f2728e3d1c7.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/efb/3aa/10645becd038f6aa24d113ec926121cc95.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "48:38",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "21:22"
+     },
+     {
+      "type": "2",
+      "value": "27:16"
+     },
+     {
+      "type": "FT",
+      "value": "48:38"
+     }
+    ],
+    "slug": "27-12-2026-aris-leeuwarden-kortrijk-spurs-2",
+    "sport_slug": "basketball",
+    "league_slug": "bnxt-league",
+    "unique_tournament_name": "БеНе Лига",
+    "unique_tournament": {
+     "name": "БеНе Лига",
+     "short_name": "",
+     "slug": "bnxt-league",
+     "logo": "https://static.scores24.live/static/bk/froala/24b/27b/9debc42c904f6087d4871dbc17720f9399.webp",
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ts_ednm95boydlxryo": {
+   "sport": "ice-hockey",
+   "league": "ДЕЛ",
+   "teams": "Стробинг Тайгерз - Крефельд Пингуин",
+   "first_seen": "2026-12-27T15:39:21Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T15:39:21Z",
+     "score": "2:0",
+     "sets": [
+      "2:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm95boydlxryo",
+    "match_date": "2026-12-27T15:30:00.000000Z",
+    "teams": [
+     {
+      "id": "5434",
+      "slug": "straubing-tigers",
+      "name": "Стробинг Тайгерз",
+      "short_name": "Стробинг ",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/baf/c35/549548617894e4436a2e882ca79829336c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3852",
+      "slug": "krefeld-pinguine",
+      "name": "Крефельд Пингуин",
+      "short_name": "Крефельд Пингуин",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/4af/022/21a29697d00525636d434801633186e3be.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:0"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "27-12-2026-straubing-tigers-krefeld-pinguine",
+    "sport_slug": "ice-hockey",
+    "league_slug": "germany-del",
+    "unique_tournament_name": "ДЕЛ",
+    "unique_tournament": {
+     "name": "ДЕЛ",
+     "short_name": "Чемпионат Германии",
+     "slug": "germany-del",
+     "logo": "https://static.scores24.live/static/bk/froala/075/f64/045e3dc808b3847a43764942b83aab13d7.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "germany",
+      "name": "Германия",
+      "name_gen_ru": "Германии",
+      "iso": "DEU",
+      "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+     }
+    },
+    "country": {
+     "slug": "germany",
+     "name": "Германия",
+     "name_gen_ru": "Германии",
+     "iso": "DEU",
+     "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "898",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 2,
+       "teamB": 2
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 2,
+       "teamB": 2
+      }
+     ]
+    }
+   }
+  },
+  "ts_4jwq2ot52npyr0v": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Збынек Пагач - Марек Голуб",
+   "first_seen": "2026-12-27T15:39:21Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T15:39:21Z",
+     "score": "1:1",
+     "sets": [
+      "7:11",
+      "11:7",
+      "3:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq2ot52npyr0v",
+    "match_date": "2026-12-27T15:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_6ypq3jt92glrd7o",
+      "slug": "pagac-zbynek",
+      "name": "Збынек Пагач",
+      "short_name": "Пагач",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_318q6xt5oj2qo9j",
+      "slug": "holub-marek",
+      "name": "Марек Голуб",
+      "short_name": "Голуб",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     },
+     {
+      "type": "3",
+      "value": "3:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "27-12-2026-zbynek-pagac-marek-holub",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_ednm97tpnw6nqyo": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Мартин Собишек - Томаш Винтер",
+   "first_seen": "2026-12-27T15:39:21Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T15:39:21Z",
+     "score": "1:1",
+     "sets": [
+      "11:8",
+      "8:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm97tpnw6nqyo",
+    "match_date": "2026-12-27T15:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_l7oqd0tzgp3m510",
+      "slug": "martin-sobisek-4",
+      "name": "Мартин Собишек",
+      "short_name": "Собишек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_k82reytvv4dyqep",
+      "slug": "vinter-tomas",
+      "name": "Томаш Винтер",
+      "short_name": "Vinter, Tomas",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "8:11"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "27-12-2026-martin-sobisek-tomas-vinter",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -278867,14 +279744,14 @@
  },
  "stats": {
   "alive": 16,
-  "dead": 3170,
+  "dead": 3179,
   "other": 101,
   "fulfilled": 50,
   "late": 470,
-  "ghost": 147,
+  "ghost": 148,
   "verify_ok": 0,
   "verify_fail": 101,
-  "cycles": 414,
+  "cycles": 415,
   "broken": 11,
   "tennis_dead": 0
  },
