@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798397418
+  "last": 1798399499
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -284449,6 +284449,711 @@
      ]
     }
    }
+  },
+  "ts_k82reytjkevkqep": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Якуб Вольный - Радомир Бенеш",
+   "first_seen": "2026-12-27T19:24:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T19:24:59Z",
+     "score": "1:1",
+     "sets": [
+      "11:8",
+      "10:12",
+      "5:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_k82reytjkevkqep",
+    "match_date": "2026-12-27T19:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_y0or53tl33wdmwz",
+      "slug": "volny-jakub",
+      "name": "Якуб Вольный",
+      "short_name": "Volny, Jakub",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_6ypq3jtj604rd7o",
+      "slug": "benesz-radomir",
+      "name": "Радомир Бенеш",
+      "short_name": "Бенеш",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "10:12"
+     },
+     {
+      "type": "3",
+      "value": "5:3"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "27-12-2026-jakub-volny-radomir-benesz",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_1l4rjztj7xo6m7v": {
+   "sport": "basketball",
+   "league": "Баскетбольная лига ЛЕБ Оро",
+   "teams": "Серрато Паленсия - Форд Бургос",
+   "first_seen": "2026-12-27T19:24:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T19:24:59Z",
+     "score": "50:44",
+     "sets": [
+      "31:24",
+      "19:20"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_1l4rjztj7xo6m7v",
+    "match_date": "2026-12-27T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "124536",
+      "slug": "quesos-cerrato-palencia",
+      "name": "Серрато Паленсия",
+      "country": {
+       "slug": "spain",
+       "name": "Испания",
+       "name_gen_ru": "Испании",
+       "iso": "ESP",
+       "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/fa8/af4/dbc50e6903b9f8098037badaaf44a47372.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "124532",
+      "slug": "ford-burgos",
+      "name": "Форд Бургос",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/780/824/91238c2916c30ed2d932c0f12b3a8819de.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "50:44",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "31:24"
+     },
+     {
+      "type": "2",
+      "value": "19:20"
+     },
+     {
+      "type": "FT",
+      "value": "50:44"
+     }
+    ],
+    "slug": "27-12-2026-cd-maristas-palencia-cb-tizona",
+    "sport_slug": "basketball",
+    "league_slug": "spain-leb-oro",
+    "unique_tournament_name": "Баскетбольная лига ЛЕБ Оро",
+    "unique_tournament": {
+     "name": "Баскетбольная лига ЛЕБ Оро",
+     "short_name": "ЛЕБ Оро",
+     "slug": "spain-leb-oro",
+     "logo": "https://static.scores24.live/static/bk/froala/560/4bd/a1fbce05e530d18cf73760ff69855215e5.webp",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "spain",
+      "name": "Испания",
+      "name_gen_ru": "Испании",
+      "iso": "ESP",
+      "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+     }
+    },
+    "country": {
+     "slug": "spain",
+     "name": "Испания",
+     "name_gen_ru": "Испании",
+     "iso": "ESP",
+     "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 12
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_y0or53twp5lzmwz": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Иван Хеуман - Жан Скврна",
+   "first_seen": "2026-12-27T19:24:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T19:24:59Z",
+     "score": "2:1",
+     "sets": [
+      "11:7",
+      "12:10",
+      "5:11",
+      "8:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or53twp5lzmwz",
+    "match_date": "2026-12-27T19:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_y39mppt3yydlmoj",
+      "slug": "ivan-heuman",
+      "name": "Иван Хеуман",
+      "short_name": "I.Heuman",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "934463",
+      "slug": "jan-skvrna",
+      "name": "Жан Скврна",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "12:10"
+     },
+     {
+      "type": "3",
+      "value": "5:11"
+     },
+     {
+      "type": "4",
+      "value": "8:7"
+     },
+     {
+      "type": "FT",
+      "value": "2:1"
+     }
+    ],
+    "slug": "27-12-2026-ivan-heuman-jan-skvrna",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_2y8m4ptw2y58ml0": {
+   "sport": "basketball",
+   "league": "Чемпионат Ливана",
+   "teams": "Хюпс - Антонине",
+   "first_seen": "2026-12-27T19:24:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T19:24:59Z",
+     "score": "35:41",
+     "sets": [
+      "10:23",
+      "25:18"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m4ptw2y58ml0",
+    "match_date": "2026-12-27T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "294172",
+      "slug": "hoops",
+      "name": "Хюпс",
+      "short_name": "",
+      "country": {
+       "slug": "lebanon",
+       "name": "Ливан",
+       "name_gen_ru": "Ливана",
+       "iso": "LBN",
+       "logo": "https://static.scores24.live/upload/country/origin/993/70b/6316c578fba3c9fb2a1cfdf0b53db50566.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/bb3/887/6f9a0a61a0154c6c8e6a3c5e63e104735b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "314069",
+      "slug": "antonine",
+      "name": "Антонине",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/072/5a6/8d6cb1c83de99cac3e5f9482ca20a68a8e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "35:41",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "10:23"
+     },
+     {
+      "type": "2",
+      "value": "25:18"
+     },
+     {
+      "type": "FT",
+      "value": "35:41"
+     }
+    ],
+    "slug": "23-12-2026-hoops-antonine",
+    "sport_slug": "basketball",
+    "league_slug": "lebanon-federation-libanaise-de-basketball",
+    "unique_tournament_name": "Чемпионат Ливана",
+    "unique_tournament": {
+     "name": "Чемпионат Ливана",
+     "short_name": "Lebanon FLB",
+     "slug": "lebanon-federation-libanaise-de-basketball",
+     "logo": "https://static.scores24.live/static/bk/froala/83b/882/0f598b7ed3bb5022a7044d43b40939be48.png",
+     "isActual": false,
+     "country": {
+      "slug": "lebanon",
+      "name": "Ливан",
+      "name_gen_ru": "Ливана",
+      "iso": "LBN",
+      "logo": "https://static.scores24.live/upload/country/origin/993/70b/6316c578fba3c9fb2a1cfdf0b53db50566.png"
+     }
+    },
+    "country": {
+     "slug": "lebanon",
+     "name": "Ливан",
+     "name_gen_ru": "Ливана",
+     "iso": "LBN",
+     "logo": "https://static.scores24.live/upload/country/origin/993/70b/6316c578fba3c9fb2a1cfdf0b53db50566.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 10
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_2y8m4ptwk339ml0": {
+   "sport": "basketball",
+   "league": "Суперлига",
+   "teams": "Трепка - Сигал Приштина",
+   "first_seen": "2026-12-27T19:24:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T19:24:59Z",
+     "score": "40:27",
+     "sets": [
+      "19:10",
+      "21:17"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m4ptwk339ml0",
+    "match_date": "2026-12-27T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "289007",
+      "slug": "kb-trepca",
+      "name": "Трепка",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e07/266/c72f9aafcc16ecacf92dee44d0ceaea932.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "183579",
+      "slug": "kb-sigal-prishtina",
+      "name": "Сигал Приштина",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/397/3eb/d3ad3b3a5bd07f2e7f63f191974c052932.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "40:27",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "19:10"
+     },
+     {
+      "type": "2",
+      "value": "21:17"
+     },
+     {
+      "type": "FT",
+      "value": "40:27"
+     }
+    ],
+    "slug": "27-12-2026-kb-trepca-kb-prishtina",
+    "sport_slug": "basketball",
+    "league_slug": "superliga-186",
+    "unique_tournament_name": "Суперлига",
+    "unique_tournament": {
+     "name": "Суперлига",
+     "short_name": "KSL",
+     "slug": "superliga-186",
+     "logo": "https://static.scores24.live/static/bk/froala/db6/adf/695430410d042866ea7def9ea42faf4b67.webp",
+     "isActual": false,
+     "country": {
+      "slug": "kosovo",
+      "name": "Косово",
+      "name_gen_ru": "Косово",
+      "iso": "KOS",
+      "logo": "https://static.scores24.live/upload/country/origin/1ae/90e/64bf514a3d6e08412d24f69000cac94d16.png"
+     }
+    },
+    "country": {
+     "slug": "kosovo",
+     "name": "Косово",
+     "name_gen_ru": "Косово",
+     "iso": "KOS",
+     "logo": "https://static.scores24.live/upload/country/origin/1ae/90e/64bf514a3d6e08412d24f69000cac94d16.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 12
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 3
+      }
+     ]
+    }
+   }
+  },
+  "ts_318q6xt3e1o5qo9": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Ян Рузицка - Давид Гонс",
+   "first_seen": "2026-12-27T19:24:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T19:24:59Z",
+     "score": "1:3",
+     "sets": [
+      "11:7",
+      "6:11",
+      "3:11",
+      "10:12"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6xt3e1o5qo9",
+    "match_date": "2026-12-27T19:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_965mk0t63l1q1ge",
+      "slug": "ruzicka-jan-1",
+      "name": "Ян Рузицка",
+      "short_name": "Рузицка",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_ednm97tkklxwqyo",
+      "slug": "hons-david",
+      "name": "Давид Гонс",
+      "short_name": "Hons, David",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:3",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "6:11"
+     },
+     {
+      "type": "3",
+      "value": "3:11"
+     },
+     {
+      "type": "4",
+      "value": "10:12"
+     },
+     {
+      "type": "FT",
+      "value": "1:3"
+     }
+    ],
+    "slug": "27-12-2026-jan-ruzicka-david-hons",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -284626,14 +285331,14 @@
  },
  "stats": {
   "alive": 16,
-  "dead": 3250,
+  "dead": 3266,
   "other": 101,
-  "fulfilled": 51,
+  "fulfilled": 53,
   "late": 479,
-  "ghost": 151,
+  "ghost": 152,
   "verify_ok": 0,
   "verify_fail": 101,
-  "cycles": 420,
+  "cycles": 421,
   "broken": 11,
   "tennis_dead": 0
  },
