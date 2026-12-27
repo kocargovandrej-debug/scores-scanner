@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798408445
+  "last": 1798410027
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -288358,6 +288358,15 @@
       "1:1"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-27T22:20:27Z",
+     "score": "1:1",
+     "sets": [
+      "1:1",
+      "0:0"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -288406,6 +288415,10 @@
       "value": "1:1"
      },
      {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
       "type": "FT",
       "value": "1:1"
      }
@@ -288437,12 +288450,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
     },
     "status": {
-     "code": 1,
-     "name": "1-ый период"
+     "code": 2,
+     "name": "2-ой период"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "0",
+    "minute": "780",
     "has_trends": true,
     "has_prediction": false,
     "expected_prediction": false,
@@ -288452,8 +288465,8 @@
      "total": [
       {
        "type": "shots_on_target",
-       "teamA": 12,
-       "teamB": 4
+       "teamA": 13,
+       "teamB": 6
       }
      ],
      "set1": [
@@ -288945,6 +288958,1057 @@
      "set1": []
     }
    }
+  },
+  "ba_13655968": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Виталий Крохмаль - Oleksandr Pohonov",
+   "first_seen": "2026-12-27T22:20:27Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T22:20:27Z",
+     "score": "0:1",
+     "sets": [
+      "7:11",
+      "3:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13655968",
+    "match_date": "2026-12-27T22:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1278109",
+      "slug": "vitalii-krokhmal",
+      "name": "Виталий Крохмаль",
+      "short_name": "Крохмаль",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_836252",
+      "slug": "oleksandr-pohonov",
+      "name": "Oleksandr Pohonov",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "3:2"
+     }
+    ],
+    "slug": "27-12-2026-vitalii-krokhmal-oleksandr-pohonov",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_1l4rj0td7d23q7v": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Ян Гембала - Жан Скврна",
+   "first_seen": "2026-12-27T22:20:27Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T22:20:27Z",
+     "score": "0:1",
+     "sets": [
+      "13:15",
+      "6:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_1l4rj0td7d23q7v",
+    "match_date": "2026-12-27T22:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_x7lm7wtkww22q2w",
+      "slug": "jan-gembala",
+      "name": "Ян Гембала",
+      "short_name": "J.Gembala",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "934463",
+      "slug": "jan-skvrna",
+      "name": "Жан Скврна",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "13:15"
+     },
+     {
+      "type": "2",
+      "value": "6:6"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "27-12-2026-jan-gembala-jan-skvrna-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l5erg6bd1n6zq8k": {
+   "sport": "ice-hockey",
+   "league": "АХЛ",
+   "teams": "Рокфорд Айсхогс - Айова Уайлд",
+   "first_seen": "2026-12-27T22:20:27Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T22:20:27Z",
+     "score": "0:2",
+     "sets": [
+      "0:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5erg6bd1n6zq8k",
+    "match_date": "2026-12-27T22:00:00.000000Z",
+    "teams": [
+     {
+      "id": "45174",
+      "slug": "rockford-icehogs-39518",
+      "name": "Рокфорд Айсхогс",
+      "short_name": "Рокфорд ",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/7da/cb1/54a1651f76afce30e5211fd86b22608843.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "45164",
+      "slug": "iowa-wild-30328",
+      "name": "Айова Уайлд",
+      "short_name": "Айова ",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/75c/c15/d7d7b63e79475204ca434f94c962e33fdd.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:2"
+     },
+     {
+      "type": "FT",
+      "value": "0:2"
+     }
+    ],
+    "slug": "27-12-2026-rockford-icehogs-iowa-wild",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-ahl",
+    "unique_tournament_name": "АХЛ",
+    "unique_tournament": {
+     "name": "АХЛ",
+     "short_name": "АХЛ",
+     "slug": "usa-ahl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/1ee/207/f3f39bbe522a8d2529029023f87597fa62.png",
+     "level": 2,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "660",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 2,
+       "teamB": 7
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 2,
+       "teamB": 7
+      }
+     ]
+    }
+   }
+  },
+  "ba_13655618": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Ярослав Степанчук - Андрии Перетиатко",
+   "first_seen": "2026-12-27T22:20:27Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T22:20:27Z",
+     "score": "2:1",
+     "sets": [
+      "11:5",
+      "11:6",
+      "8:11",
+      "7:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13655618",
+    "match_date": "2026-12-27T22:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_355060",
+      "slug": "yaroslav-stepanchuk-4",
+      "name": "Ярослав Степанчук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_329042",
+      "slug": "andrii-peretiatko-4",
+      "name": "Андрии Перетиатко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:5"
+     },
+     {
+      "type": "2",
+      "value": "11:6"
+     },
+     {
+      "type": "3",
+      "value": "8:11"
+     },
+     {
+      "type": "4",
+      "value": "7:4"
+     }
+    ],
+    "slug": "27-12-2026-yaroslav-stepanchuk-andrii-peretiatko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13655760": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Назар Данилиук - Бохдан Кохут",
+   "first_seen": "2026-12-27T22:20:27Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T22:20:27Z",
+     "score": "2:2",
+     "sets": [
+      "12:14",
+      "11:1",
+      "9:11",
+      "12:10",
+      "2:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13655760",
+    "match_date": "2026-12-27T22:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_641657",
+      "slug": "nazar-danyliuk",
+      "name": "Назар Данилиук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_184225",
+      "slug": "bohdan-kohut-3",
+      "name": "Бохдан Кохут",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/042/bb3/4006136a77ab8e860b5077c9a61398ccdc.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:14"
+     },
+     {
+      "type": "2",
+      "value": "11:1"
+     },
+     {
+      "type": "3",
+      "value": "9:11"
+     },
+     {
+      "type": "4",
+      "value": "12:10"
+     },
+     {
+      "type": "5",
+      "value": "2:3"
+     }
+    ],
+    "slug": "27-12-2026-nazar-danyliuk-bohdan-kohut",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4wyrn1toj76pq86": {
+   "sport": "basketball",
+   "league": "Джи-Лига НБА",
+   "teams": "Остин Спёрс - Рино Бигхорнс",
+   "first_seen": "2026-12-27T22:20:27Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T22:20:27Z",
+     "score": "63:71",
+     "sets": [
+      "29:27",
+      "20:27",
+      "14:17"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn1toj76pq86",
+    "match_date": "2026-12-27T21:00:00.000000Z",
+    "teams": [
+     {
+      "id": "131404",
+      "slug": "austin-spurs-29767",
+      "name": "Остин Спёрс",
+      "short_name": "Остин",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/5a8/575/5c3f5f292647574ecbc954ed9af3a2fa98.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "131422",
+      "slug": "reno-bighorns-147568",
+      "name": "Рино Бигхорнс",
+      "short_name": "Рино",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/771/590/c2dbf6592b082105732b0f53c5a7ad1b22.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "63:71",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "29:27"
+     },
+     {
+      "type": "2",
+      "value": "20:27"
+     },
+     {
+      "type": "3",
+      "value": "14:17"
+     },
+     {
+      "type": "FT",
+      "value": "63:71"
+     }
+    ],
+    "slug": "27-12-2026-austin-spurs-stockton-kings",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba-development-league",
+    "unique_tournament_name": "Джи-Лига НБА",
+    "unique_tournament": {
+     "name": "Джи-Лига НБА",
+     "short_name": "Джи-Лига НБА",
+     "slug": "usa-nba-development-league",
+     "logo": "https://static.scores24.live/upload/tournament/origin/115/560/2e6fad9c24936407b9ae949c7ac4272851.png",
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "05:58",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ]
+    }
+   }
+  },
+  "ba_13659886": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Jan Seeman - Марсел Пикаус",
+   "first_seen": "2026-12-27T22:20:27Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T22:20:27Z",
+     "score": "2:1",
+     "sets": [
+      "11:7",
+      "11:6",
+      "9:11",
+      "11:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13659886",
+    "match_date": "2026-12-27T22:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1040690",
+      "slug": "jan-seeman",
+      "name": "Jan Seeman",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "881511",
+      "slug": "marcel-pikous",
+      "name": "Марсел Пикаус",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "11:6"
+     },
+     {
+      "type": "3",
+      "value": "9:11"
+     },
+     {
+      "type": "4",
+      "value": "11:5"
+     }
+    ],
+    "slug": "27-12-2026-jan-seeman-marcel-cmil",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l5ergytlz541r8k": {
+   "sport": "basketball",
+   "league": "Джи-Лига НБА",
+   "teams": "Айова Вулвз - Мемфис Хастл",
+   "first_seen": "2026-12-27T22:20:27Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T22:20:27Z",
+     "score": "89:73",
+     "sets": [
+      "32:32",
+      "35:28",
+      "22:13"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5ergytlz541r8k",
+    "match_date": "2026-12-27T21:00:00.000000Z",
+    "teams": [
+     {
+      "id": "131406",
+      "slug": "iowa-wolves-77940",
+      "name": "Айова Вулвз",
+      "short_name": "Айова",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/2dd/67e/8d9fd59c23301ac041d2dca1e546fc35dc.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "389684",
+      "slug": "memphis-hustle-73379",
+      "name": "Мемфис Хастл",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f00/a50/495eb381c1888fd459a779363804729496.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "89:73",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "32:32"
+     },
+     {
+      "type": "2",
+      "value": "35:28"
+     },
+     {
+      "type": "3",
+      "value": "22:13"
+     },
+     {
+      "type": "FT",
+      "value": "89:73"
+     }
+    ],
+    "slug": "27-12-2026-iowa-wolves-memphis-hustle",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba-development-league",
+    "unique_tournament_name": "Джи-Лига НБА",
+    "unique_tournament": {
+     "name": "Джи-Лига НБА",
+     "short_name": "Джи-Лига НБА",
+     "slug": "usa-nba-development-league",
+     "logo": "https://static.scores24.live/upload/tournament/origin/115/560/2e6fad9c24936407b9ae949c7ac4272851.png",
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "02:31",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 1
+      }
+     ]
+    }
+   }
+  },
+  "ts_3glrwetg89d4rdy": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Яким Себл - Филип Марат",
+   "first_seen": "2026-12-27T22:20:27Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T22:20:27Z",
+     "score": "2:2",
+     "sets": [
+      "11:8",
+      "4:11",
+      "11:7",
+      "8:11",
+      "2:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwetg89d4rdy",
+    "match_date": "2026-12-27T21:55:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_381284",
+      "slug": "jachym-sebl",
+      "name": "Яким Себл",
+      "short_name": "Себл",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "827176",
+      "slug": "filip-marat",
+      "name": "Филип Марат",
+      "short_name": "Марат",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "4:11"
+     },
+     {
+      "type": "3",
+      "value": "11:7"
+     },
+     {
+      "type": "4",
+      "value": "8:11"
+     },
+     {
+      "type": "5",
+      "value": "2:2"
+     },
+     {
+      "type": "FT",
+      "value": "2:2"
+     }
+    ],
+    "slug": "27-12-2026-jachym-sebl-filip-marat",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -289122,14 +290186,14 @@
  },
  "stats": {
   "alive": 16,
-  "dead": 3328,
+  "dead": 3329,
   "other": 101,
   "fulfilled": 56,
-  "late": 485,
+  "late": 491,
   "ghost": 153,
   "verify_ok": 0,
   "verify_fail": 101,
-  "cycles": 426,
+  "cycles": 427,
   "broken": 12,
   "tennis_dead": 0
  },
