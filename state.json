@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798370920
+  "last": 1798372776
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -273324,6 +273324,837 @@
      "set1": []
     }
    }
+  },
+  "ts_965mk0t0v881q1g": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Мичал Корицки - Krcka Vojtech",
+   "first_seen": "2026-12-27T11:59:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T11:59:36Z",
+     "score": "0:1",
+     "sets": [
+      "9:11",
+      "1:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mk0t0v881q1g",
+    "match_date": "2026-12-27T11:50:00.000000Z",
+    "teams": [
+     {
+      "id": "886025",
+      "slug": "michal-korycki",
+      "name": "Мичал Корицки",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_1l4rj0t63dgjq7v",
+      "slug": "krcka-vojtech",
+      "name": "Krcka Vojtech",
+      "short_name": "K.Vojtech",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "1:2"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "27-12-2026-michal-kolbusovsky-vojtech-krcka",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4jwq25tz2lwgq0v": {
+   "sport": "basketball",
+   "league": "Суперлига",
+   "teams": "Химки - Десна Брянск",
+   "first_seen": "2026-12-27T11:59:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T11:59:36Z",
+     "score": "62:39",
+     "sets": [
+      "31:23",
+      "31:16"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq25tz2lwgq0v",
+    "match_date": "2026-12-27T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "248305",
+      "slug": "khimky-moskow",
+      "name": "Химки",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/373/375/72d31f4b3330c32485bb2b5f54b025804a.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l5ergytv0e5r8k0",
+      "slug": "desna-bryansk",
+      "name": "Десна Брянск",
+      "short_name": "",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/4de2729bb92b1a68bf39ad961f810d48.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "62:39",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "31:23"
+     },
+     {
+      "type": "2",
+      "value": "31:16"
+     },
+     {
+      "type": "FT",
+      "value": "62:39"
+     }
+    ],
+    "slug": "27-12-2026-khimky-moskow-desna-bryansk",
+    "sport_slug": "basketball",
+    "league_slug": "basketball-super-league-1--184",
+    "unique_tournament_name": "Суперлига",
+    "unique_tournament": {
+     "name": "Суперлига",
+     "short_name": "Super League",
+     "slug": "basketball-super-league-1--184",
+     "logo": "https://static.scores24.live/static/bk/froala/e1f/bbc/56d56cadacec5e177d7b84d606f4947cd0.webp",
+     "isActual": false,
+     "country": {
+      "slug": "russia",
+      "name": "Россия",
+      "name_gen_ru": "России",
+      "iso": "RUS",
+      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+     }
+    },
+    "country": {
+     "slug": "russia",
+     "name": "Россия",
+     "name_gen_ru": "России",
+     "iso": "RUS",
+     "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 15,
+       "teamB": 8
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_y0or5gtzpe1xqwz": {
+   "sport": "basketball",
+   "league": "Экстралига",
+   "teams": "Интер Баскет - Нитра Блю Уингз",
+   "first_seen": "2026-12-27T11:59:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T11:59:36Z",
+     "score": "58:49",
+     "sets": [
+      "24:26",
+      "34:23"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or5gtzpe1xqwz",
+    "match_date": "2026-12-27T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_pxwrx5t9zkxqyk0",
+      "slug": "inter-basket",
+      "name": "Интер Баскет",
+      "short_name": "Интер Баскет",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/d28/a05/5673531a8616f498d0f69de46cf75912a8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1154219",
+      "slug": "nitra-blue-wings",
+      "name": "Нитра Блю Уингз",
+      "country": {
+       "slug": "slovakia",
+       "name": "Словакия",
+       "iso": "SVK"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a34/091/5e6205bc23f36e2b316063dcd2996264c9.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "58:49",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "24:26"
+     },
+     {
+      "type": "2",
+      "value": "34:23"
+     },
+     {
+      "type": "FT",
+      "value": "58:49"
+     }
+    ],
+    "slug": "27-12-2026-inter-basket-nitra-blue-wings",
+    "sport_slug": "basketball",
+    "league_slug": "slovakia-extraliga",
+    "unique_tournament_name": "Экстралига",
+    "unique_tournament": {
+     "name": "Экстралига",
+     "short_name": "Экстралига",
+     "slug": "slovakia-extraliga",
+     "logo": "https://static.scores24.live/upload/tournament/origin/02b/d6d/9077098361e6ac5e55f08da8d066fbdf97.png",
+     "level": 1,
+     "country": {
+      "slug": "slovakia",
+      "name": "Словакия",
+      "name_gen_ru": "Словакии",
+      "iso": "SVK",
+      "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+     }
+    },
+    "country": {
+     "slug": "slovakia",
+     "name": "Словакия",
+     "name_gen_ru": "Словакии",
+     "iso": "SVK",
+     "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 13,
+       "teamB": 13
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ts_y0or5gtz23l9qwz": {
+   "sport": "basketball",
+   "league": "Лига А1",
+   "teams": "Перистери - Арис",
+   "first_seen": "2026-12-27T11:59:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T11:59:36Z",
+     "score": "56:40",
+     "sets": [
+      "28:16",
+      "28:24"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or5gtz23l9qwz",
+    "match_date": "2026-12-27T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3503",
+      "slug": "peristeri-athens",
+      "name": "Перистери",
+      "short_name": "Перистери",
+      "country": {
+       "slug": "greece",
+       "name": "Греция",
+       "name_gen_ru": "Греции",
+       "iso": "GRC",
+       "logo": "https://static.scores24.live/upload/country/origin/e5d/4de/fa334ecb4bfbe3dcb5d4c23383c227789f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e39/da0/2bca9fcdb5cf808824f56f695671424792.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3505",
+      "slug": "bc-aris-thessaloniki",
+      "name": "Арис",
+      "short_name": "Арис",
+      "country": {
+       "slug": "greece",
+       "name": "Греция",
+       "name_gen_ru": "Греции",
+       "iso": "GRC",
+       "logo": "https://static.scores24.live/upload/country/origin/e5d/4de/fa334ecb4bfbe3dcb5d4c23383c227789f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f8e/221/7c14e25264359acdcda7d9dd34b0f14343.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "56:40",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "28:16"
+     },
+     {
+      "type": "2",
+      "value": "28:24"
+     },
+     {
+      "type": "FT",
+      "value": "56:40"
+     }
+    ],
+    "slug": "27-12-2026-peristeri-athens-aris-thessaloniki",
+    "sport_slug": "basketball",
+    "league_slug": "greece-a1",
+    "unique_tournament_name": "Лига А1",
+    "unique_tournament": {
+     "name": "Лига А1",
+     "short_name": "Лига А1",
+     "slug": "greece-a1",
+     "logo": "https://static.scores24.live/static/bk/froala/a69/d4e/55a0c4efe95a60d8b4f91f21f3391e5be5.webp",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "greece",
+      "name": "Греция",
+      "name_gen_ru": "Греции",
+      "iso": "GRC",
+      "logo": "https://static.scores24.live/upload/country/origin/e5d/4de/fa334ecb4bfbe3dcb5d4c23383c227789f.png"
+     }
+    },
+    "country": {
+     "slug": "greece",
+     "name": "Греция",
+     "name_gen_ru": "Греции",
+     "iso": "GRC",
+     "logo": "https://static.scores24.live/upload/country/origin/e5d/4de/fa334ecb4bfbe3dcb5d4c23383c227789f.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 14
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_k82re8t0kl4lrep": {
+   "sport": "basketball",
+   "league": "Суперлига",
+   "teams": "Алтай Баскет - Темп-СУМЗ",
+   "first_seen": "2026-12-27T11:59:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T11:59:36Z",
+     "score": "26:27",
+     "sets": [
+      "13:16",
+      "13:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_k82re8t0kl4lrep",
+    "match_date": "2026-12-27T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "287505",
+      "slug": "altay-basket-barnaul-96",
+      "name": "Алтай Баскет",
+      "short_name": "",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/520/f99/41ceb43739b5475a31ed472f813516d4d9.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "388160",
+      "slug": "temp-sumz-revda",
+      "name": "Темп-СУМЗ",
+      "short_name": "Темп-СУМЗ",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/162/6d3/c187eb1b8c8282665ddc80e97f5cd2c32c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "26:27",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "13:16"
+     },
+     {
+      "type": "2",
+      "value": "13:11"
+     },
+     {
+      "type": "FT",
+      "value": "26:27"
+     }
+    ],
+    "slug": "27-12-2026-altay-basket-barnaul-temp-sumz-revda",
+    "sport_slug": "basketball",
+    "league_slug": "basketball-super-league-1--184",
+    "unique_tournament_name": "Суперлига",
+    "unique_tournament": {
+     "name": "Суперлига",
+     "short_name": "Super League",
+     "slug": "basketball-super-league-1--184",
+     "logo": "https://static.scores24.live/static/bk/froala/e1f/bbc/56d56cadacec5e177d7b84d606f4947cd0.webp",
+     "isActual": false,
+     "country": {
+      "slug": "russia",
+      "name": "Россия",
+      "name_gen_ru": "России",
+      "iso": "RUS",
+      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+     }
+    },
+    "country": {
+     "slug": "russia",
+     "name": "Россия",
+     "name_gen_ru": "России",
+     "iso": "RUS",
+     "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 11
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_318q6nt6e0ljmo9": {
+   "sport": "basketball",
+   "league": "Баскетбольная лига ЛЕБ Оро",
+   "teams": "Менорка Баскет - Палмер Баскет",
+   "first_seen": "2026-12-27T11:59:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T11:59:36Z",
+     "score": "47:41",
+     "sets": [
+      "27:17",
+      "20:24"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6nt6e0ljmo9",
+    "match_date": "2026-12-27T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "5616",
+      "slug": "menorca-basquet",
+      "name": "Менорка Баскет",
+      "country": {
+       "slug": "spain",
+       "name": "Испания",
+       "name_gen_ru": "Испании",
+       "iso": "ESP",
+       "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/84c/993/2d16a7e22a79d5bdfdcb57e1119b87bdd7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1192095",
+      "slug": "palmer-basquet-mallorca-palma",
+      "name": "Палмер Баскет",
+      "country": {
+       "slug": "spain",
+       "name": "Испания",
+       "iso": "ESP"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ee6/af3/87459e5e797defa09367ff03bfb6c60184.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "47:41",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "27:17"
+     },
+     {
+      "type": "2",
+      "value": "20:24"
+     },
+     {
+      "type": "FT",
+      "value": "47:41"
+     }
+    ],
+    "slug": "27-12-2026-menorca-basquet-palmer-basquet-mallorca-palma",
+    "sport_slug": "basketball",
+    "league_slug": "spain-leb-oro",
+    "unique_tournament_name": "Баскетбольная лига ЛЕБ Оро",
+    "unique_tournament": {
+     "name": "Баскетбольная лига ЛЕБ Оро",
+     "short_name": "ЛЕБ Оро",
+     "slug": "spain-leb-oro",
+     "logo": "https://static.scores24.live/static/bk/froala/560/4bd/a1fbce05e530d18cf73760ff69855215e5.webp",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "spain",
+      "name": "Испания",
+      "name_gen_ru": "Испании",
+      "iso": "ESP",
+      "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+     }
+    },
+    "country": {
+     "slug": "spain",
+     "name": "Испания",
+     "name_gen_ru": "Испании",
+     "iso": "ESP",
+     "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 12
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_vjxm8xt5z6ldq6o": {
+   "sport": "basketball",
+   "league": "Серия А",
+   "teams": "Удине - Куоре Наполи",
+   "first_seen": "2026-12-27T11:59:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-27T11:59:36Z",
+     "score": "48:48",
+     "sets": [
+      "22:23",
+      "26:25"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm8xt5z6ldq6o",
+    "match_date": "2026-12-27T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "286051",
+      "slug": "apu-udine-1",
+      "name": "Удине",
+      "short_name": "Удине",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/63e/921/18087b1c139e32cf75a129b9a1690714d1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "377624",
+      "slug": "cuore-napoli-basket",
+      "name": "Куоре Наполи",
+      "short_name": "Наполи",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6bb/044/9da127779e746a4a0b3689284f7becfb0e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "48:48",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "22:23"
+     },
+     {
+      "type": "2",
+      "value": "26:25"
+     },
+     {
+      "type": "FT",
+      "value": "48:48"
+     }
+    ],
+    "slug": "26-12-2026-udine-napoli-basket",
+    "sport_slug": "basketball",
+    "league_slug": "basketball-italy-serie-a",
+    "unique_tournament_name": "Серия А",
+    "unique_tournament": {
+     "name": "Серия А",
+     "short_name": "Серия А",
+     "slug": "basketball-italy-serie-a",
+     "logo": "https://static.scores24.live/upload/tournament/origin/39a/4c2/1a8154e63ceb3f3a0d429132e9af4c743c.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "italy",
+      "name": "Италия",
+      "name_gen_ru": "Италии",
+      "iso": "ITA",
+      "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+     }
+    },
+    "country": {
+     "slug": "italy",
+     "name": "Италия",
+     "name_gen_ru": "Италии",
+     "iso": "ITA",
+     "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 11
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 6
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -273501,14 +274332,14 @@
  },
  "stats": {
   "alive": 16,
-  "dead": 3078,
+  "dead": 3110,
   "other": 101,
   "fulfilled": 49,
-  "late": 463,
+  "late": 467,
   "ghost": 145,
   "verify_ok": 0,
   "verify_fail": 101,
-  "cycles": 408,
+  "cycles": 409,
   "broken": 10,
   "tennis_dead": 0
  },
