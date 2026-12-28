@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798427759
+  "last": 1798431291
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -294774,6 +294774,17 @@
       "24:27"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-28T04:14:51Z",
+     "score": "97:85",
+     "sets": [
+      "25:30",
+      "24:27",
+      "36:16",
+      "12:12"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -294815,7 +294826,7 @@
       "gender": "M"
      }
     ],
-    "result_score": "49:57",
+    "result_score": "97:85",
     "result_scores": [
      {
       "type": "1",
@@ -294826,8 +294837,16 @@
       "value": "24:27"
      },
      {
+      "type": "3",
+      "value": "36:16"
+     },
+     {
+      "type": "4",
+      "value": "12:12"
+     },
+     {
       "type": "FT",
-      "value": "49:57"
+      "value": "97:85"
      }
     ],
     "slug": "28-12-2026-los-angeles-lakers-memphis-grizzlies",
@@ -294857,12 +294876,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
     },
     "status": {
-     "code": 30,
-     "name": "Перерыв"
+     "code": 16,
+     "name": "4-я четверть"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "12:00",
+    "minute": "05:24",
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": false,
@@ -294872,8 +294891,8 @@
      "total": [
       {
        "type": "fouls",
-       "teamA": 11,
-       "teamB": 10
+       "teamA": 20,
+       "teamB": 18
       }
      ],
      "set1": [
@@ -295366,6 +295385,335 @@
      ]
     }
    }
+  },
+  "ba_13655571": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Ярослав Степанчук - Микола Полисинскии",
+   "first_seen": "2026-12-28T04:14:51Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T04:14:51Z",
+     "score": "1:1",
+     "sets": [
+      "11:9",
+      "6:11",
+      "2:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13655571",
+    "match_date": "2026-12-28T04:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_355060",
+      "slug": "yaroslav-stepanchuk-4",
+      "name": "Ярослав Степанчук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_364348",
+      "slug": "mykola-polysynskyi-3",
+      "name": "Микола Полисинскии",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "6:11"
+     },
+     {
+      "type": "3",
+      "value": "2:5"
+     }
+    ],
+    "slug": "28-12-2026-yaroslav-stepanchuk-mykola-polysynskyi",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13655413": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Бохдан Кохут - Васили Вербяни",
+   "first_seen": "2026-12-28T04:14:51Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T04:14:51Z",
+     "score": "1:2",
+     "sets": [
+      "6:11",
+      "5:11",
+      "13:11",
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13655413",
+    "match_date": "2026-12-28T04:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_184225",
+      "slug": "bohdan-kohut-3",
+      "name": "Бохдан Кохут",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/042/bb3/4006136a77ab8e860b5077c9a61398ccdc.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_335666",
+      "slug": "vasily-verbyany-3",
+      "name": "Васили Вербяни",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:11"
+     },
+     {
+      "type": "2",
+      "value": "5:11"
+     },
+     {
+      "type": "3",
+      "value": "13:11"
+     },
+     {
+      "type": "4",
+      "value": "1:1"
+     }
+    ],
+    "slug": "28-12-2026-bohdan-kohut-vasily-verbyany",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13655389": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Александр Духовенко - Mykhailo Makienko",
+   "first_seen": "2026-12-28T04:14:51Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T04:14:51Z",
+     "score": "1:2",
+     "sets": [
+      "7:11",
+      "11:8",
+      "8:11",
+      "8:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13655389",
+    "match_date": "2026-12-28T03:55:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_329031",
+      "slug": "oleksandr-dukhovenko",
+      "name": "Александр Духовенко",
+      "short_name": "Духовенко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_1308907",
+      "slug": "mykhailo-makienko",
+      "name": "Mykhailo Makienko",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     },
+     {
+      "type": "3",
+      "value": "8:11"
+     },
+     {
+      "type": "4",
+      "value": "8:11"
+     }
+    ],
+    "slug": "28-12-2026-oleksandr-dukhovenko-mykhailo-makienko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -295550,7 +295898,7 @@
   "ghost": 153,
   "verify_ok": 0,
   "verify_fail": 101,
-  "cycles": 434,
+  "cycles": 435,
   "broken": 12,
   "tennis_dead": 0
  },
