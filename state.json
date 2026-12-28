@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798496771
+  "last": 1798499087
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -311567,119 +311567,320 @@
     }
    }
   },
-  "ts_23xmv1t8ok9ymg8": {
-   "sport": "basketball",
-   "league": "NCAA Женщины, Регулярный Сезон",
-   "teams": "Джексон Ст (Ж) - Миссиссиппи Стейт Булдогс (Ж)",
-   "first_seen": "2026-12-28T21:50:32Z",
+  "ts_y0or53twp5gwmwz": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Ондрей Кучирек - Радек Бартунек",
+   "first_seen": "2026-12-28T23:04:47Z",
    "snapshots": [
     {
-     "ts": "2026-12-28T21:50:32Z",
-     "score": "24:33",
+     "ts": "2026-12-28T23:04:47Z",
+     "score": "0:1",
      "sets": [
-      "4:16",
-      "20:17"
-     ],
-     "live": true
-    },
-    {
-     "ts": "2026-12-28T22:26:11Z",
-     "score": "32:54",
-     "sets": [
-      "4:16",
-      "20:17",
-      "8:21"
+      "6:11",
+      "1:0"
      ],
      "live": true
     }
    ],
    "last": {
-    "id": "ts_23xmv1t8ok9ymg8",
-    "match_date": "2026-12-28T21:00:00.000000Z",
+    "id": "ts_y0or53twp5gwmwz",
+    "match_date": "2026-12-28T23:00:00.000000Z",
     "teams": [
      {
-      "id": "ts_965mk8t764pm1ge",
-      "slug": "jackson-st-women",
-      "name": "Джексон Ст (Ж)",
-      "short_name": "Джексон Ст (Ж)",
+      "id": "788488",
+      "slug": "ondrej-kucirek",
+      "name": "Ондрей Кучирек",
+      "short_name": "Кучирек",
       "country": {
-       "slug": "world",
-       "name": "Мир",
-       "iso": "WLD",
-       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
       },
-      "logo": "https://img.thesports.com/basketball/team/bb8e42f51465446e91518af0a4d70f12.png",
       "temporarily_qualified": false,
       "national_team": false,
-      "gender": "F"
+      "gender": "M"
      },
      {
-      "id": "248489",
-      "slug": "mississippi-state-lady-bulldogs",
-      "name": "Миссиссиппи Стейт Булдогс (Ж)",
-      "short_name": "",
+      "id": "ts_jw2r0ltv6e3rz84",
+      "slug": "bartunek-radek",
+      "name": "Радек Бартунек",
+      "short_name": "Бартунек",
       "country": {
-       "slug": "usa",
-       "name": "США",
-       "name_gen_ru": "США",
-       "iso": "USA",
-       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
       },
-      "logo": "https://static.scores24.live/upload/team/origin/df7/6be/d9341d049733a98c4a0fa4a297e41a7705.png",
       "temporarily_qualified": false,
       "national_team": false,
-      "gender": "F"
+      "gender": "M"
      }
     ],
-    "result_score": "32:54",
+    "result_score": "0:1",
     "result_scores": [
      {
       "type": "1",
-      "value": "4:16"
+      "value": "6:11"
      },
      {
       "type": "2",
-      "value": "20:17"
-     },
-     {
-      "type": "3",
-      "value": "8:21"
+      "value": "1:0"
      },
      {
       "type": "FT",
-      "value": "32:54"
+      "value": "0:1"
      }
     ],
-    "slug": "28-12-2026-jackson-st-women-mississippi-st-women",
-    "sport_slug": "basketball",
-    "league_slug": "ncaa-women-1",
-    "unique_tournament_name": "NCAA Женщины, Регулярный Сезон",
+    "slug": "28-12-2026-ondrej-kucirek-radek-bartunek",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
     "unique_tournament": {
-     "name": "NCAA Женщины, Регулярный Сезон",
-     "short_name": "NCAA Женщины, Регулярный Сезон",
-     "slug": "ncaa-women-1",
-     "logo": "https://static.scores24.live/upload/tournament/origin/28b/039/784c42dfa89e5361d154a26bf092c7f337.png",
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
      "isActual": false,
      "country": {
-      "slug": "usa",
-      "name": "США",
-      "name_gen_ru": "США",
-      "iso": "USA"
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
      }
     },
     "country": {
-     "slug": "usa",
-     "name": "США",
-     "name_gen_ru": "США",
-     "iso": "USA"
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
     },
     "status": {
-     "code": 15,
-     "name": "3-я четверть"
+     "code": 9,
+     "name": "2-ой сет"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "03:16",
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_dn1m1vtgjxkkmoe": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Радек Розе - Радим Урбанец",
+   "first_seen": "2026-12-28T23:04:47Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T23:04:47Z",
+     "score": "1:0",
+     "sets": [
+      "11:5",
+      "5:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dn1m1vtgjxkkmoe",
+    "match_date": "2026-12-28T23:00:00.000000Z",
+    "teams": [
+     {
+      "id": "726207",
+      "slug": "radek-rose",
+      "name": "Радек Розе",
+      "short_name": "Розе",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_318q6xte97eqo9j",
+      "slug": "urbaniec-radim",
+      "name": "Радим Урбанец",
+      "short_name": "Урбанец",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:5"
+     },
+     {
+      "type": "2",
+      "value": "5:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "28-12-2026-radek-rose-urbaniec-radim",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13659489": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Александр Мелашенко - Роман Гноевой",
+   "first_seen": "2026-12-28T23:04:47Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T23:04:47Z",
+     "score": "0:2",
+     "sets": [
+      "8:11",
+      "4:11",
+      "5:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13659489",
+    "match_date": "2026-12-28T22:55:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_329320",
+      "slug": "oleksandr-melashenko-4",
+      "name": "Александр Мелашенко",
+      "short_name": "Мелашенко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_336698",
+      "slug": "roman-gnoevoy",
+      "name": "Роман Гноевой",
+      "short_name": "Гноевой",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "4:11"
+     },
+     {
+      "type": "3",
+      "value": "5:5"
+     }
+    ],
+    "slug": "28-12-2026-oleksandr-melashenko-roman-gnoevoy",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
     "has_trends": true,
     "has_prediction": false,
     "expected_prediction": false,
@@ -311687,6 +311888,346 @@
     "batting_team": null,
     "statistic": {
      "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78166748": {
+   "sport": "tennis",
+   "league": "UTR PTT Melbourne Men 01",
+   "teams": "Адриан Аркон - Флин Каруанья",
+   "first_seen": "2026-12-28T23:04:47Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T23:04:47Z",
+     "score": "0:1",
+     "sets": [
+      "1:6",
+      "0:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78166748",
+    "match_date": "2026-12-28T22:00:00.000000Z",
+    "teams": [
+     {
+      "id": "829306",
+      "slug": "adrian-arcon",
+      "name": "Адриан Аркон",
+      "short_name": "Аркон",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "name_gen_ru": "Австралии",
+       "iso": "AUS",
+       "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/784/330/e16e5880bfec9d2c1f79008a06f2056287.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1055863",
+      "slug": "caruana-flynn",
+      "name": "Флин Каруанья",
+      "short_name": "Каруанья",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "name_gen_ru": "Австралии",
+       "iso": "AUS",
+       "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:6"
+     },
+     {
+      "type": "2",
+      "value": "0:3"
+     }
+    ],
+    "slug": "27-12-2026-arcon-adrian-caruana-flynn",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-melbourne-men-01-",
+    "unique_tournament_name": "UTR PTT Melbourne Men 01",
+    "unique_tournament": {
+     "name": "UTR PTT Melbourne Men 01",
+     "short_name": "",
+     "slug": "utr-ptt-melbourne-men-01-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "30",
+     "away_score": "40"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78166722": {
+   "sport": "tennis",
+   "league": "UTR PTT Melbourne Men 01",
+   "teams": "Закари Адам Гедж - Vasiliadis, Evan",
+   "first_seen": "2026-12-28T23:04:47Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T23:04:47Z",
+     "score": "1:0",
+     "sets": [
+      "6:0",
+      "2:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78166722",
+    "match_date": "2026-12-28T22:00:00.000000Z",
+    "teams": [
+     {
+      "id": "876837",
+      "slug": "adam-gedge-zachary-2",
+      "name": "Закари Адам Гедж",
+      "short_name": "Адам Гедж",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "name_gen_ru": "Австралии",
+       "iso": "AUS",
+       "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1303852",
+      "slug": "vasiliadis-evan",
+      "name": "Vasiliadis, Evan",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "iso": "AUS"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:0"
+     },
+     {
+      "type": "2",
+      "value": "2:1"
+     }
+    ],
+    "slug": "27-12-2026-adam-gedge-zachary-vasiliadis-evan",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-melbourne-men-01-",
+    "unique_tournament_name": "UTR PTT Melbourne Men 01",
+    "unique_tournament": {
+     "name": "UTR PTT Melbourne Men 01",
+     "short_name": "",
+     "slug": "utr-ptt-melbourne-men-01-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_965mk8t26p5dm1g": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Олд Доминион Монархс - Чарлстон Саутерн Букканирс",
+   "first_seen": "2026-12-28T23:04:47Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T23:04:47Z",
+     "score": "41:46",
+     "sets": [
+      "38:42",
+      "3:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mk8t26p5dm1g",
+    "match_date": "2026-12-28T22:00:00.000000Z",
+    "teams": [
+     {
+      "id": "41199",
+      "slug": "old-dominion-monarchs-669",
+      "name": "Олд Доминион Монархс",
+      "short_name": "Олд Доминион",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/0ba/8d0/5c419f994b89db022e3030a9e17866e4b1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "89134",
+      "slug": "charleston-s-buccaneers",
+      "name": "Чарлстон Саутерн Букканирс",
+      "short_name": "Чарлстон Саутерн",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/be0/e3f/4afb833d65d6e85c5733231160e2580382.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "41:46",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "38:42"
+     },
+     {
+      "type": "2",
+      "value": "3:4"
+     },
+     {
+      "type": "FT",
+      "value": "41:46"
+     }
+    ],
+    "slug": "28-12-2026-old-dominion-monarchs-charleston-southern-buccaneers",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "17:19",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 3
+      }
+     ],
      "set1": []
     }
    }
@@ -311871,14 +312412,14 @@
  },
  "stats": {
   "alive": 18,
-  "dead": 3503,
+  "dead": 3508,
   "other": 101,
   "fulfilled": 59,
-  "late": 510,
+  "late": 512,
   "ghost": 168,
   "verify_ok": 0,
   "verify_fail": 103,
-  "cycles": 457,
+  "cycles": 458,
   "broken": 12,
   "tennis_dead": 0
  },
