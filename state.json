@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798435279
+  "last": 1798438834
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -295241,45 +295241,31 @@
     }
    }
   },
-  "ba_13655737": {
+  "ba_13659160": {
    "sport": "table-tennis",
    "league": "Сетка Кап",
-   "teams": "Никита Фиялко - Артем Деревинскии",
-   "first_seen": "2026-12-28T05:21:19Z",
+   "teams": "Валерий Колесников - Олех Карпенко",
+   "first_seen": "2026-12-28T06:20:34Z",
    "snapshots": [
     {
-     "ts": "2026-12-28T05:21:19Z",
-     "score": "0:2",
+     "ts": "2026-12-28T06:20:34Z",
+     "score": "2:0",
      "sets": [
-      "7:11",
-      "10:12",
-      "10:12"
+      "18:16",
+      "12:10",
+      "3:2"
      ],
      "live": true
     }
    ],
    "last": {
-    "id": "ba_13655737",
-    "match_date": "2026-12-28T05:05:00.000000Z",
+    "id": "ba_13659160",
+    "match_date": "2026-12-28T06:05:00.000000Z",
     "teams": [
      {
-      "id": "726673",
-      "slug": "mykyta-fiialko",
-      "name": "Никита Фиялко",
-      "country": {
-       "slug": "world",
-       "name": "Мир",
-       "name_gen_ru": "Мира",
-       "iso": "WLD",
-       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false
-     },
-     {
-      "id": "ba_328893",
-      "slug": "artem-derevinskii-1",
-      "name": "Артем Деревинскии",
+      "id": "ba_1093828",
+      "slug": "valerii-kolesnykov",
+      "name": "Валерий Колесников",
       "country": {
        "slug": "ukraine",
        "name": "Украина",
@@ -295288,25 +295274,41 @@
        "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
       },
       "temporarily_qualified": false,
-      "national_team": false
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_355911",
+      "slug": "oleh-karpenko-3",
+      "name": "Олех Карпенко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
      }
     ],
-    "result_score": "0:2",
+    "result_score": "2:0",
     "result_scores": [
      {
       "type": "1",
-      "value": "7:11"
+      "value": "18:16"
      },
      {
       "type": "2",
-      "value": "10:12"
+      "value": "12:10"
      },
      {
       "type": "3",
-      "value": "10:12"
+      "value": "3:2"
      }
     ],
-    "slug": "28-12-2026-mykyta-fomin-artem-derevinskii",
+    "slug": "28-12-2026-valerii-kolesnykov-oleh-karpenko",
     "sport_slug": "table-tennis",
     "league_slug": "setka-cup-0",
     "unique_tournament_name": "Сетка Кап",
@@ -295330,6 +295332,223 @@
     "status": {
      "code": 10,
      "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13659105": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Volodymyr Dunas - Юрий Щепанский",
+   "first_seen": "2026-12-28T06:20:34Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T06:20:34Z",
+     "score": "0:2",
+     "sets": [
+      "7:11",
+      "7:11",
+      "8:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13659105",
+    "match_date": "2026-12-28T06:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1353603",
+      "slug": "volodymyr-dunas",
+      "name": "Volodymyr Dunas",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "728721",
+      "slug": "yuriy-schepanskiy",
+      "name": "Юрий Щепанский",
+      "short_name": "Щепанский",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "7:11"
+     },
+     {
+      "type": "3",
+      "value": "8:5"
+     }
+    ],
+    "slug": "28-12-2026-volodymyr-dunas-yuriy-shcherbak",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13658996": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Mykhailo Dunas - Vitalii Slobodian",
+   "first_seen": "2026-12-28T06:20:34Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T06:20:34Z",
+     "score": "2:2",
+     "sets": [
+      "9:11",
+      "7:11",
+      "12:10",
+      "11:6",
+      "3:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13658996",
+    "match_date": "2026-12-28T05:55:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1314822",
+      "slug": "mykhailo-dunas",
+      "name": "Mykhailo Dunas",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1335796",
+      "slug": "vitalii-slobodian",
+      "name": "Vitalii Slobodian",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "7:11"
+     },
+     {
+      "type": "3",
+      "value": "12:10"
+     },
+     {
+      "type": "4",
+      "value": "11:6"
+     },
+     {
+      "type": "5",
+      "value": "3:5"
+     }
+    ],
+    "slug": "28-12-2026-mykhailo-dunas-vitalii-slobodian",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
     },
     "is_live": true,
     "is_finished": false,
@@ -295528,7 +295747,7 @@
   "ghost": 153,
   "verify_ok": 0,
   "verify_fail": 101,
-  "cycles": 436,
+  "cycles": 437,
   "broken": 12,
   "tennis_dead": 0
  },
