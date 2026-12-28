@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798477517
+  "last": 1798480113
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -305330,6 +305330,14 @@
       "0:1"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-28T17:48:33Z",
+     "score": "2:1",
+     "sets": [
+      "2:1"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -305371,15 +305379,15 @@
       "gender": "M"
      }
     ],
-    "result_score": "0:1",
+    "result_score": "2:1",
     "result_scores": [
      {
       "type": "1",
-      "value": "0:1"
+      "value": "2:1"
      },
      {
       "type": "FT",
-      "value": "0:1"
+      "value": "2:1"
      }
     ],
     "slug": "28-12-2026-rytiri-kladno-olomouc",
@@ -305409,12 +305417,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
     },
     "status": {
-     "code": 1,
-     "name": "1-ый период"
+     "code": 30,
+     "name": "Перерыв"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "1075",
+    "minute": null,
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": false,
@@ -305424,17 +305432,1173 @@
      "total": [
       {
        "type": "shots_on_target",
-       "teamA": 1,
+       "teamA": 9,
+       "teamB": 7
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 9,
+       "teamB": 7
+      }
+     ]
+    }
+   }
+  },
+  "ts_318q6xt3ed1zqo9": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Петер Хвойка - Stefek, Dominik",
+   "first_seen": "2026-12-28T17:48:33Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T17:48:33Z",
+     "score": "1:0",
+     "sets": [
+      "11:9",
+      "2:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6xt3ed1zqo9",
+    "match_date": "2026-12-28T17:40:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_ednm97t3kggqyox",
+      "slug": "chvojka-peter",
+      "name": "Петер Хвойка",
+      "short_name": "Хвойка",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_ednm97tkgv8pqyo",
+      "slug": "stefek-dominik",
+      "name": "Stefek, Dominik",
+      "short_name": "Stefek, Dominik",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "2:3"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "28-12-2026-peter-chvojka-dominik-stefek",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l5ergytl1jnnr8k": {
+   "sport": "basketball",
+   "league": "Премьер Лига",
+   "teams": "БК Дубровник - Динамо Загреб",
+   "first_seen": "2026-12-28T17:48:33Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T17:48:33Z",
+     "score": "47:42",
+     "sets": [
+      "24:27",
+      "23:15"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5ergytl1jnnr8k",
+    "match_date": "2026-12-28T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "25750",
+      "slug": "kk-dubrovnik",
+      "name": "БК Дубровник",
+      "country": {
+       "slug": "croatia",
+       "name": "Хорватия",
+       "name_gen_ru": "Хорватии",
+       "iso": "HRV",
+       "logo": "https://static.scores24.live/upload/country/origin/b56/df6/03afaaae501f775f7612707e97a602dc12.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/fd9/cb7/bd667494780505bf6a0b847225920eb781.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "520582",
+      "slug": "kk-rudes",
+      "name": "Динамо Загреб",
+      "country": {
+       "slug": "croatia",
+       "name": "Хорватия",
+       "name_gen_ru": "Хорватии",
+       "iso": "HRV",
+       "logo": "https://static.scores24.live/upload/country/origin/b56/df6/03afaaae501f775f7612707e97a602dc12.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/fee/959/33fcd3478fe81c671b90a06f44a92bd38e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "47:42",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "24:27"
+     },
+     {
+      "type": "2",
+      "value": "23:15"
+     },
+     {
+      "type": "FT",
+      "value": "47:42"
+     }
+    ],
+    "slug": "27-12-2026-dubrovnik-dinamo-zagreb",
+    "sport_slug": "basketball",
+    "league_slug": "croatia-a1-liga",
+    "unique_tournament_name": "Премьер Лига",
+    "unique_tournament": {
+     "name": "Премьер Лига",
+     "short_name": "ЛА1",
+     "slug": "croatia-a1-liga",
+     "logo": "https://static.scores24.live/upload/tournament/origin/9a9/e62/92be0ef148d9ee1197737bf9b03460822c.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "croatia",
+      "name": "Хорватия",
+      "iso": "HRV"
+     }
+    },
+    "country": {
+     "slug": "croatia",
+     "name": "Хорватия",
+     "iso": "HRV"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 3
+      }
+     ]
+    }
+   }
+  },
+  "ts_4jwq25tz3046q0v": {
+   "sport": "basketball",
+   "league": "Чемпионат Сербии",
+   "teams": "Колубара - Младость Земун",
+   "first_seen": "2026-12-28T17:48:33Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T17:48:33Z",
+     "score": "35:27",
+     "sets": [
+      "23:17",
+      "12:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq25tz3046q0v",
+    "match_date": "2026-12-28T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "544577",
+      "slug": "kolubara-la-2003-",
+      "name": "Колубара",
+      "short_name": "Колубара",
+      "country": {
+       "slug": "serbia",
+       "name": "Сербия",
+       "name_gen_ru": "Сербии",
+       "iso": "SRB",
+       "logo": "https://static.scores24.live/upload/country/origin/bed/553/23b66fdd9333d406e9a13b93012f918058.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a95/2f6/a0abef4e5e7a9510c1aee9837b46dbc60b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "221974",
+      "slug": "kk-mladost-zemun-2",
+      "name": "Младость Земун",
+      "short_name": "Младость Земун",
+      "country": {
+       "slug": "serbia",
+       "name": "Сербия",
+       "name_gen_ru": "Сербии",
+       "iso": "SRB",
+       "logo": "https://static.scores24.live/upload/country/origin/bed/553/23b66fdd9333d406e9a13b93012f918058.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/daa/591/7909628f134f473643b509ff6af34966cf.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "35:27",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "23:17"
+     },
+     {
+      "type": "2",
+      "value": "12:10"
+     },
+     {
+      "type": "FT",
+      "value": "35:27"
+     }
+    ],
+    "slug": "26-12-2026-kolubara-la-2003-mladost-zemun",
+    "sport_slug": "basketball",
+    "league_slug": "serbia-a1-league",
+    "unique_tournament_name": "Чемпионат Сербии",
+    "unique_tournament": {
+     "name": "Чемпионат Сербии",
+     "short_name": "Чемпионат Сербии",
+     "slug": "serbia-a1-league",
+     "logo": "https://static.scores24.live/upload/tournament/origin/aad/931/f92182bdb05e0e4b0a4701823688cb1ee7.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "serbia",
+      "name": "Сербия",
+      "iso": "SRB"
+     }
+    },
+    "country": {
+     "slug": "serbia",
+     "name": "Сербия",
+     "iso": "SRB"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 10
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_4jwq2lbw2k69r0v": {
+   "sport": "ice-hockey",
+   "league": "Экстралига",
+   "teams": "Липтовски  - Прешов 07",
+   "first_seen": "2026-12-28T17:48:33Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T17:48:33Z",
+     "score": "0:0",
+     "sets": [
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq2lbw2k69r0v",
+    "match_date": "2026-12-28T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3926",
+      "slug": "liptovsky-mikulas",
+      "name": "Липтовски ",
+      "short_name": "Липтовски ",
+      "country": {
+       "slug": "slovakia",
+       "name": "Словакия",
+       "name_gen_ru": "Словакии",
+       "iso": "SVK",
+       "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f1d/b10/172fb89c4222892c23c25f7da9f67187e9.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "122972",
+      "slug": "hc-presov-07-",
+      "name": "Прешов 07",
+      "short_name": "Прешов 07",
+      "country": {
+       "slug": "slovakia",
+       "name": "Словакия",
+       "name_gen_ru": "Словакии",
+       "iso": "SVK",
+       "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/307/8f3/966d891784dfe13f0a247269d0c7c2241a.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "0:0"
+     }
+    ],
+    "slug": "28-12-2026-liptovsky-mikulas-presov-07-",
+    "sport_slug": "ice-hockey",
+    "league_slug": "slovakia-extraliga",
+    "unique_tournament_name": "Экстралига",
+    "unique_tournament": {
+     "name": "Экстралига",
+     "short_name": "Экстралига",
+     "slug": "slovakia-extraliga",
+     "logo": "https://static.scores24.live/static/bk/froala/ecc/771/02875c94e0850145e8daedf7b815762b72.webp",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "slovakia",
+      "name": "Словакия",
+      "name_gen_ru": "Словакии",
+      "iso": "SVK",
+      "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+     }
+    },
+    "country": {
+     "slug": "slovakia",
+     "name": "Словакия",
+     "name_gen_ru": "Словакии",
+     "iso": "SVK",
+     "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 9,
        "teamB": 3
       }
      ],
      "set1": [
       {
        "type": "shots_on_target",
-       "teamA": 1,
+       "teamA": 9,
        "teamB": 3
       }
      ]
+    }
+   }
+  },
+  "ts_4jwq25tz301nq0v": {
+   "sport": "basketball",
+   "league": "Чемпионат Сербии",
+   "teams": "Борац Земун - Раднички",
+   "first_seen": "2026-12-28T17:48:33Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T17:48:33Z",
+     "score": "45:34",
+     "sets": [
+      "17:21",
+      "28:13"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq25tz301nq0v",
+    "match_date": "2026-12-28T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "504418",
+      "slug": "kk-borac-zemun",
+      "name": "Борац Земун",
+      "short_name": "Борац Земун",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/4df/096/b84f3efeb94c1fd993929c22d4c5153cd7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "949491",
+      "slug": "spd-radnicki-kragujevac",
+      "name": "Раднички",
+      "country": {
+       "slug": "serbia",
+       "name": "Сербия",
+       "name_gen_ru": "Сербии",
+       "iso": "SRB",
+       "logo": "https://static.scores24.live/upload/country/origin/bed/553/23b66fdd9333d406e9a13b93012f918058.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/907/191/c3aac2a208e51746f89c62870dce1a4e22.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "45:34",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "17:21"
+     },
+     {
+      "type": "2",
+      "value": "28:13"
+     },
+     {
+      "type": "FT",
+      "value": "45:34"
+     }
+    ],
+    "slug": "26-12-2026-borac-zemun-spd-radnicki-kragujevac",
+    "sport_slug": "basketball",
+    "league_slug": "serbia-a1-league",
+    "unique_tournament_name": "Чемпионат Сербии",
+    "unique_tournament": {
+     "name": "Чемпионат Сербии",
+     "short_name": "Чемпионат Сербии",
+     "slug": "serbia-a1-league",
+     "logo": "https://static.scores24.live/upload/tournament/origin/aad/931/f92182bdb05e0e4b0a4701823688cb1ee7.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "serbia",
+      "name": "Сербия",
+      "iso": "SRB"
+     }
+    },
+    "country": {
+     "slug": "serbia",
+     "name": "Сербия",
+     "iso": "SRB"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 13
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_2y8m4ptwoed9ml0": {
+   "sport": "basketball",
+   "league": "Премьер Лига",
+   "teams": "Кварнер 2010 - Сплит",
+   "first_seen": "2026-12-28T17:48:33Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T17:48:33Z",
+     "score": "51:43",
+     "sets": [
+      "25:21",
+      "26:22"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m4ptwoed9ml0",
+    "match_date": "2026-12-28T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "25747",
+      "slug": "kk-kvarner-2010-",
+      "name": "Кварнер 2010",
+      "short_name": "Кварнер 2010",
+      "country": {
+       "slug": "croatia",
+       "name": "Хорватия",
+       "name_gen_ru": "Хорватии",
+       "iso": "HRV",
+       "logo": "https://static.scores24.live/upload/country/origin/b56/df6/03afaaae501f775f7612707e97a602dc12.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/0f1/6dc/97e64dc7916fa496e10b335185bcfbae54.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "6646",
+      "slug": "kk-split",
+      "name": "Сплит",
+      "short_name": "Сплит",
+      "country": {
+       "slug": "croatia",
+       "name": "Хорватия",
+       "name_gen_ru": "Хорватии",
+       "iso": "HRV",
+       "logo": "https://static.scores24.live/upload/country/origin/b56/df6/03afaaae501f775f7612707e97a602dc12.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/88c/553/e9dd3e78dc8419b19258dfb83062198e6e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "51:43",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "25:21"
+     },
+     {
+      "type": "2",
+      "value": "26:22"
+     },
+     {
+      "type": "FT",
+      "value": "51:43"
+     }
+    ],
+    "slug": "27-12-2026-kvarner-2010-split",
+    "sport_slug": "basketball",
+    "league_slug": "croatia-a1-liga",
+    "unique_tournament_name": "Премьер Лига",
+    "unique_tournament": {
+     "name": "Премьер Лига",
+     "short_name": "ЛА1",
+     "slug": "croatia-a1-liga",
+     "logo": "https://static.scores24.live/upload/tournament/origin/9a9/e62/92be0ef148d9ee1197737bf9b03460822c.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "croatia",
+      "name": "Хорватия",
+      "iso": "HRV"
+     }
+    },
+    "country": {
+     "slug": "croatia",
+     "name": "Хорватия",
+     "iso": "HRV"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 11
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_318q6xt3e36xqo9": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Давид Гонс - Ян Ловл",
+   "first_seen": "2026-12-28T17:48:33Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T17:48:33Z",
+     "score": "0:2",
+     "sets": [
+      "17:19",
+      "8:11",
+      "4:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6xt3e36xqo9",
+    "match_date": "2026-12-28T17:35:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_ednm97tkklxwqyo",
+      "slug": "hons-david",
+      "name": "Давид Гонс",
+      "short_name": "Hons, David",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_8yomoptpn7eq0j6",
+      "slug": "lovl-jan",
+      "name": "Ян Ловл",
+      "short_name": "Ловл",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "17:19"
+     },
+     {
+      "type": "2",
+      "value": "8:11"
+     },
+     {
+      "type": "3",
+      "value": "4:5"
+     },
+     {
+      "type": "FT",
+      "value": "0:2"
+     }
+    ],
+    "slug": "28-12-2026-david-hons-jan-lovl",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_jw2r0ob3dy3yrz8": {
+   "sport": "ice-hockey",
+   "league": "Элитсерия",
+   "teams": "Рингерик - Стьернен",
+   "first_seen": "2026-12-28T17:48:33Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T17:48:33Z",
+     "score": "1:0",
+     "sets": [
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_jw2r0ob3dy3yrz8",
+    "match_date": "2026-12-28T17:30:00.000000Z",
+    "teams": [
+     {
+      "id": "44506",
+      "slug": "ringerike-ihk",
+      "name": "Рингерик",
+      "country": {
+       "slug": "norway",
+       "name": "Норвегия",
+       "name_gen_ru": "Норвегии",
+       "iso": "NOR",
+       "logo": "https://static.scores24.live/upload/country/origin/714/d64/b0a3179f5cd4763c8c780c2d05d5f6cabb.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a00/d1c/1f8c7eaa91a1dd677cf5a34a443fe55317.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3714",
+      "slug": "stjernen-hockey",
+      "name": "Стьернен",
+      "country": {
+       "slug": "norway",
+       "name": "Норвегия",
+       "name_gen_ru": "Норвегии",
+       "iso": "NOR",
+       "logo": "https://static.scores24.live/upload/country/origin/714/d64/b0a3179f5cd4763c8c780c2d05d5f6cabb.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/3c7/ce3/96f9fe5cb34928267fa9f23edace091868.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "28-12-2026-ringerike-ihk-stjernen-hockey",
+    "sport_slug": "ice-hockey",
+    "league_slug": "norway-eliteserien",
+    "unique_tournament_name": "Элитсерия",
+    "unique_tournament": {
+     "name": "Элитсерия",
+     "short_name": "Элитсерия",
+     "slug": "norway-eliteserien",
+     "logo": "https://static.scores24.live/static/bk/froala/563/060/6d0ed4c53e494fb58f7cfeb6fedce6b3c8.webp",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "norway",
+      "name": "Норвегия",
+      "name_gen_ru": "Норвегии",
+      "iso": "NOR",
+      "logo": "https://static.scores24.live/upload/country/origin/714/d64/b0a3179f5cd4763c8c780c2d05d5f6cabb.png"
+     }
+    },
+    "country": {
+     "slug": "norway",
+     "name": "Норвегия",
+     "name_gen_ru": "Норвегии",
+     "iso": "NOR",
+     "logo": "https://static.scores24.live/upload/country/origin/714/d64/b0a3179f5cd4763c8c780c2d05d5f6cabb.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "491",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 4,
+       "teamB": 4
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 4,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ba_13659352": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Вадим Комар - Роман Хорох",
+   "first_seen": "2026-12-28T17:48:33Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T17:48:33Z",
+     "score": "1:2",
+     "sets": [
+      "13:11",
+      "4:11",
+      "10:12",
+      "9:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13659352",
+    "match_date": "2026-12-28T17:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_337885",
+      "slug": "vadim-komar-2",
+      "name": "Вадим Комар",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_657878",
+      "slug": "roman-horokh",
+      "name": "Роман Хорох",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "13:11"
+     },
+     {
+      "type": "2",
+      "value": "4:11"
+     },
+     {
+      "type": "3",
+      "value": "10:12"
+     },
+     {
+      "type": "4",
+      "value": "9:11"
+     }
+    ],
+    "slug": "28-12-2026-vadim-komar-roman-horokh",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_zp5rzybo80ldq82": {
+   "sport": "ice-hockey",
+   "league": "1 Лига",
+   "teams": "Поважска Быстрица - Мартин",
+   "first_seen": "2026-12-28T17:48:33Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T17:48:33Z",
+     "score": "2:2",
+     "sets": [
+      "2:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_zp5rzybo80ldq82",
+    "match_date": "2026-12-28T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "122976",
+      "slug": "95-povazska-bystrica",
+      "name": "Поважска Быстрица",
+      "short_name": "Поважска Быстрица ",
+      "country": {
+       "slug": "slovakia",
+       "name": "Словакия",
+       "name_gen_ru": "Словакии",
+       "iso": "SVK",
+       "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/4c9/2c0/f2058a3eb3d388449ee3e7621d615ef6c4.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "401275",
+      "slug": "hk-martin",
+      "name": "Мартин",
+      "short_name": "Мартин",
+      "country": {
+       "slug": "slovakia",
+       "name": "Словакия",
+       "name_gen_ru": "Словакии",
+       "iso": "SVK",
+       "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/4ac/df6/fe93f944d0c29912d0acef20d8e6d724f7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:2"
+     },
+     {
+      "type": "FT",
+      "value": "2:2"
+     }
+    ],
+    "slug": "28-12-2026-95-povazska-bystrica-martin",
+    "sport_slug": "ice-hockey",
+    "league_slug": "slovakia-1st-league",
+    "unique_tournament_name": "1 Лига",
+    "unique_tournament": {
+     "name": "1 Лига",
+     "short_name": "1 Лига",
+     "slug": "slovakia-1st-league",
+     "logo": "https://static.scores24.live/static/bk/froala/b1f/ff3/6c1f1a1ba790f19bdc1710e19025ca4eba.webp",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "slovakia",
+      "name": "Словакия",
+      "name_gen_ru": "Словакии",
+      "iso": "SVK",
+      "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+     }
+    },
+    "country": {
+     "slug": "slovakia",
+     "name": "Словакия",
+     "name_gen_ru": "Словакии",
+     "iso": "SVK",
+     "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
     }
    }
   }
@@ -305491,7 +306655,8 @@
   "ts_x7lm73t314n3r2w|6e9e03fbbea00b0f61033a838285fcd0": 1798061495,
   "ts_318q6nt65561mo9|d3e39fc2d3978be62970fead74fc52a6": 1798070111,
   "ts_n54ql0b3yyo8qvy|4964d6588a81b7f7a088517fef89df05": 1798298221,
-  "ts_y0or5jh82y10qwz|3dafbb634b2c6ed421c77c262f2f65ee": 1798367077
+  "ts_y0or5jh82y10qwz|3dafbb634b2c6ed421c77c262f2f65ee": 1798367077,
+  "ts_jw2r0ob3dy3yrz8|8ac2844e74a79778473fb937612bd114": 1798480115
  },
  "prev_odd": {
   "ts_23xmv1tpn749mg8|7b7fbc4060d11a2ddb1c0415e5b6eaf4": 1.64,
@@ -305610,18 +306775,19 @@
   "ts_x7lm73t314n3r2w|6e9e03fbbea00b0f61033a838285fcd0": 1.91,
   "ts_318q6nt65561mo9|d3e39fc2d3978be62970fead74fc52a6": 1.71,
   "ts_n54ql0b3yyo8qvy|4964d6588a81b7f7a088517fef89df05": 1.69,
-  "ts_y0or5jh82y10qwz|3dafbb634b2c6ed421c77c262f2f65ee": 1.92
+  "ts_y0or5jh82y10qwz|3dafbb634b2c6ed421c77c262f2f65ee": 1.92,
+  "ts_jw2r0ob3dy3yrz8|8ac2844e74a79778473fb937612bd114": 1.95
  },
  "stats": {
-  "alive": 16,
-  "dead": 3453,
+  "alive": 17,
+  "dead": 3464,
   "other": 101,
   "fulfilled": 59,
-  "late": 503,
-  "ghost": 164,
+  "late": 504,
+  "ghost": 166,
   "verify_ok": 0,
-  "verify_fail": 101,
-  "cycles": 449,
+  "verify_fail": 102,
+  "cycles": 450,
   "broken": 12,
   "tennis_dead": 0
  },
@@ -305916,6 +307082,10 @@
   },
   "ts_y0or5jh82y10qwz": {
    "ts": 1798367074,
+   "facts": null
+  },
+  "ts_jw2r0ob3dy3yrz8": {
+   "ts": 1798480113,
    "facts": null
   }
  }
