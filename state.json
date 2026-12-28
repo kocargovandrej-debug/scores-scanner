@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798468833
+  "last": 1798471583
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -303074,6 +303074,232 @@
      "set1": []
     }
    }
+  },
+  "ts_8yomovtgwleyq0j": {
+   "sport": "basketball",
+   "league": "Премьер-лига Саудовской Аравии",
+   "teams": "Мудхар - Фарук",
+   "first_seen": "2026-12-28T15:26:23Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T15:26:23Z",
+     "score": "23:19",
+     "sets": [
+      "23:19",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomovtgwleyq0j",
+    "match_date": "2026-12-28T15:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_3glrwytw1ggqdyj",
+      "slug": "mudhar-3",
+      "name": "Мудхар",
+      "short_name": "Mudhar",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/a670d0f417adb56ff0aa92c65b2d9a71.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_y0or5gte12wqwzv",
+      "slug": "farooq-9",
+      "name": "Фарук",
+      "short_name": "Фарук",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/53f53e320d43490385785c9e6dbc34ec.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "23:19",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "23:19"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "23:19"
+     }
+    ],
+    "slug": "26-12-2026-mudhar-farooq",
+    "sport_slug": "basketball",
+    "league_slug": "saudi-arabia-premier-league-74",
+    "unique_tournament_name": "Премьер-лига Саудовской Аравии",
+    "unique_tournament": {
+     "name": "Премьер-лига Саудовской Аравии",
+     "short_name": "Saudi Arabia SAPL",
+     "slug": "saudi-arabia-premier-league-74",
+     "logo": "https://static.scores24.live/static/bk/froala/bbb/38c/bc209b37056ae4ffc5752b8291ba5c8317.webp",
+     "isActual": false,
+     "country": {
+      "slug": "saudi-arabia",
+      "name": "Саудовская аравия",
+      "name_gen_ru": "Саудовской Аравии",
+      "iso": "SAU",
+      "logo": "https://static.scores24.live/upload/country/origin/4b9/8de/f2cb4fff739e3188aeba3716df33dd0861.png"
+     }
+    },
+    "country": {
+     "slug": "saudi-arabia",
+     "name": "Саудовская аравия",
+     "name_gen_ru": "Саудовской Аравии",
+     "iso": "SAU",
+     "logo": "https://static.scores24.live/upload/country/origin/4b9/8de/f2cb4fff739e3188aeba3716df33dd0861.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 1,
+       "teamB": 4
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 1,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ba_13659319": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Франтайск Щмидтмаир - Петер Мали",
+   "first_seen": "2026-12-28T15:26:23Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T15:26:23Z",
+     "score": "2:0",
+     "sets": [
+      "11:7",
+      "11:3",
+      "7:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13659319",
+    "match_date": "2026-12-28T15:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_695439",
+      "slug": "frantisek-schmidtmayer",
+      "name": "Франтайск Щмидтмаир",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1105785",
+      "slug": "petr-maly",
+      "name": "Петер Мали",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "11:3"
+     },
+     {
+      "type": "3",
+      "value": "7:6"
+     }
+    ],
+    "slug": "28-12-2026-frantisek-schmidtmayer-petr-maly",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -303253,12 +303479,12 @@
   "alive": 16,
   "dead": 3438,
   "other": 101,
-  "fulfilled": 57,
+  "fulfilled": 59,
   "late": 501,
-  "ghost": 158,
+  "ghost": 162,
   "verify_ok": 0,
   "verify_fail": 101,
-  "cycles": 446,
+  "cycles": 447,
   "broken": 12,
   "tennis_dead": 0
  },
