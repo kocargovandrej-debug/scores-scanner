@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798417187
+  "last": 1798421747
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -293359,6 +293359,695 @@
      "set1": []
     }
    }
+  },
+  "ts_k82reytjkgwoqep": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Дмитрий Пархоменко - Юрий Головатюк",
+   "first_seen": "2026-12-28T01:35:47Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T01:35:47Z",
+     "score": "0:1",
+     "sets": [
+      "9:11",
+      "4:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_k82reytjkgwoqep",
+    "match_date": "2026-12-28T01:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_l5erg0tzjn0q8k0",
+      "slug": "parhomenko-dmitro",
+      "name": "Дмитрий Пархоменко",
+      "short_name": "Пархоменко",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_y0or53tvd41mwzv",
+      "slug": "holovatiuk-yurii",
+      "name": "Юрий Головатюк",
+      "short_name": "Головатюк",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "4:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "28-12-2026-dmitro-parhomenko-yurii-holovatiuk",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_3glrwetg8n7grdy": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Мартин Сихра - Матей Нохейл",
+   "first_seen": "2026-12-28T01:35:47Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T01:35:47Z",
+     "score": "1:0",
+     "sets": [
+      "12:10",
+      "4:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwetg8n7grdy",
+    "match_date": "2026-12-28T01:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_8yomoptn213q0j6",
+      "slug": "sychra-martin",
+      "name": "Мартин Сихра",
+      "short_name": "Сихра",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_23xmvet33866qg8",
+      "slug": "nohejl-matej",
+      "name": "Матей Нохейл",
+      "short_name": "Nohejl, Matej",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:10"
+     },
+     {
+      "type": "2",
+      "value": "4:2"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "28-12-2026-martin-sychra-matej-nohejl",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13655579": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Павел Плакущий - Артем Чепурной",
+   "first_seen": "2026-12-28T01:35:47Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T01:35:47Z",
+     "score": "1:1",
+     "sets": [
+      "11:7",
+      "4:11",
+      "6:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13655579",
+    "match_date": "2026-12-28T01:25:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_734390",
+      "slug": "pavel-plakushchyi",
+      "name": "Павел Плакущий",
+      "short_name": "Плакущий",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_326425",
+      "slug": "artem-chepurnyi-2",
+      "name": "Артем Чепурной",
+      "short_name": "Чепурной",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "4:11"
+     },
+     {
+      "type": "3",
+      "value": "6:6"
+     }
+    ],
+    "slug": "28-12-2026-pavel-plakushchyi-artem-chepurnyi",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78166720": {
+   "sport": "tennis",
+   "league": "UTR PTT Melbourne Men 01",
+   "teams": "Кореи Гаал - Том Еванс",
+   "first_seen": "2026-12-28T01:35:47Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T01:35:47Z",
+     "score": "1:0",
+     "sets": [
+      "6:0",
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78166720",
+    "match_date": "2026-12-28T00:40:00.000000Z",
+    "teams": [
+     {
+      "id": "297506",
+      "slug": "gaal-corey",
+      "name": "Кореи Гаал",
+      "short_name": "Гаал",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "name_gen_ru": "Австралии",
+       "iso": "AUS",
+       "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/875/4a3/0e50ba1d81fdc6a996489ec42ad4089ea3.jpeg",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "299126",
+      "slug": "thomas-evans",
+      "name": "Том Еванс",
+      "short_name": "Еванс",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "name_gen_ru": "Австралии",
+       "iso": "AUS",
+       "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:0"
+     },
+     {
+      "type": "2",
+      "value": "0:1"
+     }
+    ],
+    "slug": "27-12-2026-gaal-corey-evans-tom",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-melbourne-men-01-",
+    "unique_tournament_name": "UTR PTT Melbourne Men 01",
+    "unique_tournament": {
+     "name": "UTR PTT Melbourne Men 01",
+     "short_name": "",
+     "slug": "utr-ptt-melbourne-men-01-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "A",
+     "away_score": "40"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_jw2r02t6z0jeqz8": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Детройт Пистонс - Портленд Трэйл Блэйзерс",
+   "first_seen": "2026-12-28T01:35:47Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T01:35:47Z",
+     "score": "68:44",
+     "sets": [
+      "34:14",
+      "31:26",
+      "3:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_jw2r02t6z0jeqz8",
+    "match_date": "2026-12-28T00:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3424",
+      "slug": "detroit-pistons",
+      "name": "Детройт Пистонс",
+      "short_name": "Детройт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/64e/192/85f0a15ae7f21caa1aeadeb942126db13a.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3414",
+      "slug": "portland-trail-blazers",
+      "name": "Портленд Трэйл Блэйзерс",
+      "short_name": "Портленд",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e35/469/eff51d7000f1dcfa13effb2791caa94b04.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "68:44",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "34:14"
+     },
+     {
+      "type": "2",
+      "value": "31:26"
+     },
+     {
+      "type": "3",
+      "value": "3:4"
+     },
+     {
+      "type": "FT",
+      "value": "68:44"
+     }
+    ],
+    "slug": "28-12-2026-detroit-pistons-portland-trail-blazers",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "09:44",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 12
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_4jwq2lbw28yyr0v": {
+   "sport": "ice-hockey",
+   "league": "НХЛ",
+   "teams": "Анахайм Дакс - Колорадо Эвеланш",
+   "first_seen": "2026-12-28T01:35:47Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T01:35:47Z",
+     "score": "1:0",
+     "sets": [
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq2lbw28yyr0v",
+    "match_date": "2026-12-28T01:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3675",
+      "slug": "anaheim-ducks",
+      "name": "Анахайм Дакс",
+      "short_name": "Анахайм",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ea7/85f/50e9ffc0c4eb49043c013940850cf97b39.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3682",
+      "slug": "colorado-avalanche",
+      "name": "Колорадо Эвеланш",
+      "short_name": "Колорадо",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e08/7f8/05ed7b176c75078e7bd4f7b87b9eb5bbc7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "27-12-2026-anaheim-ducks-colorado-avalanche",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-nhl",
+    "unique_tournament_name": "НХЛ",
+    "unique_tournament": {
+     "name": "НХЛ",
+     "short_name": "НХЛ",
+     "slug": "usa-nhl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/31f/e46/687aeaf91d3be4acbe7381d373f917e476.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "315",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 7,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 7,
+       "teamB": 10
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -293536,14 +294225,14 @@
  },
  "stats": {
   "alive": 16,
-  "dead": 3387,
+  "dead": 3390,
   "other": 101,
   "fulfilled": 56,
-  "late": 497,
+  "late": 498,
   "ghost": 153,
   "verify_ok": 0,
   "verify_fail": 101,
-  "cycles": 431,
+  "cycles": 432,
   "broken": 12,
   "tennis_dead": 0
  },
