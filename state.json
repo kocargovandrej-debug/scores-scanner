@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798482406
+  "last": 1798485673
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -307581,6 +307581,909 @@
      "set1": []
     }
    }
+  },
+  "ts_4wyrn1to3k24q86": {
+   "sport": "basketball",
+   "league": "Бундеслига 2",
+   "teams": "Артланд Драгонс - Кирххайм Найтс",
+   "first_seen": "2026-12-28T19:21:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T19:21:13Z",
+     "score": "48:43",
+     "sets": [
+      "28:20",
+      "20:23"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn1to3k24q86",
+    "match_date": "2026-12-28T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "5030",
+      "slug": "artland-dragons-3",
+      "name": "Артланд Драгонс",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/5a3/270/ee57a8814c0558376d85bafcce5eb01c3d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "80765",
+      "slug": "vfl-kirchheim-knights",
+      "name": "Кирххайм Найтс",
+      "short_name": "Кирххайм",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/eca/db8/4e8126879754389e2e47f125430b3f29d0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "48:43",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "28:20"
+     },
+     {
+      "type": "2",
+      "value": "20:23"
+     },
+     {
+      "type": "FT",
+      "value": "48:43"
+     }
+    ],
+    "slug": "28-12-2026-artland-dragons-vfl-kirchheim-knights",
+    "sport_slug": "basketball",
+    "league_slug": "germany-pro-a",
+    "unique_tournament_name": "Бундеслига 2",
+    "unique_tournament": {
+     "name": "Бундеслига 2",
+     "short_name": "Бундеслига 2",
+     "slug": "germany-pro-a",
+     "logo": "https://static.scores24.live/upload/tournament/origin/3ae/adf/af7fdae0f28306d37b948adf4c69e1316a.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "germany",
+      "name": "Германия",
+      "name_gen_ru": "Германии",
+      "iso": "DEU",
+      "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+     }
+    },
+    "country": {
+     "slug": "germany",
+     "name": "Германия",
+     "name_gen_ru": "Германии",
+     "iso": "DEU",
+     "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 11
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_ednm97tpnp25qyo": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Томаш Огроцки - Петер Хвойка",
+   "first_seen": "2026-12-28T19:21:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T19:21:13Z",
+     "score": "2:0",
+     "sets": [
+      "11:8",
+      "11:4",
+      "0:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm97tpnp25qyo",
+    "match_date": "2026-12-28T19:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_dj2ry4tznpor1zp",
+      "slug": "ogrocki-tomas",
+      "name": "Томаш Огроцки",
+      "short_name": "Огроцки",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_ednm97t3kggqyox",
+      "slug": "chvojka-peter",
+      "name": "Петер Хвойка",
+      "short_name": "Хвойка",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "11:4"
+     },
+     {
+      "type": "3",
+      "value": "0:3"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "28-12-2026-tomas-ogrocki-peter-chvojka-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_k82re8tw9o17rep": {
+   "sport": "basketball",
+   "league": "Чемпионат Ливана",
+   "teams": "Хабеб Батрун - Хоменетмен",
+   "first_seen": "2026-12-28T19:21:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T19:21:13Z",
+     "score": "42:39",
+     "sets": [
+      "25:9",
+      "17:30"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_k82re8tw9o17rep",
+    "match_date": "2026-12-28T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_x7lm73t00lor2wd",
+      "slug": "chabeb-batroun",
+      "name": "Хабеб Батрун",
+      "short_name": "Chabeb Batroun",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/f871fb07a4141aa09d70e605522c8193.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_y39mp4t399kmojx",
+      "slug": "homenetmen-3",
+      "name": "Хоменетмен",
+      "short_name": "Homenetmen",
+      "country": {
+       "slug": "lebanon",
+       "name": "Ливан",
+       "name_gen_ru": "Ливана",
+       "iso": "LBN",
+       "logo": "https://static.scores24.live/upload/country/origin/993/70b/6316c578fba3c9fb2a1cfdf0b53db50566.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/dd1740cf1c78441d9803ee0787d4aa38.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "42:39",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "25:9"
+     },
+     {
+      "type": "2",
+      "value": "17:30"
+     },
+     {
+      "type": "FT",
+      "value": "42:39"
+     }
+    ],
+    "slug": "28-12-2026-chabeb-batroun-homenetmen",
+    "sport_slug": "basketball",
+    "league_slug": "lebanon-federation-libanaise-de-basketball",
+    "unique_tournament_name": "Чемпионат Ливана",
+    "unique_tournament": {
+     "name": "Чемпионат Ливана",
+     "short_name": "Lebanon FLB",
+     "slug": "lebanon-federation-libanaise-de-basketball",
+     "logo": "https://static.scores24.live/static/bk/froala/83b/882/0f598b7ed3bb5022a7044d43b40939be48.png",
+     "isActual": false,
+     "country": {
+      "slug": "lebanon",
+      "name": "Ливан",
+      "name_gen_ru": "Ливана",
+      "iso": "LBN",
+      "logo": "https://static.scores24.live/upload/country/origin/993/70b/6316c578fba3c9fb2a1cfdf0b53db50566.png"
+     }
+    },
+    "country": {
+     "slug": "lebanon",
+     "name": "Ливан",
+     "name_gen_ru": "Ливана",
+     "iso": "LBN",
+     "logo": "https://static.scores24.live/upload/country/origin/993/70b/6316c578fba3c9fb2a1cfdf0b53db50566.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 5
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ba_13659429": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Карел Йироусек - Ладислав Тума",
+   "first_seen": "2026-12-28T19:21:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T19:21:13Z",
+     "score": "1:2",
+     "sets": [
+      "11:7",
+      "4:11",
+      "5:11",
+      "4:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13659429",
+    "match_date": "2026-12-28T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1107826",
+      "slug": "karel-jirousek",
+      "name": "Карел Йироусек",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_633095",
+      "slug": "ladislav-tuma",
+      "name": "Ладислав Тума",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "4:11"
+     },
+     {
+      "type": "3",
+      "value": "5:11"
+     },
+     {
+      "type": "4",
+      "value": "4:3"
+     }
+    ],
+    "slug": "28-12-2026-karel-jirousek-ladislav-tuma",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l5erg0t71j7vq8k": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Меличар, Жири - Ондржей Варечка",
+   "first_seen": "2026-12-28T19:21:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T19:21:13Z",
+     "score": "2:0",
+     "sets": [
+      "12:10",
+      "11:8",
+      "6:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5erg0t71j7vq8k",
+    "match_date": "2026-12-28T19:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_y39mppt21l8mojx",
+      "slug": "melichar-jiri",
+      "name": "Меличар, Жири",
+      "short_name": "Меличар, Жири",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_4jwq2ot4xd4er0v",
+      "slug": "varecka-ondrej",
+      "name": "Ондржей Варечка",
+      "short_name": "Varecka Ondrej",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:10"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     },
+     {
+      "type": "3",
+      "value": "6:9"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "28-12-2026-jiri-melichar-varecka-ondrej-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_n54ql0b3gv7lqvy": {
+   "sport": "ice-hockey",
+   "league": "Вторая Бундеслига",
+   "teams": "Эйспиратен Кримитшау - Фрайбург",
+   "first_seen": "2026-12-28T19:21:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T19:21:13Z",
+     "score": "2:3",
+     "sets": [
+      "2:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54ql0b3gv7lqvy",
+    "match_date": "2026-12-28T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "6276",
+      "slug": "eispiraten-crimmitschau-2",
+      "name": "Эйспиратен Кримитшау",
+      "short_name": "Кримитшау",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/05c/134/d77662b284998dbd999cadba333d09604c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "5433",
+      "slug": "ehc-freiburg",
+      "name": "Фрайбург",
+      "short_name": "Фрайбург",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/577/a20/facc4192607bab4737967ea34c61478698.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:3",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:3"
+     },
+     {
+      "type": "FT",
+      "value": "2:3"
+     }
+    ],
+    "slug": "28-12-2026-eispiraten-crimmitschau-freiburg",
+    "sport_slug": "ice-hockey",
+    "league_slug": "germany-del-2-",
+    "unique_tournament_name": "Вторая Бундеслига",
+    "unique_tournament": {
+     "name": "Вторая Бундеслига",
+     "short_name": "Немецкая хоккейная лига 2",
+     "slug": "germany-del-2-",
+     "logo": "https://static.scores24.live/upload/tournament/origin/ec2/158/a60db1a345b4af49b78628b615d781e3c6.png",
+     "level": 2,
+     "country": {
+      "slug": "germany",
+      "name": "Германия",
+      "iso": "DEU"
+     }
+    },
+    "country": {
+     "slug": "germany",
+     "name": "Германия",
+     "iso": "DEU"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 5,
+       "teamB": 11
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 5,
+       "teamB": 11
+      }
+     ]
+    }
+   }
+  },
+  "ba_13659328": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Назар Данилиук - Бохдан Кохут",
+   "first_seen": "2026-12-28T19:21:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T19:21:13Z",
+     "score": "2:1",
+     "sets": [
+      "11:4",
+      "11:8",
+      "9:11",
+      "7:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13659328",
+    "match_date": "2026-12-28T19:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_641657",
+      "slug": "nazar-danyliuk",
+      "name": "Назар Данилиук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_184225",
+      "slug": "bohdan-kohut-3",
+      "name": "Бохдан Кохут",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/042/bb3/4006136a77ab8e860b5077c9a61398ccdc.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:4"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     },
+     {
+      "type": "3",
+      "value": "9:11"
+     },
+     {
+      "type": "4",
+      "value": "7:5"
+     }
+    ],
+    "slug": "28-12-2026-nazar-danyliuk-bohdan-kohut-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78168284": {
+   "sport": "tennis",
+   "league": "UTR PTT Philadelphia Men+H 01",
+   "teams": "Benchetrit, Cadence - Simone, Alexander",
+   "first_seen": "2026-12-28T19:21:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T19:21:13Z",
+     "score": "1:0",
+     "sets": [
+      "6:4",
+      "2:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78168284",
+    "match_date": "2026-12-28T18:05:00.000000Z",
+    "teams": [
+     {
+      "id": "1299306",
+      "slug": "benchetrit-cadence",
+      "name": "Benchetrit, Cadence",
+      "country": {
+       "slug": "canada",
+       "name": "Канада",
+       "iso": "CAN"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1279545",
+      "slug": "simone-alexander",
+      "name": "Simone, Alexander",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "iso": "USA"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:4"
+     },
+     {
+      "type": "2",
+      "value": "2:1"
+     }
+    ],
+    "slug": "28-12-2026-benchetrit-cadence-simone-alexander",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-philadelphia-men-h-01-",
+    "unique_tournament_name": "UTR PTT Philadelphia Men+H 01",
+    "unique_tournament": {
+     "name": "UTR PTT Philadelphia Men+H 01",
+     "short_name": "",
+     "slug": "utr-ptt-philadelphia-men-h-01-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": [],
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -307762,14 +308665,14 @@
  },
  "stats": {
   "alive": 18,
-  "dead": 3465,
+  "dead": 3472,
   "other": 101,
   "fulfilled": 59,
-  "late": 504,
+  "late": 506,
   "ghost": 168,
   "verify_ok": 0,
   "verify_fail": 103,
-  "cycles": 451,
+  "cycles": 452,
   "broken": 12,
   "tennis_dead": 0
  },
