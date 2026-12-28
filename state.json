@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798424843
+  "last": 1798427759
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -294759,6 +294759,613 @@
      ]
     }
    }
+  },
+  "ts_6ypq3kt79nlzmd7": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Лос-Анджелес Лейкерс - Мемфис Гриззлис",
+   "first_seen": "2026-12-28T03:15:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T03:15:59Z",
+     "score": "49:57",
+     "sets": [
+      "25:30",
+      "24:27"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3kt79nlzmd7",
+    "match_date": "2026-12-28T02:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3427",
+      "slug": "los-angeles-lakers",
+      "name": "Лос-Анджелес Лейкерс",
+      "short_name": "Лейкерс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/295/e3d/efa11e3298a4ade83fc52ff08674b39933.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3415",
+      "slug": "memphis-grizzlies",
+      "name": "Мемфис Гриззлис",
+      "short_name": "Мемфис",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ad4/73b/806e75cc3fae34bf6e6cfad4d3354721b3.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "49:57",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "25:30"
+     },
+     {
+      "type": "2",
+      "value": "24:27"
+     },
+     {
+      "type": "FT",
+      "value": "49:57"
+     }
+    ],
+    "slug": "28-12-2026-los-angeles-lakers-memphis-grizzlies",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "12:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "ba_13655422": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Микола Полисинскии - Никита Фиялко",
+   "first_seen": "2026-12-28T03:15:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T03:15:59Z",
+     "score": "2:0",
+     "sets": [
+      "11:3",
+      "11:9",
+      "9:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13655422",
+    "match_date": "2026-12-28T03:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_364348",
+      "slug": "mykola-polysynskyi-3",
+      "name": "Микола Полисинскии",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "726673",
+      "slug": "mykyta-fiialko",
+      "name": "Никита Фиялко",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:3"
+     },
+     {
+      "type": "2",
+      "value": "11:9"
+     },
+     {
+      "type": "3",
+      "value": "9:9"
+     }
+    ],
+    "slug": "28-12-2026-mykola-polysynskyi-mykyta-fomin",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l7oqd0t9pgdlm51": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Томас Яната - Якуб Градецкий",
+   "first_seen": "2026-12-28T03:15:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T03:15:59Z",
+     "score": "2:1",
+     "sets": [
+      "12:10",
+      "9:11",
+      "12:10",
+      "3:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l7oqd0t9pgdlm51",
+    "match_date": "2026-12-28T03:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_8yomoptd08wq0j6",
+      "slug": "janata-tomas",
+      "name": "Томас Яната",
+      "short_name": "Яната",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_n54qlgtyww8rvy9",
+      "slug": "jakub-hradecky-3",
+      "name": "Якуб Градецкий",
+      "short_name": "Градецкий",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:10"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "12:10"
+     },
+     {
+      "type": "4",
+      "value": "3:4"
+     },
+     {
+      "type": "FT",
+      "value": "2:1"
+     }
+    ],
+    "slug": "28-12-2026-tomas-janata-jakub-hradecky",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_8yomovtgp40kq0j": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Лос-Анджелес Клипперс - Филадельфия Севенти Сиксерс",
+   "first_seen": "2026-12-28T03:15:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T03:15:59Z",
+     "score": "58:61",
+     "sets": [
+      "30:34",
+      "28:27"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomovtgp40kq0j",
+    "match_date": "2026-12-28T02:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3425",
+      "slug": "los-angeles-clippers",
+      "name": "Лос-Анджелес Клипперс",
+      "short_name": "Клипперс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/47c/29f/7e1fcce21bf182dbb0ae7a0c399be471df.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3420",
+      "slug": "philadelphia-76ers",
+      "name": "Филадельфия Севенти Сиксерс",
+      "short_name": "Филадельфия",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f8c/45f/1760180f3827bb2eb28350dfa2c5b6a4a0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "58:61",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "30:34"
+     },
+     {
+      "type": "2",
+      "value": "28:27"
+     },
+     {
+      "type": "FT",
+      "value": "58:61"
+     }
+    ],
+    "slug": "28-12-2026-los-angeles-clippers-philadelphia-76ers",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "12:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 6
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_2y8m4ptwopz3ml0": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Голден Стэйт Уорриорз - Миннесота Тимбервулвз",
+   "first_seen": "2026-12-28T03:15:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T03:15:59Z",
+     "score": "73:71",
+     "sets": [
+      "33:16",
+      "22:32",
+      "18:23"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m4ptwopz3ml0",
+    "match_date": "2026-12-28T01:30:00.000000Z",
+    "teams": [
+     {
+      "id": "3428",
+      "slug": "golden-state-warriors",
+      "name": "Голден Стэйт Уорриорз",
+      "short_name": "Голден Стэйт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/202/75b/84d1cc2e5f28e50a66e57dfe2650f553c7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3426",
+      "slug": "minnesota-timberwolves",
+      "name": "Миннесота Тимбервулвз",
+      "short_name": "Миннесота",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/5cf/c05/4bf63d8e8978752085a67e518494de09f5.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "73:71",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "33:16"
+     },
+     {
+      "type": "2",
+      "value": "22:32"
+     },
+     {
+      "type": "3",
+      "value": "18:23"
+     },
+     {
+      "type": "FT",
+      "value": "73:71"
+     }
+    ],
+    "slug": "28-12-2026-golden-state-warriors-minnesota-timberwolves",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "02:20",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 13
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 2,
+       "teamB": 7
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -294936,14 +295543,14 @@
  },
  "stats": {
   "alive": 16,
-  "dead": 3392,
+  "dead": 3402,
   "other": 101,
   "fulfilled": 56,
   "late": 499,
   "ghost": 153,
   "verify_ok": 0,
   "verify_fail": 101,
-  "cycles": 433,
+  "cycles": 434,
   "broken": 12,
   "tennis_dead": 0
  },
