@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798494632
+  "last": 1798496771
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -311567,109 +311567,6 @@
     }
    }
   },
-  "ba_13659566": {
-   "sport": "table-tennis",
-   "league": "Сетка Кап",
-   "teams": "Виталий Крохмаль - Ярослав Ворсуляк",
-   "first_seen": "2026-12-28T21:50:32Z",
-   "snapshots": [
-    {
-     "ts": "2026-12-28T21:50:32Z",
-     "score": "0:1",
-     "sets": [
-      "8:11",
-      "3:0"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ba_13659566",
-    "match_date": "2026-12-28T21:45:00.000000Z",
-    "teams": [
-     {
-      "id": "ba_1278109",
-      "slug": "vitalii-krokhmal",
-      "name": "Виталий Крохмаль",
-      "short_name": "Крохмаль",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "691165",
-      "slug": "yaroslav-vorsulyak",
-      "name": "Ярослав Ворсуляк",
-      "short_name": "Ворсуляк",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "0:1",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "8:11"
-     },
-     {
-      "type": "2",
-      "value": "3:0"
-     }
-    ],
-    "slug": "28-12-2026-vitalii-krokhmal-yaroslav-vorsuliak",
-    "sport_slug": "table-tennis",
-    "league_slug": "setka-cup-0",
-    "unique_tournament_name": "Сетка Кап",
-    "unique_tournament": {
-     "name": "Сетка Кап",
-     "short_name": "",
-     "slug": "setka-cup-0",
-     "sport_slug": "table-tennis",
-     "country": {
-      "slug": "ukraine",
-      "name": "Украина",
-      "iso": "UKR"
-     }
-    },
-    "country": {
-     "slug": "ukraine",
-     "name": "Украина",
-     "iso": "UKR",
-     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-    },
-    "status": {
-     "code": 9,
-     "name": "2-ой сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
-     "set1": []
-    }
-   }
-  },
   "ts_23xmv1t8ok9ymg8": {
    "sport": "basketball",
    "league": "NCAA Женщины, Регулярный Сезон",
@@ -311682,6 +311579,16 @@
      "sets": [
       "4:16",
       "20:17"
+     ],
+     "live": true
+    },
+    {
+     "ts": "2026-12-28T22:26:11Z",
+     "score": "32:54",
+     "sets": [
+      "4:16",
+      "20:17",
+      "8:21"
      ],
      "live": true
     }
@@ -311724,7 +311631,7 @@
       "gender": "F"
      }
     ],
-    "result_score": "24:33",
+    "result_score": "32:54",
     "result_scores": [
      {
       "type": "1",
@@ -311735,8 +311642,12 @@
       "value": "20:17"
      },
      {
+      "type": "3",
+      "value": "8:21"
+     },
+     {
       "type": "FT",
-      "value": "24:33"
+      "value": "32:54"
      }
     ],
     "slug": "28-12-2026-jackson-st-women-mississippi-st-women",
@@ -311763,12 +311674,12 @@
      "iso": "USA"
     },
     "status": {
-     "code": 30,
-     "name": "Перерыв"
+     "code": 15,
+     "name": "3-я четверть"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "600",
+    "minute": "03:16",
     "has_trends": true,
     "has_prediction": false,
     "expected_prediction": false,
@@ -311967,7 +311878,7 @@
   "ghost": 168,
   "verify_ok": 0,
   "verify_fail": 103,
-  "cycles": 456,
+  "cycles": 457,
   "broken": 12,
   "tennis_dead": 0
  },
