@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798485673
+  "last": 1798488036
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -308484,6 +308484,1050 @@
      "set1": []
     }
    }
+  },
+  "ts_1l4rjztj73wom7v": {
+   "sport": "basketball",
+   "league": "Премьер-лига",
+   "teams": "КР Рейкьявик - Валюр Рейкьявик",
+   "first_seen": "2026-12-28T20:00:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T20:00:36Z",
+     "score": "41:36",
+     "sets": [
+      "16:10",
+      "25:26"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_1l4rjztj73wom7v",
+    "match_date": "2026-12-28T19:15:00.000000Z",
+    "teams": [
+     {
+      "id": "289469",
+      "slug": "kr-reykjavik",
+      "name": "КР Рейкьявик",
+      "short_name": "КР Рейкьявик",
+      "country": {
+       "slug": "iceland",
+       "name": "Исландия",
+       "name_gen_ru": "Исландии",
+       "iso": "ISL",
+       "logo": "https://static.scores24.live/upload/country/origin/66f/2d6/762219d9fc915e2077ea0a59a0fd6099d5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9b6/e4b/c5d9d6497280b2fbec730a9f5c2a2897e5.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "382658",
+      "slug": "valur-reykjavik-7",
+      "name": "Валюр Рейкьявик",
+      "short_name": "Рейкьявик",
+      "country": {
+       "slug": "iceland",
+       "name": "Исландия",
+       "name_gen_ru": "Исландии",
+       "iso": "ISL",
+       "logo": "https://static.scores24.live/upload/country/origin/66f/2d6/762219d9fc915e2077ea0a59a0fd6099d5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/d85/eaa/36ef0ba66eec6ec5a7487213d5f1cc8eda.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "41:36",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "16:10"
+     },
+     {
+      "type": "2",
+      "value": "25:26"
+     },
+     {
+      "type": "FT",
+      "value": "41:36"
+     }
+    ],
+    "slug": "28-12-2026-kr-reykjavik-valur-reykjavik",
+    "sport_slug": "basketball",
+    "league_slug": "iceland-urvalsdeild",
+    "unique_tournament_name": "Премьер-лига",
+    "unique_tournament": {
+     "name": "Премьер-лига",
+     "short_name": "Премьер-лига",
+     "slug": "iceland-urvalsdeild",
+     "logo": "https://static.scores24.live/upload/tournament/origin/689/edd/28f70517b10bf0bb5cd98b0ee7220adefe.png",
+     "isActual": false,
+     "country": {
+      "slug": "iceland",
+      "name": "Исландия",
+      "name_gen_ru": "Исландии",
+      "iso": "ISL",
+      "logo": "https://static.scores24.live/upload/country/origin/66f/2d6/762219d9fc915e2077ea0a59a0fd6099d5.png"
+     }
+    },
+    "country": {
+     "slug": "iceland",
+     "name": "Исландия",
+     "name_gen_ru": "Исландии",
+     "iso": "ISL",
+     "logo": "https://static.scores24.live/upload/country/origin/66f/2d6/762219d9fc915e2077ea0a59a0fd6099d5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 3,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_y39mpptel8w8moj": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Томас Воришек - Филип Стрежц",
+   "first_seen": "2026-12-28T20:00:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T20:00:36Z",
+     "score": "1:0",
+     "sets": [
+      "11:2",
+      "1:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mpptel8w8moj",
+    "match_date": "2026-12-28T19:55:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_n54qlgt7zogrvy9",
+      "slug": "tomas-vorisek-5",
+      "name": "Томас Воришек",
+      "short_name": "Воришек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_6ypq3jty1jgrd7o",
+      "slug": "strejc-filip",
+      "name": "Филип Стрежц",
+      "short_name": "Стрежц",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:2"
+     },
+     {
+      "type": "2",
+      "value": "1:2"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "28-12-2026-tomas-vorisek-strejc-filip",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_8yomovtgpj04q0j": {
+   "sport": "basketball",
+   "league": "Премьер Лига",
+   "teams": "Дубрава Загреб - Цедевита",
+   "first_seen": "2026-12-28T20:00:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T20:00:36Z",
+     "score": "40:47",
+     "sets": [
+      "26:22",
+      "14:25"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomovtgpj04q0j",
+    "match_date": "2026-12-28T19:15:00.000000Z",
+    "teams": [
+     {
+      "id": "25751",
+      "slug": "kk-dubrava-zagreb",
+      "name": "Дубрава Загреб",
+      "country": {
+       "slug": "croatia",
+       "name": "Хорватия",
+       "name_gen_ru": "Хорватии",
+       "iso": "HRV",
+       "logo": "https://static.scores24.live/upload/country/origin/b56/df6/03afaaae501f775f7612707e97a602dc12.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c80/ad8/b561f7253f4f7fb286be3f03f55286a27a.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "662593",
+      "slug": "kk-cedevita-zagreb-junior",
+      "name": "Цедевита",
+      "country": {
+       "slug": "croatia",
+       "name": "Хорватия",
+       "name_gen_ru": "Хорватии",
+       "iso": "HRV",
+       "logo": "https://static.scores24.live/upload/country/origin/b56/df6/03afaaae501f775f7612707e97a602dc12.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/065/0ea/b0a1aae40c4e0edb9a6bbf30c4ecec7b92.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "40:47",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "26:22"
+     },
+     {
+      "type": "2",
+      "value": "14:25"
+     },
+     {
+      "type": "FT",
+      "value": "40:47"
+     }
+    ],
+    "slug": "27-12-2026-furnir-dubrava-cedevita-zagreb-junior",
+    "sport_slug": "basketball",
+    "league_slug": "croatia-a1-liga",
+    "unique_tournament_name": "Премьер Лига",
+    "unique_tournament": {
+     "name": "Премьер Лига",
+     "short_name": "ЛА1",
+     "slug": "croatia-a1-liga",
+     "logo": "https://static.scores24.live/upload/tournament/origin/9a9/e62/92be0ef148d9ee1197737bf9b03460822c.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "croatia",
+      "name": "Хорватия",
+      "iso": "HRV"
+     }
+    },
+    "country": {
+     "slug": "croatia",
+     "name": "Хорватия",
+     "iso": "HRV"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_vjxm87b0dy9kr6o": {
+   "sport": "ice-hockey",
+   "league": "Вторая Бундеслига",
+   "teams": "Ревенсбург - \tРегенсбург",
+   "first_seen": "2026-12-28T20:00:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T20:00:36Z",
+     "score": "1:3",
+     "sets": [
+      "0:3",
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm87b0dy9kr6o",
+    "match_date": "2026-12-28T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "6278",
+      "slug": "ravensburg-towerstars-2",
+      "name": "Ревенсбург",
+      "short_name": "Ревенсбург",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/0f6/128/bd34cec7d4a8cadf7191bb0c58dd2ee0bb.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "5427",
+      "slug": "eisbaren-regensburg-1",
+      "name": "\tРегенсбург",
+      "short_name": "Регенсбург",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/00a/85e/845a36ce2a65d745d57c600ce974eb4d99.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:3",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:3"
+     },
+     {
+      "type": "2",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:3"
+     }
+    ],
+    "slug": "28-12-2026-ravensburg-towerstars-eisbaren-regensburg",
+    "sport_slug": "ice-hockey",
+    "league_slug": "germany-del-2-",
+    "unique_tournament_name": "Вторая Бундеслига",
+    "unique_tournament": {
+     "name": "Вторая Бундеслига",
+     "short_name": "Немецкая хоккейная лига 2",
+     "slug": "germany-del-2-",
+     "logo": "https://static.scores24.live/upload/tournament/origin/ec2/158/a60db1a345b4af49b78628b615d781e3c6.png",
+     "level": 2,
+     "country": {
+      "slug": "germany",
+      "name": "Германия",
+      "iso": "DEU"
+     }
+    },
+    "country": {
+     "slug": "germany",
+     "name": "Германия",
+     "iso": "DEU"
+    },
+    "status": {
+     "code": 2,
+     "name": "2-ой период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "1020",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 6,
+       "teamB": 6
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 6,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "ts_zp5rz4tdke45q82": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Доминик Пашек - Адам Крал",
+   "first_seen": "2026-12-28T20:00:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T20:00:36Z",
+     "score": "1:1",
+     "sets": [
+      "1:11",
+      "11:6",
+      "1:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_zp5rz4tdke45q82",
+    "match_date": "2026-12-28T19:50:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_23xmvetl7o9qg8n",
+      "slug": "dominik-pasek-5",
+      "name": "Доминик Пашек",
+      "short_name": "Пашек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_1l4rj0t8lp8q7vx",
+      "slug": "kral-adam-1",
+      "name": "Адам Крал",
+      "short_name": "Крал",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:11"
+     },
+     {
+      "type": "2",
+      "value": "11:6"
+     },
+     {
+      "type": "3",
+      "value": "1:2"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "28-12-2026-dominik-pasek-adam-kral",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_3glrwdbgo678qdy": {
+   "sport": "ice-hockey",
+   "league": "Лига Магнус",
+   "teams": "Гренобль - Сержи Понтуаз",
+   "first_seen": "2026-12-28T20:00:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T20:00:36Z",
+     "score": "4:0",
+     "sets": [
+      "4:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwdbgo678qdy",
+    "match_date": "2026-12-28T19:15:00.000000Z",
+    "teams": [
+     {
+      "id": "26311",
+      "slug": "grenoble-bruleurs-de-loups",
+      "name": "Гренобль",
+      "short_name": "Гренобль",
+      "country": {
+       "slug": "france",
+       "name": "Франция",
+       "name_gen_ru": "Франции",
+       "iso": "FRA",
+       "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/203/aa3/3e9ff6725b91f51623b3ceba73bc435a6d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "401023",
+      "slug": "cergy-pontoise-5",
+      "name": "Сержи Понтуаз",
+      "short_name": "Сержи",
+      "country": {
+       "slug": "france",
+       "name": "Франция",
+       "name_gen_ru": "Франции",
+       "iso": "FRA",
+       "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/d64/963/d06995d6bdbf158aa8bdcaf641308c56b6.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "4:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "4:0"
+     },
+     {
+      "type": "FT",
+      "value": "4:0"
+     }
+    ],
+    "slug": "28-12-2026-grenoble-bruleurs-de-loups-cergy-pontoise",
+    "sport_slug": "ice-hockey",
+    "league_slug": "france-ligue-magnus",
+    "unique_tournament_name": "Лига Магнус",
+    "unique_tournament": {
+     "name": "Лига Магнус",
+     "short_name": "Лига Магнус",
+     "slug": "france-ligue-magnus",
+     "logo": "https://static.scores24.live/static/bk/froala/f41/da5/1031588821c9dc346d6f8e768b2dfee3e5.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "france",
+      "name": "Франция",
+      "iso": "FRA"
+     }
+    },
+    "country": {
+     "slug": "france",
+     "name": "Франция",
+     "iso": "FRA"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 13,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 13,
+       "teamB": 9
+      }
+     ]
+    }
+   }
+  },
+  "ts_1l4rj1bde59zr7v": {
+   "sport": "ice-hockey",
+   "league": "Лига Магнус",
+   "teams": "Боксерс Бордо - Англет Хормади Элит",
+   "first_seen": "2026-12-28T20:00:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T20:00:36Z",
+     "score": "0:2",
+     "sets": [
+      "0:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_1l4rj1bde59zr7v",
+    "match_date": "2026-12-28T19:15:00.000000Z",
+    "teams": [
+     {
+      "id": "127848",
+      "slug": "bordeaux-ghc",
+      "name": "Боксерс Бордо",
+      "short_name": "Бордо",
+      "country": {
+       "slug": "france",
+       "name": "Франция",
+       "name_gen_ru": "Франции",
+       "iso": "FRA",
+       "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e4d/6ef/d96df56acaa5334de95bbf7476a4fe530b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "127830",
+      "slug": "anglet-hormadi-elite",
+      "name": "Англет Хормади Элит",
+      "short_name": "Англет Хормади",
+      "country": {
+       "slug": "france",
+       "name": "Франция",
+       "name_gen_ru": "Франции",
+       "iso": "FRA",
+       "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6dd/d03/96892bbb5676f14adfacafcbba9b0813c9.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:2"
+     },
+     {
+      "type": "FT",
+      "value": "0:2"
+     }
+    ],
+    "slug": "28-12-2026-bordeaux-ghc-anglet-hormadi-elite",
+    "sport_slug": "ice-hockey",
+    "league_slug": "france-ligue-magnus",
+    "unique_tournament_name": "Лига Магнус",
+    "unique_tournament": {
+     "name": "Лига Магнус",
+     "short_name": "Лига Магнус",
+     "slug": "france-ligue-magnus",
+     "logo": "https://static.scores24.live/static/bk/froala/f41/da5/1031588821c9dc346d6f8e768b2dfee3e5.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "france",
+      "name": "Франция",
+      "iso": "FRA"
+     }
+    },
+    "country": {
+     "slug": "france",
+     "name": "Франция",
+     "iso": "FRA"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 11,
+       "teamB": 12
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 11,
+       "teamB": 12
+      }
+     ]
+    }
+   }
+  },
+  "ts_y0or53twpwnjmwz": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Якуб Травничек - Михал Рашка",
+   "first_seen": "2026-12-28T20:00:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T20:00:36Z",
+     "score": "1:2",
+     "sets": [
+      "12:10",
+      "7:11",
+      "10:12"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or53twpwnjmwz",
+    "match_date": "2026-12-28T19:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_k82reytvoo27qep",
+      "slug": "jakub-travnicek",
+      "name": "Якуб Травничек",
+      "short_name": "J.Travnicek",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_dj2ry4to855r1zp",
+      "slug": "raska-michal",
+      "name": "Михал Рашка",
+      "short_name": "Рашка",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:10"
+     },
+     {
+      "type": "2",
+      "value": "7:11"
+     },
+     {
+      "type": "3",
+      "value": "10:12"
+     },
+     {
+      "type": "FT",
+      "value": "1:2"
+     }
+    ],
+    "slug": "28-12-2026-jakub-travnicek-michal-raska",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 333,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13659830": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Зденек Седиви - Томас Лиска",
+   "first_seen": "2026-12-28T20:00:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T20:00:36Z",
+     "score": "1:1",
+     "sets": [
+      "3:11",
+      "12:10",
+      "10:12"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13659830",
+    "match_date": "2026-12-28T19:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_257658",
+      "slug": "zdenek-sedivy",
+      "name": "Зденек Седиви",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_678323",
+      "slug": "tomas-liska-4",
+      "name": "Томас Лиска",
+      "short_name": "Лиска",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "3:11"
+     },
+     {
+      "type": "2",
+      "value": "12:10"
+     },
+     {
+      "type": "3",
+      "value": "10:12"
+     }
+    ],
+    "slug": "28-12-2026-zdenek-sedivy-tomas-liska",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -308665,14 +309709,14 @@
  },
  "stats": {
   "alive": 18,
-  "dead": 3472,
+  "dead": 3493,
   "other": 101,
   "fulfilled": 59,
   "late": 506,
   "ghost": 168,
   "verify_ok": 0,
   "verify_fail": 103,
-  "cycles": 452,
+  "cycles": 453,
   "broken": 12,
   "tennis_dead": 0
  },
