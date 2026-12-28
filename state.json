@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798456800
+  "last": 1798459409
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -299884,6 +299884,245 @@
      "set1": []
     }
    }
+  },
+  "ts_y0or5gtz246dqwz": {
+   "sport": "basketball",
+   "league": "КБА",
+   "teams": "Пекин Роял Файтерс - Гуандун Тайгерс",
+   "first_seen": "2026-12-28T12:03:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T12:03:29Z",
+     "score": "37:22",
+     "sets": [
+      "29:22",
+      "8:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or5gtz246dqwz",
+    "match_date": "2026-12-28T11:35:00.000000Z",
+    "teams": [
+     {
+      "id": "181738",
+      "slug": "beijing-konggu-1",
+      "name": "Пекин Роял Файтерс",
+      "short_name": "Пекин",
+      "country": {
+       "slug": "china",
+       "name": "Китай",
+       "name_gen_ru": "Китая",
+       "iso": "CHN",
+       "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9c2/b74/4062ac34af8801dcf527300c4936e01048.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "130098",
+      "slug": "guandong-southern-tigers",
+      "name": "Гуандун Тайгерс",
+      "short_name": "Гуандун ",
+      "country": {
+       "slug": "china",
+       "name": "Китай",
+       "name_gen_ru": "Китая",
+       "iso": "CHN",
+       "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/bf0/259/da404bf586c9856912a44e6d5483ea5eb0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "37:22",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "29:22"
+     },
+     {
+      "type": "2",
+      "value": "8:0"
+     },
+     {
+      "type": "FT",
+      "value": "37:22"
+     }
+    ],
+    "slug": "28-12-2026-beijing-royal-fighters-guandong-tigers",
+    "sport_slug": "basketball",
+    "league_slug": "china-cba",
+    "unique_tournament_name": "КБА",
+    "unique_tournament": {
+     "name": "КБА",
+     "short_name": "КБА",
+     "slug": "china-cba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/f14/d90/4a1ce24085a25d1188a0b66ccdfda94803.png",
+     "isActual": false,
+     "country": {
+      "slug": "china",
+      "name": "Китай",
+      "name_gen_ru": "Китая",
+      "iso": "CHN",
+      "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+     }
+    },
+    "country": {
+     "slug": "china",
+     "name": "Китай",
+     "name_gen_ru": "Китая",
+     "iso": "CHN",
+     "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "07:45",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 3,
+       "teamB": 3
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 2,
+       "teamB": 2
+      }
+     ]
+    }
+   }
+  },
+  "ts_l5erg0t717plq8k": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Йозеф Винтр - Лукаш Йирка",
+   "first_seen": "2026-12-28T12:03:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-28T12:03:29Z",
+     "score": "0:3",
+     "sets": [
+      "8:11",
+      "10:12",
+      "5:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5erg0t717plq8k",
+    "match_date": "2026-12-28T11:50:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_pxwrxetg9v2kqyk",
+      "slug": "vintr-josef",
+      "name": "Йозеф Винтр",
+      "short_name": "Винтр",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "895421",
+      "slug": "lukas-jirka",
+      "name": "Лукаш Йирка",
+      "short_name": "Йирка",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:3",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "10:12"
+     },
+     {
+      "type": "3",
+      "value": "5:11"
+     },
+     {
+      "type": "FT",
+      "value": "0:3"
+     }
+    ],
+    "slug": "28-12-2026-josef-vintr-lukas-jirka",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -300068,7 +300307,7 @@
   "ghost": 153,
   "verify_ok": 0,
   "verify_fail": 101,
-  "cycles": 442,
+  "cycles": 443,
   "broken": 12,
   "tennis_dead": 0
  },
