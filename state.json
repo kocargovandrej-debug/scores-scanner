@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798575420
+  "last": 1798577876
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -327197,6 +327197,591 @@
      "set1": []
     }
    }
+  },
+  "ts_4wyrn0t53ne1m86": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Марек Кулишек - Михал Брожек",
+   "first_seen": "2026-12-29T20:57:56Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T20:57:56Z",
+     "score": "2:0",
+     "sets": [
+      "11:7",
+      "11:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn0t53ne1m86",
+    "match_date": "2026-12-29T20:50:00.000000Z",
+    "teams": [
+     {
+      "id": "738553",
+      "slug": "marek-kulisek",
+      "name": "Марек Кулишек",
+      "short_name": "Кулишек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_dn1m1vtg5wlmoep",
+      "slug": "brozek-michal",
+      "name": "Михал Брожек",
+      "short_name": "Брожек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "11:3"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "29-12-2026-marek-kulisek-michal-brozek",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4jwq25tz24odq0v": {
+   "sport": "basketball",
+   "league": "Евролига",
+   "teams": "Реал Мадрид - Дубай",
+   "first_seen": "2026-12-29T20:57:56Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T20:57:56Z",
+     "score": "33:53",
+     "sets": [
+      "22:34",
+      "11:19"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq25tz24odq0v",
+    "match_date": "2026-12-29T20:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3540",
+      "slug": "real-madrid-bc",
+      "name": "Реал Мадрид",
+      "short_name": "Реал",
+      "country": {
+       "slug": "spain",
+       "name": "Испания",
+       "name_gen_ru": "Испании",
+       "iso": "ESP",
+       "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/bb4/383/f9b83a001e4d1e492bf0e650488c66a917.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1149035",
+      "slug": "bc-dubai",
+      "name": "Дубай",
+      "short_name": "Дубай",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/423/e9b/c1c1291a22f79dc1a3ee64b480bcf43d8b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "33:53",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "22:34"
+     },
+     {
+      "type": "2",
+      "value": "11:19"
+     },
+     {
+      "type": "FT",
+      "value": "33:53"
+     }
+    ],
+    "slug": "29-12-2026-real-madrid-bc-dubai",
+    "sport_slug": "basketball",
+    "league_slug": "international-euroleague",
+    "unique_tournament_name": "Евролига",
+    "unique_tournament": {
+     "name": "Евролига",
+     "short_name": "Евролига",
+     "slug": "international-euroleague",
+     "logo": "https://static.scores24.live/upload/tournament/origin/785/d99/4f93144322a66d11d9e15e195f975c82f6.png",
+     "isActual": true,
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 2
+      }
+     ]
+    }
+   }
+  },
+  "ts_4wyrn0t53n81m86": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Михал Мацурак - Lasota, Laurent",
+   "first_seen": "2026-12-29T20:57:56Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T20:57:56Z",
+     "score": "2:0",
+     "sets": [
+      "11:7",
+      "11:4",
+      "9:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn0t53n81m86",
+    "match_date": "2026-12-29T20:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_684704",
+      "slug": "michal-macurak",
+      "name": "Михал Мацурак",
+      "short_name": "Мацурак",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_965mk0t7e8w0q1g",
+      "slug": "lasota-laurent-1",
+      "name": "Lasota, Laurent",
+      "short_name": "Lasota, Laurent",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "11:4"
+     },
+     {
+      "type": "3",
+      "value": "9:7"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "29-12-2026-michal-macurak-laurent-lasota",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_965mk8ty4eylm1g": {
+   "sport": "basketball",
+   "league": "NCAA Женщины, Регулярный Сезон",
+   "teams": "УСК (Ж) - Висконсин Бэджерс (Ж)",
+   "first_seen": "2026-12-29T20:57:56Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T20:57:56Z",
+     "score": "38:23",
+     "sets": [
+      "16:15",
+      "22:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mk8ty4eylm1g",
+    "match_date": "2026-12-29T20:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_l5ergyto4p1r8k0",
+      "slug": "usc-women-26",
+      "name": "УСК (Ж)",
+      "short_name": "УСК (Ж)",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/ebc9403d864786f2b469fd9683f0b8a8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "347494",
+      "slug": "wisconsin-badgers-9261",
+      "name": "Висконсин Бэджерс (Ж)",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f5d/4db/ec9ff96116785ff6950afb045bcdf08c50.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "38:23",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "16:15"
+     },
+     {
+      "type": "2",
+      "value": "22:8"
+     },
+     {
+      "type": "FT",
+      "value": "38:23"
+     }
+    ],
+    "slug": "29-12-2026-usc-women-wisconsin-women",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-women-1",
+    "unique_tournament_name": "NCAA Женщины, Регулярный Сезон",
+    "unique_tournament": {
+     "name": "NCAA Женщины, Регулярный Сезон",
+     "short_name": "NCAA Женщины, Регулярный Сезон",
+     "slug": "ncaa-women-1",
+     "logo": "https://static.scores24.live/upload/tournament/origin/28b/039/784c42dfa89e5361d154a26bf092c7f337.png",
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4jwq25tz2418q0v": {
+   "sport": "basketball",
+   "league": "Евролига",
+   "teams": "Партизан - Жальгирис",
+   "first_seen": "2026-12-29T20:57:56Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T20:57:56Z",
+     "score": "50:32",
+     "sets": [
+      "27:17",
+      "23:13",
+      "0:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq25tz2418q0v",
+    "match_date": "2026-12-29T19:45:00.000000Z",
+    "teams": [
+     {
+      "id": "6637",
+      "slug": "kk-partizan-beograd-nis",
+      "name": "Партизан",
+      "short_name": "Партизан",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/4e4/ad8/970df5e91202aafee60b589134dbc5a7bd.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "6662",
+      "slug": "bc-zalgiris-kaunas",
+      "name": "Жальгирис",
+      "short_name": "Жальгирис",
+      "country": {
+       "slug": "lithuania",
+       "name": "Литва",
+       "name_gen_ru": "Литвы",
+       "iso": "LTU",
+       "logo": "https://static.scores24.live/upload/country/origin/1a6/f5e/c77995e712dad43b90e1be593641e9eb47.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9cc/f01/d5fac9fe753b41aeeef75944082f8967c0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "50:32",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "27:17"
+     },
+     {
+      "type": "2",
+      "value": "23:13"
+     },
+     {
+      "type": "3",
+      "value": "0:2"
+     },
+     {
+      "type": "FT",
+      "value": "50:32"
+     }
+    ],
+    "slug": "29-12-2026-partizan-belgrade-zalgiris-kaunas",
+    "sport_slug": "basketball",
+    "league_slug": "international-euroleague",
+    "unique_tournament_name": "Евролига",
+    "unique_tournament": {
+     "name": "Евролига",
+     "short_name": "Евролига",
+     "slug": "international-euroleague",
+     "logo": "https://static.scores24.live/upload/tournament/origin/785/d99/4f93144322a66d11d9e15e195f975c82f6.png",
+     "isActual": true,
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "09:14",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 3
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -327378,14 +327963,14 @@
  },
  "stats": {
   "alive": 18,
-  "dead": 3657,
+  "dead": 3666,
   "other": 101,
-  "fulfilled": 62,
-  "late": 536,
-  "ghost": 176,
+  "fulfilled": 63,
+  "late": 544,
+  "ghost": 177,
   "verify_ok": 0,
   "verify_fail": 103,
-  "cycles": 479,
+  "cycles": 480,
   "broken": 12,
   "tennis_dead": 0
  },
