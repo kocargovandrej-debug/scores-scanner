@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798556427
+  "last": 1798559042
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -320637,6 +320637,1000 @@
      "set1": []
     }
    }
+  },
+  "ts_l5ergytl95d5r8k": {
+   "sport": "basketball",
+   "league": "Национальная лига",
+   "teams": "БКМУ Питешти - Рапид Бухарест",
+   "first_seen": "2026-12-29T15:44:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T15:44:02Z",
+     "score": "45:43",
+     "sets": [
+      "19:27",
+      "26:16"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5ergytl95d5r8k",
+    "match_date": "2026-12-29T15:00:00.000000Z",
+    "teams": [
+     {
+      "id": "75263",
+      "slug": "bcmu-pitesti",
+      "name": "БКМУ Питешти",
+      "country": {
+       "slug": "romania",
+       "name": "Румыния",
+       "name_gen_ru": "Румынии",
+       "iso": "ROU",
+       "logo": "https://static.scores24.live/upload/country/origin/98d/199/8c52166f7c48812779a0bece12ba230289.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b46/eb9/6ebc73c759d569cb743c62d6a1ee440d9c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "509512",
+      "slug": "cs-rapid-bucuresti-7",
+      "name": "Рапид Бухарест",
+      "short_name": "",
+      "country": {
+       "slug": "romania",
+       "name": "Румыния",
+       "name_gen_ru": "Румынии",
+       "iso": "ROU",
+       "logo": "https://static.scores24.live/upload/country/origin/98d/199/8c52166f7c48812779a0bece12ba230289.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/141/7d6/db037cb84e2d6a5d028da3be9119777695.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "45:43",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "19:27"
+     },
+     {
+      "type": "2",
+      "value": "26:16"
+     },
+     {
+      "type": "FT",
+      "value": "45:43"
+     }
+    ],
+    "slug": "28-12-2026-bcmu-arges-pitesti-cs-rapid-bucuresti",
+    "sport_slug": "basketball",
+    "league_slug": "romania-liga-nationala",
+    "unique_tournament_name": "Национальная лига",
+    "unique_tournament": {
+     "name": "Национальная лига",
+     "short_name": "Лига Националь",
+     "slug": "romania-liga-nationala",
+     "logo": "https://static.scores24.live/static/bk/froala/db8/29b/d9633c3c0c6b37fe50f2ab10e6b482d830.png",
+     "isActual": false,
+     "country": {
+      "slug": "romania",
+      "name": "Румыния",
+      "name_gen_ru": "Румынии",
+      "iso": "ROU",
+      "logo": "https://static.scores24.live/upload/country/origin/98d/199/8c52166f7c48812779a0bece12ba230289.png"
+     }
+    },
+    "country": {
+     "slug": "romania",
+     "name": "Румыния",
+     "name_gen_ru": "Румынии",
+     "iso": "ROU",
+     "logo": "https://static.scores24.live/upload/country/origin/98d/199/8c52166f7c48812779a0bece12ba230289.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ba_13663938": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Артем Касьянов - Андрей Лущик",
+   "first_seen": "2026-12-29T15:44:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T15:44:02Z",
+     "score": "0:1",
+     "sets": [
+      "10:12",
+      "0:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13663938",
+    "match_date": "2026-12-29T15:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1063036",
+      "slug": "artem-kasyanov-4",
+      "name": "Артем Касьянов",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_663821",
+      "slug": "andrii-lushchyk-4",
+      "name": "Андрей Лущик",
+      "short_name": "Лущик",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "10:12"
+     },
+     {
+      "type": "2",
+      "value": "0:6"
+     }
+    ],
+    "slug": "29-12-2026-artem-kasyanov-andrii-lushchyk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13663982": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Франтайск Щмидтмаир - Якуб Немечек Старший",
+   "first_seen": "2026-12-29T15:44:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T15:44:02Z",
+     "score": "0:1",
+     "sets": [
+      "11:13",
+      "4:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13663982",
+    "match_date": "2026-12-29T15:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_695439",
+      "slug": "frantisek-schmidtmayer",
+      "name": "Франтайск Щмидтмаир",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_819397",
+      "slug": "jakub-nemecek-snr-1",
+      "name": "Якуб Немечек Старший",
+      "short_name": "Немечек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:13"
+     },
+     {
+      "type": "2",
+      "value": "4:8"
+     }
+    ],
+    "slug": "29-12-2026-frantisek-schmidtmayer-jakub-nemecek-snr",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13664172": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Владимир Кругляк - Хеннадии Буиановер",
+   "first_seen": "2026-12-29T15:44:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T15:44:02Z",
+     "score": "1:0",
+     "sets": [
+      "11:5",
+      "9:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13664172",
+    "match_date": "2026-12-29T15:35:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1082715",
+      "slug": "volodymyr-kruglyak",
+      "name": "Владимир Кругляк",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_329322",
+      "slug": "hennadii-buianover-3",
+      "name": "Хеннадии Буиановер",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:5"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     }
+    ],
+    "slug": "29-12-2026-volodymyr-kruglyak-hennadii-buianover",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13663923": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Игорь Дубинин - Олег Торяник",
+   "first_seen": "2026-12-29T15:44:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T15:44:02Z",
+     "score": "1:1",
+     "sets": [
+      "11:6",
+      "8:11",
+      "2:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13663923",
+    "match_date": "2026-12-29T15:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1048765",
+      "slug": "ihor-dubinin",
+      "name": "Игорь Дубинин",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1035860",
+      "slug": "oleh-torianyk",
+      "name": "Олег Торяник",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:6"
+     },
+     {
+      "type": "2",
+      "value": "8:11"
+     },
+     {
+      "type": "3",
+      "value": "2:4"
+     }
+    ],
+    "slug": "29-12-2026-ihor-dubinin-oleh-torianyk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4jwq2ot525gnr0v": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Иржи Дедек - Дмитрий Пархоменко",
+   "first_seen": "2026-12-29T15:44:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T15:44:02Z",
+     "score": "1:1",
+     "sets": [
+      "9:11",
+      "11:9",
+      "5:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq2ot525gnr0v",
+    "match_date": "2026-12-29T15:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_n54qlgt2x515rvy",
+      "slug": "jiri-dedek",
+      "name": "Иржи Дедек",
+      "short_name": "J.Dedek",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l5erg0tzjn0q8k0",
+      "slug": "parhomenko-dmitro",
+      "name": "Дмитрий Пархоменко",
+      "short_name": "Пархоменко",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "11:9"
+     },
+     {
+      "type": "3",
+      "value": "5:5"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "29-12-2026-jiri-dedek-dmitro-parhomenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13664442": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Александр Колбасенко - Андрей Грицай",
+   "first_seen": "2026-12-29T15:44:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T15:44:02Z",
+     "score": "1:1",
+     "sets": [
+      "11:9",
+      "9:11",
+      "8:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13664442",
+    "match_date": "2026-12-29T15:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_326175",
+      "slug": "oleksandr-kolbasenko",
+      "name": "Александр Колбасенко",
+      "short_name": "Колбасенко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "693201",
+      "slug": "andrii-hrytsai",
+      "name": "Андрей Грицай",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "8:11"
+     }
+    ],
+    "slug": "29-12-2026-oleksandr-kolbasenko-andrii-hrabskyi",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y0or53twpwd8mwz": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Мартин Биттнер - Томаш Винтер",
+   "first_seen": "2026-12-29T15:44:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T15:44:02Z",
+     "score": "1:2",
+     "sets": [
+      "8:11",
+      "5:11",
+      "11:4",
+      "10:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or53twpwd8mwz",
+    "match_date": "2026-12-29T15:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_6ypq3jtdg9ord7o",
+      "slug": "martin-bittner-4",
+      "name": "Мартин Биттнер",
+      "short_name": "Биттнер",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_k82reytvv4dyqep",
+      "slug": "vinter-tomas",
+      "name": "Томаш Винтер",
+      "short_name": "Vinter, Tomas",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "5:11"
+     },
+     {
+      "type": "3",
+      "value": "11:4"
+     },
+     {
+      "type": "4",
+      "value": "10:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:2"
+     }
+    ],
+    "slug": "29-12-2026-martin-bittner-tomas-vinter",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_vjxm88t717y7m6o": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Вацлав Нохеджл - Радим Урбанец",
+   "first_seen": "2026-12-29T15:44:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T15:44:02Z",
+     "score": "1:2",
+     "sets": [
+      "8:11",
+      "11:7",
+      "11:13",
+      "4:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm88t717y7m6o",
+    "match_date": "2026-12-29T15:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_1l4rj0t6649gq7v",
+      "slug": "nohejl-vaclav-2005-",
+      "name": "Вацлав Нохеджл",
+      "short_name": "Nohejl, Vaclav (2005)",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_318q6xte97eqo9j",
+      "slug": "urbaniec-radim",
+      "name": "Радим Урбанец",
+      "short_name": "Урбанец",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     },
+     {
+      "type": "3",
+      "value": "11:13"
+     },
+     {
+      "type": "4",
+      "value": "4:4"
+     },
+     {
+      "type": "FT",
+      "value": "1:2"
+     }
+    ],
+    "slug": "29-12-2026-vaclav-nohejl-urbaniec-radim",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -320818,14 +321812,14 @@
  },
  "stats": {
   "alive": 18,
-  "dead": 3564,
+  "dead": 3571,
   "other": 101,
   "fulfilled": 60,
   "late": 527,
   "ghost": 174,
   "verify_ok": 0,
   "verify_fail": 103,
-  "cycles": 472,
+  "cycles": 473,
   "broken": 12,
   "tennis_dead": 0
  },
