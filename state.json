@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798541600
+  "last": 1798544025
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -317503,6 +317503,650 @@
      "set1": []
     }
    }
+  },
+  "ts_l7oqd0t9p9z0m51": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Мартин Сихра - Михал Регнер",
+   "first_seen": "2026-12-29T11:33:45Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T11:33:45Z",
+     "score": "0:1",
+     "sets": [
+      "7:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l7oqd0t9p9z0m51",
+    "match_date": "2026-12-29T11:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_8yomoptn213q0j6",
+      "slug": "sychra-martin",
+      "name": "Мартин Сихра",
+      "short_name": "Сихра",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_355559",
+      "slug": "michal-regner-2",
+      "name": "Михал Регнер",
+      "short_name": "Регнер",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "29-12-2026-martin-sychra-michal-regner",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78168710": {
+   "sport": "tennis",
+   "league": "UTR PTT Arnhem Women 01",
+   "teams": "Лори Барендсе - Карла Бартел",
+   "first_seen": "2026-12-29T11:33:45Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T11:33:45Z",
+     "score": "1:0",
+     "sets": [
+      "6:4",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78168710",
+    "match_date": "2026-12-29T10:40:00.000000Z",
+    "teams": [
+     {
+      "id": "1254733",
+      "slug": "barendse-laurie",
+      "name": "Лори Барендсе",
+      "short_name": "Барендсе",
+      "country": {
+       "slug": "netherlands",
+       "name": "Нидерланды",
+       "iso": "NLD"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c05/574/9c5a64a789edd70b004cf6513ee9191316.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "1017881",
+      "slug": "bartel-karla",
+      "name": "Карла Бартел",
+      "short_name": "Бартел",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:4"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "28-12-2026-barendse-laurie-bartel-karla",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-arnhem-women-01-",
+    "unique_tournament_name": "UTR PTT Arnhem Women 01",
+    "unique_tournament": {
+     "name": "UTR PTT Arnhem Women 01",
+     "short_name": "",
+     "slug": "utr-ptt-arnhem-women-01-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "15",
+     "away_score": "30"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13663968": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Иван Козачук - Олех Бандурка",
+   "first_seen": "2026-12-29T11:33:45Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T11:33:45Z",
+     "score": "1:0",
+     "sets": [
+      "11:8",
+      "11:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13663968",
+    "match_date": "2026-12-29T11:25:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_327885",
+      "slug": "ivan-kozachuk-4",
+      "name": "Иван Козачук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "898965",
+      "slug": "oleh-bandurka",
+      "name": "Олех Бандурка",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "11:6"
+     }
+    ],
+    "slug": "29-12-2026-ivan-kozachuk-oleh-bindas",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13663676": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Владимир Саволюк - Александр Струтинский",
+   "first_seen": "2026-12-29T11:33:45Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T11:33:45Z",
+     "score": "2:0",
+     "sets": [
+      "12:10",
+      "11:4",
+      "5:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13663676",
+    "match_date": "2026-12-29T11:20:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1047790",
+      "slug": "volodymyr-savoliuk",
+      "name": "Владимир Саволюк",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_771310",
+      "slug": "oleksandr-strutinskiy",
+      "name": "Александр Струтинский",
+      "short_name": "Струтинский",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:10"
+     },
+     {
+      "type": "2",
+      "value": "11:4"
+     },
+     {
+      "type": "3",
+      "value": "5:7"
+     }
+    ],
+    "slug": "29-12-2026-volodymyr-savoliuk-oleksandr-strutinskiy",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78168654": {
+   "sport": "tennis",
+   "league": "UTR PTT Arnhem Men 01",
+   "teams": "Ruiter, Cas de - Clarijs, Raul",
+   "first_seen": "2026-12-29T11:33:45Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T11:33:45Z",
+     "score": "1:0",
+     "sets": [
+      "7:6",
+      "2:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78168654",
+    "match_date": "2026-12-29T10:10:00.000000Z",
+    "teams": [
+     {
+      "id": "1283131",
+      "slug": "ruiter-cas-de",
+      "name": "Ruiter, Cas de",
+      "country": {
+       "slug": "netherlands",
+       "name": "Нидерланды",
+       "iso": "NLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1337810",
+      "slug": "clarijs-raul",
+      "name": "Clarijs, Raul",
+      "country": {
+       "slug": "netherlands",
+       "name": "Нидерланды",
+       "iso": "NLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:6",
+      "away_tiebreak_score": 4,
+      "home_tiebreak_score": 7
+     },
+     {
+      "type": "2",
+      "value": "2:1"
+     }
+    ],
+    "slug": "28-12-2026-de-ruiter-cas-clarijs-raul",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-arnhem-men-01-",
+    "unique_tournament_name": "UTR PTT Arnhem Men 01",
+    "unique_tournament": {
+     "name": "UTR PTT Arnhem Men 01",
+     "short_name": "",
+     "slug": "utr-ptt-arnhem-men-01-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "15"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13663693": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Олександр Бондарчук - Васили Вербяни",
+   "first_seen": "2026-12-29T11:33:45Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T11:33:45Z",
+     "score": "2:2",
+     "sets": [
+      "13:15",
+      "11:9",
+      "8:11",
+      "11:9",
+      "5:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13663693",
+    "match_date": "2026-12-29T11:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_375462",
+      "slug": "oleksandr-bondarchuk",
+      "name": "Олександр Бондарчук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_335666",
+      "slug": "vasily-verbyany-3",
+      "name": "Васили Вербяни",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "13:15"
+     },
+     {
+      "type": "2",
+      "value": "11:9"
+     },
+     {
+      "type": "3",
+      "value": "8:11"
+     },
+     {
+      "type": "4",
+      "value": "11:9"
+     },
+     {
+      "type": "5",
+      "value": "5:4"
+     }
+    ],
+    "slug": "29-12-2026-oleksandr-bondarchuk-vasily-verbyany",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -317684,14 +318328,14 @@
  },
  "stats": {
   "alive": 18,
-  "dead": 3528,
+  "dead": 3534,
   "other": 101,
   "fulfilled": 59,
   "late": 522,
   "ghost": 168,
   "verify_ok": 0,
   "verify_fail": 103,
-  "cycles": 467,
+  "cycles": 468,
   "broken": 12,
   "tennis_dead": 0
  },
