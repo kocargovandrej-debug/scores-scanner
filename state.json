@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798546706
+  "last": 1798550609
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -319165,6 +319165,221 @@
      "set1": []
     }
    }
+  },
+  "ts_dj2ry4t9o33er1z": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Miroslav Dolezal - Jancak, Richard",
+   "first_seen": "2026-12-29T13:23:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T13:23:29Z",
+     "score": "1:1",
+     "sets": [
+      "11:9",
+      "8:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dj2ry4t9o33er1z",
+    "match_date": "2026-12-29T13:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_jw2r0ltlwn57rz8",
+      "slug": "miroslav-dolezal-4",
+      "name": "Miroslav Dolezal",
+      "short_name": "M.Dolezal",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_8yomopt7v8dlq0j",
+      "slug": "jancak-richard",
+      "name": "Jancak, Richard",
+      "short_name": "Jancak, Richard",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "8:11"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "29-12-2026-miroslav-dolezal-richard-jancak",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13663680": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Васили Кондрэйтнко - Стефан Якаймнко",
+   "first_seen": "2026-12-29T13:23:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T13:23:29Z",
+     "score": "1:1",
+     "sets": [
+      "7:11",
+      "11:9",
+      "3:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13663680",
+    "match_date": "2026-12-29T13:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_326672",
+      "slug": "vasily-kondratenko",
+      "name": "Васили Кондрэйтнко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_326487",
+      "slug": "stefan-yakimenko-3",
+      "name": "Стефан Якаймнко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "11:9"
+     },
+     {
+      "type": "3",
+      "value": "3:2"
+     }
+    ],
+    "slug": "29-12-2026-vasily-kondratenko-stefan-yakimenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -319346,14 +319561,14 @@
  },
  "stats": {
   "alive": 18,
-  "dead": 3546,
+  "dead": 3547,
   "other": 101,
-  "fulfilled": 59,
+  "fulfilled": 60,
   "late": 522,
-  "ghost": 169,
+  "ghost": 173,
   "verify_ok": 0,
   "verify_fail": 103,
-  "cycles": 469,
+  "cycles": 470,
   "broken": 12,
   "tennis_dead": 0
  },
