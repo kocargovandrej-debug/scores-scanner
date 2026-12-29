@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798528767
+  "last": 1798532561
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -314890,6 +314890,445 @@
      "set1": []
     }
    }
+  },
+  "ba_13663955": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Томас Ханке - Яхим Цюппа",
+   "first_seen": "2026-12-29T08:22:41Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T08:22:41Z",
+     "score": "0:1",
+     "sets": [
+      "6:11",
+      "11:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13663955",
+    "match_date": "2026-12-29T08:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_720541",
+      "slug": "tomas-hanke",
+      "name": "Томас Ханке",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1098972",
+      "slug": "jachym-juppa",
+      "name": "Яхим Цюппа",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:11"
+     },
+     {
+      "type": "2",
+      "value": "11:6"
+     }
+    ],
+    "slug": "29-12-2026-tomas-hanke-jachym-juppa",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13663904": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Антон Молочко - Дмитро Зениук",
+   "first_seen": "2026-12-29T08:22:41Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T08:22:41Z",
+     "score": "1:1",
+     "sets": [
+      "14:16",
+      "11:8",
+      "7:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13663904",
+    "match_date": "2026-12-29T08:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_339155",
+      "slug": "anton-molochko-4",
+      "name": "Антон Молочко",
+      "short_name": "Молочко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_348105",
+      "slug": "dmytro-zeniuk",
+      "name": "Дмитро Зениук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6fc/23d/f1f545e0f8583870cf034b2dee37bcf6a2.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "14:16"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     },
+     {
+      "type": "3",
+      "value": "7:9"
+     }
+    ],
+    "slug": "29-12-2026-anton-molochko-dmytro-zeniuk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_n54qlgtw0w41rvy": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Доминик Оборни - Josef Cabak",
+   "first_seen": "2026-12-29T08:22:41Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T08:22:41Z",
+     "score": "2:2",
+     "sets": [
+      "11:3",
+      "8:11",
+      "8:11",
+      "11:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54qlgtw0w41rvy",
+    "match_date": "2026-12-29T08:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_4wyrn0t8dp1ym86",
+      "slug": "oborny-dominik",
+      "name": "Доминик Оборни",
+      "short_name": "Oborny, Dominik",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_318q6xto4wedqo9",
+      "slug": "josef-cabak",
+      "name": "Josef Cabak",
+      "short_name": "J.Cabak",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:3"
+     },
+     {
+      "type": "2",
+      "value": "8:11"
+     },
+     {
+      "type": "3",
+      "value": "8:11"
+     },
+     {
+      "type": "4",
+      "value": "11:9"
+     },
+     {
+      "type": "FT",
+      "value": "2:2"
+     }
+    ],
+    "slug": "29-12-2026-dominik-oborny-josef-cabak",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13664060": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Карел Фарский - Давид Сабука",
+   "first_seen": "2026-12-29T08:22:41Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T08:22:41Z",
+     "score": "2:1",
+     "sets": [
+      "11:3",
+      "2:11",
+      "14:12",
+      "12:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13664060",
+    "match_date": "2026-12-29T08:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1019624",
+      "slug": "karel-farsky",
+      "name": "Карел Фарский",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_686937",
+      "slug": "david-sabuka-5",
+      "name": "Давид Сабука",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:3"
+     },
+     {
+      "type": "2",
+      "value": "2:11"
+     },
+     {
+      "type": "3",
+      "value": "14:12"
+     },
+     {
+      "type": "4",
+      "value": "12:11"
+     }
+    ],
+    "slug": "29-12-2026-karel-farsky-david-sabuka",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -315078,7 +315517,7 @@
   "ghost": 168,
   "verify_ok": 0,
   "verify_fail": 103,
-  "cycles": 463,
+  "cycles": 464,
   "broken": 12,
   "tennis_dead": 0
  },
