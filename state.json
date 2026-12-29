@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798511015
+  "last": 1798518476
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -313508,6 +313508,501 @@
      "set1": []
     }
    }
+  },
+  "ts_jw2r0ob3zezjrz8": {
+   "sport": "ice-hockey",
+   "league": "НХЛ",
+   "teams": "Ванкувер Кэнакс - Лос-Анджелес Кингз",
+   "first_seen": "2026-12-29T04:27:56Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T04:27:56Z",
+     "score": "2:1",
+     "sets": [
+      "2:1",
+      "0:0",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_jw2r0ob3zezjrz8",
+    "match_date": "2026-12-29T02:30:00.000000Z",
+    "teams": [
+     {
+      "id": "3692",
+      "slug": "vancouver-canucks",
+      "name": "Ванкувер Кэнакс",
+      "short_name": "Ванкувер",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a3b/99e/7371af7c6bea1d159ebfef1241d0c2ac0d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3688",
+      "slug": "los-angeles-kings",
+      "name": "Лос-Анджелес Кингз",
+      "short_name": "Лос-Анджелес",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ea5/68a/a5d15cb84eb30d51e77208347c7f75bf54.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:1"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
+      "type": "3",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "2:1"
+     }
+    ],
+    "slug": "28-12-2026-vancouver-canucks-los-angeles-kings",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-nhl",
+    "unique_tournament_name": "НХЛ",
+    "unique_tournament": {
+     "name": "НХЛ",
+     "short_name": "НХЛ",
+     "slug": "usa-nhl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/31f/e46/687aeaf91d3be4acbe7381d373f917e476.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 13,
+       "teamB": 19
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 7,
+       "teamB": 10
+      }
+     ]
+    }
+   }
+  },
+  "ts_2y8m4ptwkl2oml0": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Вашингтон Хаскис - Корнелл Биг Ред",
+   "first_seen": "2026-12-29T04:27:56Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T04:27:56Z",
+     "score": "66:37",
+     "sets": [
+      "42:25",
+      "24:12"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m4ptwkl2oml0",
+    "match_date": "2026-12-29T03:00:00.000000Z",
+    "teams": [
+     {
+      "id": "34612",
+      "slug": "washington-huskies-10684",
+      "name": "Вашингтон Хаскис",
+      "short_name": "Вашингтон Хаскис",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/7fd/4ee/b6e1c410ae0ccaf57d85456a7e880abde7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "34641",
+      "slug": "cornell-23131",
+      "name": "Корнелл Биг Ред",
+      "short_name": "Корнелл",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/bbe/a21/bfa4a6e67a5beab13307ef28e8d46e1db9.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "66:37",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "42:25"
+     },
+     {
+      "type": "2",
+      "value": "24:12"
+     },
+     {
+      "type": "FT",
+      "value": "66:37"
+     }
+    ],
+    "slug": "28-12-2026-washington-huskies-cornell-big-red",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:37",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 11
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "78168526": {
+   "sport": "tennis",
+   "league": "UTR Ньюпорт-Бич M01",
+   "teams": "Макс Фардэйнш - Tallakson, Brayden",
+   "first_seen": "2026-12-29T04:27:56Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T04:27:56Z",
+     "score": "0:1",
+     "sets": [
+      "3:6",
+      "5:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78168526",
+    "match_date": "2026-12-29T02:35:00.000000Z",
+    "teams": [
+     {
+      "id": "1030001",
+      "slug": "fardanesh-max",
+      "name": "Макс Фардэйнш",
+      "short_name": "Фардэйнш",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1152649",
+      "slug": "tallakson-brayden",
+      "name": "Tallakson, Brayden",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "iso": "USA"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "3:6"
+     },
+     {
+      "type": "2",
+      "value": "5:4"
+     }
+    ],
+    "slug": "29-12-2026-fardanesh-max-tallakson-brayden",
+    "sport_slug": "tennis",
+    "league_slug": "utr-newport-beach-m01",
+    "unique_tournament_name": "UTR Ньюпорт-Бич M01",
+    "unique_tournament": {
+     "name": "UTR Ньюпорт-Бич M01",
+     "short_name": "",
+     "slug": "utr-newport-beach-m01",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "A",
+     "away_score": "40"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_vjxm8xt51wpxq6o": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Финикс Санз - Голден Стэйт Уорриорз",
+   "first_seen": "2026-12-29T04:27:56Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T04:27:56Z",
+     "score": "110:107",
+     "sets": [
+      "21:26",
+      "39:21",
+      "31:33",
+      "19:27"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm8xt51wpxq6o",
+    "match_date": "2026-12-29T02:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3416",
+      "slug": "phoenix-suns",
+      "name": "Финикс Санз",
+      "short_name": "Финикс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/606/44e/cfc0431f76c5e9d2e78a4e918bcc73dc50.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3428",
+      "slug": "golden-state-warriors",
+      "name": "Голден Стэйт Уорриорз",
+      "short_name": "Голден Стэйт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/202/75b/84d1cc2e5f28e50a66e57dfe2650f553c7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "110:107",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "21:26"
+     },
+     {
+      "type": "2",
+      "value": "39:21"
+     },
+     {
+      "type": "3",
+      "value": "31:33"
+     },
+     {
+      "type": "4",
+      "value": "19:27"
+     },
+     {
+      "type": "FT",
+      "value": "110:107"
+     }
+    ],
+    "slug": "29-12-2026-phoenix-suns-golden-state-warriors",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 16,
+     "name": "4-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "00:03",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 19,
+       "teamB": 15
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 2
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -313692,11 +314187,11 @@
   "dead": 3520,
   "other": 101,
   "fulfilled": 59,
-  "late": 514,
+  "late": 515,
   "ghost": 168,
   "verify_ok": 0,
   "verify_fail": 103,
-  "cycles": 460,
+  "cycles": 461,
   "broken": 12,
   "tennis_dead": 0
  },
