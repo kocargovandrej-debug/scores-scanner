@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798499087
+  "last": 1798504012
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -312231,6 +312231,597 @@
      "set1": []
     }
    }
+  },
+  "ts_dn1m15bxj1lgqoe": {
+   "sport": "ice-hockey",
+   "league": "АХЛ",
+   "teams": "Кливленд Монстерз - Шарлотт Чекерс",
+   "first_seen": "2026-12-29T00:26:52Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T00:26:52Z",
+     "score": "1:2",
+     "sets": [
+      "1:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dn1m15bxj1lgqoe",
+    "match_date": "2026-12-28T23:30:00.000000Z",
+    "teams": [
+     {
+      "id": "45165",
+      "slug": "cleveland-monsters",
+      "name": "Кливленд Монстерз",
+      "short_name": "Кливленд ",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/925/113/2de129200f8474fe3b726486b1bc723a8e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "45181",
+      "slug": "charlotte-checkers",
+      "name": "Шарлотт Чекерс",
+      "short_name": "Шарлотт ",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/92d/a5c/97088a1fa2ef9582e76eb14d515f7a8826.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:2"
+     },
+     {
+      "type": "FT",
+      "value": "1:2"
+     }
+    ],
+    "slug": "28-12-2026-cleveland-monsters-charlotte-checkers",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-ahl",
+    "unique_tournament_name": "АХЛ",
+    "unique_tournament": {
+     "name": "АХЛ",
+     "short_name": "АХЛ",
+     "slug": "usa-ahl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/1ee/207/f3f39bbe522a8d2529029023f87597fa62.png",
+     "level": 2,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 11,
+       "teamB": 11
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 11,
+       "teamB": 11
+      }
+     ]
+    }
+   }
+  },
+  "ba_13659412": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Oleksandr Pohonov - Ярослав Ворсуляк",
+   "first_seen": "2026-12-29T00:26:52Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T00:26:52Z",
+     "score": "2:0",
+     "sets": [
+      "11:7",
+      "11:8",
+      "5:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13659412",
+    "match_date": "2026-12-29T00:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_836252",
+      "slug": "oleksandr-pohonov",
+      "name": "Oleksandr Pohonov",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "691165",
+      "slug": "yaroslav-vorsulyak",
+      "name": "Ярослав Ворсуляк",
+      "short_name": "Ворсуляк",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     },
+     {
+      "type": "3",
+      "value": "5:8"
+     }
+    ],
+    "slug": "29-12-2026-oleksandr-pohonov-yaroslav-vorsuliak",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4wyrn9bw3j3em86": {
+   "sport": "ice-hockey",
+   "league": "НХЛ",
+   "teams": "Каролина Харрикейнз - Тампа-Бэй Лайтнинг",
+   "first_seen": "2026-12-29T00:26:52Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T00:26:52Z",
+     "score": "1:0",
+     "sets": [
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn9bw3j3em86",
+    "match_date": "2026-12-29T00:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3680",
+      "slug": "carolina-hurricanes",
+      "name": "Каролина Харрикейнз",
+      "short_name": "Каролина",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a52/625/83fc15ea4e6c632744b52c2ed3e8ef9e2b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3694",
+      "slug": "tampa-bay-lightning",
+      "name": "Тампа-Бэй Лайтнинг",
+      "short_name": "Тампа",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6ae/561/d627bf2487816ee7c9f7cbb2e005a75883.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "28-12-2026-carolina-hurricanes-tampa-bay-lightning",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-nhl",
+    "unique_tournament_name": "НХЛ",
+    "unique_tournament": {
+     "name": "НХЛ",
+     "short_name": "НХЛ",
+     "slug": "usa-nhl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/31f/e46/687aeaf91d3be4acbe7381d373f917e476.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "534",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 5,
+       "teamB": 1
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 5,
+       "teamB": 1
+      }
+     ]
+    }
+   }
+  },
+  "ts_l5erg6bd1z1vq8k": {
+   "sport": "ice-hockey",
+   "league": "НХЛ",
+   "teams": "Виннипег Джетс - Сан-Хосе Шаркс",
+   "first_seen": "2026-12-29T00:26:52Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T00:26:52Z",
+     "score": "0:2",
+     "sets": [
+      "0:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5erg6bd1z1vq8k",
+    "match_date": "2026-12-29T00:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3676",
+      "slug": "winnipeg-jets",
+      "name": "Виннипег Джетс",
+      "short_name": "Виннипег",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/349/1d3/84c527c10957635730ee6448a8a1526628.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3696",
+      "slug": "san-jose-sharks",
+      "name": "Сан-Хосе Шаркс",
+      "short_name": "Сан Хосе",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a68/b79/e037988aa9503b20498eb3664b097a4942.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:2"
+     },
+     {
+      "type": "FT",
+      "value": "0:2"
+     }
+    ],
+    "slug": "28-12-2026-winnipeg-jets-san-jose-sharks",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-nhl",
+    "unique_tournament_name": "НХЛ",
+    "unique_tournament": {
+     "name": "НХЛ",
+     "short_name": "НХЛ",
+     "slug": "usa-nhl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/31f/e46/687aeaf91d3be4acbe7381d373f917e476.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "759",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 1,
+       "teamB": 3
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 1,
+       "teamB": 3
+      }
+     ]
+    }
+   }
+  },
+  "ts_dn1m15bxj5j4qoe": {
+   "sport": "ice-hockey",
+   "league": "НХЛ",
+   "teams": "Вашингтон Кэпиталз - Эдмонтон Ойлерз ",
+   "first_seen": "2026-12-29T00:26:52Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T00:26:52Z",
+     "score": "1:2",
+     "sets": [
+      "1:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dn1m15bxj5j4qoe",
+    "match_date": "2026-12-29T00:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3691",
+      "slug": "washington-capitals",
+      "name": "Вашингтон Кэпиталз",
+      "short_name": "Вашингтон",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b70/f4a/5c6b82b3910d5484998adc27af6f479920.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3686",
+      "slug": "edmonton-oilers",
+      "name": "Эдмонтон Ойлерз ",
+      "short_name": "Эдмонтон",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/3c1/c8d/9109585360d9ed149c80c8ff4def76634d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:2"
+     },
+     {
+      "type": "FT",
+      "value": "1:2"
+     }
+    ],
+    "slug": "28-12-2026-washington-capitals-edmonton-oilers",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-nhl",
+    "unique_tournament_name": "НХЛ",
+    "unique_tournament": {
+     "name": "НХЛ",
+     "short_name": "НХЛ",
+     "slug": "usa-nhl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/31f/e46/687aeaf91d3be4acbe7381d373f917e476.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "674",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 5,
+       "teamB": 4
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 5,
+       "teamB": 4
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -312412,14 +313003,14 @@
  },
  "stats": {
   "alive": 18,
-  "dead": 3508,
+  "dead": 3511,
   "other": 101,
   "fulfilled": 59,
   "late": 512,
   "ghost": 168,
   "verify_ok": 0,
   "verify_fail": 103,
-  "cycles": 458,
+  "cycles": 459,
   "broken": 12,
   "tennis_dead": 0
  },
