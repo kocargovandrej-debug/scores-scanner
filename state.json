@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798569645
+  "last": 1798572748
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -325500,6 +325500,909 @@
      ]
     }
    }
+  },
+  "ts_dn1m1vtgjzegmoe": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Дэниел Хайза - Марек Кулишек",
+   "first_seen": "2026-12-29T19:32:28Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T19:32:28Z",
+     "score": "0:1",
+     "sets": [
+      "6:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dn1m1vtgjzegmoe",
+    "match_date": "2026-12-29T19:20:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_dn1m1vt4v4k4moe",
+      "slug": "hyza-daniel",
+      "name": "Дэниел Хайза",
+      "short_name": "Хайза",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "738553",
+      "slug": "marek-kulisek",
+      "name": "Марек Кулишек",
+      "short_name": "Кулишек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:11"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "29-12-2026-daniel-hyza-marek-kulisek",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78168302": {
+   "sport": "tennis",
+   "league": "UTR PTT Philadelphia Men+H 01",
+   "teams": "Валье Сантьяго - Vysochenko, Oleksandr",
+   "first_seen": "2026-12-29T19:32:28Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T19:32:28Z",
+     "score": "1:0",
+     "sets": [
+      "6:4",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78168302",
+    "match_date": "2026-12-29T18:35:00.000000Z",
+    "teams": [
+     {
+      "id": "1118229",
+      "slug": "valle-santiago",
+      "name": "Валье Сантьяго",
+      "short_name": "Сантьяго",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1312470",
+      "slug": "vysochenko-oleksandr",
+      "name": "Vysochenko, Oleksandr",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "iso": "USA"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:4"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "28-12-2026-valle-santiago-vysochenko-oleksandr",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-philadelphia-men-h-01-",
+    "unique_tournament_name": "UTR PTT Philadelphia Men+H 01",
+    "unique_tournament": {
+     "name": "UTR PTT Philadelphia Men+H 01",
+     "short_name": "",
+     "slug": "utr-ptt-philadelphia-men-h-01-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13664082": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Davyd Lysak - Павло Мельничук",
+   "first_seen": "2026-12-29T19:32:28Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T19:32:28Z",
+     "score": "1:0",
+     "sets": [
+      "11:4",
+      "10:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13664082",
+    "match_date": "2026-12-29T19:25:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1367857",
+      "slug": "davyd-lysak",
+      "name": "Davyd Lysak",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_1256943",
+      "slug": "pavlo-melnichuk",
+      "name": "Павло Мельничук",
+      "short_name": "П. Мельничук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:4"
+     },
+     {
+      "type": "2",
+      "value": "10:4"
+     }
+    ],
+    "slug": "29-12-2026-davyd-lysak-pavlo-melnichuk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_2y8m4ptw25k6ml0": {
+   "sport": "basketball",
+   "league": "Еврокубок",
+   "teams": "Бург - Хемниц",
+   "first_seen": "2026-12-29T19:32:28Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T19:32:28Z",
+     "score": "43:45",
+     "sets": [
+      "24:18",
+      "19:27"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m4ptw25k6ml0",
+    "match_date": "2026-12-29T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "5628",
+      "slug": "jeunesse-laique-de-bourg-en-bresse",
+      "name": "Бург",
+      "short_name": "Бург",
+      "country": {
+       "slug": "france",
+       "name": "Франция",
+       "name_gen_ru": "Франции",
+       "iso": "FRA",
+       "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/5b7/ec6/4f6089db52c41f0de2fb5f72a851401ad6.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "26070",
+      "slug": "bv-chemnitz-99-",
+      "name": "Хемниц",
+      "short_name": "Хемниц",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/69c/f38/f4db3f12024de55ec478014979fb840453.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "43:45",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "24:18"
+     },
+     {
+      "type": "2",
+      "value": "19:27"
+     },
+     {
+      "type": "FT",
+      "value": "43:45"
+     }
+    ],
+    "slug": "29-12-2026-jl-bourg-basket-bv-chemnitz-99-",
+    "sport_slug": "basketball",
+    "league_slug": "international-eurocup",
+    "unique_tournament_name": "Еврокубок",
+    "unique_tournament": {
+     "name": "Еврокубок",
+     "short_name": "Еврокубок",
+     "slug": "international-eurocup",
+     "logo": "https://static.scores24.live/upload/tournament/origin/6ae/d38/e11d7cf90a6eab51ba6f93a3acc6b23568.png",
+     "isActual": true,
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 16
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 9
+      }
+     ]
+    }
+   }
+  },
+  "ts_dj2ry0bp3jd1q1z": {
+   "sport": "ice-hockey",
+   "league": "Аллсвенскан",
+   "teams": "Виммербю - АИК",
+   "first_seen": "2026-12-29T19:32:28Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T19:32:28Z",
+     "score": "2:1",
+     "sets": [
+      "0:1",
+      "2:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dj2ry0bp3jd1q1z",
+    "match_date": "2026-12-29T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "49572",
+      "slug": "vimmerby-hc-1",
+      "name": "Виммербю",
+      "short_name": "Виммербю",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/7ca/46f/23e5f5bd1503e80fde4928645f23434369.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3738",
+      "slug": "aik-stockholm",
+      "name": "АИК",
+      "short_name": "АИК",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/edc/384/511135270b73afed8a33fa62c13f66bb29.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:1"
+     },
+     {
+      "type": "2",
+      "value": "2:0"
+     },
+     {
+      "type": "FT",
+      "value": "2:1"
+     }
+    ],
+    "slug": "29-12-2026-vimmerby-aik-stockholm",
+    "sport_slug": "ice-hockey",
+    "league_slug": "sweden-allsvenskan",
+    "unique_tournament_name": "Аллсвенскан",
+    "unique_tournament": {
+     "name": "Аллсвенскан",
+     "short_name": "Аллсвенскан ",
+     "slug": "sweden-allsvenskan",
+     "logo": "https://static.scores24.live/static/bk/froala/fbc/41c/7d0aba01ec0157dc95a09f4658fc8b0310.webp",
+     "level": 3,
+     "isActual": false,
+     "country": {
+      "slug": "sweden",
+      "name": "Швеция",
+      "name_gen_ru": "Швеции",
+      "iso": "SWE",
+      "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+     }
+    },
+    "country": {
+     "slug": "sweden",
+     "name": "Швеция",
+     "name_gen_ru": "Швеции",
+     "iso": "SWE",
+     "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 23,
+       "teamB": 17
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 14,
+       "teamB": 12
+      }
+     ]
+    }
+   }
+  },
+  "ts_318q6wb1e05kmo9": {
+   "sport": "ice-hockey",
+   "league": "Швейцарская лига",
+   "teams": "Базель  - Ольтен",
+   "first_seen": "2026-12-29T19:32:28Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T19:32:28Z",
+     "score": "0:1",
+     "sets": [
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6wb1e05kmo9",
+    "match_date": "2026-12-29T18:45:00.000000Z",
+    "teams": [
+     {
+      "id": "3905",
+      "slug": "ehc-basel-klh",
+      "name": "Базель ",
+      "short_name": "Базель",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/fa8/a36/95d68158cfe9072bfc0cd29a4cb04c1218.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "5579",
+      "slug": "ehc-olten-2",
+      "name": "Ольтен",
+      "short_name": "Ольтен",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f9c/ff5/32fff768dbb6c3a4695f4690a06a51746a.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "29-12-2026-basel-olten",
+    "sport_slug": "ice-hockey",
+    "league_slug": "switzerland-national-league-b",
+    "unique_tournament_name": "Швейцарская лига",
+    "unique_tournament": {
+     "name": "Швейцарская лига",
+     "short_name": "Национальная лига Б",
+     "slug": "switzerland-national-league-b",
+     "logo": "https://static.scores24.live/static/bk/froala/42c/785/de573898fdcf37e6335c4d3d41853ca168.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "switzerland",
+      "name": "Швейцария",
+      "iso": "CHE"
+     }
+    },
+    "country": {
+     "slug": "switzerland",
+     "name": "Швейцария",
+     "iso": "CHE"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_1l4rj1bg8lder7v": {
+   "sport": "ice-hockey",
+   "league": "Суперлига",
+   "teams": "Эсбьерг Энерджи - Сеннерйюске",
+   "first_seen": "2026-12-29T19:32:28Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T19:32:28Z",
+     "score": "0:1",
+     "sets": [
+      "0:0",
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_1l4rj1bg8lder7v",
+    "match_date": "2026-12-29T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "3886",
+      "slug": "esbjerg-energy",
+      "name": "Эсбьерг Энерджи",
+      "short_name": "Эсбьерг",
+      "country": {
+       "slug": "denmark",
+       "name": "Дания",
+       "name_gen_ru": "Дании",
+       "iso": "DNK",
+       "logo": "https://static.scores24.live/upload/country/origin/c57/d8b/61a46ea6c800bce5024db66758a5dea46b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f05/104/5f797f4e5a015ffab77fc4451483d4d317.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3883",
+      "slug": "ik-sonderjyske",
+      "name": "Сеннерйюске",
+      "short_name": "Сеннерйюске",
+      "country": {
+       "slug": "denmark",
+       "name": "Дания",
+       "name_gen_ru": "Дании",
+       "iso": "DNK",
+       "logo": "https://static.scores24.live/upload/country/origin/c57/d8b/61a46ea6c800bce5024db66758a5dea46b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/2f9/9f5/6b2cfaeb7ea02c1c209582cbf44b446ca6.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:0"
+     },
+     {
+      "type": "2",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "29-12-2026-esbjerg-energy-sonderjyske",
+    "sport_slug": "ice-hockey",
+    "league_slug": "denmark-superisligaen",
+    "unique_tournament_name": "Суперлига",
+    "unique_tournament": {
+     "name": "Суперлига",
+     "short_name": "Суперлига",
+     "slug": "denmark-superisligaen",
+     "logo": "https://static.scores24.live/static/bk/froala/3a7/066/ba1e7f5c213d569590af70b3376e5ad526.webp",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "denmark",
+      "name": "Дания",
+      "name_gen_ru": "Дании",
+      "iso": "DNK",
+      "logo": "https://static.scores24.live/upload/country/origin/c57/d8b/61a46ea6c800bce5024db66758a5dea46b.png"
+     }
+    },
+    "country": {
+     "slug": "denmark",
+     "name": "Дания",
+     "name_gen_ru": "Дании",
+     "iso": "DNK",
+     "logo": "https://static.scores24.live/upload/country/origin/c57/d8b/61a46ea6c800bce5024db66758a5dea46b.png"
+    },
+    "status": {
+     "code": 2,
+     "name": "2-ой период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "360",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_8yomovtgd922q0j": {
+   "sport": "basketball",
+   "league": "Еврокубок",
+   "teams": "ПАОК - Бахчешехир Окуллари",
+   "first_seen": "2026-12-29T19:32:28Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T19:32:28Z",
+     "score": "38:40",
+     "sets": [
+      "20:22",
+      "18:18"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomovtgd922q0j",
+    "match_date": "2026-12-29T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "3509",
+      "slug": "paok-bc",
+      "name": "ПАОК",
+      "short_name": "ПАОК",
+      "country": {
+       "slug": "greece",
+       "name": "Греция",
+       "name_gen_ru": "Греции",
+       "iso": "GRC",
+       "logo": "https://static.scores24.live/upload/country/origin/e5d/4de/fa334ecb4bfbe3dcb5d4c23383c227789f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/df7/f23/70ff5b26bf9b585875090ec0936878466f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "370520",
+      "slug": "bahcesehir-okullari",
+      "name": "Бахчешехир Окуллари",
+      "short_name": "Бахчешехир",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a35/eeb/1f5f0852123ef4568024dfcd4d59c645db.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "38:40",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "20:22"
+     },
+     {
+      "type": "2",
+      "value": "18:18"
+     },
+     {
+      "type": "FT",
+      "value": "38:40"
+     }
+    ],
+    "slug": "29-12-2026-paok-bahcesehir-okullari",
+    "sport_slug": "basketball",
+    "league_slug": "international-eurocup",
+    "unique_tournament_name": "Еврокубок",
+    "unique_tournament": {
+     "name": "Еврокубок",
+     "short_name": "Еврокубок",
+     "slug": "international-eurocup",
+     "logo": "https://static.scores24.live/upload/tournament/origin/6ae/d38/e11d7cf90a6eab51ba6f93a3acc6b23568.png",
+     "isActual": true,
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 2
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -325681,14 +326584,14 @@
  },
  "stats": {
   "alive": 18,
-  "dead": 3633,
+  "dead": 3646,
   "other": 101,
   "fulfilled": 61,
-  "late": 529,
+  "late": 535,
   "ghost": 175,
   "verify_ok": 0,
   "verify_fail": 103,
-  "cycles": 477,
+  "cycles": 478,
   "broken": 12,
   "tennis_dead": 0
  },
