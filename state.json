@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798572748
+  "last": 1798575420
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -326403,6 +326403,800 @@
      ]
     }
    }
+  },
+  "ts_pxwrx5txk79zqyk": {
+   "sport": "basketball",
+   "league": "Еврокубок",
+   "teams": "Манреса - Балкан Ботевград",
+   "first_seen": "2026-12-29T20:17:00Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T20:17:00Z",
+     "score": "41:44",
+     "sets": [
+      "18:20",
+      "23:24"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrx5txk79zqyk",
+    "match_date": "2026-12-29T19:30:00.000000Z",
+    "teams": [
+     {
+      "id": "3560",
+      "slug": "icl-basquet-manresa",
+      "name": "Манреса",
+      "short_name": "Манреса",
+      "country": {
+       "slug": "spain",
+       "name": "Испания",
+       "name_gen_ru": "Испании",
+       "iso": "ESP",
+       "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/8d6/5df/6ee86a29285dd3f4553fd05785b31d8dd8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "176632",
+      "slug": "balkan-botevgrad",
+      "name": "Балкан Ботевград",
+      "short_name": "Балкан ",
+      "country": {
+       "slug": "bulgaria",
+       "name": "Болгария",
+       "name_gen_ru": "Болгарии",
+       "iso": "BGR",
+       "logo": "https://static.scores24.live/upload/country/origin/d27/261/dce13b644755c03245348ad2318b301004.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/033/478/75fe6fd1fd652e34e66b0cde489e5b4c35.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "41:44",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "18:20"
+     },
+     {
+      "type": "2",
+      "value": "23:24"
+     },
+     {
+      "type": "FT",
+      "value": "41:44"
+     }
+    ],
+    "slug": "29-12-2026-basquet-manresa-balkan-botevgrad",
+    "sport_slug": "basketball",
+    "league_slug": "international-eurocup",
+    "unique_tournament_name": "Еврокубок",
+    "unique_tournament": {
+     "name": "Еврокубок",
+     "short_name": "Еврокубок",
+     "slug": "international-eurocup",
+     "logo": "https://static.scores24.live/upload/tournament/origin/6ae/d38/e11d7cf90a6eab51ba6f93a3acc6b23568.png",
+     "isActual": true,
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 13,
+       "teamB": 12
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 7
+      }
+     ]
+    }
+   }
+  },
+  "ts_dn1m15bxjeyoqoe": {
+   "sport": "ice-hockey",
+   "league": "Швейцарская лига",
+   "teams": "Ароза - Чур",
+   "first_seen": "2026-12-29T20:17:00Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T20:17:00Z",
+     "score": "3:2",
+     "sets": [
+      "2:0",
+      "1:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dn1m15bxjeyoqoe",
+    "match_date": "2026-12-29T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "598298",
+      "slug": "ehc-arosa",
+      "name": "Ароза",
+      "short_name": "Ароза",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/0fa/81f/7500fb5fa1c6a1c05d71d2e76bd579729e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3892",
+      "slug": "ehc-chur-capricorns",
+      "name": "Чур",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a20/dc7/f63469b4aa1e4758d88f474edd536831cb.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "3:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:0"
+     },
+     {
+      "type": "2",
+      "value": "1:2"
+     },
+     {
+      "type": "FT",
+      "value": "3:2"
+     }
+    ],
+    "slug": "29-12-2026-arosa-chur-capricorns",
+    "sport_slug": "ice-hockey",
+    "league_slug": "switzerland-national-league-b",
+    "unique_tournament_name": "Швейцарская лига",
+    "unique_tournament": {
+     "name": "Швейцарская лига",
+     "short_name": "Национальная лига Б",
+     "slug": "switzerland-national-league-b",
+     "logo": "https://static.scores24.live/static/bk/froala/42c/785/de573898fdcf37e6335c4d3d41853ca168.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "switzerland",
+      "name": "Швейцария",
+      "iso": "CHE"
+     }
+    },
+    "country": {
+     "slug": "switzerland",
+     "name": "Швейцария",
+     "iso": "CHE"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y39mp4t0l8vgmoj": {
+   "sport": "basketball",
+   "league": "СЛБ",
+   "teams": "Каледония Гладиаторс - Чешир Феникс",
+   "first_seen": "2026-12-29T20:17:00Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T20:17:00Z",
+     "score": "40:55",
+     "sets": [
+      "22:31",
+      "18:24"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mp4t0l8vgmoj",
+    "match_date": "2026-12-29T19:30:00.000000Z",
+    "teams": [
+     {
+      "id": "3623",
+      "slug": "glasgow-rocks",
+      "name": "Каледония Гладиаторс",
+      "short_name": "Гладиаторс",
+      "country": {
+       "slug": "england",
+       "name": "Англия",
+       "name_gen_ru": "Англии",
+       "iso": "ENG",
+       "logo": "https://static.scores24.live/upload/country/origin/de5/f2a/593768b7c83bb9b80d223d191b1363c420.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a99/0b3/a71e59186f77416ca457bce267cf243988.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3617",
+      "slug": "cheshire-phoenix",
+      "name": "Чешир Феникс",
+      "short_name": "Феникс",
+      "country": {
+       "slug": "england",
+       "name": "Англия",
+       "name_gen_ru": "Англии",
+       "iso": "ENG",
+       "logo": "https://static.scores24.live/upload/country/origin/de5/f2a/593768b7c83bb9b80d223d191b1363c420.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/086/831/b239b2bccd62c75d0826b2593496725383.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "40:55",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "22:31"
+     },
+     {
+      "type": "2",
+      "value": "18:24"
+     },
+     {
+      "type": "FT",
+      "value": "40:55"
+     }
+    ],
+    "slug": "29-12-2026-caledonia-gladiators-cheshire-phoenix",
+    "sport_slug": "basketball",
+    "league_slug": "slb",
+    "unique_tournament_name": "СЛБ",
+    "unique_tournament": {
+     "name": "СЛБ",
+     "short_name": "",
+     "slug": "slb",
+     "logo": "https://static.scores24.live/static/bk/froala/e79/1f7/acae079e990b74568b509f90a60aa4edcc.webp",
+     "isActual": true,
+     "country": {
+      "slug": "england",
+      "name": "Англия",
+      "name_gen_ru": "Англии",
+      "iso": "ENG",
+      "logo": "https://static.scores24.live/upload/country/origin/de5/f2a/593768b7c83bb9b80d223d191b1363c420.png"
+     }
+    },
+    "country": {
+     "slug": "england",
+     "name": "Англия",
+     "name_gen_ru": "Англии",
+     "iso": "ENG",
+     "logo": "https://static.scores24.live/upload/country/origin/de5/f2a/593768b7c83bb9b80d223d191b1363c420.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ]
+    }
+   }
+  },
+  "78168516": {
+   "sport": "tennis",
+   "league": "UTR Ньюпорт-Бич M01",
+   "teams": "Кейдэе Вон - Павел Бушуев",
+   "first_seen": "2026-12-29T20:17:00Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T20:17:00Z",
+     "score": "0:1",
+     "sets": [
+      "0:6",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78168516",
+    "match_date": "2026-12-29T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "1222707",
+      "slug": "wang-cayden",
+      "name": "Кейдэе Вон",
+      "short_name": "Вон",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "iso": "USA"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f10/8b5/00a55e60697fdc3cd55331c21169a601b5.jpeg",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1222709",
+      "slug": "bushuev-pavel",
+      "name": "Павел Бушуев",
+      "short_name": "Бушуев",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:6"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "29-12-2026-wang-cayden-bushuev-pavel",
+    "sport_slug": "tennis",
+    "league_slug": "utr-newport-beach-m01",
+    "unique_tournament_name": "UTR Ньюпорт-Бич M01",
+    "unique_tournament": {
+     "name": "UTR Ньюпорт-Бич M01",
+     "short_name": "",
+     "slug": "utr-newport-beach-m01",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "15",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13664193": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Володимир Плишило - Назар Ковальчук",
+   "first_seen": "2026-12-29T20:17:00Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T20:17:00Z",
+     "score": "0:2",
+     "sets": [
+      "8:11",
+      "6:11",
+      "8:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13664193",
+    "match_date": "2026-12-29T20:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_329113",
+      "slug": "volodymyr-plishylo",
+      "name": "Володимир Плишило",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "690363",
+      "slug": "nazar-kovalchuk",
+      "name": "Назар Ковальчук",
+      "short_name": "Ковальчук",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "6:11"
+     },
+     {
+      "type": "3",
+      "value": "8:3"
+     }
+    ],
+    "slug": "29-12-2026-volodymyr-plishylo-nazar-kovalchuk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l7oqd0t9pknpm51": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Радим Покорны - Ян Видурек",
+   "first_seen": "2026-12-29T20:17:00Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T20:17:00Z",
+     "score": "1:1",
+     "sets": [
+      "12:14",
+      "11:8",
+      "9:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l7oqd0t9pknpm51",
+    "match_date": "2026-12-29T20:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_2y8m42tolnxql07",
+      "slug": "pokorny-radim",
+      "name": "Радим Покорны",
+      "short_name": "Покорны",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_y39mpptn79xmojx",
+      "slug": "vidourek-jan",
+      "name": "Ян Видурек",
+      "short_name": "Видурек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:14"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     },
+     {
+      "type": "3",
+      "value": "9:8"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "29-12-2026-radim-pokorny-jan-vidourek",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13664155": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Вадим Рева - Хеннадии Буиановер",
+   "first_seen": "2026-12-29T20:17:00Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T20:17:00Z",
+     "score": "1:1",
+     "sets": [
+      "11:8",
+      "8:11",
+      "10:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13664155",
+    "match_date": "2026-12-29T20:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_338060",
+      "slug": "vadim-reva-3",
+      "name": "Вадим Рева",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_329322",
+      "slug": "hennadii-buianover-3",
+      "name": "Хеннадии Буиановер",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "8:11"
+     },
+     {
+      "type": "3",
+      "value": "10:4"
+     }
+    ],
+    "slug": "29-12-2026-vadim-reva-hennadii-buianover",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -326584,14 +327378,14 @@
  },
  "stats": {
   "alive": 18,
-  "dead": 3646,
+  "dead": 3657,
   "other": 101,
-  "fulfilled": 61,
-  "late": 535,
-  "ghost": 175,
+  "fulfilled": 62,
+  "late": 536,
+  "ghost": 176,
   "verify_ok": 0,
   "verify_fail": 103,
-  "cycles": 478,
+  "cycles": 479,
   "broken": 12,
   "tennis_dead": 0
  },
