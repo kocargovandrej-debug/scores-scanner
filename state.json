@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798559042
+  "last": 1798561802
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -321631,6 +321631,912 @@
      "set1": []
     }
    }
+  },
+  "ts_y0or53twpk4gmwz": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Яким Себл - Якуб Дворак",
+   "first_seen": "2026-12-29T16:30:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T16:30:02Z",
+     "score": "0:1",
+     "sets": [
+      "11:13",
+      "4:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or53twpk4gmwz",
+    "match_date": "2026-12-29T16:20:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_381284",
+      "slug": "jachym-sebl",
+      "name": "Яким Себл",
+      "short_name": "Себл",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "964963",
+      "slug": "jakub-dvorak",
+      "name": "Якуб Дворак",
+      "short_name": "Дворак",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:13"
+     },
+     {
+      "type": "2",
+      "value": "4:3"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "29-12-2026-jachym-sebl-jakub-dvorak",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l5erg6b7p3ygq8k": {
+   "sport": "ice-hockey",
+   "league": "Олимпбет ВХЛ",
+   "teams": "Буран - Рязань-ВДВ",
+   "first_seen": "2026-12-29T16:30:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T16:30:02Z",
+     "score": "0:1",
+     "sets": [
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5erg6b7p3ygq8k",
+    "match_date": "2026-12-29T16:00:00.000000Z",
+    "teams": [
+     {
+      "id": "79815",
+      "slug": "buran-voronezh",
+      "name": "Буран",
+      "short_name": "Буран",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c12/a64/7356d06bb3c2a6a217aa518613184f06cc.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "78177",
+      "slug": "hk-ryazan-2",
+      "name": "Рязань-ВДВ",
+      "short_name": "Рязань",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/735/5a8/2d50353473af84bcf0e918855b90dfde1c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "29-12-2026-buran-ryazan",
+    "sport_slug": "ice-hockey",
+    "league_slug": "russia-vhl",
+    "unique_tournament_name": "Олимпбет ВХЛ",
+    "unique_tournament": {
+     "name": "Олимпбет ВХЛ",
+     "short_name": "ВХЛ",
+     "slug": "russia-vhl",
+     "logo": "https://static.scores24.live/static/bk/froala/638/aff/0afd3847df09ad49eed355a720ef3ca1e6.webp",
+     "level": 2,
+     "isActual": true,
+     "country": {
+      "slug": "russia",
+      "name": "Россия",
+      "name_gen_ru": "России",
+      "iso": "RUS",
+      "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+     }
+    },
+    "country": {
+     "slug": "russia",
+     "name": "Россия",
+     "name_gen_ru": "России",
+     "iso": "RUS",
+     "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "120",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 6,
+       "teamB": 7
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 6,
+       "teamB": 7
+      }
+     ]
+    }
+   }
+  },
+  "ba_13664184": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Ондрей Кадави - Ян Крамес",
+   "first_seen": "2026-12-29T16:30:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T16:30:02Z",
+     "score": "0:2",
+     "sets": [
+      "9:11",
+      "5:11",
+      "9:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13664184",
+    "match_date": "2026-12-29T16:15:00.000000Z",
+    "teams": [
+     {
+      "id": "916941",
+      "slug": "ondrej-kadavy",
+      "name": "Ондрей Кадави",
+      "short_name": "Кадави",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_392825",
+      "slug": "jan-krames-sr",
+      "name": "Ян Крамес",
+      "short_name": "Крамес",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "5:11"
+     },
+     {
+      "type": "3",
+      "value": "9:11"
+     }
+    ],
+    "slug": "29-12-2026-ondrej-kaderabek-jan-krames-sr",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13664117": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Васили Кондрэйтнко - Александр Мыцык",
+   "first_seen": "2026-12-29T16:30:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T16:30:02Z",
+     "score": "2:1",
+     "sets": [
+      "10:12",
+      "11:8",
+      "11:6",
+      "9:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13664117",
+    "match_date": "2026-12-29T16:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_326672",
+      "slug": "vasily-kondratenko",
+      "name": "Васили Кондрэйтнко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_326130",
+      "slug": "oleksandr-mytsyk",
+      "name": "Александр Мыцык",
+      "short_name": "Мыцык",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "10:12"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     },
+     {
+      "type": "3",
+      "value": "11:6"
+     },
+     {
+      "type": "4",
+      "value": "9:6"
+     }
+    ],
+    "slug": "29-12-2026-vasily-kondratenko-oleksandr-mytsyk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_6ypq3jtp9o6yrd7": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Lasota, Laurent - Иван Хеуман",
+   "first_seen": "2026-12-29T16:30:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T16:30:02Z",
+     "score": "1:2",
+     "sets": [
+      "8:11",
+      "5:11",
+      "11:9",
+      "8:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3jtp9o6yrd7",
+    "match_date": "2026-12-29T16:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_965mk0t7e8w0q1g",
+      "slug": "lasota-laurent-1",
+      "name": "Lasota, Laurent",
+      "short_name": "Lasota, Laurent",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_y39mppt3yydlmoj",
+      "slug": "ivan-heuman",
+      "name": "Иван Хеуман",
+      "short_name": "I.Heuman",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "5:11"
+     },
+     {
+      "type": "3",
+      "value": "11:9"
+     },
+     {
+      "type": "4",
+      "value": "8:10"
+     },
+     {
+      "type": "FT",
+      "value": "1:2"
+     }
+    ],
+    "slug": "29-12-2026-laurent-lasota-ivan-heuman",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13664222": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Дмитрий Неборак - Володимир Плишило",
+   "first_seen": "2026-12-29T16:30:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T16:30:02Z",
+     "score": "0:2",
+     "sets": [
+      "10:12",
+      "12:14",
+      "11:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13664222",
+    "match_date": "2026-12-29T16:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_953542",
+      "slug": "dmytro-neborak",
+      "name": "Дмитрий Неборак",
+      "short_name": "Неборак",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_329113",
+      "slug": "volodymyr-plishylo",
+      "name": "Володимир Плишило",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "10:12"
+     },
+     {
+      "type": "2",
+      "value": "12:14"
+     },
+     {
+      "type": "3",
+      "value": "11:5"
+     }
+    ],
+    "slug": "29-12-2026-dmytro-neborak-volodymyr-plishylo",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y0or5xb5dky3mwz": {
+   "sport": "ice-hockey",
+   "league": "Первая лига",
+   "teams": "Фридек Мистек - Зубр ",
+   "first_seen": "2026-12-29T16:30:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T16:30:02Z",
+     "score": "0:1",
+     "sets": [
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or5xb5dky3mwz",
+    "match_date": "2026-12-29T16:00:00.000000Z",
+    "teams": [
+     {
+      "id": "172476",
+      "slug": "hc-frydek-mistek-2",
+      "name": "Фридек Мистек",
+      "short_name": "Фридек Мистек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9c2/000/c7c5d9cfc543e2bbe0bae29d6c28ec2dab.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "170024",
+      "slug": "hc-zubr-prerov-3",
+      "name": "Зубр ",
+      "short_name": "Зубр ",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/312/f80/ea5caf6aa7a1b3f08f346e23b48b703ee0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "29-12-2026-frydek-mistek-zubr-prerov",
+    "sport_slug": "ice-hockey",
+    "league_slug": "czech-republic-1st-liga",
+    "unique_tournament_name": "Первая лига",
+    "unique_tournament": {
+     "name": "Первая лига",
+     "short_name": "Первая лига",
+     "slug": "czech-republic-1st-liga",
+     "logo": "https://static.scores24.live/static/bk/froala/72e/20a/deabe9223c5a2d04c5e11577b3f28f4fd8.webp",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "180",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_dj2ry0bp33dgq1z": {
+   "sport": "ice-hockey",
+   "league": "Финская высшая лига",
+   "teams": "Эссят Пори - Юкурит",
+   "first_seen": "2026-12-29T16:30:02Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T16:30:02Z",
+     "score": "2:4",
+     "sets": [
+      "2:4",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dj2ry0bp33dgq1z",
+    "match_date": "2026-12-29T15:30:00.000000Z",
+    "teams": [
+     {
+      "id": "3846",
+      "slug": "assat-pori",
+      "name": "Эссят Пори",
+      "short_name": "Эссят",
+      "country": {
+       "slug": "finland",
+       "name": "Финляндия",
+       "name_gen_ru": "Финляндии",
+       "iso": "FIN",
+       "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/99d/8f4/8ed30a61f80bf2f20dacb48ef1ffbe0a63.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3824",
+      "slug": "jukurit-mikkeli",
+      "name": "Юкурит",
+      "short_name": "Юкурит",
+      "country": {
+       "slug": "finland",
+       "name": "Финляндия",
+       "name_gen_ru": "Финляндии",
+       "iso": "FIN",
+       "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ac2/172/9b84e61725d6200e99f9e15e1638c3c19e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:4",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:4"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "2:4"
+     }
+    ],
+    "slug": "29-12-2026-assat-pori-jukurit-mikkeli",
+    "sport_slug": "ice-hockey",
+    "league_slug": "finland-liiga",
+    "unique_tournament_name": "Финская высшая лига",
+    "unique_tournament": {
+     "name": "Финская высшая лига",
+     "short_name": "Финская хоккейная лига",
+     "slug": "finland-liiga",
+     "logo": "https://static.scores24.live/upload/tournament/origin/194/fed/f8ad483a158e1c40a3ffe7bcbaf71eeef1.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "finland",
+      "name": "Финляндия",
+      "name_gen_ru": "Финляндии",
+      "iso": "FIN",
+      "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+     }
+    },
+    "country": {
+     "slug": "finland",
+     "name": "Финляндия",
+     "name_gen_ru": "Финляндии",
+     "iso": "FIN",
+     "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+    },
+    "status": {
+     "code": 2,
+     "name": "2-ой период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "1144",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 10,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 10,
+       "teamB": 10
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -321812,14 +322718,14 @@
  },
  "stats": {
   "alive": 18,
-  "dead": 3571,
+  "dead": 3573,
   "other": 101,
   "fulfilled": 60,
-  "late": 527,
-  "ghost": 174,
+  "late": 528,
+  "ghost": 175,
   "verify_ok": 0,
   "verify_fail": 103,
-  "cycles": 473,
+  "cycles": 474,
   "broken": 12,
   "tennis_dead": 0
  },
