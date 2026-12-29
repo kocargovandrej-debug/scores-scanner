@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798577876
+  "last": 1798579917
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -327782,6 +327782,463 @@
      ]
     }
    }
+  },
+  "ts_6ypq3jtp9oz6rd7": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Павел Цибик - Збынек Выскоцил",
+   "first_seen": "2026-12-29T21:31:57Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T21:31:57Z",
+     "score": "0:1",
+     "sets": [
+      "8:11",
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3jtp9oz6rd7",
+    "match_date": "2026-12-29T21:25:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_jw2r0ltv8n8rz84",
+      "slug": "pavel-cibik-3",
+      "name": "Павел Цибик",
+      "short_name": "Цибик",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_x7lm7wtd3k7q2wd",
+      "slug": "zbynek-vyskocil-3",
+      "name": "Збынек Выскоцил",
+      "short_name": "Выскоцил",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "29-12-2026-pavel-cibik-zbynek-vyskocil",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13664007": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Ярослав Тебенко - Денис Малцев",
+   "first_seen": "2026-12-29T21:31:57Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T21:31:57Z",
+     "score": "1:1",
+     "sets": [
+      "14:12",
+      "10:12",
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13664007",
+    "match_date": "2026-12-29T21:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_355265",
+      "slug": "yaroslav-tebenko",
+      "name": "Ярослав Тебенко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_661146",
+      "slug": "denys-maltsev",
+      "name": "Денис Малцев",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "14:12"
+     },
+     {
+      "type": "2",
+      "value": "10:12"
+     },
+     {
+      "type": "3",
+      "value": "0:1"
+     }
+    ],
+    "slug": "29-12-2026-yaroslav-tebenko-denys-maltsev-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_dn1m15bgokk2qoe": {
+   "sport": "ice-hockey",
+   "league": "Чемпионат мира до 20 лет",
+   "teams": "Финляндия до 20 - США до 20",
+   "first_seen": "2026-12-29T21:31:57Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T21:31:57Z",
+     "score": "1:1",
+     "sets": [
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dn1m15bgokk2qoe",
+    "match_date": "2026-12-29T20:30:00.000000Z",
+    "teams": [
+     {
+      "id": "6391",
+      "slug": "finland-u20-10",
+      "name": "Финляндия до 20",
+      "short_name": "Финляндия до 20",
+      "country": {
+       "slug": "finland",
+       "name": "Финляндия",
+       "name_gen_ru": "Финляндии",
+       "iso": "FIN",
+       "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/2a7/369/1d9067f4f918c8cad4799efac8685c0345.png",
+      "temporarily_qualified": false,
+      "national_team": true,
+      "gender": "M"
+     },
+     {
+      "id": "39515",
+      "slug": "usa-4",
+      "name": "США до 20",
+      "short_name": "США до 20",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a72/ed8/b52141e5405b13cc6abdba48c9bbed08bf.png",
+      "temporarily_qualified": false,
+      "national_team": true,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "29-12-2026-finland-u20-usa-u20",
+    "sport_slug": "ice-hockey",
+    "league_slug": "international-u20-world-championship",
+    "unique_tournament_name": "Чемпионат мира до 20 лет",
+    "unique_tournament": {
+     "name": "Чемпионат мира до 20 лет",
+     "short_name": "Чемпионат мира до 20 лет",
+     "slug": "international-u20-world-championship",
+     "logo": "https://static.scores24.live/static/bk/froala/c9b/ad1/b1e13a3839816e2ff63ef3a6a69699d430.webp",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD",
+      "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 7,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 7,
+       "teamB": 9
+      }
+     ]
+    }
+   }
+  },
+  "ts_l5erg0t716o6q8k": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Патрик Маршалек - Даниэль Бранни",
+   "first_seen": "2026-12-29T21:31:57Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-29T21:31:57Z",
+     "score": "2:2",
+     "sets": [
+      "11:7",
+      "8:11",
+      "11:7",
+      "3:11",
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5erg0t716o6q8k",
+    "match_date": "2026-12-29T21:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_23xmvetnvwvqg8n",
+      "slug": "marsalek-patrik",
+      "name": "Патрик Маршалек",
+      "short_name": "Маршалек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_4wyrn0tk8j7m86p",
+      "slug": "branny-daniel",
+      "name": "Даниэль Бранни",
+      "short_name": "Бранни",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "8:11"
+     },
+     {
+      "type": "3",
+      "value": "11:7"
+     },
+     {
+      "type": "4",
+      "value": "3:11"
+     },
+     {
+      "type": "5",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "2:2"
+     }
+    ],
+    "slug": "29-12-2026-patrik-marsalek-branny-daniel",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -327963,14 +328420,14 @@
  },
  "stats": {
   "alive": 18,
-  "dead": 3666,
+  "dead": 3670,
   "other": 101,
   "fulfilled": 63,
-  "late": 544,
+  "late": 553,
   "ghost": 177,
   "verify_ok": 0,
   "verify_fail": 103,
-  "cycles": 480,
+  "cycles": 481,
   "broken": 12,
   "tennis_dead": 0
  },
