@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798632183
+  "last": 1798635129
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -343665,6 +343665,919 @@
      "set1": []
     }
    }
+  },
+  "ba_13672329": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Александр Колбасенко - Анатолии Лиевшин",
+   "first_seen": "2026-12-30T12:52:09Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T12:52:09Z",
+     "score": "0:1",
+     "sets": [
+      "9:11",
+      "6:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13672329",
+    "match_date": "2026-12-30T12:20:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_326175",
+      "slug": "oleksandr-kolbasenko",
+      "name": "Александр Колбасенко",
+      "short_name": "Колбасенко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_516369",
+      "slug": "anatolii-lievshin",
+      "name": "Анатолии Лиевшин",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "6:4"
+     }
+    ],
+    "slug": "30-12-2026-oleksandr-kolbasenko-anatolii-lievshin",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_23xmvetl519jqg8": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Борек Моравец - Adam Kanak",
+   "first_seen": "2026-12-30T12:52:09Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T12:52:09Z",
+     "score": "1:0",
+     "sets": [
+      "11:9",
+      "1:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_23xmvetl519jqg8",
+    "match_date": "2026-12-30T12:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_4jwq2ot280wr0ve",
+      "slug": "moravec-borek",
+      "name": "Борек Моравец",
+      "short_name": "Моравец",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l5erg0ton30lq8k",
+      "slug": "adam-kanak",
+      "name": "Adam Kanak",
+      "short_name": "A.Kanak",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "1:8"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "30-12-2026-moravec-borek-adam-kanak",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_3glrwetg826nrdy": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Якуб Вольный - Stefek, Dominik",
+   "first_seen": "2026-12-30T12:52:09Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T12:52:09Z",
+     "score": "2:0",
+     "sets": [
+      "11:9",
+      "11:9",
+      "10:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwetg826nrdy",
+    "match_date": "2026-12-30T12:40:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_y0or53tl33wdmwz",
+      "slug": "volny-jakub",
+      "name": "Якуб Вольный",
+      "short_name": "Volny, Jakub",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_ednm97tkgv8pqyo",
+      "slug": "stefek-dominik",
+      "name": "Stefek, Dominik",
+      "short_name": "Stefek, Dominik",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "11:9"
+     },
+     {
+      "type": "3",
+      "value": "10:10"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "30-12-2026-jakub-volny-dominik-stefek",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l5ergytlz6dgr8k": {
+   "sport": "basketball",
+   "league": "Суперлига, женщины",
+   "teams": "Тургутлу Беледиеспор (Ж) - Кайсери (Ж)",
+   "first_seen": "2026-12-30T12:52:09Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T12:52:09Z",
+     "score": "37:34",
+     "sets": [
+      "22:19",
+      "15:15"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5ergytlz6dgr8k",
+    "match_date": "2026-12-30T12:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_3glrwyt14wnqdyj",
+      "slug": "turgutlu-belediyespor-women-22",
+      "name": "Тургутлу Беледиеспор (Ж)",
+      "short_name": "",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/a2fce2284563f2a895d2ba80a5cbca60.jpg",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "107513",
+      "slug": "agu-spor",
+      "name": "Кайсери (Ж)",
+      "short_name": "Кайсери",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/60a/59b/6647c27b45f1c613072fa52a2639c4968e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "37:34",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "22:19"
+     },
+     {
+      "type": "2",
+      "value": "15:15"
+     },
+     {
+      "type": "FT",
+      "value": "37:34"
+     }
+    ],
+    "slug": "30-12-2026-turgutlu-belediyespor-women-kayseri-basketbol-w-",
+    "sport_slug": "basketball",
+    "league_slug": "turkey-tkbl",
+    "unique_tournament_name": "Суперлига, женщины",
+    "unique_tournament": {
+     "name": "Суперлига, женщины",
+     "short_name": "ТКБЛ",
+     "slug": "turkey-tkbl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b09/d24/ed134c6ad263765dc8d00a3134cc9f29da.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "turkey",
+      "name": "Турция",
+      "name_gen_ru": "Турции",
+      "iso": "TUR",
+      "logo": "https://static.scores24.live/upload/country/origin/124/31c/ad073acb732f71f8ec8c531dd3fd4e7e4e.png"
+     }
+    },
+    "country": {
+     "slug": "turkey",
+     "name": "Турция",
+     "name_gen_ru": "Турции",
+     "iso": "TUR",
+     "logo": "https://static.scores24.live/upload/country/origin/124/31c/ad073acb732f71f8ec8c531dd3fd4e7e4e.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 3
+      }
+     ]
+    }
+   }
+  },
+  "ts_318q6nt692kymo9": {
+   "sport": "basketball",
+   "league": "ЖКБА",
+   "teams": "Синьцзян Воянц (Ж) - Шаньдун Спортс Лоттери (Ж)",
+   "first_seen": "2026-12-30T12:52:09Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T12:52:09Z",
+     "score": "23:57",
+     "sets": [
+      "8:28",
+      "15:29"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6nt692kymo9",
+    "match_date": "2026-12-30T12:00:00.000000Z",
+    "teams": [
+     {
+      "id": "234008",
+      "slug": "xinjiang-wojiang-2946",
+      "name": "Синьцзян Воянц (Ж)",
+      "short_name": "Синьцзян Воянц",
+      "country": {
+       "slug": "china",
+       "name": "Китай",
+       "name_gen_ru": "Китая",
+       "iso": "CHN",
+       "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/0a8/f3a/7ec98860568825b1f9b8e321d6d07e28d0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "234002",
+      "slug": "shandong-sports-lottery-2094",
+      "name": "Шаньдун Спортс Лоттери (Ж)",
+      "short_name": "Шаньдун Спортс",
+      "country": {
+       "slug": "china",
+       "name": "Китай",
+       "name_gen_ru": "Китая",
+       "iso": "CHN",
+       "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e9c/9e6/bf7613e0555458f34fb495c41a4557c7af.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "23:57",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:28"
+     },
+     {
+      "type": "2",
+      "value": "15:29"
+     },
+     {
+      "type": "FT",
+      "value": "23:57"
+     }
+    ],
+    "slug": "30-12-2026-xinjiang-wojiang-w-shandong-sports-lottery-w-",
+    "sport_slug": "basketball",
+    "league_slug": "china-wcba",
+    "unique_tournament_name": "ЖКБА",
+    "unique_tournament": {
+     "name": "ЖКБА",
+     "short_name": "ВКБА",
+     "slug": "china-wcba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/e57/612/e4bac4a06f72f4e2673d07adfe52d4973b.png",
+     "country": {
+      "slug": "china",
+      "name": "Китай",
+      "iso": "CHN"
+     }
+    },
+    "country": {
+     "slug": "china",
+     "name": "Китай",
+     "iso": "CHN"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_2y8m4ptw26jpml0": {
+   "sport": "basketball",
+   "league": "Китайская Национальная Баскетбольная Лига",
+   "teams": "Ханчжоу Джингвей - Хэфэй Куанфэн",
+   "first_seen": "2026-12-30T12:52:09Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T12:52:09Z",
+     "score": "45:28",
+     "sets": [
+      "23:16",
+      "22:12",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m4ptw26jpml0",
+    "match_date": "2026-12-30T12:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_6ypq3ktzw8xmd7o",
+      "slug": "hangzhou-jingwei",
+      "name": "Ханчжоу Джингвей",
+      "short_name": "Hangzhou Jingwei",
+      "country": {
+       "slug": "china",
+       "name": "Китай",
+       "name_gen_ru": "Китая",
+       "iso": "CHN",
+       "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/01ee7c450943896f5c80b8a9c59ce436.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_23xmv1to37ymg8n",
+      "slug": "hefei-kuangfeng",
+      "name": "Хэфэй Куанфэн",
+      "short_name": "Hefei Kuangfeng",
+      "country": {
+       "slug": "china",
+       "name": "Китай",
+       "name_gen_ru": "Китая",
+       "iso": "CHN",
+       "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/7414cf3518e0d92239294d83fcd4fa4b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "45:28",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "23:16"
+     },
+     {
+      "type": "2",
+      "value": "22:12"
+     },
+     {
+      "type": "3",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "45:28"
+     }
+    ],
+    "slug": "30-12-2026-hangzhou-jingwei-hefei-kuangfeng",
+    "sport_slug": "basketball",
+    "league_slug": "china-national-basketball-league",
+    "unique_tournament_name": "Китайская Национальная Баскетбольная Лига",
+    "unique_tournament": {
+     "name": "Китайская Национальная Баскетбольная Лига",
+     "short_name": "China NBL",
+     "slug": "china-national-basketball-league",
+     "logo": "https://static.scores24.live/static/bk/froala/aed/764/b472c21bad6babf1e8f023e5b49d0cdb90.png",
+     "isActual": false,
+     "country": {
+      "slug": "china",
+      "name": "Китай",
+      "name_gen_ru": "Китая",
+      "iso": "CHN",
+      "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+     }
+    },
+    "country": {
+     "slug": "china",
+     "name": "Китай",
+     "name_gen_ru": "Китая",
+     "iso": "CHN",
+     "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_zp5rz4tdk94gq82": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Яромир Черник - Лудек Мадле",
+   "first_seen": "2026-12-30T12:52:09Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T12:52:09Z",
+     "score": "0:2",
+     "sets": [
+      "7:11",
+      "9:11",
+      "6:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_zp5rz4tdk94gq82",
+    "match_date": "2026-12-30T12:30:00.000000Z",
+    "teams": [
+     {
+      "id": "928475",
+      "slug": "jaromir-cernik",
+      "name": "Яромир Черник",
+      "short_name": "Черник",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_zp5rz4td8poq82w",
+      "slug": "ludek-madle-4",
+      "name": "Лудек Мадле",
+      "short_name": "Мадле",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "6:5"
+     },
+     {
+      "type": "FT",
+      "value": "0:2"
+     }
+    ],
+    "slug": "30-12-2026-jaromir-cernik-ludek-madle",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_318q6xt3epkeqo9": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Антонин Шнеебергер - Иржи Стач",
+   "first_seen": "2026-12-30T12:52:09Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T12:52:09Z",
+     "score": "0:2",
+     "sets": [
+      "4:11",
+      "10:12",
+      "8:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6xt3epkeqo9",
+    "match_date": "2026-12-30T12:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_2y8m42t3g47pql0",
+      "slug": "schneeberger-antonin",
+      "name": "Антонин Шнеебергер",
+      "short_name": "Шнеебергер",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_y39mpptlxv6mojx",
+      "slug": "stach-jiri",
+      "name": "Иржи Стач",
+      "short_name": "Стач",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "4:11"
+     },
+     {
+      "type": "2",
+      "value": "10:12"
+     },
+     {
+      "type": "3",
+      "value": "8:9"
+     },
+     {
+      "type": "FT",
+      "value": "0:2"
+     }
+    ],
+    "slug": "30-12-2026-antonin-schneeberger-stach-jiri",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -343865,15 +344778,15 @@
  },
  "stats": {
   "alive": 19,
-  "dead": 3788,
+  "dead": 3792,
   "other": 113,
-  "fulfilled": 63,
+  "fulfilled": 66,
   "late": 568,
   "ghost": 188,
   "verify_ok": 0,
   "verify_fail": 115,
-  "cycles": 500,
-  "broken": 14,
+  "cycles": 501,
+  "broken": 15,
   "tennis_dead": 0
  },
  "sf_cache": {
