@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798649541
+  "last": 1798651757
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -348001,6 +348001,1299 @@
      ]
     }
    }
+  },
+  "ts_8yomopt6pp96q0j": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Томас Рейн - Krcka Vojtech",
+   "first_seen": "2026-12-30T17:29:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T17:29:17Z",
+     "score": "1:0",
+     "sets": [
+      "11:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomopt6pp96q0j",
+    "match_date": "2026-12-30T17:25:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_l5erg0to02npq8k",
+      "slug": "rein-tomas",
+      "name": "Томас Рейн",
+      "short_name": "Рейн",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_1l4rj0t63dgjq7v",
+      "slug": "krcka-vojtech",
+      "name": "Krcka Vojtech",
+      "short_name": "K.Vojtech",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "30-12-2026-tomas-rein-krcka-vojtech",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_jw2r02t6z7j3qz8": {
+   "sport": "basketball",
+   "league": "Корислига",
+   "teams": "Баскет Котка - Катая Йоэнсуу",
+   "first_seen": "2026-12-30T17:29:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T17:29:17Z",
+     "score": "48:41",
+     "sets": [
+      "24:25",
+      "24:16"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_jw2r02t6z7j3qz8",
+    "match_date": "2026-12-30T16:30:00.000000Z",
+    "teams": [
+     {
+      "id": "6511",
+      "slug": "ktp-basket-kotka",
+      "name": "Баскет Котка",
+      "country": {
+       "slug": "finland",
+       "name": "Финляндия",
+       "name_gen_ru": "Финляндии",
+       "iso": "FIN",
+       "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/07b/527/6ea152cd00085152358c26501ab1cc11f2.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "6509",
+      "slug": "kataja-joensuu",
+      "name": "Катая Йоэнсуу",
+      "short_name": "Катая",
+      "country": {
+       "slug": "finland",
+       "name": "Финляндия",
+       "name_gen_ru": "Финляндии",
+       "iso": "FIN",
+       "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/44c/43c/eef94a14c3897f7e978ebcfe8fc9114e52.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "48:41",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "24:25"
+     },
+     {
+      "type": "2",
+      "value": "24:16"
+     },
+     {
+      "type": "FT",
+      "value": "48:41"
+     }
+    ],
+    "slug": "30-12-2026-ktp-basket-kotka-kataja-basket-joensuu",
+    "sport_slug": "basketball",
+    "league_slug": "finland-korisliigan",
+    "unique_tournament_name": "Корислига",
+    "unique_tournament": {
+     "name": "Корислига",
+     "short_name": "Корислига",
+     "slug": "finland-korisliigan",
+     "logo": "https://static.scores24.live/upload/tournament/origin/e98/fd2/4f9061797770541fbc186f83b80164d795.png",
+     "level": 1,
+     "country": {
+      "slug": "finland",
+      "name": "Финляндия",
+      "name_gen_ru": "Финляндии",
+      "iso": "FIN",
+      "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+     }
+    },
+    "country": {
+     "slug": "finland",
+     "name": "Финляндия",
+     "name_gen_ru": "Финляндии",
+     "iso": "FIN",
+     "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 13
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ts_l5erg0t7112lq8k": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Меличар, Жири - Вацлав Хейда",
+   "first_seen": "2026-12-30T17:29:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T17:29:17Z",
+     "score": "0:1",
+     "sets": [
+      "10:12",
+      "7:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5erg0t7112lq8k",
+    "match_date": "2026-12-30T17:20:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_y39mppt21l8mojx",
+      "slug": "melichar-jiri",
+      "name": "Меличар, Жири",
+      "short_name": "Меличар, Жири",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_jw2r0ltge0lrz84",
+      "slug": "vaclav-jr-hejda-",
+      "name": "Вацлав Хейда",
+      "short_name": "Хейда",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "10:12"
+     },
+     {
+      "type": "2",
+      "value": "7:3"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "30-12-2026-jiri-melichar-vaclav-jr-hejda",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78258424": {
+   "sport": "tennis",
+   "league": "Six Kings Slam, мужчины",
+   "teams": "Карлос Алькарас - Александр Зверев",
+   "first_seen": "2026-12-30T17:29:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T17:29:17Z",
+     "score": "1:0",
+     "sets": [
+      "6:3",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78258424",
+    "match_date": "2026-12-30T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "407573",
+      "slug": "carlos-alcaraz-garfia",
+      "name": "Карлос Алькарас",
+      "short_name": "Алькарас",
+      "country": {
+       "slug": "spain",
+       "name": "Испания",
+       "name_gen_ru": "Испании",
+       "iso": "ESP",
+       "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/801/f3c/3c6f63e7dc6ad94619d41aca5377323c42.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "57163",
+      "slug": "alexander-zverev",
+      "name": "Александр Зверев",
+      "short_name": "Зверев",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f96/5b6/cedc0732035e757c3e54c12c6d1ed2a12c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:3"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "29-12-2026-alcaraz-carlos-zverev-alexander",
+    "sport_slug": "tennis",
+    "league_slug": "riyadh-exhibition",
+    "unique_tournament_name": "Six Kings Slam, мужчины",
+    "unique_tournament": {
+     "name": "Six Kings Slam, мужчины",
+     "short_name": "Six Kings Slam, мужчины",
+     "slug": "riyadh-exhibition",
+     "sport_slug": "tennis",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "40",
+     "away_score": "A"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_318q6nt65o25mo9": {
+   "sport": "basketball",
+   "league": "Чемпионат по баскетболу",
+   "teams": "АЕЛ Лимасол - АЕК Ларнака",
+   "first_seen": "2026-12-30T17:29:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T17:29:17Z",
+     "score": "25:22",
+     "sets": [
+      "20:13",
+      "5:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6nt65o25mo9",
+    "match_date": "2026-12-30T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "35474",
+      "slug": "proteas-eka-ael",
+      "name": "АЕЛ Лимасол",
+      "country": {
+       "slug": "cyprus",
+       "name": "Кипр",
+       "name_gen_ru": "Кипра",
+       "iso": "CYP",
+       "logo": "https://static.scores24.live/upload/country/origin/c58/56b/619c9c18df6cec78a91de60d2e0ab627c0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ca1/c19/37f8f27e4b0d173f359d19624d470e6f73.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "230004",
+      "slug": "aek-larnaca",
+      "name": "АЕК Ларнака",
+      "short_name": "АЕК Ларнака",
+      "country": {
+       "slug": "cyprus",
+       "name": "Кипр",
+       "name_gen_ru": "Кипра",
+       "iso": "CYP",
+       "logo": "https://static.scores24.live/upload/country/origin/c58/56b/619c9c18df6cec78a91de60d2e0ab627c0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/656/501/29e26260bfb51fc1408fd79f027ef5e17b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "25:22",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "20:13"
+     },
+     {
+      "type": "2",
+      "value": "5:9"
+     },
+     {
+      "type": "FT",
+      "value": "25:22"
+     }
+    ],
+    "slug": "20-11-2026-ael-limassol-aek-larnaca",
+    "sport_slug": "basketball",
+    "league_slug": "cyprus-division-a",
+    "unique_tournament_name": "Чемпионат по баскетболу",
+    "unique_tournament": {
+     "name": "Чемпионат по баскетболу",
+     "short_name": "Дивизион А",
+     "slug": "cyprus-division-a",
+     "logo": "https://static.scores24.live/upload/tournament/origin/1b6/ff3/4e0c7249f1d8f700bd6ac4145a1396c438.png",
+     "country": {
+      "slug": "cyprus",
+      "name": "Кипр",
+      "iso": "CYP"
+     }
+    },
+    "country": {
+     "slug": "cyprus",
+     "name": "Кипр",
+     "iso": "CYP"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "06:50",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 6
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ts_23xmv1t8o4g5mg8": {
+   "sport": "basketball",
+   "league": "NCAA Женщины, Регулярный Сезон",
+   "teams": "Дейтон (Ж) - Джорж Масон Патриотс (Ж)",
+   "first_seen": "2026-12-30T17:29:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T17:29:17Z",
+     "score": "14:15",
+     "sets": [
+      "14:13",
+      "0:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_23xmv1t8o4g5mg8",
+    "match_date": "2026-12-30T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_4jwq25t4xjeq0ve",
+      "slug": "dayton-women",
+      "name": "Дейтон (Ж)",
+      "short_name": "Dayton Women",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/141fdfaefeaae169eb1ed7f2a93b0ff1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "347236",
+      "slug": "george-mason-patriots-435",
+      "name": "Джорж Масон Патриотс (Ж)",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/703/db6/c3da0b6f82f5c86cb93b584373ee9c3302.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "14:15",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "14:13"
+     },
+     {
+      "type": "2",
+      "value": "0:2"
+     },
+     {
+      "type": "FT",
+      "value": "14:15"
+     }
+    ],
+    "slug": "30-12-2026-dayton-women-george-mason-women",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-women-1",
+    "unique_tournament_name": "NCAA Женщины, Регулярный Сезон",
+    "unique_tournament": {
+     "name": "NCAA Женщины, Регулярный Сезон",
+     "short_name": "NCAA Женщины, Регулярный Сезон",
+     "slug": "ncaa-women-1",
+     "logo": "https://static.scores24.live/upload/tournament/origin/28b/039/784c42dfa89e5361d154a26bf092c7f337.png",
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "09:47",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_y0or5gtn4g0kqwz": {
+   "sport": "basketball",
+   "league": "Товарищеские матчи, клубы",
+   "teams": "Керавнос - Эносис Неон Паралимни",
+   "first_seen": "2026-12-30T17:29:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T17:29:17Z",
+     "score": "45:46",
+     "sets": [
+      "18:27",
+      "27:19",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or5gtn4g0kqwz",
+    "match_date": "2026-12-30T16:30:00.000000Z",
+    "teams": [
+     {
+      "id": "38673",
+      "slug": "keravnos-strovolou-nicosia",
+      "name": "Керавнос",
+      "short_name": "Керавнос",
+      "country": {
+       "slug": "cyprus",
+       "name": "Кипр",
+       "name_gen_ru": "Кипра",
+       "iso": "CYP",
+       "logo": "https://static.scores24.live/upload/country/origin/c58/56b/619c9c18df6cec78a91de60d2e0ab627c0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/50e/b04/488c26ebf3de78262067e387027afdd7c7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "290488",
+      "slug": "enosis-neon-paralimni",
+      "name": "Эносис Неон Паралимни",
+      "short_name": "Эносис Неон",
+      "country": {
+       "slug": "cyprus",
+       "name": "Кипр",
+       "name_gen_ru": "Кипра",
+       "iso": "CYP",
+       "logo": "https://static.scores24.live/upload/country/origin/c58/56b/619c9c18df6cec78a91de60d2e0ab627c0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/1de/626/cfbca2988693b8991e9b0886a0aaf52399.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "45:46",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "18:27"
+     },
+     {
+      "type": "2",
+      "value": "27:19"
+     },
+     {
+      "type": "3",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "45:46"
+     }
+    ],
+    "slug": "30-12-2026-keravnos-strovolou-nicosia-enosis-neon-paralimni",
+    "sport_slug": "basketball",
+    "league_slug": "international-club-friendly-games",
+    "unique_tournament_name": "Товарищеские матчи, клубы",
+    "unique_tournament": {
+     "name": "Товарищеские матчи, клубы",
+     "short_name": "Товарищеские матчи, клубы",
+     "slug": "international-club-friendly-games",
+     "logo": "https://static.scores24.live/upload/tournament/origin/028/49e/dd9966bd060ef231a4eb85bd474fc55528.png",
+     "isActual": false,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_8yomovtgp9zlq0j": {
+   "sport": "basketball",
+   "league": "Корислига",
+   "teams": "Каухайоки Карху - Салон Вилпас",
+   "first_seen": "2026-12-30T17:29:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T17:29:17Z",
+     "score": "45:46",
+     "sets": [
+      "18:29",
+      "27:17"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomovtgp9zlq0j",
+    "match_date": "2026-12-30T16:30:00.000000Z",
+    "teams": [
+     {
+      "id": "7750",
+      "slug": "kauhajoen-karhu",
+      "name": "Каухайоки Карху",
+      "country": {
+       "slug": "finland",
+       "name": "Финляндия",
+       "name_gen_ru": "Финляндии",
+       "iso": "FIN",
+       "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/33b/0b4/393886a2952b7f392a735bcb74c35eabf3.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "35522",
+      "slug": "salon-vilpas-vikings",
+      "name": "Салон Вилпас",
+      "short_name": "Вилпаc",
+      "country": {
+       "slug": "finland",
+       "name": "Финляндия",
+       "name_gen_ru": "Финляндии",
+       "iso": "FIN",
+       "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/fb3/946/f1bced128ea20b84a1c83cace67deec79a.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "45:46",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "18:29"
+     },
+     {
+      "type": "2",
+      "value": "27:17"
+     },
+     {
+      "type": "FT",
+      "value": "45:46"
+     }
+    ],
+    "slug": "30-12-2026-kauhajoki-karhu-basket-salon-vilpas-vikings",
+    "sport_slug": "basketball",
+    "league_slug": "finland-korisliigan",
+    "unique_tournament_name": "Корислига",
+    "unique_tournament": {
+     "name": "Корислига",
+     "short_name": "Корислига",
+     "slug": "finland-korisliigan",
+     "logo": "https://static.scores24.live/upload/tournament/origin/e98/fd2/4f9061797770541fbc186f83b80164d795.png",
+     "level": 1,
+     "country": {
+      "slug": "finland",
+      "name": "Финляндия",
+      "name_gen_ru": "Финляндии",
+      "iso": "FIN",
+      "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+     }
+    },
+    "country": {
+     "slug": "finland",
+     "name": "Финляндия",
+     "name_gen_ru": "Финляндии",
+     "iso": "FIN",
+     "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 3,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "ts_318q6nt6en63mo9": {
+   "sport": "basketball",
+   "league": "Корислига",
+   "teams": "Бизонз Лоайма - Хонка",
+   "first_seen": "2026-12-30T17:29:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T17:29:17Z",
+     "score": "31:36",
+     "sets": [
+      "13:17",
+      "18:19"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6nt6en63mo9",
+    "match_date": "2026-12-30T16:30:00.000000Z",
+    "teams": [
+     {
+      "id": "57319",
+      "slug": "bisons-loimaa",
+      "name": "Бизонз Лоайма",
+      "short_name": "Лоайма",
+      "country": {
+       "slug": "finland",
+       "name": "Финляндия",
+       "name_gen_ru": "Финляндии",
+       "iso": "FIN",
+       "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/7c6/e27/b0895138af42f1f2369003fb51a82d22f6.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "6508",
+      "slug": "honka-espoo",
+      "name": "Хонка",
+      "country": {
+       "slug": "finland",
+       "name": "Финляндия",
+       "name_gen_ru": "Финляндии",
+       "iso": "FIN",
+       "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/1d7/1b4/5d6e39ed1f29a0d376f07ebf1adcaa8e75.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "31:36",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "13:17"
+     },
+     {
+      "type": "2",
+      "value": "18:19"
+     },
+     {
+      "type": "FT",
+      "value": "31:36"
+     }
+    ],
+    "slug": "30-12-2026-bisons-loimaa-honka-espoo",
+    "sport_slug": "basketball",
+    "league_slug": "finland-korisliigan",
+    "unique_tournament_name": "Корислига",
+    "unique_tournament": {
+     "name": "Корислига",
+     "short_name": "Корислига",
+     "slug": "finland-korisliigan",
+     "logo": "https://static.scores24.live/upload/tournament/origin/e98/fd2/4f9061797770541fbc186f83b80164d795.png",
+     "level": 1,
+     "country": {
+      "slug": "finland",
+      "name": "Финляндия",
+      "name_gen_ru": "Финляндии",
+      "iso": "FIN",
+      "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+     }
+    },
+    "country": {
+     "slug": "finland",
+     "name": "Финляндия",
+     "name_gen_ru": "Финляндии",
+     "iso": "FIN",
+     "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 7
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 2
+      }
+     ]
+    }
+   }
+  },
+  "ts_6ypq3kt79gw9md7": {
+   "sport": "basketball",
+   "league": "Корислига",
+   "teams": "Лахти Баскетбалл - Хельсинки Сигаллс",
+   "first_seen": "2026-12-30T17:29:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T17:29:17Z",
+     "score": "30:40",
+     "sets": [
+      "14:22",
+      "16:18"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3kt79gw9md7",
+    "match_date": "2026-12-30T16:30:00.000000Z",
+    "teams": [
+     {
+      "id": "626194",
+      "slug": "lahti-basketball",
+      "name": "Лахти Баскетбалл",
+      "short_name": "Лахти",
+      "country": {
+       "slug": "finland",
+       "name": "Финляндия",
+       "name_gen_ru": "Финляндии",
+       "iso": "FIN",
+       "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/111/f85/5f0827a8c693c6c7f7dc765bb15de20957.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "176596",
+      "slug": "helsinki-seagulls-if",
+      "name": "Хельсинки Сигаллс",
+      "short_name": "Хельсинки",
+      "country": {
+       "slug": "finland",
+       "name": "Финляндия",
+       "name_gen_ru": "Финляндии",
+       "iso": "FIN",
+       "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b12/29d/31cfe6a494c78fb9675dd1bb698ba862d6.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "30:40",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "14:22"
+     },
+     {
+      "type": "2",
+      "value": "16:18"
+     },
+     {
+      "type": "FT",
+      "value": "30:40"
+     }
+    ],
+    "slug": "30-12-2026-lahti-basketball-helsinki-seagulls",
+    "sport_slug": "basketball",
+    "league_slug": "finland-korisliigan",
+    "unique_tournament_name": "Корислига",
+    "unique_tournament": {
+     "name": "Корислига",
+     "short_name": "Корислига",
+     "slug": "finland-korisliigan",
+     "logo": "https://static.scores24.live/upload/tournament/origin/e98/fd2/4f9061797770541fbc186f83b80164d795.png",
+     "level": 1,
+     "country": {
+      "slug": "finland",
+      "name": "Финляндия",
+      "name_gen_ru": "Финляндии",
+      "iso": "FIN",
+      "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+     }
+    },
+    "country": {
+     "slug": "finland",
+     "name": "Финляндия",
+     "name_gen_ru": "Финляндии",
+     "iso": "FIN",
+     "logo": "https://static.scores24.live/upload/country/origin/a09/cdd/42022e4cba11c3db294dce8560c7569cf0.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 6
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 2
+      }
+     ]
+    }
+   }
+  },
+  "ts_1l4rj0td7ooeq7v": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Давид Освальд - Филип Мандриш",
+   "first_seen": "2026-12-30T17:29:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T17:29:17Z",
+     "score": "1:2",
+     "sets": [
+      "6:11",
+      "11:6",
+      "11:13",
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_1l4rj0td7ooeq7v",
+    "match_date": "2026-12-30T17:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_dj2ry4tkgnv6r1z",
+      "slug": "osvald-david",
+      "name": "Давид Освальд",
+      "short_name": "Osvald, David",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l7oqd0tn00x4m51",
+      "slug": "filip-mandrysz",
+      "name": "Филип Мандриш",
+      "short_name": "F.Mandrysz",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:11"
+     },
+     {
+      "type": "2",
+      "value": "11:6"
+     },
+     {
+      "type": "3",
+      "value": "11:13"
+     },
+     {
+      "type": "4",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:2"
+     }
+    ],
+    "slug": "30-12-2026-david-osvald-filip-mandrysz",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -348201,14 +349494,14 @@
  },
  "stats": {
   "alive": 19,
-  "dead": 3819,
+  "dead": 3837,
   "other": 113,
   "fulfilled": 66,
   "late": 568,
-  "ghost": 196,
+  "ghost": 197,
   "verify_ok": 0,
   "verify_fail": 115,
-  "cycles": 506,
+  "cycles": 507,
   "broken": 15,
   "tennis_dead": 0
  },
