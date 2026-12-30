@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798654057
+  "last": 1798656811
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -350322,6 +350322,946 @@
      "set1": []
     }
    }
+  },
+  "ts_2y8m4ptwo809ml0": {
+   "sport": "basketball",
+   "league": "Баскетлиган",
+   "teams": "Сёдертелье Кингз - КФУМ Несше",
+   "first_seen": "2026-12-30T18:53:31Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T18:53:31Z",
+     "score": "42:26",
+     "sets": [
+      "30:16",
+      "12:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m4ptwo809ml0",
+    "match_date": "2026-12-30T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3601",
+      "slug": "sodertelje-kings",
+      "name": "Сёдертелье Кингз",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/710/f71/6c07e56accedf7474d6f73d46a128e8cb7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "74515",
+      "slug": "kfum-nassjo",
+      "name": "КФУМ Несше",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9b6/db8/d78299aba1b42fb7253423b6e9a0420169.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "42:26",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "30:16"
+     },
+     {
+      "type": "2",
+      "value": "12:10"
+     },
+     {
+      "type": "FT",
+      "value": "42:26"
+     }
+    ],
+    "slug": "30-12-2026-sodertalje-bbk-kfum-nassjo",
+    "sport_slug": "basketball",
+    "league_slug": "sweden-ligan",
+    "unique_tournament_name": "Баскетлиган",
+    "unique_tournament": {
+     "name": "Баскетлиган",
+     "short_name": "ШБЛ",
+     "slug": "sweden-ligan",
+     "logo": "https://static.scores24.live/upload/tournament/origin/930/c04/aef6c7ad9188674f3a2e5755f2444d335c.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "sweden",
+      "name": "Швеция",
+      "name_gen_ru": "Швеции",
+      "iso": "SWE",
+      "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+     }
+    },
+    "country": {
+     "slug": "sweden",
+     "name": "Швеция",
+     "name_gen_ru": "Швеции",
+     "iso": "SWE",
+     "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 12
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 7
+      }
+     ]
+    }
+   }
+  },
+  "ts_y39mp4t0lydvmoj": {
+   "sport": "basketball",
+   "league": "Баскетлиган",
+   "teams": "Уппсала Баскет - Норрчёпинг Долфинз",
+   "first_seen": "2026-12-30T18:53:31Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T18:53:31Z",
+     "score": "47:50",
+     "sets": [
+      "18:27",
+      "29:23"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mp4t0lydvmoj",
+    "match_date": "2026-12-30T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3599",
+      "slug": "uppsala-basket",
+      "name": "Уппсала Баскет",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/868/b2e/cbd96c9ee32981c1b3966fa4e82992888f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3603",
+      "slug": "norrkoping-dolphins",
+      "name": "Норрчёпинг Долфинз",
+      "short_name": "Norrkoping",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/5cf/236/4c59cb76844dab8d0e26e5d33e0c5f8267.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "47:50",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "18:27"
+     },
+     {
+      "type": "2",
+      "value": "29:23"
+     },
+     {
+      "type": "FT",
+      "value": "47:50"
+     }
+    ],
+    "slug": "30-12-2026-uppsala-basket-norrkoping-dolphins",
+    "sport_slug": "basketball",
+    "league_slug": "sweden-ligan",
+    "unique_tournament_name": "Баскетлиган",
+    "unique_tournament": {
+     "name": "Баскетлиган",
+     "short_name": "ШБЛ",
+     "slug": "sweden-ligan",
+     "logo": "https://static.scores24.live/upload/tournament/origin/930/c04/aef6c7ad9188674f3a2e5755f2444d335c.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "sweden",
+      "name": "Швеция",
+      "name_gen_ru": "Швеции",
+      "iso": "SWE",
+      "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+     }
+    },
+    "country": {
+     "slug": "sweden",
+     "name": "Швеция",
+     "name_gen_ru": "Швеции",
+     "iso": "SWE",
+     "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 13
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "ts_4wyrn0t53pppm86": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Ян Пршибыла - Карел Земан",
+   "first_seen": "2026-12-30T18:53:31Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T18:53:31Z",
+     "score": "1:1",
+     "sets": [
+      "11:9",
+      "5:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn0t53pppm86",
+    "match_date": "2026-12-30T18:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_dj2ry4to8vwr1zp",
+      "slug": "przybyla-jan",
+      "name": "Ян Пршибыла",
+      "short_name": "Пршибыла",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_y0or53t2x0vmwzv",
+      "slug": "zeman-karel",
+      "name": "Карел Земан",
+      "short_name": "Земан",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "5:11"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "30-12-2026-jan-przybyla-karel-zeman",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_x7lm73t36wlkr2w": {
+   "sport": "basketball",
+   "league": "БСЛ",
+   "teams": "Сванс Гмунден - Куфштайн",
+   "first_seen": "2026-12-30T18:53:31Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T18:53:31Z",
+     "score": "39:41",
+     "sets": [
+      "21:21",
+      "18:20"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_x7lm73t36wlkr2w",
+    "match_date": "2026-12-30T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "5681",
+      "slug": "swans-gmunden-46340",
+      "name": "Сванс Гмунден",
+      "short_name": "Сванс Гмунден",
+      "country": {
+       "slug": "austria",
+       "name": "Австрия",
+       "name_gen_ru": "Австрии",
+       "iso": "AUT",
+       "logo": "https://static.scores24.live/upload/country/origin/dec/1a0/21e64ae54e4ea29827ca052d097d75b036.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ce6/53b/5b45585a0db2e240f8cf3c8f6d9eeddc66.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "834242",
+      "slug": "pirlo-kufstein-towers",
+      "name": "Куфштайн",
+      "country": {
+       "slug": "austria",
+       "name": "Австрия",
+       "name_gen_ru": "Австрии",
+       "iso": "AUT",
+       "logo": "https://static.scores24.live/upload/country/origin/dec/1a0/21e64ae54e4ea29827ca052d097d75b036.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/160/ac9/52eac61658fa32ecb0ccf446c83315882f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "39:41",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "21:21"
+     },
+     {
+      "type": "2",
+      "value": "18:20"
+     },
+     {
+      "type": "FT",
+      "value": "39:41"
+     }
+    ],
+    "slug": "30-12-2026-swans-gmunden-pirlo-kufstein-towers",
+    "sport_slug": "basketball",
+    "league_slug": "austria-abl",
+    "unique_tournament_name": "БСЛ",
+    "unique_tournament": {
+     "name": "БСЛ",
+     "short_name": "БСЛ",
+     "slug": "austria-abl",
+     "logo": "https://static.scores24.live/static/bk/froala/b95/1bf/151f2adeed6e52e74fbae21c67a765dede.webp",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "austria",
+      "name": "Австрия",
+      "iso": "AUT"
+     }
+    },
+    "country": {
+     "slug": "austria",
+     "name": "Австрия",
+     "iso": "AUT"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 11
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 3,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "ts_23xmv1tp54d9mg8": {
+   "sport": "basketball",
+   "league": "Экстралига",
+   "teams": "Гандлова - Искра Свит",
+   "first_seen": "2026-12-30T18:53:31Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T18:53:31Z",
+     "score": "37:26",
+     "sets": [
+      "19:7",
+      "18:19",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_23xmv1tp54d9mg8",
+    "match_date": "2026-12-30T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "124620",
+      "slug": "mbk-handlova",
+      "name": "Гандлова",
+      "short_name": "Гандлова",
+      "country": {
+       "slug": "slovakia",
+       "name": "Словакия",
+       "name_gen_ru": "Словакии",
+       "iso": "SVK",
+       "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/42f/284/2207497d822d70d215fe9dbae92a1cc0df.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "124618",
+      "slug": "bk-iskra-svit",
+      "name": "Искра Свит",
+      "short_name": "Искра Свит",
+      "country": {
+       "slug": "slovakia",
+       "name": "Словакия",
+       "name_gen_ru": "Словакии",
+       "iso": "SVK",
+       "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f02/1b3/37e2fae731c795fef669f478ecb9cc2fc7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "37:26",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "19:7"
+     },
+     {
+      "type": "2",
+      "value": "18:19"
+     },
+     {
+      "type": "3",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "37:26"
+     }
+    ],
+    "slug": "30-12-2026-handlova-bk-iskra-svit",
+    "sport_slug": "basketball",
+    "league_slug": "slovakia-extraliga",
+    "unique_tournament_name": "Экстралига",
+    "unique_tournament": {
+     "name": "Экстралига",
+     "short_name": "Экстралига",
+     "slug": "slovakia-extraliga",
+     "logo": "https://static.scores24.live/upload/tournament/origin/02b/d6d/9077098361e6ac5e55f08da8d066fbdf97.png",
+     "level": 1,
+     "country": {
+      "slug": "slovakia",
+      "name": "Словакия",
+      "name_gen_ru": "Словакии",
+      "iso": "SVK",
+      "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+     }
+    },
+    "country": {
+     "slug": "slovakia",
+     "name": "Словакия",
+     "name_gen_ru": "Словакии",
+     "iso": "SVK",
+     "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 4
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 3,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ba_13673823": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Iurii Hrekh - Бохдан Чаиковскии",
+   "first_seen": "2026-12-30T18:53:31Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T18:53:31Z",
+     "score": "1:0",
+     "sets": [
+      "11:5",
+      "11:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13673823",
+    "match_date": "2026-12-30T18:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1258340",
+      "slug": "iurii-hrekh",
+      "name": "Iurii Hrekh",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_382358",
+      "slug": "bohdan-chaikovskyi",
+      "name": "Бохдан Чаиковскии",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:5"
+     },
+     {
+      "type": "2",
+      "value": "11:9"
+     }
+    ],
+    "slug": "30-12-2026-iurii-hrekh-bohdan-chaikovskyi-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_8yomovtgd5edq0j": {
+   "sport": "basketball",
+   "league": "Чемпионат Сербии",
+   "teams": "Войводина - ОКК Белград",
+   "first_seen": "2026-12-30T18:53:31Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T18:53:31Z",
+     "score": "48:43",
+     "sets": [
+      "29:22",
+      "19:21"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomovtgd5edq0j",
+    "match_date": "2026-12-30T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "6640",
+      "slug": "kk-vojvodina",
+      "name": "Войводина",
+      "country": {
+       "slug": "serbia",
+       "name": "Сербия",
+       "name_gen_ru": "Сербии",
+       "iso": "SRB",
+       "logo": "https://static.scores24.live/upload/country/origin/bed/553/23b66fdd9333d406e9a13b93012f918058.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/d2a/bf7/6c0a7e3db066a7e989ce8bbc0235ee3a7f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "38311",
+      "slug": "okk-beograd-22442",
+      "name": "ОКК Белград",
+      "short_name": "ОКК Белград",
+      "country": {
+       "slug": "serbia",
+       "name": "Сербия",
+       "name_gen_ru": "Сербии",
+       "iso": "SRB",
+       "logo": "https://static.scores24.live/upload/country/origin/bed/553/23b66fdd9333d406e9a13b93012f918058.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/998/c3d/04d2f57139f9f38210ab05b0ae7c618984.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "48:43",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "29:22"
+     },
+     {
+      "type": "2",
+      "value": "19:21"
+     },
+     {
+      "type": "FT",
+      "value": "48:43"
+     }
+    ],
+    "slug": "02-01-2027-vojvodina-okk-beograd",
+    "sport_slug": "basketball",
+    "league_slug": "serbia-a1-league",
+    "unique_tournament_name": "Чемпионат Сербии",
+    "unique_tournament": {
+     "name": "Чемпионат Сербии",
+     "short_name": "Чемпионат Сербии",
+     "slug": "serbia-a1-league",
+     "logo": "https://static.scores24.live/upload/tournament/origin/aad/931/f92182bdb05e0e4b0a4701823688cb1ee7.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "serbia",
+      "name": "Сербия",
+      "iso": "SRB"
+     }
+    },
+    "country": {
+     "slug": "serbia",
+     "name": "Сербия",
+     "iso": "SRB"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 14,
+       "teamB": 12
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_l7oqd4t85pdjq51": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Вестерн Каролина Катамаунтс - Чаттануга Мокс",
+   "first_seen": "2026-12-30T18:53:31Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T18:53:31Z",
+     "score": "40:36",
+     "sets": [
+      "40:36"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l7oqd4t85pdjq51",
+    "match_date": "2026-12-30T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "86856",
+      "slug": "western-c-catamounts-29843",
+      "name": "Вестерн Каролина Катамаунтс",
+      "short_name": "Вестерн Каролина Катамаунтс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/5b1/3af/437d1e471528fdd6c5b0400be370333dde.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "34599",
+      "slug": "chattanooga-mocs",
+      "name": "Чаттануга Мокс",
+      "short_name": "Чаттануга",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/82a/84a/d790e20c53b95bc1c11cb44ce5fa58688f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "40:36",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "40:36"
+     },
+     {
+      "type": "FT",
+      "value": "40:36"
+     }
+    ],
+    "slug": "30-12-2026-wesleyan-cardinals-chattanooga-mocs",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 5
+      }
+     ],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -350524,14 +351464,14 @@
  },
  "stats": {
   "alive": 20,
-  "dead": 3843,
+  "dead": 3851,
   "other": 113,
   "fulfilled": 68,
-  "late": 570,
-  "ghost": 198,
+  "late": 572,
+  "ghost": 201,
   "verify_ok": 0,
   "verify_fail": 116,
-  "cycles": 508,
+  "cycles": 509,
   "broken": 15,
   "tennis_dead": 0
  },
