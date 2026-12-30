@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798588000
+  "last": 1798589897
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -331892,6 +331892,900 @@
      "set1": []
     }
    }
+  },
+  "ts_8yomovtgddwyq0j": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Олбани Грейт Дэйнс - Коламбия Лайонс",
+   "first_seen": "2026-12-30T00:18:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T00:18:17Z",
+     "score": "40:45",
+     "sets": [
+      "40:45"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomovtgddwyq0j",
+    "match_date": "2026-12-29T23:30:00.000000Z",
+    "teams": [
+     {
+      "id": "89110",
+      "slug": "albany-ny-2",
+      "name": "Олбани Грейт Дэйнс",
+      "short_name": "Олбани",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/cb7/f87/cbf27aa04e6360bdba676c45f62c8acf14.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "346684",
+      "slug": "columbia-lions-21625",
+      "name": "Коламбия Лайонс",
+      "short_name": "Коламбия",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c50/5a3/e1c4bd6b50fcb88d2a28b03941d49019ba.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "40:45",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "40:45"
+     },
+     {
+      "type": "FT",
+      "value": "40:45"
+     }
+    ],
+    "slug": "29-12-2026-albany-great-danes-columbia-lions",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 7
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "78166752": {
+   "sport": "tennis",
+   "league": "UTR PTT Melbourne Men 01",
+   "teams": "Nawarathna, Mineth - Vasiliadis, Evan",
+   "first_seen": "2026-12-30T00:18:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T00:18:17Z",
+     "score": "0:1",
+     "sets": [
+      "6:7",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78166752",
+    "match_date": "2026-12-29T23:00:00.000000Z",
+    "teams": [
+     {
+      "id": "1403146",
+      "slug": "nawarathna-mineth",
+      "name": "Nawarathna, Mineth",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "iso": "AUS"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1303852",
+      "slug": "vasiliadis-evan",
+      "name": "Vasiliadis, Evan",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "iso": "AUS"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:7",
+      "away_tiebreak_score": 7,
+      "home_tiebreak_score": 5
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "27-12-2026-nawarathna-mineth-vasiliadis-evan",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-melbourne-men-01-",
+    "unique_tournament_name": "UTR PTT Melbourne Men 01",
+    "unique_tournament": {
+     "name": "UTR PTT Melbourne Men 01",
+     "short_name": "",
+     "slug": "utr-ptt-melbourne-men-01-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_8yomodb8pwp9q0j": {
+   "sport": "ice-hockey",
+   "league": "НХЛ",
+   "teams": "Тампа-Бэй Лайтнинг - Нэшвилл Предаторз",
+   "first_seen": "2026-12-30T00:18:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T00:18:17Z",
+     "score": "1:1",
+     "sets": [
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomodb8pwp9q0j",
+    "match_date": "2026-12-30T00:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3694",
+      "slug": "tampa-bay-lightning",
+      "name": "Тампа-Бэй Лайтнинг",
+      "short_name": "Тампа",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6ae/561/d627bf2487816ee7c9f7cbb2e005a75883.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3705",
+      "slug": "nashville-predators",
+      "name": "Нэшвилл Предаторз",
+      "short_name": "Нэшвилл",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/8f3/c6d/94ca2f4201453305bfe3e098aaae09aa6d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "29-12-2026-tampa-bay-lightning-nashville-predators",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-nhl",
+    "unique_tournament_name": "НХЛ",
+    "unique_tournament": {
+     "name": "НХЛ",
+     "short_name": "НХЛ",
+     "slug": "usa-nhl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/31f/e46/687aeaf91d3be4acbe7381d373f917e476.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "902",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 3,
+       "teamB": 5
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 3,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ba_13668826": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Ян Крол - Даниил Ус",
+   "first_seen": "2026-12-30T00:18:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T00:18:17Z",
+     "score": "2:1",
+     "sets": [
+      "11:3",
+      "11:7",
+      "9:11",
+      "3:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13668826",
+    "match_date": "2026-12-30T00:05:00.000000Z",
+    "teams": [
+     {
+      "id": "720203",
+      "slug": "yan-krol",
+      "name": "Ян Крол",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1070032",
+      "slug": "danylo-us",
+      "name": "Даниил Ус",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:3"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     },
+     {
+      "type": "3",
+      "value": "9:11"
+     },
+     {
+      "type": "4",
+      "value": "3:2"
+     }
+    ],
+    "slug": "30-12-2026-yan-krol-danylo-us",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13663903": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Iurii Hrekh - Бохдан Чаиковскии",
+   "first_seen": "2026-12-30T00:18:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T00:18:17Z",
+     "score": "2:1",
+     "sets": [
+      "9:11",
+      "11:2",
+      "11:4",
+      "3:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13663903",
+    "match_date": "2026-12-30T00:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1258340",
+      "slug": "iurii-hrekh",
+      "name": "Iurii Hrekh",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_382358",
+      "slug": "bohdan-chaikovskyi",
+      "name": "Бохдан Чаиковскии",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "11:2"
+     },
+     {
+      "type": "3",
+      "value": "11:4"
+     },
+     {
+      "type": "4",
+      "value": "3:4"
+     }
+    ],
+    "slug": "30-12-2026-iurii-hrekh-bohdan-chaikovskyi",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78168544": {
+   "sport": "tennis",
+   "league": "UTR Ньюпорт-Бич M01",
+   "teams": "Tallakson, Brayden - Сантьяго Ледесма",
+   "first_seen": "2026-12-30T00:18:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T00:18:17Z",
+     "score": "0:1",
+     "sets": [
+      "2:6",
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78168544",
+    "match_date": "2026-12-29T23:15:00.000000Z",
+    "teams": [
+     {
+      "id": "1152649",
+      "slug": "tallakson-brayden",
+      "name": "Tallakson, Brayden",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "iso": "USA"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1208731",
+      "slug": "ledesma-santiago",
+      "name": "Сантьяго Ледесма",
+      "short_name": "Ледесма",
+      "country": {
+       "slug": "mexico",
+       "name": "Мексика",
+       "iso": "MEX"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:6"
+     },
+     {
+      "type": "2",
+      "value": "1:1"
+     }
+    ],
+    "slug": "29-12-2026-tallakson-brayden-ledesma-santiago",
+    "sport_slug": "tennis",
+    "league_slug": "utr-newport-beach-m01",
+    "unique_tournament_name": "UTR Ньюпорт-Бич M01",
+    "unique_tournament": {
+     "name": "UTR Ньюпорт-Бич M01",
+     "short_name": "",
+     "slug": "utr-newport-beach-m01",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "15",
+     "away_score": "15"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_965mk0t0v09vq1g": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Мартин Скакал - Иржи Ружичка",
+   "first_seen": "2026-12-30T00:18:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T00:18:17Z",
+     "score": "2:1",
+     "sets": [
+      "5:11",
+      "11:7",
+      "11:7",
+      "8:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mk0t0v09vq1g",
+    "match_date": "2026-12-30T00:00:00.000000Z",
+    "teams": [
+     {
+      "id": "894965",
+      "slug": "martin-skakal-1",
+      "name": "Мартин Скакал",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_y0or53twv6zmwzv",
+      "slug": "ruzicka-jiri",
+      "name": "Иржи Ружичка",
+      "short_name": "Ружичка",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "5:11"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     },
+     {
+      "type": "3",
+      "value": "11:7"
+     },
+     {
+      "type": "4",
+      "value": "8:10"
+     },
+     {
+      "type": "FT",
+      "value": "2:1"
+     }
+    ],
+    "slug": "30-12-2026-martin-skakal-jiri-ruzicka",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78185308": {
+   "sport": "tennis",
+   "league": "UTR PTT Уэйко мужчины 01",
+   "teams": "Chunduru, Prathinav - Gupte, Saahil",
+   "first_seen": "2026-12-30T00:18:17Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T00:18:17Z",
+     "score": "0:1",
+     "sets": [
+      "4:6",
+      "0:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78185308",
+    "match_date": "2026-12-29T23:00:00.000000Z",
+    "teams": [
+     {
+      "id": "1213631",
+      "slug": "chunduru-prathinav",
+      "name": "Chunduru, Prathinav",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "iso": "USA"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1283021",
+      "slug": "gupte-saahil",
+      "name": "Gupte, Saahil",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "iso": "USA"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "4:6"
+     },
+     {
+      "type": "2",
+      "value": "0:3"
+     }
+    ],
+    "slug": "28-12-2026-chunduru-prathinav-gupte-saahil",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-waco-men-01-",
+    "unique_tournament_name": "UTR PTT Уэйко мужчины 01",
+    "unique_tournament": {
+     "name": "UTR PTT Уэйко мужчины 01",
+     "short_name": "",
+     "slug": "utr-ptt-waco-men-01-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "30",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -331949,7 +332843,8 @@
   "ts_y0or5jh82y10qwz|3dafbb634b2c6ed421c77c262f2f65ee": 1798367077,
   "ts_jw2r0ob3dy3yrz8|8ac2844e74a79778473fb937612bd114": 1798480115,
   "ts_n54ql0b3v9o4qvy|185de57afe587fdb5fc383d32b8bc6f8": 1798482407,
-  "ts_k82re8t07koyrep|16789408890926b64e7837e20883a664": 1798588002
+  "ts_k82re8t07koyrep|16789408890926b64e7837e20883a664": 1798588002,
+  "ts_8yomovtgddwyq0j|69571d2cd45125c83fbeb9a98702dc85": 1798589899
  },
  "prev_odd": {
   "ts_23xmv1tpn749mg8|7b7fbc4060d11a2ddb1c0415e5b6eaf4": 1.64,
@@ -332072,19 +332967,20 @@
   "ts_jw2r0ob3dy3yrz8|8ac2844e74a79778473fb937612bd114": 1.95,
   "ts_n54ql0b3v9o4qvy|185de57afe587fdb5fc383d32b8bc6f8": 1.92,
   "ts_k82re8t07koyrep|16789408890926b64e7837e20883a664": 1.84,
-  "ts_pxwrx5txkd27qyk|0c1dd53f801922bbcf16fc00e69151d6": 1.73
+  "ts_pxwrx5txkd27qyk|0c1dd53f801922bbcf16fc00e69151d6": 1.73,
+  "ts_8yomovtgddwyq0j|69571d2cd45125c83fbeb9a98702dc85": 1.82
  },
  "stats": {
   "alive": 18,
-  "dead": 3699,
-  "other": 103,
+  "dead": 3700,
+  "other": 104,
   "fulfilled": 63,
   "late": 558,
-  "ghost": 180,
+  "ghost": 183,
   "verify_ok": 0,
-  "verify_fail": 105,
-  "cycles": 485,
-  "broken": 13,
+  "verify_fail": 106,
+  "cycles": 486,
+  "broken": 14,
   "tennis_dead": 0
  },
  "sf_cache": {
@@ -332394,6 +333290,10 @@
   },
   "ts_pxwrx5txkd27qyk": {
    "ts": 1798588000,
+   "facts": null
+  },
+  "ts_8yomovtgddwyq0j": {
+   "ts": 1798589897,
    "facts": null
   }
  }
