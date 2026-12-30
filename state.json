@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798589897
+  "last": 1798593959
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -332786,6 +332786,1026 @@
      "set1": []
     }
    }
+  },
+  "ba_13668824": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Серхии Хандецкии - Ян Крол",
+   "first_seen": "2026-12-30T01:25:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T01:25:59Z",
+     "score": "0:1",
+     "sets": [
+      "5:11",
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13668824",
+    "match_date": "2026-12-30T01:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_330070",
+      "slug": "serhii-khandetskyi",
+      "name": "Серхии Хандецкии",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "720203",
+      "slug": "yan-krol",
+      "name": "Ян Крол",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "5:11"
+     },
+     {
+      "type": "2",
+      "value": "1:0"
+     }
+    ],
+    "slug": "30-12-2026-serhii-khandetskyi-yan-krol",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_k82re8t07l17rep": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Мерримак Уорриорс - Айона Гейлс",
+   "first_seen": "2026-12-30T01:25:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T01:25:59Z",
+     "score": "32:24",
+     "sets": [
+      "32:24"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_k82re8t07l17rep",
+    "match_date": "2026-12-30T00:30:00.000000Z",
+    "teams": [
+     {
+      "id": "420395",
+      "slug": "merrimack-warriors",
+      "name": "Мерримак Уорриорс",
+      "short_name": "Мерримак",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a6c/524/890eba1a94bd950a3fff9c95223fda30c9.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "66338",
+      "slug": "iona-gaels-337",
+      "name": "Айона Гейлс",
+      "short_name": "Айона",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/41a/89b/099fc1c6d2722d6238459df0cce702aff3.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "32:24",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "32:24"
+     },
+     {
+      "type": "FT",
+      "value": "32:24"
+     }
+    ],
+    "slug": "29-12-2026-merrimack-warriors-iona-gaels",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 6
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_y0or5gtz2pz3qwz": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Стивен Эф Остин Ламберджекс - Нортвестерн Стэйт Демонс",
+   "first_seen": "2026-12-30T01:25:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T01:25:59Z",
+     "score": "31:38",
+     "sets": [
+      "31:38"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or5gtz2pz3qwz",
+    "match_date": "2026-12-30T00:30:00.000000Z",
+    "teams": [
+     {
+      "id": "34631",
+      "slug": "sfa-lumberjacks",
+      "name": "Стивен Эф Остин Ламберджекс",
+      "short_name": "Стивен Эф Остин",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/8b4/1b9/dd1959a730319b2686b24da0ae45f56735.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "101881",
+      "slug": "northwestern-state",
+      "name": "Нортвестерн Стэйт Демонс",
+      "short_name": "Нортвестерн Стэйт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b9e/12f/b02533916d47171c8266f080727107a49d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "31:38",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "31:38"
+     },
+     {
+      "type": "FT",
+      "value": "31:38"
+     }
+    ],
+    "slug": "29-12-2026-stephen-f-austin-lumberjacks-northwestern-state-demons",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 9
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_l5erg6bdjg74q8k": {
+   "sport": "ice-hockey",
+   "league": "Хоккейная лига Восточного побережья",
+   "teams": "Форт Уэйн Кометс - Уилинг Нэйлерс",
+   "first_seen": "2026-12-30T01:25:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T01:25:59Z",
+     "score": "1:1",
+     "sets": [
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5erg6bdjg74q8k",
+    "match_date": "2026-12-30T00:35:00.000000Z",
+    "teams": [
+     {
+      "id": "383048",
+      "slug": "fort-wayne-komets-55742",
+      "name": "Форт Уэйн Кометс",
+      "short_name": "Форт Уэйн",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/46b/8b2/ff5a32e1efe36b24efb0739f46f733fdf3.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "383078",
+      "slug": "wheeling-nailers-91156",
+      "name": "Уилинг Нэйлерс",
+      "short_name": "Уилинг",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/5a2/8cc/72f1bc1f04c78b45af5289ed894f0b17c9.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "30-12-2026-fort-wayne-komets-wheeling-nailers",
+    "sport_slug": "ice-hockey",
+    "league_slug": "echl-1",
+    "unique_tournament_name": "Хоккейная лига Восточного побережья",
+    "unique_tournament": {
+     "name": "Хоккейная лига Восточного побережья",
+     "short_name": "ECHL",
+     "slug": "echl-1",
+     "logo": "https://static.scores24.live/static/bk/froala/6cd/50f/4bd2e3485340af5921a3885315cbb796f1.png",
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13664137": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Oleksii Rodin - Денис Малцев",
+   "first_seen": "2026-12-30T01:25:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T01:25:59Z",
+     "score": "0:2",
+     "sets": [
+      "6:11",
+      "2:11",
+      "3:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13664137",
+    "match_date": "2026-12-30T01:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1264438",
+      "slug": "oleksii-rodin",
+      "name": "Oleksii Rodin",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_661146",
+      "slug": "denys-maltsev",
+      "name": "Денис Малцев",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:11"
+     },
+     {
+      "type": "2",
+      "value": "2:11"
+     },
+     {
+      "type": "3",
+      "value": "3:6"
+     }
+    ],
+    "slug": "30-12-2026-oleksii-rodin-denys-maltsev",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13663909": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Виталии Хамурда - Олександр Наида",
+   "first_seen": "2026-12-30T01:25:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T01:25:59Z",
+     "score": "3:0",
+     "sets": [],
+     "live": false
+    }
+   ],
+   "last": {
+    "id": "ba_13663909",
+    "match_date": "2026-12-30T00:55:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_774518",
+      "slug": "vitalii-khamurda",
+      "name": "Виталии Хамурда",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_329976",
+      "slug": "oleksandr-naida",
+      "name": "Олександр Наида",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "3:0",
+    "result_scores": [],
+    "slug": "30-12-2026-vitalii-khamurda-oleksandr-naida",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 0,
+     "name": "не_начался"
+    },
+    "is_live": false,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_n54ql7tp0zj1rvy": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Шарлотт Хорнетс - Орландо Мэджик",
+   "first_seen": "2026-12-30T01:25:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T01:25:59Z",
+     "score": "50:46",
+     "sets": [
+      "31:23",
+      "19:23"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54ql7tp0zj1rvy",
+    "match_date": "2026-12-30T00:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3430",
+      "slug": "charlotte-hornets",
+      "name": "Шарлотт Хорнетс",
+      "short_name": "Шарлотт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ac2/2e8/91dcfa3a20dacce96a118f3f9caed12385.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3437",
+      "slug": "orlando-magic",
+      "name": "Орландо Мэджик",
+      "short_name": "Орландо",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/7a5/53f/a348e5f3ceca8edc35084d6e0b3f32c798.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "50:46",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "31:23"
+     },
+     {
+      "type": "2",
+      "value": "19:23"
+     },
+     {
+      "type": "FT",
+      "value": "50:46"
+     }
+    ],
+    "slug": "30-12-2026-charlotte-hornets-orlando-magic",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "12:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 11
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 2,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "ts_y0or5gtzpogjqwz": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Атланта Хокс - Чикаго Буллз",
+   "first_seen": "2026-12-30T01:25:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T01:25:59Z",
+     "score": "49:54",
+     "sets": [
+      "22:28",
+      "22:22",
+      "5:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or5gtzpogjqwz",
+    "match_date": "2026-12-30T00:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3423",
+      "slug": "atlanta-hawks",
+      "name": "Атланта Хокс",
+      "short_name": "Атланта",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/105/631/d758bcd182792c31804bd8b4be983cd1fb.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3409",
+      "slug": "chicago-bulls",
+      "name": "Чикаго Буллз",
+      "short_name": "Чикаго",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/0c2/fa3/b4e384e8c341e3867825096a5e8ae321f5.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "49:54",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "22:28"
+     },
+     {
+      "type": "2",
+      "value": "22:22"
+     },
+     {
+      "type": "3",
+      "value": "5:4"
+     },
+     {
+      "type": "FT",
+      "value": "49:54"
+     }
+    ],
+    "slug": "30-12-2026-atlanta-hawks-chicago-bulls",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "09:04",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_23xmv1tp5040mg8": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Индиана Пэйсерс - Лос-Анджелес Клипперс",
+   "first_seen": "2026-12-30T01:25:59Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T01:25:59Z",
+     "score": "56:73",
+     "sets": [
+      "30:30",
+      "18:37",
+      "8:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_23xmv1tp5040mg8",
+    "match_date": "2026-12-30T00:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3419",
+      "slug": "indiana-pacers",
+      "name": "Индиана Пэйсерс",
+      "short_name": "Индиана",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/57f/d55/1b6f013682515b464a779265e8290d35eb.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3425",
+      "slug": "los-angeles-clippers",
+      "name": "Лос-Анджелес Клипперс",
+      "short_name": "Клипперс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/47c/29f/7e1fcce21bf182dbb0ae7a0c399be471df.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "56:73",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "30:30"
+     },
+     {
+      "type": "2",
+      "value": "18:37"
+     },
+     {
+      "type": "3",
+      "value": "8:6"
+     },
+     {
+      "type": "FT",
+      "value": "56:73"
+     }
+    ],
+    "slug": "30-12-2026-indiana-pacers-los-angeles-clippers",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "08:53",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 12
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 5
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -332844,7 +333864,9 @@
   "ts_jw2r0ob3dy3yrz8|8ac2844e74a79778473fb937612bd114": 1798480115,
   "ts_n54ql0b3v9o4qvy|185de57afe587fdb5fc383d32b8bc6f8": 1798482407,
   "ts_k82re8t07koyrep|16789408890926b64e7837e20883a664": 1798588002,
-  "ts_8yomovtgddwyq0j|69571d2cd45125c83fbeb9a98702dc85": 1798589899
+  "ts_8yomovtgddwyq0j|69571d2cd45125c83fbeb9a98702dc85": 1798589899,
+  "ts_y0or5gtz2pz3qwz|ef74b9c8bf66fdba05202be1b429a07c": 1798593961,
+  "ts_y0or5gtz2pz3qwz|7a4f3e1d32ea8df79c4301eaf94113ae": 1798593962
  },
  "prev_odd": {
   "ts_23xmv1tpn749mg8|7b7fbc4060d11a2ddb1c0415e5b6eaf4": 1.64,
@@ -332968,18 +333990,21 @@
   "ts_n54ql0b3v9o4qvy|185de57afe587fdb5fc383d32b8bc6f8": 1.92,
   "ts_k82re8t07koyrep|16789408890926b64e7837e20883a664": 1.84,
   "ts_pxwrx5txkd27qyk|0c1dd53f801922bbcf16fc00e69151d6": 1.73,
-  "ts_8yomovtgddwyq0j|69571d2cd45125c83fbeb9a98702dc85": 1.82
+  "ts_8yomovtgddwyq0j|69571d2cd45125c83fbeb9a98702dc85": 1.82,
+  "ts_y0or5gtz2pz3qwz|ef74b9c8bf66fdba05202be1b429a07c": 1.85,
+  "ts_y0or5gtz2pz3qwz|7a4f3e1d32ea8df79c4301eaf94113ae": 1.89,
+  "ts_y0or5gtz2pz3qwz|2b03fea2eabbb0c6121b64e3cdf80a6c": 1.76
  },
  "stats": {
-  "alive": 18,
-  "dead": 3700,
-  "other": 104,
+  "alive": 19,
+  "dead": 3707,
+  "other": 106,
   "fulfilled": 63,
-  "late": 558,
+  "late": 559,
   "ghost": 183,
   "verify_ok": 0,
-  "verify_fail": 106,
-  "cycles": 486,
+  "verify_fail": 109,
+  "cycles": 487,
   "broken": 14,
   "tennis_dead": 0
  },
@@ -333294,6 +334319,10 @@
   },
   "ts_8yomovtgddwyq0j": {
    "ts": 1798589897,
+   "facts": null
+  },
+  "ts_y0or5gtz2pz3qwz": {
+   "ts": 1798593959,
    "facts": null
   }
  }
