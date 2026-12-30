@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798593959
+  "last": 1798597045
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -333806,6 +333806,1287 @@
      ]
     }
    }
+  },
+  "ts_318q6wb37nn6mo9": {
+   "sport": "ice-hockey",
+   "league": "Чемпионат мира до 20 лет",
+   "teams": "Швеция до 20 - Германия до 20",
+   "first_seen": "2026-12-30T02:17:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T02:17:25Z",
+     "score": "1:0",
+     "sets": [
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6wb37nn6mo9",
+    "match_date": "2026-12-30T01:30:00.000000Z",
+    "teams": [
+     {
+      "id": "39512",
+      "slug": "sweden-4",
+      "name": "Швеция до 20",
+      "short_name": "Швеция до 20",
+      "country": {
+       "slug": "sweden",
+       "name": "Швеция",
+       "name_gen_ru": "Швеции",
+       "iso": "SWE",
+       "logo": "https://static.scores24.live/upload/country/origin/f0f/2a6/21460cb80593cc5f7a2d17b9a6e9cf749b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/702/d9d/8041f0f398da78500b2f08335e2927af74.png",
+      "temporarily_qualified": false,
+      "national_team": true,
+      "gender": "M"
+     },
+     {
+      "id": "43405",
+      "slug": "germany-4",
+      "name": "Германия до 20",
+      "short_name": "Германия до 20",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/d6d/001/9dfa05455210c4c0b37bb6d26d09f5dd5a.png",
+      "temporarily_qualified": false,
+      "national_team": true,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "29-12-2026-sweden-u20-germany-u20",
+    "sport_slug": "ice-hockey",
+    "league_slug": "international-u20-world-championship",
+    "unique_tournament_name": "Чемпионат мира до 20 лет",
+    "unique_tournament": {
+     "name": "Чемпионат мира до 20 лет",
+     "short_name": "Чемпионат мира до 20 лет",
+     "slug": "international-u20-world-championship",
+     "logo": "https://static.scores24.live/static/bk/froala/c9b/ad1/b1e13a3839816e2ff63ef3a6a69699d430.webp",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD",
+      "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 14,
+       "teamB": 6
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 14,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "gs_5_2658051": {
+   "sport": "tennis",
+   "league": "ITF Индонезия M25 Бали ",
+   "teams": "Адзума Висая - Филип Пеливо",
+   "first_seen": "2026-12-30T02:17:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T02:17:25Z",
+     "score": "0:1",
+     "sets": [
+      "0:6",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "gs_5_2658051",
+    "match_date": "2026-12-30T01:50:00.000000Z",
+    "teams": [
+     {
+      "id": "812368",
+      "slug": "azuma-visaya",
+      "name": "Адзума Висая",
+      "short_name": "Висая",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "49660",
+      "slug": "peliwo-filip",
+      "name": "Филип Пеливо",
+      "short_name": "Пеливо",
+      "country": {
+       "slug": "canada",
+       "name": "Канада",
+       "name_gen_ru": "Канады",
+       "iso": "CAN",
+       "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/d7a/75f/bdfa9e56a0045943d2470849819c6e13dd.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:6"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "30-12-2026-a-visaya-f-peliwo",
+    "sport_slug": "tennis",
+    "league_slug": "itf-m25-bali-indonesia-men-singles",
+    "unique_tournament_name": "ITF Индонезия M25 Бали ",
+    "unique_tournament": {
+     "name": "ITF Индонезия M25 Бали ",
+     "short_name": "ITF Индонезия M25 Бали",
+     "slug": "itf-m25-bali-indonesia-men-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/060/e7d/a83c2a3eaa9a7d6172257b843ad291b9f7.png",
+     "surface": "hardcourt_outdoor",
+     "isActual": false,
+     "country": {
+      "slug": "itf-men-singles",
+      "name": "ITF мужчины",
+      "iso": "T_ITMS"
+     }
+    },
+    "country": {
+     "slug": "itf-men-singles",
+     "name": "ITF мужчины",
+     "iso": "T_ITMS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "gs_5_2658040": {
+   "sport": "tennis",
+   "league": "ITF Индонезия M25 Бали ",
+   "teams": "Шахид Алам - Азиз Дугаз",
+   "first_seen": "2026-12-30T02:17:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T02:17:25Z",
+     "score": "0:1",
+     "sets": [
+      "1:6",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "gs_5_2658040",
+    "match_date": "2026-12-30T01:50:00.000000Z",
+    "teams": [
+     {
+      "id": "200933",
+      "slug": "alam-shaheed",
+      "name": "Шахид Алам",
+      "country": {
+       "slug": "singapore",
+       "name": "Сингапур",
+       "name_gen_ru": "Сингапура",
+       "iso": "SGP",
+       "logo": "https://static.scores24.live/upload/country/origin/fa4/6a9/59eb7295ae8390fcdee7f35eabf82d3cdd.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "172482",
+      "slug": "dougaz-aziz",
+      "name": "Азиз Дугаз",
+      "short_name": "Дугаз",
+      "country": {
+       "slug": "tunisia",
+       "name": "Тунис",
+       "name_gen_ru": "Туниса",
+       "iso": "TUN",
+       "logo": "https://static.scores24.live/upload/country/origin/237/9fc/d081cb1f0f7cb37c1ca9e025f823e37ca5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/100/23f/86b7379d75008842f5df806c034144ba2e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:6"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "30-12-2026-s-alam-a-dougaz",
+    "sport_slug": "tennis",
+    "league_slug": "itf-m25-bali-indonesia-men-singles",
+    "unique_tournament_name": "ITF Индонезия M25 Бали ",
+    "unique_tournament": {
+     "name": "ITF Индонезия M25 Бали ",
+     "short_name": "ITF Индонезия M25 Бали",
+     "slug": "itf-m25-bali-indonesia-men-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/060/e7d/a83c2a3eaa9a7d6172257b843ad291b9f7.png",
+     "surface": "hardcourt_outdoor",
+     "isActual": false,
+     "country": {
+      "slug": "itf-men-singles",
+      "name": "ITF мужчины",
+      "iso": "T_ITMS"
+     }
+    },
+    "country": {
+     "slug": "itf-men-singles",
+     "name": "ITF мужчины",
+     "iso": "T_ITMS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "30",
+     "away_score": "40"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_3glrwdb98zn8qdy": {
+   "sport": "ice-hockey",
+   "league": "АХЛ",
+   "teams": "Туксон Роадраннерс - Колорадо Иглз",
+   "first_seen": "2026-12-30T02:17:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T02:17:25Z",
+     "score": "2:0",
+     "sets": [
+      "2:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwdb98zn8qdy",
+    "match_date": "2026-12-30T01:30:00.000000Z",
+    "teams": [
+     {
+      "id": "45176",
+      "slug": "tucson-roadrunners-39914",
+      "name": "Туксон Роадраннерс",
+      "short_name": "Туксон ",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6d1/862/4e48f652778ab5283ad4e533e1b555635f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "383044",
+      "slug": "colorado-eagles-30363",
+      "name": "Колорадо Иглз",
+      "short_name": "Колорадо",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a70/158/2906b6d7d0759cb43e5a11c3f398e34bee.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:0"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "30-12-2026-tucson-roadrunners-colorado-eagles",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-ahl",
+    "unique_tournament_name": "АХЛ",
+    "unique_tournament": {
+     "name": "АХЛ",
+     "short_name": "АХЛ",
+     "slug": "usa-ahl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/1ee/207/f3f39bbe522a8d2529029023f87597fa62.png",
+     "level": 2,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 14,
+       "teamB": 14
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 14,
+       "teamB": 14
+      }
+     ]
+    }
+   }
+  },
+  "ba_13664000": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Дмитро Деревинскии - Даниил Ус",
+   "first_seen": "2026-12-30T02:17:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T02:17:25Z",
+     "score": "2:0",
+     "sets": [
+      "11:8",
+      "11:8",
+      "9:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13664000",
+    "match_date": "2026-12-30T02:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_332697",
+      "slug": "dmytro-derevynskyi",
+      "name": "Дмитро Деревинскии",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_1070032",
+      "slug": "danylo-us",
+      "name": "Даниил Ус",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     },
+     {
+      "type": "3",
+      "value": "9:10"
+     }
+    ],
+    "slug": "30-12-2026-dmytro-derevynskyi-danylo-us",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "gs_5_2658049": {
+   "sport": "tennis",
+   "league": "ITF Индонезия M25 Бали ",
+   "teams": "Антони Сусанто  - Моез Эчаргуи",
+   "first_seen": "2026-12-30T02:17:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T02:17:25Z",
+     "score": "0:1",
+     "sets": [
+      "3:6",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "gs_5_2658049",
+    "match_date": "2026-12-30T01:40:00.000000Z",
+    "teams": [
+     {
+      "id": "197726",
+      "slug": "susanto-anthony",
+      "name": "Антони Сусанто ",
+      "short_name": "Сусанто ",
+      "country": {
+       "slug": "indonesia",
+       "name": "Индонезия",
+       "name_gen_ru": "Индонезии",
+       "iso": "IDN",
+       "logo": "https://static.scores24.live/upload/country/origin/e4f/7ce/cc5a4df1251990d83f3ce48182ed50b98f.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "153826",
+      "slug": "echargui-moez",
+      "name": "Моез Эчаргуи",
+      "short_name": "Эчаргуи",
+      "country": {
+       "slug": "tunisia",
+       "name": "Тунис",
+       "name_gen_ru": "Туниса",
+       "iso": "TUN",
+       "logo": "https://static.scores24.live/upload/country/origin/237/9fc/d081cb1f0f7cb37c1ca9e025f823e37ca5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c99/889/e196b84b3561a4ec70d6907a70a1be2bb0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "3:6"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "30-12-2026-a-susanto-m-echargui",
+    "sport_slug": "tennis",
+    "league_slug": "itf-m25-bali-indonesia-men-singles",
+    "unique_tournament_name": "ITF Индонезия M25 Бали ",
+    "unique_tournament": {
+     "name": "ITF Индонезия M25 Бали ",
+     "short_name": "ITF Индонезия M25 Бали",
+     "slug": "itf-m25-bali-indonesia-men-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/060/e7d/a83c2a3eaa9a7d6172257b843ad291b9f7.png",
+     "surface": "hardcourt_outdoor",
+     "isActual": false,
+     "country": {
+      "slug": "itf-men-singles",
+      "name": "ITF мужчины",
+      "iso": "T_ITMS"
+     }
+    },
+    "country": {
+     "slug": "itf-men-singles",
+     "name": "ITF мужчины",
+     "iso": "T_ITMS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "40",
+     "away_score": "40"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_1l4rjztj7lk4m7v": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Мемфис Гриззлис - Сан-Антонио Сперс",
+   "first_seen": "2026-12-30T02:17:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T02:17:25Z",
+     "score": "35:65",
+     "sets": [
+      "17:24",
+      "18:41"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_1l4rjztj7lk4m7v",
+    "match_date": "2026-12-30T01:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3415",
+      "slug": "memphis-grizzlies",
+      "name": "Мемфис Гриззлис",
+      "short_name": "Мемфис",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ad4/73b/806e75cc3fae34bf6e6cfad4d3354721b3.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3429",
+      "slug": "san-antonio-spurs",
+      "name": "Сан-Антонио Сперс",
+      "short_name": "Сан-Антонио",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/509/57b/6ce8fcef32f07c970a4b0e986a9cd82438.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "35:65",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "17:24"
+     },
+     {
+      "type": "2",
+      "value": "18:41"
+     },
+     {
+      "type": "FT",
+      "value": "35:65"
+     }
+    ],
+    "slug": "30-12-2026-memphis-grizzlies-san-antonio-spurs",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "720",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 3,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "78211886": {
+   "sport": "tennis",
+   "league": "UTR PTT Saitama Men 01",
+   "teams": "Нацуки Ямамото - Юга Таширо",
+   "first_seen": "2026-12-30T02:17:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T02:17:25Z",
+     "score": "0:1",
+     "sets": [
+      "4:6",
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78211886",
+    "match_date": "2026-12-30T01:00:00.000000Z",
+    "teams": [
+     {
+      "id": "1002297",
+      "slug": "yamamoto-natsuki",
+      "name": "Нацуки Ямамото",
+      "short_name": "Ямамото",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "241706",
+      "slug": "tashiro-yuga",
+      "name": "Юга Таширо",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "4:6"
+     },
+     {
+      "type": "2",
+      "value": "1:0"
+     }
+    ],
+    "slug": "31-12-2026-yamamoto-natsuki-tashiro-yuga",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-saitama-men-01-",
+    "unique_tournament_name": "UTR PTT Saitama Men 01",
+    "unique_tournament": {
+     "name": "UTR PTT Saitama Men 01",
+     "short_name": "",
+     "slug": "utr-ptt-saitama-men-01-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "40",
+     "away_score": "40"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4jwq25tz297nq0v": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Оклахома-Сити Тандер - Милуоки Бакс",
+   "first_seen": "2026-12-30T02:17:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T02:17:25Z",
+     "score": "62:47",
+     "sets": [
+      "30:25",
+      "32:22"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq25tz297nq0v",
+    "match_date": "2026-12-30T01:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3418",
+      "slug": "oklahoma-city-thunder",
+      "name": "Оклахома-Сити Тандер",
+      "short_name": "Оклахома",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/431/0e0/984c3fcd80a2b345c2362f969e2f3d4ed8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3410",
+      "slug": "milwaukee-bucks",
+      "name": "Милуоки Бакс",
+      "short_name": "Милуоки",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/37f/bc4/b7dce296fb98ee49f74bff2b63e6f0ec33.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "62:47",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "30:25"
+     },
+     {
+      "type": "2",
+      "value": "32:22"
+     },
+     {
+      "type": "FT",
+      "value": "62:47"
+     }
+    ],
+    "slug": "30-12-2026-oklahoma-city-thunder-milwaukee-bucks",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "12:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 12
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 2
+      }
+     ]
+    }
+   }
+  },
+  "ts_4jwq25tz85ljq0v": {
+   "sport": "basketball",
+   "league": "Чемпионат Аргентины",
+   "teams": "Сан Мартин - Регатас Корринтес",
+   "first_seen": "2026-12-30T02:17:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T02:17:25Z",
+     "score": "37:32",
+     "sets": [
+      "23:19",
+      "14:13"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq25tz85ljq0v",
+    "match_date": "2026-12-30T01:05:00.000000Z",
+    "teams": [
+     {
+      "id": "125900",
+      "slug": "san-martin-corrientes",
+      "name": "Сан Мартин",
+      "short_name": "Сан Мартин",
+      "country": {
+       "slug": "argentina",
+       "name": "Аргентина",
+       "name_gen_ru": "Аргентины",
+       "iso": "ARG",
+       "logo": "https://static.scores24.live/upload/country/origin/4ac/ae2/17ea234edc2be2ce84e9d0caf2ce542968.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/1a4/e08/781753523d97df4277acd0c4241040b405.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "125894",
+      "slug": "regatas-corrientes",
+      "name": "Регатас Корринтес",
+      "short_name": "Регатас ",
+      "country": {
+       "slug": "argentina",
+       "name": "Аргентина",
+       "name_gen_ru": "Аргентины",
+       "iso": "ARG",
+       "logo": "https://static.scores24.live/upload/country/origin/4ac/ae2/17ea234edc2be2ce84e9d0caf2ce542968.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/5ec/0fc/f802bfb7f5bdae33d3547a40bfb6c58c27.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "37:32",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "23:19"
+     },
+     {
+      "type": "2",
+      "value": "14:13"
+     },
+     {
+      "type": "FT",
+      "value": "37:32"
+     }
+    ],
+    "slug": "30-12-2026-san-martin-corrientes-regatas-corrientes",
+    "sport_slug": "basketball",
+    "league_slug": "argentina-lnb",
+    "unique_tournament_name": "Чемпионат Аргентины",
+    "unique_tournament": {
+     "name": "Чемпионат Аргентины",
+     "short_name": "Чемпионат Аргентины",
+     "slug": "argentina-lnb",
+     "logo": "https://static.scores24.live/upload/tournament/origin/24c/c5b/db44a24515b013b48468dcdae6564503d6.png",
+     "isActual": false,
+     "country": {
+      "slug": "argentina",
+      "name": "Аргентина",
+      "name_gen_ru": "Аргентины",
+      "iso": "ARG",
+      "logo": "https://static.scores24.live/upload/country/origin/4ac/ae2/17ea234edc2be2ce84e9d0caf2ce542968.png"
+     }
+    },
+    "country": {
+     "slug": "argentina",
+     "name": "Аргентина",
+     "name_gen_ru": "Аргентины",
+     "iso": "ARG",
+     "logo": "https://static.scores24.live/upload/country/origin/4ac/ae2/17ea234edc2be2ce84e9d0caf2ce542968.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 11
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_4jwq2ot525llr0v": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Павел Фойт - Дмитрий Пархоменко",
+   "first_seen": "2026-12-30T02:17:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T02:17:25Z",
+     "score": "2:2",
+     "sets": [
+      "11:8",
+      "14:12",
+      "3:11",
+      "7:11",
+      "2:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq2ot525llr0v",
+    "match_date": "2026-12-30T02:00:00.000000Z",
+    "teams": [
+     {
+      "id": "904463",
+      "slug": "pavel-fojt",
+      "name": "Павел Фойт",
+      "short_name": "Фойт",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l5erg0tzjn0q8k0",
+      "slug": "parhomenko-dmitro",
+      "name": "Дмитрий Пархоменко",
+      "short_name": "Пархоменко",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "14:12"
+     },
+     {
+      "type": "3",
+      "value": "3:11"
+     },
+     {
+      "type": "4",
+      "value": "7:11"
+     },
+     {
+      "type": "5",
+      "value": "2:5"
+     },
+     {
+      "type": "FT",
+      "value": "2:2"
+     }
+    ],
+    "slug": "30-12-2026-pavel-fojt-dmitro-parhomenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -333997,14 +335278,14 @@
  },
  "stats": {
   "alive": 19,
-  "dead": 3707,
+  "dead": 3735,
   "other": 106,
   "fulfilled": 63,
   "late": 559,
   "ghost": 183,
   "verify_ok": 0,
   "verify_fail": 109,
-  "cycles": 487,
+  "cycles": 488,
   "broken": 14,
   "tennis_dead": 0
  },
