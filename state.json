@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798659489
+  "last": 1798662096
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -352138,6 +352138,799 @@
      "set1": []
     }
    }
+  },
+  "ts_4jwq25tz2082q0v": {
+   "sport": "basketball",
+   "league": "Премьер-лига",
+   "teams": "Кефлавик - Ньярдвик",
+   "first_seen": "2026-12-30T20:21:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T20:21:36Z",
+     "score": "48:53",
+     "sets": [
+      "28:30",
+      "20:23"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq25tz2082q0v",
+    "match_date": "2026-12-30T19:30:00.000000Z",
+    "teams": [
+     {
+      "id": "289467",
+      "slug": "keflavik-1",
+      "name": "Кефлавик",
+      "short_name": "Кефлавик",
+      "country": {
+       "slug": "iceland",
+       "name": "Исландия",
+       "name_gen_ru": "Исландии",
+       "iso": "ISL",
+       "logo": "https://static.scores24.live/upload/country/origin/66f/2d6/762219d9fc915e2077ea0a59a0fd6099d5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/bb5/aaf/efdde4c0dc0369fcfcfa65efd90fca07b3.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "289471",
+      "slug": "umfn-njardvik",
+      "name": "Ньярдвик",
+      "short_name": "Ньярдвик",
+      "country": {
+       "slug": "iceland",
+       "name": "Исландия",
+       "name_gen_ru": "Исландии",
+       "iso": "ISL",
+       "logo": "https://static.scores24.live/upload/country/origin/66f/2d6/762219d9fc915e2077ea0a59a0fd6099d5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/26a/f7a/caf08c5a3e50e6bc8626887cb80f01a4e2.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "48:53",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "28:30"
+     },
+     {
+      "type": "2",
+      "value": "20:23"
+     },
+     {
+      "type": "FT",
+      "value": "48:53"
+     }
+    ],
+    "slug": "28-12-2026-keflavik-umfn-njardvik",
+    "sport_slug": "basketball",
+    "league_slug": "iceland-urvalsdeild",
+    "unique_tournament_name": "Премьер-лига",
+    "unique_tournament": {
+     "name": "Премьер-лига",
+     "short_name": "Премьер-лига",
+     "slug": "iceland-urvalsdeild",
+     "logo": "https://static.scores24.live/upload/tournament/origin/689/edd/28f70517b10bf0bb5cd98b0ee7220adefe.png",
+     "isActual": false,
+     "country": {
+      "slug": "iceland",
+      "name": "Исландия",
+      "name_gen_ru": "Исландии",
+      "iso": "ISL",
+      "logo": "https://static.scores24.live/upload/country/origin/66f/2d6/762219d9fc915e2077ea0a59a0fd6099d5.png"
+     }
+    },
+    "country": {
+     "slug": "iceland",
+     "name": "Исландия",
+     "name_gen_ru": "Исландии",
+     "iso": "ISL",
+     "logo": "https://static.scores24.live/upload/country/origin/66f/2d6/762219d9fc915e2077ea0a59a0fd6099d5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 14
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "ts_vjxm8xtlg8l0q6o": {
+   "sport": "basketball",
+   "league": "Серия B",
+   "teams": "Фортитудо Алессандрия - Виола Реджо Калабрия",
+   "first_seen": "2026-12-30T20:21:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T20:21:36Z",
+     "score": "43:25",
+     "sets": [
+      "28:11",
+      "15:14"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm8xtlg8l0q6o",
+    "match_date": "2026-12-30T19:30:00.000000Z",
+    "teams": [
+     {
+      "id": "637738",
+      "slug": "fortitudo-alessandria",
+      "name": "Фортитудо Алессандрия",
+      "short_name": "",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/7f2/de2/5e8559a597a4d79fb57b4cbc80d49a0f4d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3572",
+      "slug": "reggio-calabria",
+      "name": "Виола Реджо Калабрия",
+      "short_name": "Реджо Калабрия",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/cf7/b1a/7e97ba6c3ace42bdff284dc79be541d2f6.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "43:25",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "28:11"
+     },
+     {
+      "type": "2",
+      "value": "15:14"
+     },
+     {
+      "type": "FT",
+      "value": "43:25"
+     }
+    ],
+    "slug": "30-12-2026-fortitudo-agrigento-reggio-calabria",
+    "sport_slug": "basketball",
+    "league_slug": "serie-b-basket-125",
+    "unique_tournament_name": "Серия B",
+    "unique_tournament": {
+     "name": "Серия B",
+     "short_name": "Serie B Basket",
+     "slug": "serie-b-basket-125",
+     "logo": "https://static.scores24.live/static/bk/froala/7b2/967/28cabd04f99ae9096a2a25b5c20304e693.png",
+     "isActual": false,
+     "country": {
+      "slug": "italy",
+      "name": "Италия",
+      "name_gen_ru": "Италии",
+      "iso": "ITA",
+      "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+     }
+    },
+    "country": {
+     "slug": "italy",
+     "name": "Италия",
+     "name_gen_ru": "Италии",
+     "iso": "ITA",
+     "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13669580": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Леон Колман - Яхим Цюппа",
+   "first_seen": "2026-12-30T20:21:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T20:21:36Z",
+     "score": "0:1",
+     "sets": [
+      "7:11",
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13669580",
+    "match_date": "2026-12-30T20:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1115062",
+      "slug": "leon-kolman",
+      "name": "Леон Колман",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1098972",
+      "slug": "jachym-juppa",
+      "name": "Яхим Цюппа",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "1:1"
+     }
+    ],
+    "slug": "30-12-2026-leon-kolman-jachym-juppa",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_k82re8tw9og9rep": {
+   "sport": "basketball",
+   "league": "Серия B",
+   "teams": "Виртус Рома 1960 - Луис Рома",
+   "first_seen": "2026-12-30T20:21:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T20:21:36Z",
+     "score": "44:36",
+     "sets": [
+      "23:15",
+      "21:21"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_k82re8tw9og9rep",
+    "match_date": "2026-12-30T19:30:00.000000Z",
+    "teams": [
+     {
+      "id": "1170951",
+      "slug": "virtus-gvm-roma-1960-",
+      "name": "Виртус Рома 1960",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "iso": "ITA"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b0e/7c8/0f61b01acd3574eb4a44f61684cbb1a571.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "437118",
+      "slug": "luiss-roma",
+      "name": "Луис Рома",
+      "short_name": "Луис Рома",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b76/f86/d1a1000441a51681021c05e355925ee3b0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "44:36",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "23:15"
+     },
+     {
+      "type": "2",
+      "value": "21:21"
+     },
+     {
+      "type": "FT",
+      "value": "44:36"
+     }
+    ],
+    "slug": "30-12-2026-virtus-roma-luiss-roma",
+    "sport_slug": "basketball",
+    "league_slug": "serie-b-basket-125",
+    "unique_tournament_name": "Серия B",
+    "unique_tournament": {
+     "name": "Серия B",
+     "short_name": "Serie B Basket",
+     "slug": "serie-b-basket-125",
+     "logo": "https://static.scores24.live/static/bk/froala/7b2/967/28cabd04f99ae9096a2a25b5c20304e693.png",
+     "isActual": false,
+     "country": {
+      "slug": "italy",
+      "name": "Италия",
+      "name_gen_ru": "Италии",
+      "iso": "ITA",
+      "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+     }
+    },
+    "country": {
+     "slug": "italy",
+     "name": "Италия",
+     "name_gen_ru": "Италии",
+     "iso": "ITA",
+     "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 9
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_zp5rzkt57p5kr82": {
+   "sport": "basketball",
+   "league": "Серия B",
+   "teams": "Тревизо Баскет - Рукер Санве",
+   "first_seen": "2026-12-30T20:21:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T20:21:36Z",
+     "score": "42:44",
+     "sets": [
+      "25:29",
+      "17:15"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_zp5rzkt57p5kr82",
+    "match_date": "2026-12-30T19:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_y39mp4t39d8mojx",
+      "slug": "treviso-basket",
+      "name": "Тревизо Баскет",
+      "short_name": "Treviso Basket",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/7c8/9fc/6748eebc01271c9bff4a58ebb2c22d2957.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_23xmv1t352dmg8n",
+      "slug": "rucker-sanve",
+      "name": "Рукер Санве",
+      "short_name": "Rucker Sanve",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/adde041137c4f5827fe634deed1e3673.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "42:44",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "25:29"
+     },
+     {
+      "type": "2",
+      "value": "17:15"
+     },
+     {
+      "type": "FT",
+      "value": "42:44"
+     }
+    ],
+    "slug": "30-12-2026-treviglio-brianza-basket-rucker-sanve",
+    "sport_slug": "basketball",
+    "league_slug": "serie-b-basket-125",
+    "unique_tournament_name": "Серия B",
+    "unique_tournament": {
+     "name": "Серия B",
+     "short_name": "Serie B Basket",
+     "slug": "serie-b-basket-125",
+     "logo": "https://static.scores24.live/static/bk/froala/7b2/967/28cabd04f99ae9096a2a25b5c20304e693.png",
+     "isActual": false,
+     "country": {
+      "slug": "italy",
+      "name": "Италия",
+      "name_gen_ru": "Италии",
+      "iso": "ITA",
+      "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+     }
+    },
+    "country": {
+     "slug": "italy",
+     "name": "Италия",
+     "name_gen_ru": "Италии",
+     "iso": "ITA",
+     "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l7oqd0t9pwwvm51": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Карел Земан - Томаш Огроцки",
+   "first_seen": "2026-12-30T20:21:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T20:21:36Z",
+     "score": "1:0",
+     "sets": [
+      "11:9",
+      "6:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l7oqd0t9pwwvm51",
+    "match_date": "2026-12-30T20:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_y0or53t2x0vmwzv",
+      "slug": "zeman-karel",
+      "name": "Карел Земан",
+      "short_name": "Земан",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_dj2ry4tznpor1zp",
+      "slug": "ogrocki-tomas",
+      "name": "Томаш Огроцки",
+      "short_name": "Огроцки",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "6:3"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "30-12-2026-karel-zeman-tomas-ogrocki",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_dj2ry7teo65or1z": {
+   "sport": "basketball",
+   "league": "Серия A2",
+   "teams": "УЕБ Чивидале - Юви Кремона 1952",
+   "first_seen": "2026-12-30T20:21:36Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T20:21:36Z",
+     "score": "45:48",
+     "sets": [
+      "25:17",
+      "20:31"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dj2ry7teo65or1z",
+    "match_date": "2026-12-30T19:30:00.000000Z",
+    "teams": [
+     {
+      "id": "756133",
+      "slug": "ueb-cividale-2",
+      "name": "УЕБ Чивидале",
+      "short_name": "Чивидале",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/7e7/7b1/8bf21d26a0e31e6692e5e72ac66ff1afcd.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "521210",
+      "slug": "juvi-cremona-1952-ferraroni",
+      "name": "Юви Кремона 1952",
+      "short_name": "Кремона",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/893/e28/759e1199bcf0df191638aabb8772862428.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "45:48",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "25:17"
+     },
+     {
+      "type": "2",
+      "value": "20:31"
+     },
+     {
+      "type": "FT",
+      "value": "45:48"
+     }
+    ],
+    "slug": "30-12-2026-ueb-cividale-juvi-cremona-1952-ferraroni",
+    "sport_slug": "basketball",
+    "league_slug": "italy-serie-a2-gold",
+    "unique_tournament_name": "Серия A2",
+    "unique_tournament": {
+     "name": "Серия A2",
+     "short_name": "Серия A2",
+     "slug": "italy-serie-a2-gold",
+     "logo": "https://static.scores24.live/upload/tournament/origin/19f/739/a8d63025d3abea15d2839a1122bce893b3.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "italy",
+      "name": "Италия",
+      "name_gen_ru": "Италии",
+      "iso": "ITA",
+      "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+     }
+    },
+    "country": {
+     "slug": "italy",
+     "name": "Италия",
+     "name_gen_ru": "Италии",
+     "iso": "ITA",
+     "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 12
+      }
+     ],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -352340,14 +353133,14 @@
  },
  "stats": {
   "alive": 20,
-  "dead": 3855,
+  "dead": 3886,
   "other": 113,
   "fulfilled": 68,
-  "late": 572,
-  "ghost": 202,
+  "late": 574,
+  "ghost": 204,
   "verify_ok": 0,
   "verify_fail": 116,
-  "cycles": 510,
+  "cycles": 511,
   "broken": 15,
   "tennis_dead": 0
  },
