@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798662096
+  "last": 1798664516
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -352931,6 +352931,776 @@
      "set1": []
     }
    }
+  },
+  "ts_k82reytjkk68qep": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Томас Воришек - Мартин Стусек",
+   "first_seen": "2026-12-30T21:01:56Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T21:01:56Z",
+     "score": "1:0",
+     "sets": [
+      "14:12"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_k82reytjkk68qep",
+    "match_date": "2026-12-30T20:55:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_n54qlgt7zogrvy9",
+      "slug": "tomas-vorisek-5",
+      "name": "Томас Воришек",
+      "short_name": "Воришек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "738419",
+      "slug": "martin-stusek",
+      "name": "Мартин Стусек",
+      "short_name": "Стусек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "14:12"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "30-12-2026-tomas-vorisek-martin-stusek",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13669548": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Вэйлнтин Чумак - Denys Boltenkov",
+   "first_seen": "2026-12-30T21:01:56Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T21:01:56Z",
+     "score": "1:0",
+     "sets": [
+      "11:8",
+      "6:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13669548",
+    "match_date": "2026-12-30T20:55:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_571392",
+      "slug": "valentyn-chumak",
+      "name": "Вэйлнтин Чумак",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1320925",
+      "slug": "denys-boltenkov",
+      "name": "Denys Boltenkov",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "6:2"
+     }
+    ],
+    "slug": "30-12-2026-valentyn-chumak-denys-boltenkov",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_dn1m17t2e3l3moe": {
+   "sport": "basketball",
+   "league": "Серия B",
+   "teams": "Аврора Дезио - Паффони Омегна",
+   "first_seen": "2026-12-30T21:01:56Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T21:01:56Z",
+     "score": "48:31",
+     "sets": [
+      "23:17",
+      "25:14"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dn1m17t2e3l3moe",
+    "match_date": "2026-12-30T20:00:00.000000Z",
+    "teams": [
+     {
+      "id": "521214",
+      "slug": "aurora-desio-3",
+      "name": "Аврора Дезио",
+      "short_name": "Аврора Дезио",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/efe/751/3d00d145b55a3501e46b1dea6020b7d937.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "124646",
+      "slug": "paffoni-omegna",
+      "name": "Паффони Омегна",
+      "short_name": "Паффони ",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/304/49a/9188615a4662fe9c9d9db41db7ed2c929f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "48:31",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "23:17"
+     },
+     {
+      "type": "2",
+      "value": "25:14"
+     },
+     {
+      "type": "FT",
+      "value": "48:31"
+     }
+    ],
+    "slug": "30-12-2026-aurora-desio-paffoni-fulgor-omegna",
+    "sport_slug": "basketball",
+    "league_slug": "serie-b-basket-125",
+    "unique_tournament_name": "Серия B",
+    "unique_tournament": {
+     "name": "Серия B",
+     "short_name": "Serie B Basket",
+     "slug": "serie-b-basket-125",
+     "logo": "https://static.scores24.live/static/bk/froala/7b2/967/28cabd04f99ae9096a2a25b5c20304e693.png",
+     "isActual": false,
+     "country": {
+      "slug": "italy",
+      "name": "Италия",
+      "name_gen_ru": "Италии",
+      "iso": "ITA",
+      "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+     }
+    },
+    "country": {
+     "slug": "italy",
+     "name": "Италия",
+     "name_gen_ru": "Италии",
+     "iso": "ITA",
+     "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 17,
+       "teamB": 13
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_l7oqd2b91j5pr51": {
+   "sport": "ice-hockey",
+   "league": "Элитная Лига",
+   "teams": "Глазго Клан - Белфаст Джайантс",
+   "first_seen": "2026-12-30T21:01:56Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T21:01:56Z",
+     "score": "1:0",
+     "sets": [
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l7oqd2b91j5pr51",
+    "match_date": "2026-12-30T19:30:00.000000Z",
+    "teams": [
+     {
+      "id": "118950",
+      "slug": "glasgow-clan",
+      "name": "Глазго Клан",
+      "short_name": "Глазго Клан",
+      "country": {
+       "slug": "england",
+       "name": "Англия",
+       "name_gen_ru": "Англии",
+       "iso": "ENG",
+       "logo": "https://static.scores24.live/upload/country/origin/de5/f2a/593768b7c83bb9b80d223d191b1363c420.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/2d0/f6d/be852d57f4117a3c381cad3d1bd3494b13.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "118952",
+      "slug": "belfast-giants",
+      "name": "Белфаст Джайантс",
+      "short_name": "Белфаст Джайантс",
+      "country": {
+       "slug": "england",
+       "name": "Англия",
+       "name_gen_ru": "Англии",
+       "iso": "ENG",
+       "logo": "https://static.scores24.live/upload/country/origin/de5/f2a/593768b7c83bb9b80d223d191b1363c420.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/d9c/466/1e2b851242ebd4cabfa290f3b36a55adb5.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "30-12-2026-glasgow-clan-belfast-giants",
+    "sport_slug": "ice-hockey",
+    "league_slug": "england-elite-league",
+    "unique_tournament_name": "Элитная Лига",
+    "unique_tournament": {
+     "name": "Элитная Лига",
+     "short_name": "Элитная Лига",
+     "slug": "england-elite-league",
+     "logo": "https://static.scores24.live/upload/tournament/origin/496/76d/1593363244a41262dc2d3680fe6d8f632b.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "great-britain",
+      "name": "Великобритания",
+      "name_gen_ru": "Великобритании",
+      "iso": "GBR",
+      "logo": "https://static.scores24.live/upload/country/origin/6b5/17b/7b8dd37dab1edf459b7a31c8df0bd4cb7f.png"
+     }
+    },
+    "country": {
+     "slug": "great-britain",
+     "name": "Великобритания",
+     "name_gen_ru": "Великобритании",
+     "iso": "GBR",
+     "logo": "https://static.scores24.live/upload/country/origin/6b5/17b/7b8dd37dab1edf459b7a31c8df0bd4cb7f.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y0or53twppjvmwz": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Павел Цибик - Збынек Выскоцил",
+   "first_seen": "2026-12-30T21:01:56Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T21:01:56Z",
+     "score": "1:1",
+     "sets": [
+      "11:6",
+      "2:11",
+      "8:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or53twppjvmwz",
+    "match_date": "2026-12-30T20:50:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_jw2r0ltv8n8rz84",
+      "slug": "pavel-cibik-3",
+      "name": "Павел Цибик",
+      "short_name": "Цибик",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_x7lm7wtd3k7q2wd",
+      "slug": "zbynek-vyskocil-3",
+      "name": "Збынек Выскоцил",
+      "short_name": "Выскоцил",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:6"
+     },
+     {
+      "type": "2",
+      "value": "2:11"
+     },
+     {
+      "type": "3",
+      "value": "8:5"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "30-12-2026-pavel-cibik-zbynek-vyskocil-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13669675": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Тадеас Берто - Вит Херрманн",
+   "first_seen": "2026-12-30T21:01:56Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T21:01:56Z",
+     "score": "0:2",
+     "sets": [
+      "7:11",
+      "8:11",
+      "11:13"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13669675",
+    "match_date": "2026-12-30T20:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1010807",
+      "slug": "tadeas-bertho",
+      "name": "Тадеас Берто",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_732519",
+      "slug": "vit-herrmann",
+      "name": "Вит Херрманн",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "8:11"
+     },
+     {
+      "type": "3",
+      "value": "11:13"
+     }
+    ],
+    "slug": "30-12-2026-tadeas-bertho-vit-herrmann",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l5ergytw3e4pr8k": {
+   "sport": "basketball",
+   "league": "Серия B",
+   "teams": "Пьелле Ливорно - Рекико Фаэнца",
+   "first_seen": "2026-12-30T21:01:56Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-30T21:01:56Z",
+     "score": "40:34",
+     "sets": [
+      "28:18",
+      "12:16"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5ergytw3e4pr8k",
+    "match_date": "2026-12-30T20:00:00.000000Z",
+    "teams": [
+     {
+      "id": "830542",
+      "slug": "pielle-livorno",
+      "name": "Пьелле Ливорно",
+      "short_name": "Пьелле Ливорно",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/7cb/388/b413d3d6fee9b06373bd275da515cfe1a4.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "521200",
+      "slug": "raggisolaris-faenza-1",
+      "name": "Рекико Фаэнца",
+      "short_name": "Фаэнца",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/786/c5d/4a405aec8faf1b5f2ab2f3388a7e7a4568.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "40:34",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "28:18"
+     },
+     {
+      "type": "2",
+      "value": "12:16"
+     },
+     {
+      "type": "FT",
+      "value": "40:34"
+     }
+    ],
+    "slug": "30-12-2026-pielle-livorno-faenza",
+    "sport_slug": "basketball",
+    "league_slug": "serie-b-basket-125",
+    "unique_tournament_name": "Серия B",
+    "unique_tournament": {
+     "name": "Серия B",
+     "short_name": "Serie B Basket",
+     "slug": "serie-b-basket-125",
+     "logo": "https://static.scores24.live/static/bk/froala/7b2/967/28cabd04f99ae9096a2a25b5c20304e693.png",
+     "isActual": false,
+     "country": {
+      "slug": "italy",
+      "name": "Италия",
+      "name_gen_ru": "Италии",
+      "iso": "ITA",
+      "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+     }
+    },
+    "country": {
+     "slug": "italy",
+     "name": "Италия",
+     "name_gen_ru": "Италии",
+     "iso": "ITA",
+     "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 15
+      }
+     ],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -352994,7 +353764,8 @@
   "ts_y0or5gtz2pz3qwz|7a4f3e1d32ea8df79c4301eaf94113ae": 1798593962,
   "ts_x7lm73t31l9gr2w|a03f710fc878501c8e54f4f470928460": 1798599884,
   "ts_l7oqd4t855y3q51|ea33ec0125f9d87b0e206a3d999c7c88": 1798602836,
-  "ts_6ypq3vb8dyp6rd7|5724941cce5e0f5afb9244476a06e416": 1798654059
+  "ts_6ypq3vb8dyp6rd7|5724941cce5e0f5afb9244476a06e416": 1798654059,
+  "ts_l7oqd2b91j5pr51|9db46ee7e045358cb82a056c258b90c1": 1798664518
  },
  "prev_odd": {
   "ts_23xmv1tpn749mg8|7b7fbc4060d11a2ddb1c0415e5b6eaf4": 1.64,
@@ -353129,18 +353900,19 @@
   "ts_l7oqd4t85vo6q51|1bae51eb8fbed56e515c7ccadb92e56a": 1.94,
   "ts_l7oqd4t855y3q51|ea33ec0125f9d87b0e206a3d999c7c88": 1.78,
   "ts_3glrwyt3v868qdy|6973e4c161d12841282c548f4789caec": 1.76,
-  "ts_6ypq3vb8dyp6rd7|5724941cce5e0f5afb9244476a06e416": 1.65
+  "ts_6ypq3vb8dyp6rd7|5724941cce5e0f5afb9244476a06e416": 1.65,
+  "ts_l7oqd2b91j5pr51|9db46ee7e045358cb82a056c258b90c1": 1.67
  },
  "stats": {
-  "alive": 20,
-  "dead": 3886,
+  "alive": 21,
+  "dead": 3901,
   "other": 113,
   "fulfilled": 68,
-  "late": 574,
-  "ghost": 204,
+  "late": 575,
+  "ghost": 206,
   "verify_ok": 0,
-  "verify_fail": 116,
-  "cycles": 511,
+  "verify_fail": 117,
+  "cycles": 512,
   "broken": 15,
   "tennis_dead": 0
  },
@@ -353483,6 +354255,10 @@
   },
   "ts_6ypq3vb8dyp6rd7": {
    "ts": 1798654057,
+   "facts": null
+  },
+  "ts_l7oqd2b91j5pr51": {
+   "ts": 1798664516,
    "facts": null
   }
  }
