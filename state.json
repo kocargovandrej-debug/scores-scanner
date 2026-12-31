@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798675003
+  "last": 1798677243
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -356874,6 +356874,823 @@
      "set1": []
     }
    }
+  },
+  "ts_318q6xt3epj1qo9": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Томас Андрле - Мартин Сохор",
+   "first_seen": "2026-12-31T00:34:03Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T00:34:03Z",
+     "score": "1:0",
+     "sets": [
+      "11:7",
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6xt3epj1qo9",
+    "match_date": "2026-12-31T00:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_l7oqd0t9vl5m510",
+      "slug": "tomas-andrle-3",
+      "name": "Томас Андрле",
+      "short_name": "Андрле",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_809981",
+      "slug": "martin-sochor",
+      "name": "Мартин Сохор",
+      "short_name": "Сохор",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "31-12-2026-tomas-andrle-martin-sochor",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78212208": {
+   "sport": "tennis",
+   "league": "UTR PTT Saitama Women 01",
+   "teams": "Муа Шигета - Дзюнри Намигата",
+   "first_seen": "2026-12-31T00:34:03Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T00:34:03Z",
+     "score": "0:1",
+     "sets": [
+      "1:6",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78212208",
+    "match_date": "2026-12-31T00:00:00.000000Z",
+    "teams": [
+     {
+      "id": "583507",
+      "slug": "shigeta-mua-1",
+      "name": "Муа Шигета",
+      "short_name": "Шигета",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "18978",
+      "slug": "namigata-junri",
+      "name": "Дзюнри Намигата",
+      "short_name": "Намигата",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:6"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "31-12-2026-shigeta-mua-namigata-junri",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-saitama-women-01-",
+    "unique_tournament_name": "UTR PTT Saitama Women 01",
+    "unique_tournament": {
+     "name": "UTR PTT Saitama Women 01",
+     "short_name": "",
+     "slug": "utr-ptt-saitama-women-01-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_6ypq3vb89lywrd7": {
+   "sport": "ice-hockey",
+   "league": "АХЛ",
+   "teams": "Калгари Рэнглерс - Хендерсон Силвер Найтс",
+   "first_seen": "2026-12-31T00:34:03Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T00:34:03Z",
+     "score": "0:2",
+     "sets": [
+      "0:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3vb89lywrd7",
+    "match_date": "2026-12-31T00:00:00.000000Z",
+    "teams": [
+     {
+      "id": "923613",
+      "slug": "calgary-wranglers-3",
+      "name": "Калгари Рэнглерс",
+      "short_name": "Калгари",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/21a/608/2242975bde8bea545cdb21ab3811f6e8f3.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "771360",
+      "slug": "henderson-silver-knights-2",
+      "name": "Хендерсон Силвер Найтс",
+      "short_name": "Хендерсон ",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a81/60f/470a8cd1735b9aed0cf6d8fde6a1135428.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:2"
+     },
+     {
+      "type": "FT",
+      "value": "0:2"
+     }
+    ],
+    "slug": "31-12-2026-calgary-wranglers-henderson-silver-knights",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-ahl",
+    "unique_tournament_name": "АХЛ",
+    "unique_tournament": {
+     "name": "АХЛ",
+     "short_name": "АХЛ",
+     "slug": "usa-ahl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/1ee/207/f3f39bbe522a8d2529029023f87597fa62.png",
+     "level": 2,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "360",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 6,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 6,
+       "teamB": 10
+      }
+     ]
+    }
+   }
+  },
+  "ts_3glrwdb98lkeqdy": {
+   "sport": "ice-hockey",
+   "league": "АХЛ",
+   "teams": "Лаваль Рокет - Белвилл Сенаторз",
+   "first_seen": "2026-12-31T00:34:03Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T00:34:03Z",
+     "score": "0:1",
+     "sets": [
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwdb98lkeqdy",
+    "match_date": "2026-12-31T00:00:00.000000Z",
+    "teams": [
+     {
+      "id": "45161",
+      "slug": "laval-rocket-45238",
+      "name": "Лаваль Рокет",
+      "short_name": "Лаваль",
+      "country": {
+       "slug": "canada",
+       "name": "Канада",
+       "name_gen_ru": "Канады",
+       "iso": "CAN",
+       "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/657/bd0/f62d052e2f5cf18b5c21aa34f1fa1d3559.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "45157",
+      "slug": "binghamton-senators",
+      "name": "Белвилл Сенаторз",
+      "short_name": "Белвилл",
+      "country": {
+       "slug": "canada",
+       "name": "Канада",
+       "name_gen_ru": "Канады",
+       "iso": "CAN",
+       "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/766/706/466b46580e4af105a2e736d26e6ffa28e4.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "31-12-2026-laval-rocket-belleville-senators",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-ahl",
+    "unique_tournament_name": "АХЛ",
+    "unique_tournament": {
+     "name": "АХЛ",
+     "short_name": "АХЛ",
+     "slug": "usa-ahl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/1ee/207/f3f39bbe522a8d2529029023f87597fa62.png",
+     "level": 2,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "300",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 8,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 8,
+       "teamB": 9
+      }
+     ]
+    }
+   }
+  },
+  "ts_y39mp4tz51p5moj": {
+   "sport": "basketball",
+   "league": "NCAA Женщины, Регулярный Сезон",
+   "teams": "УЦФ Найтс (Ж) - Цинцинати Биркетс (Ж)",
+   "first_seen": "2026-12-31T00:34:03Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T00:34:03Z",
+     "score": "24:36",
+     "sets": [
+      "14:23",
+      "10:13"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mp4tz51p5moj",
+    "match_date": "2026-12-30T23:30:00.000000Z",
+    "teams": [
+     {
+      "id": "347466",
+      "slug": "ucf-knights-47351",
+      "name": "УЦФ Найтс (Ж)",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/cc9/3fb/dd9e7562cc0fda79b8ad9982864c4f4acb.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "347388",
+      "slug": "cincinnati-bearcats-571",
+      "name": "Цинцинати Биркетс (Ж)",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/29b/e93/ba5b0e3ddbf7ba7ea7b9d2219efbc5eb76.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "24:36",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "14:23"
+     },
+     {
+      "type": "2",
+      "value": "10:13"
+     },
+     {
+      "type": "FT",
+      "value": "24:36"
+     }
+    ],
+    "slug": "30-12-2026-central-florida-women-cincinnati-women",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-women-1",
+    "unique_tournament_name": "NCAA Женщины, Регулярный Сезон",
+    "unique_tournament": {
+     "name": "NCAA Женщины, Регулярный Сезон",
+     "short_name": "NCAA Женщины, Регулярный Сезон",
+     "slug": "ncaa-women-1",
+     "logo": "https://static.scores24.live/upload/tournament/origin/28b/039/784c42dfa89e5361d154a26bf092c7f337.png",
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_965mk8ty4n17m1g": {
+   "sport": "basketball",
+   "league": "NCAA Женщины, Регулярный Сезон",
+   "teams": "Фресно Ст. Булдогс (Ж) - Болл Стэйт Кардиналс (Ж)",
+   "first_seen": "2026-12-31T00:34:03Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T00:34:03Z",
+     "score": "29:29",
+     "sets": [
+      "13:19",
+      "14:10",
+      "2:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mk8ty4n17m1g",
+    "match_date": "2026-12-30T23:30:00.000000Z",
+    "teams": [
+     {
+      "id": "346184",
+      "slug": "fresno-state-bulldogs",
+      "name": "Фресно Ст. Булдогс (Ж)",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/3e4/d09/034b303113a23f1fe32e204674f073fe41.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "347266",
+      "slug": "ball-state-cardinals-1402",
+      "name": "Болл Стэйт Кардиналс (Ж)",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/eca/f94/4778b20aaaabfcdbc5f94825b298b57fed.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "29:29",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "13:19"
+     },
+     {
+      "type": "2",
+      "value": "14:10"
+     },
+     {
+      "type": "3",
+      "value": "2:0"
+     },
+     {
+      "type": "FT",
+      "value": "29:29"
+     }
+    ],
+    "slug": "30-12-2026-fresno-state-bulldogs-women-ball-state-women",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-women-1",
+    "unique_tournament_name": "NCAA Женщины, Регулярный Сезон",
+    "unique_tournament": {
+     "name": "NCAA Женщины, Регулярный Сезон",
+     "short_name": "NCAA Женщины, Регулярный Сезон",
+     "slug": "ncaa-women-1",
+     "logo": "https://static.scores24.live/upload/tournament/origin/28b/039/784c42dfa89e5361d154a26bf092c7f337.png",
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "08:58",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_l7oqd2bxp1gpr51": {
+   "sport": "ice-hockey",
+   "league": "АХЛ",
+   "teams": "Уилкс-Барре/Скрентон Пенгвинс - Провиденс Брюинс",
+   "first_seen": "2026-12-31T00:34:03Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T00:34:03Z",
+     "score": "1:2",
+     "sets": [
+      "0:2",
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l7oqd2bxp1gpr51",
+    "match_date": "2026-12-30T23:35:00.000000Z",
+    "teams": [
+     {
+      "id": "45179",
+      "slug": "wilkes-barre-scranton-penguins-4",
+      "name": "Уилкс-Барре/Скрентон Пенгвинс",
+      "short_name": "Уилкс-Барре",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b66/5b0/6165faf432b4569370c60293052f27dd7c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "45172",
+      "slug": "providence-bruins-64875",
+      "name": "Провиденс Брюинс",
+      "short_name": "Провиденс ",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ae6/813/b2716faa14bfcf962442ed26d021dba650.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:2"
+     },
+     {
+      "type": "2",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:2"
+     }
+    ],
+    "slug": "30-12-2026-wilkes-barre-scranton-penguins-providence-bruins",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-ahl",
+    "unique_tournament_name": "АХЛ",
+    "unique_tournament": {
+     "name": "АХЛ",
+     "short_name": "АХЛ",
+     "slug": "usa-ahl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/1ee/207/f3f39bbe522a8d2529029023f87597fa62.png",
+     "level": 2,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 2,
+     "name": "2-ой период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "1080",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 8,
+       "teamB": 12
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 7,
+       "teamB": 12
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -357088,14 +357905,14 @@
  },
  "stats": {
   "alive": 22,
-  "dead": 3905,
+  "dead": 3910,
   "other": 119,
   "fulfilled": 68,
   "late": 576,
   "ghost": 206,
   "verify_ok": 0,
   "verify_fail": 124,
-  "cycles": 516,
+  "cycles": 517,
   "broken": 15,
   "tennis_dead": 0
  },
