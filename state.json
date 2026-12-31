@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798693091
+  "last": 1798695933
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -361397,6 +361397,15 @@
       "0:0"
      ],
      "live": true
+    },
+    {
+     "ts": "2026-12-31T05:45:33Z",
+     "score": "1:0",
+     "sets": [
+      "6:3",
+      "5:5"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -361446,7 +361455,7 @@
      },
      {
       "type": "2",
-      "value": "0:0"
+      "value": "5:5"
      }
     ],
     "slug": "31-12-2026-e-yashina-k-zaytseva",
@@ -361485,8 +361494,8 @@
     "lang_slug": "ru",
     "batting_team": null,
     "game_state": {
-     "home_score": "0",
-     "away_score": "0"
+     "home_score": "40",
+     "away_score": "40"
     },
     "type": "singles",
     "statistic": {
@@ -361508,6 +361517,17 @@
       "16:14",
       "15:17",
       "0:0"
+     ],
+     "live": true
+    },
+    {
+     "ts": "2026-12-31T05:45:33Z",
+     "score": "55:53",
+     "sets": [
+      "16:14",
+      "15:17",
+      "12:14",
+      "12:8"
      ],
      "live": true
     }
@@ -361549,7 +361569,7 @@
       "gender": "F"
      }
     ],
-    "result_score": "31:31",
+    "result_score": "55:53",
     "result_scores": [
      {
       "type": "1",
@@ -361561,11 +361581,15 @@
      },
      {
       "type": "3",
-      "value": "0:0"
+      "value": "12:14"
+     },
+     {
+      "type": "4",
+      "value": "12:8"
      },
      {
       "type": "FT",
-      "value": "31:31"
+      "value": "55:53"
      }
     ],
     "slug": "31-12-2026-nevada-women-hawaii-women",
@@ -361592,12 +361616,12 @@
      "iso": "USA"
     },
     "status": {
-     "code": 15,
-     "name": "3-я четверть"
+     "code": 16,
+     "name": "4-я четверть"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "10:00",
+    "minute": "05:05",
     "has_trends": true,
     "has_prediction": false,
     "expected_prediction": false,
@@ -361627,6 +361651,16 @@
      "sets": [
       "0:6",
       "2:2"
+     ],
+     "live": true
+    },
+    {
+     "ts": "2026-12-31T05:45:33Z",
+     "score": "1:1",
+     "sets": [
+      "0:6",
+      "6:3",
+      "4:4"
      ],
      "live": true
     }
@@ -361670,7 +361704,7 @@
       "gender": "F"
      }
     ],
-    "result_score": "0:1",
+    "result_score": "1:1",
     "result_scores": [
      {
       "type": "1",
@@ -361678,7 +361712,11 @@
      },
      {
       "type": "2",
-      "value": "2:2"
+      "value": "6:3"
+     },
+     {
+      "type": "3",
+      "value": "4:4"
      }
     ],
     "slug": "31-12-2026-e-seidel-i-yamazaki",
@@ -361704,8 +361742,8 @@
      "iso": "T_ITWS"
     },
     "status": {
-     "code": 9,
-     "name": "2-ой сет"
+     "code": 10,
+     "name": "3-ий сет"
     },
     "is_live": true,
     "is_finished": false,
@@ -361713,12 +361751,12 @@
     "has_trends": true,
     "has_prediction": false,
     "expected_prediction": false,
-    "serving": "home",
+    "serving": "away",
     "lang_slug": "ru",
     "batting_team": null,
     "game_state": {
-     "home_score": "0",
-     "away_score": "0"
+     "home_score": "30",
+     "away_score": "40"
     },
     "type": "singles",
     "statistic": {
@@ -362049,6 +362087,335 @@
      "set1": []
     }
    }
+  },
+  "ba_13673378": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап, Женщины",
+   "teams": "Алина Куртенко - Яна Михаилик",
+   "first_seen": "2026-12-31T05:45:33Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T05:45:33Z",
+     "score": "1:1",
+     "sets": [
+      "11:3",
+      "4:11",
+      "11:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13673378",
+    "match_date": "2026-12-31T05:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_329931",
+      "slug": "alina-kurtenko-2",
+      "name": "Алина Куртенко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ba_326302",
+      "slug": "yana-mykhailyk",
+      "name": "Яна Михаилик",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:3"
+     },
+     {
+      "type": "2",
+      "value": "4:11"
+     },
+     {
+      "type": "3",
+      "value": "11:11"
+     }
+    ],
+    "slug": "31-12-2026-alina-kurtenko-yana-mykhailyk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-women-3",
+    "unique_tournament_name": "Сетка Кап, Женщины",
+    "unique_tournament": {
+     "name": "Сетка Кап, Женщины",
+     "short_name": "",
+     "slug": "setka-cup-women-3",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13673504": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Владимир Добровольский - Денис Козориз",
+   "first_seen": "2026-12-31T05:45:33Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T05:45:33Z",
+     "score": "1:2",
+     "sets": [
+      "9:11",
+      "9:11",
+      "11:7",
+      "6:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13673504",
+    "match_date": "2026-12-31T05:25:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1208755",
+      "slug": "volodymyr-dobrovolskyi",
+      "name": "Владимир Добровольский",
+      "short_name": "Добровольский",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1105019",
+      "slug": "denys-kozoriz",
+      "name": "Денис Козориз",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "11:7"
+     },
+     {
+      "type": "4",
+      "value": "6:6"
+     }
+    ],
+    "slug": "31-12-2026-volodymyr-dobrovolskyi-denys-kozoriz",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "gs_5_2658185": {
+   "sport": "tennis",
+   "league": "ITF Индия W35 Пуна 2",
+   "teams": "Мария Головина - Тасапорн Накло",
+   "first_seen": "2026-12-31T05:45:33Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T05:45:33Z",
+     "score": "1:0",
+     "sets": [
+      "6:4",
+      "4:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "gs_5_2658185",
+    "match_date": "2026-12-31T04:10:00.000000Z",
+    "teams": [
+     {
+      "id": "965307",
+      "slug": "maria-golovina",
+      "name": "Мария Головина",
+      "short_name": "Головина",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/02e/04f/097b134e7234aeba35caa421980626c7ba.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "310982",
+      "slug": "naklo-thasaporn",
+      "name": "Тасапорн Накло",
+      "short_name": "Накло",
+      "country": {
+       "slug": "thailand",
+       "name": "Таиланд",
+       "name_gen_ru": "Таиланда",
+       "iso": "THA",
+       "logo": "https://static.scores24.live/upload/country/origin/28e/235/2b38eba67a4aae80addb6b1e8a524c35a8.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/612/adc/48735671615aa127fe6493584998367758.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:4"
+     },
+     {
+      "type": "2",
+      "value": "4:3"
+     }
+    ],
+    "slug": "31-12-2026-m-golovina-t-naklo",
+    "sport_slug": "tennis",
+    "league_slug": "itf-w35-pune-2-india-women-singles",
+    "unique_tournament_name": "ITF Индия W35 Пуна 2",
+    "unique_tournament": {
+     "name": "ITF Индия W35 Пуна 2",
+     "short_name": "ITF Индия W35 Пуна 2",
+     "slug": "itf-w35-pune-2-india-women-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/efa/18d/d4be97707a5402ec67b6de52ec7f2b9874.webp",
+     "surface": "hardcourt_outdoor",
+     "isActual": false,
+     "country": {
+      "slug": "itf-women-singles",
+      "name": "ITF женщины",
+      "iso": "T_ITWS"
+     }
+    },
+    "country": {
+     "slug": "itf-women-singles",
+     "name": "ITF женщины",
+     "iso": "T_ITWS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -362266,11 +362633,11 @@
   "dead": 3942,
   "other": 119,
   "fulfilled": 68,
-  "late": 605,
+  "late": 606,
   "ghost": 206,
   "verify_ok": 0,
   "verify_fail": 124,
-  "cycles": 522,
+  "cycles": 523,
   "broken": 15,
   "tennis_dead": 0
  },
