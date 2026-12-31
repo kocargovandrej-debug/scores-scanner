@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798719758
+  "last": 1798723432
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -367288,6 +367288,334 @@
      "set1": []
     }
    }
+  },
+  "ba_13674107": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Сергей Схабицкий - Стефан Якаймнко",
+   "first_seen": "2026-12-31T13:23:52Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T13:23:52Z",
+     "score": "1:1",
+     "sets": [
+      "11:5",
+      "10:12",
+      "4:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13674107",
+    "match_date": "2026-12-31T13:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_328525",
+      "slug": "sergii-skhabitskiy",
+      "name": "Сергей Схабицкий",
+      "short_name": "Схабицкий",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_326487",
+      "slug": "stefan-yakimenko-3",
+      "name": "Стефан Якаймнко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:5"
+     },
+     {
+      "type": "2",
+      "value": "10:12"
+     },
+     {
+      "type": "3",
+      "value": "4:11"
+     }
+    ],
+    "slug": "31-12-2026-sergii-skhabitskiy-stefan-yakimenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "gs_5_2658222": {
+   "sport": "tennis",
+   "league": "ITF Марокко M25 Марракеш 2",
+   "teams": "Калвин Хемери - Ёуссеф Кадири Хассани",
+   "first_seen": "2026-12-31T13:23:52Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T13:23:52Z",
+     "score": "1:0",
+     "sets": [
+      "6:3",
+      "1:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "gs_5_2658222",
+    "match_date": "2026-12-31T12:25:00.000000Z",
+    "teams": [
+     {
+      "id": "81271",
+      "slug": "hemery-calvin",
+      "name": "Калвин Хемери",
+      "short_name": "Хемери",
+      "country": {
+       "slug": "france",
+       "name": "Франция",
+       "name_gen_ru": "Франции",
+       "iso": "FRA",
+       "logo": "https://static.scores24.live/upload/country/origin/03f/1f3/132b85c867b7dab0beda57949e3d28cb1a.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/d9f/d90/192ac07e5aaf6af33121c59695b7b1644a.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "915677",
+      "slug": "youssef-kadiri-hassani",
+      "name": "Ёуссеф Кадири Хассани",
+      "country": {
+       "slug": "morocco",
+       "name": "Марокко",
+       "name_gen_ru": "Марокко",
+       "iso": "MAR",
+       "logo": "https://static.scores24.live/upload/country/origin/267/957/29dec044d4a93377792e9d3fbfbae79717.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:3"
+     },
+     {
+      "type": "2",
+      "value": "1:2"
+     }
+    ],
+    "slug": "31-12-2026-c-hemery-y-kadiri-hassani",
+    "sport_slug": "tennis",
+    "league_slug": "itf-m25-marrakech-2-morocco-men-singles",
+    "unique_tournament_name": "ITF Марокко M25 Марракеш 2",
+    "unique_tournament": {
+     "name": "ITF Марокко M25 Марракеш 2",
+     "short_name": "ITF Марокко M25 Марракеш 2",
+     "slug": "itf-m25-marrakech-2-morocco-men-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/efa/18d/d4be97707a5402ec67b6de52ec7f2b9874.webp",
+     "surface": "red_clay",
+     "isActual": false,
+     "country": {
+      "slug": "itf-men-singles",
+      "name": "ITF мужчины",
+      "iso": "T_ITMS"
+     }
+    },
+    "country": {
+     "slug": "itf-men-singles",
+     "name": "ITF мужчины",
+     "iso": "T_ITMS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "30",
+     "away_score": "40"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13674218": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Oleksandr Pohonov - Виктор Слозка",
+   "first_seen": "2026-12-31T13:23:52Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T13:23:52Z",
+     "score": "2:1",
+     "sets": [
+      "11:5",
+      "9:11",
+      "11:7",
+      "5:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13674218",
+    "match_date": "2026-12-31T13:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_836252",
+      "slug": "oleksandr-pohonov",
+      "name": "Oleksandr Pohonov",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_628267",
+      "slug": "viktor-slozka",
+      "name": "Виктор Слозка",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:5"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "11:7"
+     },
+     {
+      "type": "4",
+      "value": "5:6"
+     }
+    ],
+    "slug": "31-12-2026-oleksandr-pohonov-viktor-slozka-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -367502,14 +367830,14 @@
  },
  "stats": {
   "alive": 22,
-  "dead": 3974,
+  "dead": 3987,
   "other": 119,
   "fulfilled": 68,
-  "late": 609,
-  "ghost": 208,
+  "late": 613,
+  "ghost": 209,
   "verify_ok": 0,
   "verify_fail": 124,
-  "cycles": 530,
+  "cycles": 531,
   "broken": 15,
   "tennis_dead": 0
  },
