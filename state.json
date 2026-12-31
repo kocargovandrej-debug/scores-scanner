@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798681079
+  "last": 1798683947
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -358980,6 +358980,715 @@
      "set1": []
     }
    }
+  },
+  "ts_1l4rjzt41k38m7v": {
+   "sport": "basketball",
+   "league": "NCAA Женщины, Регулярный Сезон",
+   "teams": "Саус Дакота Кайотс (Ж) - Гонзага (Ж)",
+   "first_seen": "2026-12-31T02:25:47Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T02:25:47Z",
+     "score": "15:16",
+     "sets": [
+      "15:14",
+      "0:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_1l4rjzt41k38m7v",
+    "match_date": "2026-12-31T02:00:00.000000Z",
+    "teams": [
+     {
+      "id": "346264",
+      "slug": "south-dakota-coyotes-44515",
+      "name": "Саус Дакота Кайотс (Ж)",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/91a/554/af064efaa246b77a1658a4e41893f2408f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ts_318q6ntok1ymo9j",
+      "slug": "gonzaga-women-22",
+      "name": "Гонзага (Ж)",
+      "short_name": "Gonzaga Women",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/4a0a9c44d6c0436cabce3681d18d82e8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "15:16",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "15:14"
+     },
+     {
+      "type": "2",
+      "value": "0:2"
+     },
+     {
+      "type": "FT",
+      "value": "15:16"
+     }
+    ],
+    "slug": "31-12-2026-south-dakota-st-women-gonzaga-women",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-women-1",
+    "unique_tournament_name": "NCAA Женщины, Регулярный Сезон",
+    "unique_tournament": {
+     "name": "NCAA Женщины, Регулярный Сезон",
+     "short_name": "NCAA Женщины, Регулярный Сезон",
+     "slug": "ncaa-women-1",
+     "logo": "https://static.scores24.live/upload/tournament/origin/28b/039/784c42dfa89e5361d154a26bf092c7f337.png",
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "07:57",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "gs_5_2658182": {
+   "sport": "tennis",
+   "league": "ITF Индонезия M25 Бали ",
+   "teams": "Рюки Мацуда - Гунаван Трисмувантара",
+   "first_seen": "2026-12-31T02:25:47Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T02:25:47Z",
+     "score": "1:0",
+     "sets": [
+      "6:2",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "gs_5_2658182",
+    "match_date": "2026-12-31T01:50:00.000000Z",
+    "teams": [
+     {
+      "id": "412829",
+      "slug": "ryuki-matsuda",
+      "name": "Рюки Мацуда",
+      "short_name": "Мацуда",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/64b/b5b/29a36030113c80225c7e0acf079f108f90.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "684951",
+      "slug": "gunawan-trismuwantara",
+      "name": "Гунаван Трисмувантара",
+      "short_name": "Трисмувантара",
+      "country": {
+       "slug": "indonesia",
+       "name": "Индонезия",
+       "name_gen_ru": "Индонезии",
+       "iso": "IDN",
+       "logo": "https://static.scores24.live/upload/country/origin/e4f/7ce/cc5a4df1251990d83f3ce48182ed50b98f.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:2"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "31-12-2026-r-matsuda-g-trismuwantara",
+    "sport_slug": "tennis",
+    "league_slug": "itf-m25-bali-indonesia-men-singles",
+    "unique_tournament_name": "ITF Индонезия M25 Бали ",
+    "unique_tournament": {
+     "name": "ITF Индонезия M25 Бали ",
+     "short_name": "ITF Индонезия M25 Бали",
+     "slug": "itf-m25-bali-indonesia-men-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/060/e7d/a83c2a3eaa9a7d6172257b843ad291b9f7.png",
+     "surface": "hardcourt_outdoor",
+     "isActual": false,
+     "country": {
+      "slug": "itf-men-singles",
+      "name": "ITF мужчины",
+      "iso": "T_ITMS"
+     }
+    },
+    "country": {
+     "slug": "itf-men-singles",
+     "name": "ITF мужчины",
+     "iso": "T_ITMS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13669460": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Mykhailo Skliar - Антон Яковенко",
+   "first_seen": "2026-12-31T02:25:47Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T02:25:47Z",
+     "score": "1:2",
+     "sets": [
+      "11:8",
+      "9:11",
+      "11:13",
+      "9:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13669460",
+    "match_date": "2026-12-31T02:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1290301",
+      "slug": "mykhailo-skliar",
+      "name": "Mykhailo Skliar",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_647293",
+      "slug": "anton-yakovenko-2",
+      "name": "Антон Яковенко",
+      "short_name": "Яковенко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "11:13"
+     },
+     {
+      "type": "4",
+      "value": "9:10"
+     }
+    ],
+    "slug": "31-12-2026-mykhailo-skliar-anton-yakovenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_dn1m17tpj08ymoe": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Чикаго Буллз - Бостон Селтикс",
+   "first_seen": "2026-12-31T02:25:47Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T02:25:47Z",
+     "score": "57:61",
+     "sets": [
+      "26:28",
+      "25:29",
+      "6:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dn1m17tpj08ymoe",
+    "match_date": "2026-12-31T01:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3409",
+      "slug": "chicago-bulls",
+      "name": "Чикаго Буллз",
+      "short_name": "Чикаго",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/0c2/fa3/b4e384e8c341e3867825096a5e8ae321f5.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3422",
+      "slug": "boston-celtics",
+      "name": "Бостон Селтикс",
+      "short_name": "Бостон",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b2b/9f6/c35614e9e58ceb16affecdd291c5e276bc.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "57:61",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "26:28"
+     },
+     {
+      "type": "2",
+      "value": "25:29"
+     },
+     {
+      "type": "3",
+      "value": "6:4"
+     },
+     {
+      "type": "FT",
+      "value": "57:61"
+     }
+    ],
+    "slug": "31-12-2026-chicago-bulls-boston-celtics",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:24",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 12
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ts_8yomovtgdn27q0j": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Талса Голден Харрикейн - Саут Флорида Буллс",
+   "first_seen": "2026-12-31T02:25:47Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T02:25:47Z",
+     "score": "51:44",
+     "sets": [
+      "48:39",
+      "3:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomovtgdn27q0j",
+    "match_date": "2026-12-31T01:00:00.000000Z",
+    "teams": [
+     {
+      "id": "86792",
+      "slug": "tulsa-golden-hurricane-1078",
+      "name": "Талса Голден Харрикейн",
+      "short_name": "Талса",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/219/220/f0636b5cd67a600ba08cd191d754ca6027.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "66334",
+      "slug": "south-florida-bulls-624",
+      "name": "Саут Флорида Буллс",
+      "short_name": "Саут Флорида",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/7fc/908/262965b2223f70cbcea7d3966c88a79375.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "51:44",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "48:39"
+     },
+     {
+      "type": "2",
+      "value": "3:5"
+     },
+     {
+      "type": "FT",
+      "value": "51:44"
+     }
+    ],
+    "slug": "30-12-2026-tulsa-golden-hurricane-south-florida-bulls",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "17:33",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 12
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_318q6nt659w5mo9": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Джорджтаун Хойяс - Ксавье Маскитирс",
+   "first_seen": "2026-12-31T02:25:47Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T02:25:47Z",
+     "score": "56:38",
+     "sets": [
+      "44:31",
+      "12:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6nt659w5mo9",
+    "match_date": "2026-12-31T01:00:00.000000Z",
+    "teams": [
+     {
+      "id": "41211",
+      "slug": "georgetown-hoyas-1263",
+      "name": "Джорджтаун Хойяс",
+      "short_name": "Джорджтаун",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/df0/b4e/ac387d1926dd598fbd2613938d48e019c5.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "34648",
+      "slug": "xavier-musketeers-2335",
+      "name": "Ксавье Маскитирс",
+      "short_name": "Ксавье",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/2a9/a14/c820999c09256941002be1d3b58d67b9d8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "56:38",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "44:31"
+     },
+     {
+      "type": "2",
+      "value": "12:7"
+     },
+     {
+      "type": "FT",
+      "value": "56:38"
+     }
+    ],
+    "slug": "30-12-2026-georgetown-hoyas-xavier-musketeers",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "15:05",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 8
+      }
+     ],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -359194,14 +359903,14 @@
  },
  "stats": {
   "alive": 22,
-  "dead": 3919,
+  "dead": 3920,
   "other": 119,
   "fulfilled": 68,
-  "late": 581,
+  "late": 584,
   "ghost": 206,
   "verify_ok": 0,
   "verify_fail": 124,
-  "cycles": 518,
+  "cycles": 519,
   "broken": 15,
   "tennis_dead": 0
  },
