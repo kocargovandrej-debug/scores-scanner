@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798683947
+  "last": 1798686973
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -359689,6 +359689,967 @@
      "set1": []
     }
    }
+  },
+  "ts_l5ergytl18n9r8k": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Юта Джаз - Нью-Йорк Никс",
+   "first_seen": "2026-12-31T03:16:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T03:16:13Z",
+     "score": "57:67",
+     "sets": [
+      "29:44",
+      "28:23"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5ergytl18n9r8k",
+    "match_date": "2026-12-31T02:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3434",
+      "slug": "utah-jazz",
+      "name": "Юта Джаз",
+      "short_name": "Юта",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/dd9/fd0/e70843a68d6f49b996d584f830482d6d72.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3421",
+      "slug": "new-york-knicks",
+      "name": "Нью-Йорк Никс",
+      "short_name": "Нью-Йорк",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/228/5e0/b72c0b0a28c8372d8a956ca103453d53e8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "57:67",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "29:44"
+     },
+     {
+      "type": "2",
+      "value": "28:23"
+     },
+     {
+      "type": "FT",
+      "value": "57:67"
+     }
+    ],
+    "slug": "31-12-2026-utah-jazz-new-york-knicks",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "12:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 13,
+       "teamB": 13
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "ts_4jwq2lbw282yr0v": {
+   "sport": "ice-hockey",
+   "league": "НХЛ",
+   "teams": "Ванкувер Кэнакс - Сиэтл Кракен",
+   "first_seen": "2026-12-31T03:16:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T03:16:13Z",
+     "score": "2:0",
+     "sets": [
+      "2:0",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq2lbw282yr0v",
+    "match_date": "2026-12-31T02:30:00.000000Z",
+    "teams": [
+     {
+      "id": "3692",
+      "slug": "vancouver-canucks",
+      "name": "Ванкувер Кэнакс",
+      "short_name": "Ванкувер",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a3b/99e/7371af7c6bea1d159ebfef1241d0c2ac0d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "794340",
+      "slug": "seattle-kraken-7",
+      "name": "Сиэтл Кракен",
+      "short_name": "Сиэтл",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/990/81c/ae0e34a14a39f1f5f5b591ed217a2341ed.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:0"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "30-12-2026-vancouver-canucks-seattle-kraken",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-nhl",
+    "unique_tournament_name": "НХЛ",
+    "unique_tournament": {
+     "name": "НХЛ",
+     "short_name": "НХЛ",
+     "slug": "usa-nhl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/31f/e46/687aeaf91d3be4acbe7381d373f917e476.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 9,
+       "teamB": 7
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 9,
+       "teamB": 7
+      }
+     ]
+    }
+   }
+  },
+  "ts_4wyrn1to3lv3q86": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Финикс Санз - Филадельфия Севенти Сиксерс",
+   "first_seen": "2026-12-31T03:16:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T03:16:13Z",
+     "score": "55:58",
+     "sets": [
+      "26:33",
+      "29:25"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn1to3lv3q86",
+    "match_date": "2026-12-31T02:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3416",
+      "slug": "phoenix-suns",
+      "name": "Финикс Санз",
+      "short_name": "Финикс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/606/44e/cfc0431f76c5e9d2e78a4e918bcc73dc50.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3420",
+      "slug": "philadelphia-76ers",
+      "name": "Филадельфия Севенти Сиксерс",
+      "short_name": "Филадельфия",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f8c/45f/1760180f3827bb2eb28350dfa2c5b6a4a0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "55:58",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "26:33"
+     },
+     {
+      "type": "2",
+      "value": "29:25"
+     },
+     {
+      "type": "FT",
+      "value": "55:58"
+     }
+    ],
+    "slug": "31-12-2026-phoenix-suns-philadelphia-76ers",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "2",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ts_k82reytjk43pqep": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Давид Мютл - Иржи Грохсготт",
+   "first_seen": "2026-12-31T03:16:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T03:16:13Z",
+     "score": "2:0",
+     "sets": [
+      "11:9",
+      "11:6",
+      "6:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_k82reytjk43pqep",
+    "match_date": "2026-12-31T03:00:00.000000Z",
+    "teams": [
+     {
+      "id": "828370",
+      "slug": "david-mutl",
+      "name": "Давид Мютл",
+      "short_name": "Мютл",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_pxwrxetggjj2qyk",
+      "slug": "grohsgott-jiri",
+      "name": "Иржи Грохсготт",
+      "short_name": "Grohsgott, Jiri",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "11:6"
+     },
+     {
+      "type": "3",
+      "value": "6:7"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "31-12-2026-david-mutl-jiri-grohsgott",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78211890": {
+   "sport": "tennis",
+   "league": "UTR PTT Saitama Men 01",
+   "teams": "Ю Маэда - Косуке Шибано",
+   "first_seen": "2026-12-31T03:16:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T03:16:13Z",
+     "score": "0:1",
+     "sets": [
+      "1:6",
+      "1:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78211890",
+    "match_date": "2026-12-31T02:10:00.000000Z",
+    "teams": [
+     {
+      "id": "1115699",
+      "slug": "maeda-yu",
+      "name": "Ю Маэда",
+      "short_name": "Маэда",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "iso": "JPN"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "414447",
+      "slug": "kosuke-shibano",
+      "name": "Косуке Шибано",
+      "short_name": "Шибано",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:6"
+     },
+     {
+      "type": "2",
+      "value": "1:4"
+     }
+    ],
+    "slug": "31-12-2026-maeda-yu-shibano-kosuke",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-saitama-men-01-",
+    "unique_tournament_name": "UTR PTT Saitama Men 01",
+    "unique_tournament": {
+     "name": "UTR PTT Saitama Men 01",
+     "short_name": "",
+     "slug": "utr-ptt-saitama-men-01-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "15"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y0or5gtz2p4kqwz": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "СИУ Эдвардсвилл Кугарс - Линденвуд Лайонс",
+   "first_seen": "2026-12-31T03:16:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T03:16:13Z",
+     "score": "48:36",
+     "sets": [
+      "42:31",
+      "6:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or5gtz2p4kqwz",
+    "match_date": "2026-12-31T02:00:00.000000Z",
+    "teams": [
+     {
+      "id": "87184",
+      "slug": "siu-edwardsville-cougars-2937",
+      "name": "СИУ Эдвардсвилл Кугарс",
+      "short_name": "СИУ Эдвардсвилл",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/7cd/a85/28a27ed15380bd657132f89e8cf98e7063.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "469077",
+      "slug": "lindenwood-university-lions",
+      "name": "Линденвуд Лайонс",
+      "short_name": "Линденвуд",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/4ba/d96/eea47ba3a6b5d94d4037952cd40d32c186.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "48:36",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "42:31"
+     },
+     {
+      "type": "2",
+      "value": "6:5"
+     },
+     {
+      "type": "FT",
+      "value": "48:36"
+     }
+    ],
+    "slug": "30-12-2026-siu-edwardsville-cougars-lindenwood-university-lions",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "15:40",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 10
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_2y8m4ptwk2exml0": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Теннесси Мартин Скайхокс - Морхэд Стэйт Иглз",
+   "first_seen": "2026-12-31T03:16:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T03:16:13Z",
+     "score": "51:38",
+     "sets": [
+      "40:32",
+      "11:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m4ptwk2exml0",
+    "match_date": "2026-12-31T02:00:00.000000Z",
+    "teams": [
+     {
+      "id": "86634",
+      "slug": "tennessee-martin-597",
+      "name": "Теннесси Мартин Скайхокс",
+      "short_name": "Теннесси Мартин",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/87c/7c4/2d531be429104f541798bfbfbca2293d31.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "34593",
+      "slug": "morehead-st-eagles-780",
+      "name": "Морхэд Стэйт Иглз",
+      "short_name": "Морхэд Стэйт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a3f/171/47f89b7909c0da61170852b1c97433cce2.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "51:38",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "40:32"
+     },
+     {
+      "type": "2",
+      "value": "11:6"
+     },
+     {
+      "type": "FT",
+      "value": "51:38"
+     }
+    ],
+    "slug": "31-12-2026-ut-martin-skyhawks-morehead-state-eagles",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "14:09",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 5
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_4jwq25tek70lq0v": {
+   "sport": "basketball",
+   "league": "NCAA Женщины, Регулярный Сезон",
+   "teams": "Канзас Стэйт Уайлдкэтс (Ж) - БАЙ (Ж)",
+   "first_seen": "2026-12-31T03:16:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T03:16:13Z",
+     "score": "42:32",
+     "sets": [
+      "12:9",
+      "21:17",
+      "9:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq25tek70lq0v",
+    "match_date": "2026-12-31T02:00:00.000000Z",
+    "teams": [
+     {
+      "id": "248481",
+      "slug": "kansas-state-wildcats-1225",
+      "name": "Канзас Стэйт Уайлдкэтс (Ж)",
+      "short_name": "",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/489/135/eb4422c729c4faa192a97f605f0fd43aab.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ts_dn1m17t41xjmoep",
+      "slug": "byu-women",
+      "name": "БАЙ (Ж)",
+      "short_name": "BYU Women",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/5e2b5dbe576547d5817d54bb79ee094b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "42:32",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:9"
+     },
+     {
+      "type": "2",
+      "value": "21:17"
+     },
+     {
+      "type": "3",
+      "value": "9:6"
+     },
+     {
+      "type": "FT",
+      "value": "42:32"
+     }
+    ],
+    "slug": "31-12-2026-kansas-state-women-byu-women",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-women-1",
+    "unique_tournament_name": "NCAA Женщины, Регулярный Сезон",
+    "unique_tournament": {
+     "name": "NCAA Женщины, Регулярный Сезон",
+     "short_name": "NCAA Женщины, Регулярный Сезон",
+     "slug": "ncaa-women-1",
+     "logo": "https://static.scores24.live/upload/tournament/origin/28b/039/784c42dfa89e5361d154a26bf092c7f337.png",
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "03:20",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -359903,14 +360864,14 @@
  },
  "stats": {
   "alive": 22,
-  "dead": 3920,
+  "dead": 3935,
   "other": 119,
   "fulfilled": 68,
-  "late": 584,
+  "late": 593,
   "ghost": 206,
   "verify_ok": 0,
   "verify_fail": 124,
-  "cycles": 519,
+  "cycles": 520,
   "broken": 15,
   "tennis_dead": 0
  },
