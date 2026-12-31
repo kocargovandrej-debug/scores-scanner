@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798742313
+  "last": 1798745095
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -373691,6 +373691,827 @@
      "set1": []
     }
    }
+  },
+  "ts_965mk0t0vjk9q1g": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Зденек Заградка - Йонас Кулвейт",
+   "first_seen": "2026-12-31T19:24:55Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T19:24:55Z",
+     "score": "2:0",
+     "sets": [
+      "11:4",
+      "11:3",
+      "0:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mk0t0vjk9q1g",
+    "match_date": "2026-12-31T19:15:00.000000Z",
+    "teams": [
+     {
+      "id": "887161",
+      "slug": "zdenek-zahradka",
+      "name": "Зденек Заградка",
+      "short_name": "Заградка",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_x7lm7wt24opq2wd",
+      "slug": "jonas-kulveit--1",
+      "name": "Йонас Кулвейт",
+      "short_name": "Кулвейт",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:4"
+     },
+     {
+      "type": "2",
+      "value": "11:3"
+     },
+     {
+      "type": "3",
+      "value": "0:2"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "31-12-2026-zdenek-zahradka-jonas-kulveit--1",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78288742": {
+   "sport": "tennis",
+   "league": "UTR PTT Уэйко мужчины 01",
+   "teams": "Pandit, Aarjun - Нур Фаталла",
+   "first_seen": "2026-12-31T19:24:55Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T19:24:55Z",
+     "score": "0:1",
+     "sets": [
+      "2:6",
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78288742",
+    "match_date": "2026-12-31T18:20:00.000000Z",
+    "teams": [
+     {
+      "id": "1306286",
+      "slug": "pandit-aarjun",
+      "name": "Pandit, Aarjun",
+      "country": {
+       "slug": "india",
+       "name": "Индия",
+       "iso": "IND"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1111071",
+      "slug": "fathalla-nour",
+      "name": "Нур Фаталла",
+      "short_name": "Фаталла",
+      "country": {
+       "slug": "egypt",
+       "name": "Египет",
+       "iso": "EGY"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:6"
+     },
+     {
+      "type": "2",
+      "value": "1:0"
+     }
+    ],
+    "slug": "31-12-2026-pandit-aarjun-fathalla-nour",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-waco-men-01-",
+    "unique_tournament_name": "UTR PTT Уэйко мужчины 01",
+    "unique_tournament": {
+     "name": "UTR PTT Уэйко мужчины 01",
+     "short_name": "",
+     "slug": "utr-ptt-waco-men-01-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "15"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13674296": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Oleksandr Pohonov - Дмитрий Щегельский",
+   "first_seen": "2026-12-31T19:24:55Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T19:24:55Z",
+     "score": "2:2",
+     "sets": [
+      "14:12",
+      "9:11",
+      "7:11",
+      "12:10",
+      "4:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13674296",
+    "match_date": "2026-12-31T19:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_836252",
+      "slug": "oleksandr-pohonov",
+      "name": "Oleksandr Pohonov",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_950489",
+      "slug": "dmytro-shchegelskyi",
+      "name": "Дмитрий Щегельский",
+      "short_name": "Щегельский",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "14:12"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "7:11"
+     },
+     {
+      "type": "4",
+      "value": "12:10"
+     },
+     {
+      "type": "5",
+      "value": "4:7"
+     }
+    ],
+    "slug": "31-12-2026-oleksandr-pohonov-dmytro-shchegelskyi",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l5erg6bd1z9vq8k": {
+   "sport": "ice-hockey",
+   "league": "НХЛ",
+   "teams": "Коламбус Блю Джекетс - Вашингтон Кэпиталз",
+   "first_seen": "2026-12-31T19:24:55Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T19:24:55Z",
+     "score": "0:2",
+     "sets": [
+      "0:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5erg6bd1z9vq8k",
+    "match_date": "2026-12-31T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3683",
+      "slug": "columbus-blue-jackets",
+      "name": "Коламбус Блю Джекетс",
+      "short_name": "Коламбус",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c6e/a19/207a2704d4dbc24f14fdfa3a04b16428d4.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3691",
+      "slug": "washington-capitals",
+      "name": "Вашингтон Кэпиталз",
+      "short_name": "Вашингтон",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b70/f4a/5c6b82b3910d5484998adc27af6f479920.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:2"
+     },
+     {
+      "type": "FT",
+      "value": "0:2"
+     }
+    ],
+    "slug": "31-12-2026-columbus-blue-jackets-washington-capitals",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-nhl",
+    "unique_tournament_name": "НХЛ",
+    "unique_tournament": {
+     "name": "НХЛ",
+     "short_name": "НХЛ",
+     "slug": "usa-nhl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/31f/e46/687aeaf91d3be4acbe7381d373f917e476.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "664",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 0,
+       "teamB": 3
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 0,
+       "teamB": 3
+      }
+     ]
+    }
+   }
+  },
+  "ts_l7oqd4t8p3l7q51": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Шарлотт Хорнетс - Сан-Антонио Сперс",
+   "first_seen": "2026-12-31T19:24:55Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T19:24:55Z",
+     "score": "58:55",
+     "sets": [
+      "29:24",
+      "29:31",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l7oqd4t8p3l7q51",
+    "match_date": "2026-12-31T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3430",
+      "slug": "charlotte-hornets",
+      "name": "Шарлотт Хорнетс",
+      "short_name": "Шарлотт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ac2/2e8/91dcfa3a20dacce96a118f3f9caed12385.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3429",
+      "slug": "san-antonio-spurs",
+      "name": "Сан-Антонио Сперс",
+      "short_name": "Сан-Антонио",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/509/57b/6ce8fcef32f07c970a4b0e986a9cd82438.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "58:55",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "29:24"
+     },
+     {
+      "type": "2",
+      "value": "29:31"
+     },
+     {
+      "type": "3",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "58:55"
+     }
+    ],
+    "slug": "31-12-2026-charlotte-hornets-san-antonio-spurs",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "11:48",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "78288478": {
+   "sport": "tennis",
+   "league": "UTR PTT Уэйко женщины 01",
+   "teams": "Koneva, Polina - Алиан Зак",
+   "first_seen": "2026-12-31T19:24:55Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T19:24:55Z",
+     "score": "1:0",
+     "sets": [
+      "6:2",
+      "2:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78288478",
+    "match_date": "2026-12-31T18:25:00.000000Z",
+    "teams": [
+     {
+      "id": "1346428",
+      "slug": "koneva-polina",
+      "name": "Koneva, Polina",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "791690",
+      "slug": "alian-zack",
+      "name": "Алиан Зак",
+      "short_name": "Зак",
+      "country": {
+       "slug": "israel",
+       "name": "Израиль",
+       "name_gen_ru": "Израиля",
+       "iso": "ISR",
+       "logo": "https://static.scores24.live/upload/country/origin/20d/c81/04ff0e6bdbdec2b59d7c0ab332e0d5a532.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:2"
+     },
+     {
+      "type": "2",
+      "value": "2:1"
+     }
+    ],
+    "slug": "30-12-2026-koneva-polina-zack-alian",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-waco-women-01-",
+    "unique_tournament_name": "UTR PTT Уэйко женщины 01",
+    "unique_tournament": {
+     "name": "UTR PTT Уэйко женщины 01",
+     "short_name": "",
+     "slug": "utr-ptt-waco-women-01-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_jw2r0ltgzznnrz8": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Патрик Ганел - Петр Освальд",
+   "first_seen": "2026-12-31T19:24:55Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T19:24:55Z",
+     "score": "2:2",
+     "sets": [
+      "11:6",
+      "11:9",
+      "9:11",
+      "8:11",
+      "7:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_jw2r0ltgzznnrz8",
+    "match_date": "2026-12-31T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_4wyrn0t84n5km86",
+      "slug": "patrik-hanel",
+      "name": "Патрик Ганел",
+      "short_name": "P.Hanel",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l7oqd0tvze6m510",
+      "slug": "osvald-petr",
+      "name": "Петр Освальд",
+      "short_name": "Освальд",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:6"
+     },
+     {
+      "type": "2",
+      "value": "11:9"
+     },
+     {
+      "type": "3",
+      "value": "9:11"
+     },
+     {
+      "type": "4",
+      "value": "8:11"
+     },
+     {
+      "type": "5",
+      "value": "7:2"
+     },
+     {
+      "type": "FT",
+      "value": "2:2"
+     }
+    ],
+    "slug": "31-12-2026-patrik-hanel-petr-osvald",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -373905,14 +374726,14 @@
  },
  "stats": {
   "alive": 22,
-  "dead": 4025,
+  "dead": 4028,
   "other": 119,
   "fulfilled": 69,
-  "late": 618,
+  "late": 621,
   "ghost": 214,
   "verify_ok": 0,
   "verify_fail": 124,
-  "cycles": 538,
+  "cycles": 539,
   "broken": 15,
   "tennis_dead": 0
  },
