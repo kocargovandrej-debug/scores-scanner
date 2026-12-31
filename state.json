@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798732227
+  "last": 1798734793
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -370242,6 +370242,800 @@
      "set1": []
     }
    }
+  },
+  "ts_dj2ry0b929nlq1z": {
+   "sport": "ice-hockey",
+   "league": "Элитная Лига",
+   "teams": "Файф Флайерс - Белфаст Джайантс",
+   "first_seen": "2026-12-31T16:33:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T16:33:13Z",
+     "score": "2:2",
+     "sets": [
+      "1:0",
+      "1:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dj2ry0b929nlq1z",
+    "match_date": "2026-12-31T15:00:00.000000Z",
+    "teams": [
+     {
+      "id": "118954",
+      "slug": "fife-flyers",
+      "name": "Файф Флайерс",
+      "short_name": "Файф",
+      "country": {
+       "slug": "england",
+       "name": "Англия",
+       "name_gen_ru": "Англии",
+       "iso": "ENG",
+       "logo": "https://static.scores24.live/upload/country/origin/de5/f2a/593768b7c83bb9b80d223d191b1363c420.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e85/1e3/5aba6021cfcae3795c4fbe848ac2f54465.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "118952",
+      "slug": "belfast-giants",
+      "name": "Белфаст Джайантс",
+      "short_name": "Белфаст Джайантс",
+      "country": {
+       "slug": "england",
+       "name": "Англия",
+       "name_gen_ru": "Англии",
+       "iso": "ENG",
+       "logo": "https://static.scores24.live/upload/country/origin/de5/f2a/593768b7c83bb9b80d223d191b1363c420.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/d9c/466/1e2b851242ebd4cabfa290f3b36a55adb5.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "2",
+      "value": "1:2"
+     },
+     {
+      "type": "FT",
+      "value": "2:2"
+     }
+    ],
+    "slug": "31-12-2026-fife-flyers-belfast-giants",
+    "sport_slug": "ice-hockey",
+    "league_slug": "england-elite-league",
+    "unique_tournament_name": "Элитная Лига",
+    "unique_tournament": {
+     "name": "Элитная Лига",
+     "short_name": "Элитная Лига",
+     "slug": "england-elite-league",
+     "logo": "https://static.scores24.live/upload/tournament/origin/496/76d/1593363244a41262dc2d3680fe6d8f632b.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "great-britain",
+      "name": "Великобритания",
+      "name_gen_ru": "Великобритании",
+      "iso": "GBR",
+      "logo": "https://static.scores24.live/upload/country/origin/6b5/17b/7b8dd37dab1edf459b7a31c8df0bd4cb7f.png"
+     }
+    },
+    "country": {
+     "slug": "great-britain",
+     "name": "Великобритания",
+     "name_gen_ru": "Великобритании",
+     "iso": "GBR",
+     "logo": "https://static.scores24.live/upload/country/origin/6b5/17b/7b8dd37dab1edf459b7a31c8df0bd4cb7f.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13674159": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Максим Марчук - Виталии Кобец",
+   "first_seen": "2026-12-31T16:33:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T16:33:13Z",
+     "score": "0:1",
+     "sets": [
+      "8:11",
+      "8:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13674159",
+    "match_date": "2026-12-31T16:25:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_335273",
+      "slug": "maxim-marchuk",
+      "name": "Максим Марчук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_331342",
+      "slug": "vitalii-kobets-3",
+      "name": "Виталии Кобец",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "8:11"
+     }
+    ],
+    "slug": "31-12-2026-maxim-marchuk-vitalii-kobets",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4wyrn0t53kpem86": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Зденек Заградка - Алес Лангер",
+   "first_seen": "2026-12-31T16:33:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T16:33:13Z",
+     "score": "2:1",
+     "sets": [
+      "11:7",
+      "11:7",
+      "5:11",
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn0t53kpem86",
+    "match_date": "2026-12-31T16:05:00.000000Z",
+    "teams": [
+     {
+      "id": "887161",
+      "slug": "zdenek-zahradka",
+      "name": "Зденек Заградка",
+      "short_name": "Заградка",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "894467",
+      "slug": "ales-langer",
+      "name": "Алес Лангер",
+      "short_name": "Лангер",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     },
+     {
+      "type": "3",
+      "value": "5:11"
+     },
+     {
+      "type": "4",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "2:1"
+     }
+    ],
+    "slug": "31-12-2026-zdenek-zahradka-ales-langer",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_23xmvetl5n0xqg8": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Эрик Паулин - Ян Крупник",
+   "first_seen": "2026-12-31T16:33:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T16:33:13Z",
+     "score": "2:2",
+     "sets": [
+      "3:11",
+      "11:8",
+      "6:11",
+      "11:9",
+      "8:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_23xmvetl5n0xqg8",
+    "match_date": "2026-12-31T16:15:00.000000Z",
+    "teams": [
+     {
+      "id": "331519",
+      "slug": "erik-paulin",
+      "name": "Эрик Паулин",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ts_l7oqd0t512xm510",
+      "slug": "krupnik-jan",
+      "name": "Ян Крупник",
+      "short_name": "Крупник",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "3:11"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     },
+     {
+      "type": "3",
+      "value": "6:11"
+     },
+     {
+      "type": "4",
+      "value": "11:9"
+     },
+     {
+      "type": "5",
+      "value": "8:7"
+     },
+     {
+      "type": "FT",
+      "value": "2:2"
+     }
+    ],
+    "slug": "31-12-2026-erik-precek-jan-krupnik",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13673971": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Сергей Схабицкий - Александр Мыцык",
+   "first_seen": "2026-12-31T16:33:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T16:33:13Z",
+     "score": "1:2",
+     "sets": [
+      "8:11",
+      "12:10",
+      "7:11",
+      "9:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13673971",
+    "match_date": "2026-12-31T16:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_328525",
+      "slug": "sergii-skhabitskiy",
+      "name": "Сергей Схабицкий",
+      "short_name": "Схабицкий",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_326130",
+      "slug": "oleksandr-mytsyk",
+      "name": "Александр Мыцык",
+      "short_name": "Мыцык",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "12:10"
+     },
+     {
+      "type": "3",
+      "value": "7:11"
+     },
+     {
+      "type": "4",
+      "value": "9:11"
+     }
+    ],
+    "slug": "31-12-2026-sergii-skhabitskiy-oleksandr-mytsyk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_2y8m43be1vk2rl0": {
+   "sport": "ice-hockey",
+   "league": "Элитная Лига",
+   "teams": "Ноттингем Пантерс - Ковентри Блэйз",
+   "first_seen": "2026-12-31T16:33:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T16:33:13Z",
+     "score": "0:1",
+     "sets": [
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m43be1vk2rl0",
+    "match_date": "2026-12-31T16:00:00.000000Z",
+    "teams": [
+     {
+      "id": "116580",
+      "slug": "nottingham-panthers",
+      "name": "Ноттингем Пантерс",
+      "short_name": "Ноттингем",
+      "country": {
+       "slug": "england",
+       "name": "Англия",
+       "name_gen_ru": "Англии",
+       "iso": "ENG",
+       "logo": "https://static.scores24.live/upload/country/origin/de5/f2a/593768b7c83bb9b80d223d191b1363c420.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/346/2b1/419cb80449f50d940b364d802114b0890d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "118946",
+      "slug": "coventry-blaze",
+      "name": "Ковентри Блэйз",
+      "short_name": "Ковентри",
+      "country": {
+       "slug": "england",
+       "name": "Англия",
+       "name_gen_ru": "Англии",
+       "iso": "ENG",
+       "logo": "https://static.scores24.live/upload/country/origin/de5/f2a/593768b7c83bb9b80d223d191b1363c420.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c26/88a/8a5cc1f2155f39267a95237b15554def96.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "31-12-2026-nottingham-panthers-coventry-blaze",
+    "sport_slug": "ice-hockey",
+    "league_slug": "england-elite-league",
+    "unique_tournament_name": "Элитная Лига",
+    "unique_tournament": {
+     "name": "Элитная Лига",
+     "short_name": "Элитная Лига",
+     "slug": "england-elite-league",
+     "logo": "https://static.scores24.live/upload/tournament/origin/496/76d/1593363244a41262dc2d3680fe6d8f632b.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "great-britain",
+      "name": "Великобритания",
+      "name_gen_ru": "Великобритании",
+      "iso": "GBR",
+      "logo": "https://static.scores24.live/upload/country/origin/6b5/17b/7b8dd37dab1edf459b7a31c8df0bd4cb7f.png"
+     }
+    },
+    "country": {
+     "slug": "great-britain",
+     "name": "Великобритания",
+     "name_gen_ru": "Великобритании",
+     "iso": "GBR",
+     "logo": "https://static.scores24.live/upload/country/origin/6b5/17b/7b8dd37dab1edf459b7a31c8df0bd4cb7f.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "180",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13674003": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Oleksandr Pohonov - Ярослав Ворсуляк",
+   "first_seen": "2026-12-31T16:33:13Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T16:33:13Z",
+     "score": "2:2",
+     "sets": [
+      "11:13",
+      "10:12",
+      "11:8",
+      "11:5",
+      "9:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13674003",
+    "match_date": "2026-12-31T16:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_836252",
+      "slug": "oleksandr-pohonov",
+      "name": "Oleksandr Pohonov",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "691165",
+      "slug": "yaroslav-vorsulyak",
+      "name": "Ярослав Ворсуляк",
+      "short_name": "Ворсуляк",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:13"
+     },
+     {
+      "type": "2",
+      "value": "10:12"
+     },
+     {
+      "type": "3",
+      "value": "11:8"
+     },
+     {
+      "type": "4",
+      "value": "11:5"
+     },
+     {
+      "type": "5",
+      "value": "9:11"
+     }
+    ],
+    "slug": "31-12-2026-oleksandr-pohonov-yaroslav-vorsuliak-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -370458,12 +371252,12 @@
   "alive": 22,
   "dead": 4008,
   "other": 119,
-  "fulfilled": 68,
-  "late": 614,
-  "ghost": 211,
+  "fulfilled": 69,
+  "late": 616,
+  "ghost": 212,
   "verify_ok": 0,
   "verify_fail": 124,
-  "cycles": 534,
+  "cycles": 535,
   "broken": 15,
   "tennis_dead": 0
  },
