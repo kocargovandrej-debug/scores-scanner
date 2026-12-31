@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798712129
+  "last": 1798714676
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -364882,6 +364882,779 @@
      "set1": []
     }
    }
+  },
+  "ts_965mk8t2vk28m1g": {
+   "sport": "basketball",
+   "league": "КБЛ",
+   "teams": "Соникбум - Гоянг Соно",
+   "first_seen": "2026-12-31T10:57:56Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T10:57:56Z",
+     "score": "45:52",
+     "sets": [
+      "20:27",
+      "25:25"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mk8t2vk28m1g",
+    "match_date": "2026-12-31T10:00:00.000000Z",
+    "teams": [
+     {
+      "id": "126296",
+      "slug": "kt-sonicboom",
+      "name": "Соникбум",
+      "short_name": "Соникбум",
+      "country": {
+       "slug": "south-korea",
+       "name": "Южная Корея",
+       "name_gen_ru": "Южной Кореи",
+       "iso": "KOR",
+       "logo": "https://static.scores24.live/upload/country/origin/4f8/5bf/11708087600d95f7c5ddaec09ddb5b37b8.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c1e/00a/a3615187c87ba04c8b63444ca36946aac4.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "126288",
+      "slug": "goyang-orions",
+      "name": "Гоянг Соно",
+      "short_name": "Гоянг Соно",
+      "country": {
+       "slug": "south-korea",
+       "name": "Южная Корея",
+       "name_gen_ru": "Южной Кореи",
+       "iso": "KOR",
+       "logo": "https://static.scores24.live/upload/country/origin/4f8/5bf/11708087600d95f7c5ddaec09ddb5b37b8.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/3e5/c2f/b3113308b3479d4a59575190063905e700.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "45:52",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "20:27"
+     },
+     {
+      "type": "2",
+      "value": "25:25"
+     },
+     {
+      "type": "FT",
+      "value": "45:52"
+     }
+    ],
+    "slug": "31-12-2026-kt-sonicboom-goyang-carrot-jumpers",
+    "sport_slug": "basketball",
+    "league_slug": "south-korea-kbl",
+    "unique_tournament_name": "КБЛ",
+    "unique_tournament": {
+     "name": "КБЛ",
+     "short_name": "КБЛ",
+     "slug": "south-korea-kbl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b9d/b80/274a6c22b9bece746367d52257869b7052.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "south-korea",
+      "name": "Южная Корея",
+      "name_gen_ru": "Южной Кореи",
+      "iso": "KOR",
+      "logo": "https://static.scores24.live/upload/country/origin/4f8/5bf/11708087600d95f7c5ddaec09ddb5b37b8.png"
+     }
+    },
+    "country": {
+     "slug": "south-korea",
+     "name": "Южная Корея",
+     "name_gen_ru": "Южной Кореи",
+     "iso": "KOR",
+     "logo": "https://static.scores24.live/upload/country/origin/4f8/5bf/11708087600d95f7c5ddaec09ddb5b37b8.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 13
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_vjxm88t71z87m6o": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Давид Сарганек - Марек Зашкодны",
+   "first_seen": "2026-12-31T10:57:56Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T10:57:56Z",
+     "score": "0:1",
+     "sets": [
+      "7:11",
+      "3:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm88t71z87m6o",
+    "match_date": "2026-12-31T10:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_318q6xtelg0qo9j",
+      "slug": "sarganek-david",
+      "name": "Давид Сарганек",
+      "short_name": "Сарганек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_dj2ry4tzv16r1zp",
+      "slug": "zaskodny-marek",
+      "name": "Марек Зашкодны",
+      "short_name": "Зашкодны",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "3:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "31-12-2026-david-sarganek-marek-zaskodny",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13673737": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Владислав Стукалов - Олег Пономаренко",
+   "first_seen": "2026-12-31T10:57:56Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T10:57:56Z",
+     "score": "1:0",
+     "sets": [
+      "11:3",
+      "11:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13673737",
+    "match_date": "2026-12-31T10:50:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_360544",
+      "slug": "vladyslav-stukalov-3",
+      "name": "Владислав Стукалов",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_326857",
+      "slug": "oleh-ponomarenko",
+      "name": "Олег Пономаренко",
+      "short_name": "Пономаренко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:3"
+     },
+     {
+      "type": "2",
+      "value": "11:9"
+     }
+    ],
+    "slug": "31-12-2026-vladyslav-stukalov-oleh-ponomarenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_jw2r0ltgzoj7rz8": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Якуб Травничек - Томаш Киндл",
+   "first_seen": "2026-12-31T10:57:56Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T10:57:56Z",
+     "score": "0:1",
+     "sets": [
+      "12:14",
+      "3:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_jw2r0ltgzoj7rz8",
+    "match_date": "2026-12-31T10:40:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_k82reytvoo27qep",
+      "slug": "jakub-travnicek",
+      "name": "Якуб Травничек",
+      "short_name": "J.Travnicek",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_dn1m1vtwvp9moep",
+      "slug": "kindl-tomas",
+      "name": "Томаш Киндл",
+      "short_name": "Киндл",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:14"
+     },
+     {
+      "type": "2",
+      "value": "3:2"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "31-12-2026-jakub-travnicek-tomas-kindl",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "gs_5_2658196": {
+   "sport": "tennis",
+   "league": "ITF Марокко M25 Марракеш 2",
+   "teams": "Guarducci, Federico - Иван Гахов",
+   "first_seen": "2026-12-31T10:57:56Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T10:57:56Z",
+     "score": "0:1",
+     "sets": [
+      "2:6",
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "gs_5_2658196",
+    "match_date": "2026-12-31T10:15:00.000000Z",
+    "teams": [
+     {
+      "id": "1111123",
+      "slug": "guarducci-federico",
+      "name": "Guarducci, Federico",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "iso": "ITA"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "76515",
+      "slug": "gakhov-ivan",
+      "name": "Иван Гахов",
+      "short_name": "Гахов",
+      "country": {
+       "slug": "russia",
+       "name": "Россия",
+       "name_gen_ru": "России",
+       "iso": "RUS",
+       "logo": "https://static.scores24.live/upload/country/origin/3e9/57f/0eb0ef58a46d039de0230b43c9bffdce2f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e84/c16/4fcd1850a54d87b465095568e3f5107e67.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:6"
+     },
+     {
+      "type": "2",
+      "value": "1:0"
+     }
+    ],
+    "slug": "31-12-2026-f-guarducci-i-gakhov",
+    "sport_slug": "tennis",
+    "league_slug": "itf-m25-marrakech-2-morocco-men-singles",
+    "unique_tournament_name": "ITF Марокко M25 Марракеш 2",
+    "unique_tournament": {
+     "name": "ITF Марокко M25 Марракеш 2",
+     "short_name": "ITF Марокко M25 Марракеш 2",
+     "slug": "itf-m25-marrakech-2-morocco-men-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/efa/18d/d4be97707a5402ec67b6de52ec7f2b9874.webp",
+     "surface": "red_clay",
+     "isActual": false,
+     "country": {
+      "slug": "itf-men-singles",
+      "name": "ITF мужчины",
+      "iso": "T_ITMS"
+     }
+    },
+    "country": {
+     "slug": "itf-men-singles",
+     "name": "ITF мужчины",
+     "iso": "T_ITMS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13673969": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Мартин Коцвара - Томас Лиска",
+   "first_seen": "2026-12-31T10:57:56Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T10:57:56Z",
+     "score": "2:0",
+     "sets": [
+      "11:4",
+      "11:9",
+      "5:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13673969",
+    "match_date": "2026-12-31T10:45:00.000000Z",
+    "teams": [
+     {
+      "id": "826966",
+      "slug": "martin-kocvara",
+      "name": "Мартин Коцвара",
+      "short_name": "Коцвара",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_678323",
+      "slug": "tomas-liska-4",
+      "name": "Томас Лиска",
+      "short_name": "Лиска",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:4"
+     },
+     {
+      "type": "2",
+      "value": "11:9"
+     },
+     {
+      "type": "3",
+      "value": "5:3"
+     }
+    ],
+    "slug": "31-12-2026-martin-kocvara-tomas-liska",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13673970": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Франтайск Щмидтмаир - Stepan Kalensky",
+   "first_seen": "2026-12-31T10:57:56Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T10:57:56Z",
+     "score": "2:1",
+     "sets": [
+      "14:16",
+      "11:8",
+      "11:5",
+      "11:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13673970",
+    "match_date": "2026-12-31T10:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_695439",
+      "slug": "frantisek-schmidtmayer",
+      "name": "Франтайск Щмидтмаир",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1022614",
+      "slug": "stepan-kalensky",
+      "name": "Stepan Kalensky",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "14:16"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     },
+     {
+      "type": "3",
+      "value": "11:5"
+     },
+     {
+      "type": "4",
+      "value": "11:7"
+     }
+    ],
+    "slug": "31-12-2026-frantisek-schmidtmayer-stepan-kalensky",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -365096,14 +365869,14 @@
  },
  "stats": {
   "alive": 22,
-  "dead": 3950,
+  "dead": 3959,
   "other": 119,
   "fulfilled": 68,
   "late": 609,
   "ghost": 206,
   "verify_ok": 0,
   "verify_fail": 124,
-  "cycles": 527,
+  "cycles": 528,
   "broken": 15,
   "tennis_dead": 0
  },
