@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798747294
+  "last": 1798749445
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -375744,6 +375744,555 @@
      "set1": []
     }
    }
+  },
+  "ts_6ypq3jtp99w3rd7": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Иржи Плачи - Роман Гуляк",
+   "first_seen": "2026-12-31T20:37:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T20:37:25Z",
+     "score": "0:1",
+     "sets": [
+      "9:11",
+      "10:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3jtp99w3rd7",
+    "match_date": "2026-12-31T20:30:00.000000Z",
+    "teams": [
+     {
+      "id": "827510",
+      "slug": "jiri-plachy",
+      "name": "Иржи Плачи",
+      "short_name": "Плачи",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_l5erg0tovxjdq8k",
+      "slug": "guliak-roman",
+      "name": "Роман Гуляк",
+      "short_name": "Guliak, Roman",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "10:8"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "31-12-2026-jiri-plachy-roman-guliak",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_23xmvetl5179qg8": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Виктор Вейвода - Денис Хофман",
+   "first_seen": "2026-12-31T20:37:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T20:37:25Z",
+     "score": "1:1",
+     "sets": [
+      "11:6",
+      "8:11",
+      "1:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_23xmvetl5179qg8",
+    "match_date": "2026-12-31T20:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_dj2ry4tkvo64r1z",
+      "slug": "vejvoda-viktor",
+      "name": "Виктор Вейвода",
+      "short_name": "Вейвода",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_600584",
+      "slug": "denis-hofman-2",
+      "name": "Денис Хофман",
+      "short_name": "Хофман",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:6"
+     },
+     {
+      "type": "2",
+      "value": "8:11"
+     },
+     {
+      "type": "3",
+      "value": "1:2"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "31-12-2026-viktor-vejvoda-denis-hofman",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y0or53twpplnmwz": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Лукас Мартинак - Далимил Мачандер",
+   "first_seen": "2026-12-31T20:37:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T20:37:25Z",
+     "score": "1:0",
+     "sets": [
+      "11:5",
+      "5:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or53twpplnmwz",
+    "match_date": "2026-12-31T20:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_686799",
+      "slug": "lukas-martinak",
+      "name": "Лукас Мартинак",
+      "short_name": "Мартинак",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_vjxm88tz8l1m6od",
+      "slug": "machander-dalimil",
+      "name": "Далимил Мачандер",
+      "short_name": "Мачандер",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:5"
+     },
+     {
+      "type": "2",
+      "value": "5:7"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "31-12-2026-lukas-martinak-dalimil-machander",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_1l4rj0td7ovjq7v": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Рихард Крейчи - Михал Регнер",
+   "first_seen": "2026-12-31T20:37:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T20:37:25Z",
+     "score": "1:0",
+     "sets": [
+      "11:6",
+      "9:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_1l4rj0td7ovjq7v",
+    "match_date": "2026-12-31T20:30:00.000000Z",
+    "teams": [
+     {
+      "id": "973619",
+      "slug": "richard-krejci",
+      "name": "Рихард Крейчи",
+      "short_name": "Крейчи",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_355559",
+      "slug": "michal-regner-2",
+      "name": "Михал Регнер",
+      "short_name": "Регнер",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:6"
+     },
+     {
+      "type": "2",
+      "value": "9:10"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "31-12-2026-richard-krejci-michal-regner",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78288754": {
+   "sport": "tennis",
+   "league": "UTR PTT Уэйко мужчины 01",
+   "teams": "Hegarty - Томас Йироусек",
+   "first_seen": "2026-12-31T20:37:25Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T20:37:25Z",
+     "score": "0:1",
+     "sets": [
+      "5:7",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78288754",
+    "match_date": "2026-12-31T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "1219697",
+      "slug": "hegarty",
+      "name": "Hegarty",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "iso": "USA"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "387324",
+      "slug": "tomas-jirousek-1",
+      "name": "Томас Йироусек",
+      "short_name": "Жираусек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "5:7"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "31-12-2026-hegarty-theo-jirousek-tomas",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-waco-men-01-",
+    "unique_tournament_name": "UTR PTT Уэйко мужчины 01",
+    "unique_tournament": {
+     "name": "UTR PTT Уэйко мужчины 01",
+     "short_name": "",
+     "slug": "utr-ptt-waco-men-01-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "A",
+     "away_score": "40"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -375963,14 +376512,14 @@
  },
  "stats": {
   "alive": 22,
-  "dead": 4033,
+  "dead": 4038,
   "other": 123,
   "fulfilled": 69,
   "late": 621,
   "ghost": 214,
   "verify_ok": 0,
   "verify_fail": 128,
-  "cycles": 540,
+  "cycles": 541,
   "broken": 15,
   "tennis_dead": 0
  },
