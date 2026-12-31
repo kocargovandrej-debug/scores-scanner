@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798706346
+  "last": 1798712129
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -364103,6 +364103,785 @@
      "set1": []
     }
    }
+  },
+  "ba_13673439": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап, Женщины",
+   "teams": "Олга Мелник - Алина Куртенко",
+   "first_seen": "2026-12-31T10:15:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T10:15:29Z",
+     "score": "0:1",
+     "sets": [
+      "7:11",
+      "7:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13673439",
+    "match_date": "2026-12-31T10:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_339533",
+      "slug": "olga-melnik-2",
+      "name": "Олга Мелник",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ba_329931",
+      "slug": "alina-kurtenko-2",
+      "name": "Алина Куртенко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "7:5"
+     }
+    ],
+    "slug": "31-12-2026-olga-melnik-alina-kurtenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-women-3",
+    "unique_tournament_name": "Сетка Кап, Женщины",
+    "unique_tournament": {
+     "name": "Сетка Кап, Женщины",
+     "short_name": "",
+     "slug": "setka-cup-women-3",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78314888": {
+   "sport": "tennis",
+   "league": "UTR PTT Arnhem Women 01",
+   "teams": "Цлемент, Ида - Сафиен Боулоноис",
+   "first_seen": "2026-12-31T10:15:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T10:15:29Z",
+     "score": "0:1",
+     "sets": [
+      "1:6",
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78314888",
+    "match_date": "2026-12-31T09:30:00.000000Z",
+    "teams": [
+     {
+      "id": "1078898",
+      "slug": "clement-ida",
+      "name": "Цлемент, Ида",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "1149475",
+      "slug": "boulonois-safien",
+      "name": "Сафиен Боулоноис",
+      "country": {
+       "slug": "netherlands",
+       "name": "Нидерланды",
+       "iso": "NLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:6"
+     },
+     {
+      "type": "2",
+      "value": "1:0"
+     }
+    ],
+    "slug": "31-12-2026-clement-ida-boulonois-safien",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-arnhem-women-01-",
+    "unique_tournament_name": "UTR PTT Arnhem Women 01",
+    "unique_tournament": {
+     "name": "UTR PTT Arnhem Women 01",
+     "short_name": "",
+     "slug": "utr-ptt-arnhem-women-01-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13673676": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Серхии Малиук - Дмитро Прилепа",
+   "first_seen": "2026-12-31T10:15:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T10:15:29Z",
+     "score": "2:0",
+     "sets": [
+      "11:6",
+      "11:7",
+      "7:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13673676",
+    "match_date": "2026-12-31T10:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_701793",
+      "slug": "serhii-maliuk",
+      "name": "Серхии Малиук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_695723",
+      "slug": "dmytro-prylepa",
+      "name": "Дмитро Прилепа",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:6"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     },
+     {
+      "type": "3",
+      "value": "7:11"
+     }
+    ],
+    "slug": "31-12-2026-serhii-maliuk-dmytro-prylepa",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13673514": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Вячеслав Симчук - Серхии Хончэйрнко",
+   "first_seen": "2026-12-31T10:15:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T10:15:29Z",
+     "score": "2:1",
+     "sets": [
+      "11:8",
+      "11:7",
+      "6:11",
+      "2:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13673514",
+    "match_date": "2026-12-31T10:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1107381",
+      "slug": "viacheslav-simchuk",
+      "name": "Вячеслав Симчук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_868858",
+      "slug": "serhii-honcharenko",
+      "name": "Серхии Хончэйрнко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     },
+     {
+      "type": "3",
+      "value": "6:11"
+     },
+     {
+      "type": "4",
+      "value": "2:3"
+     }
+    ],
+    "slug": "31-12-2026-viacheslav-simchuk-serhii-honcharenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_23xmvetl5n5lqg8": {
+   "sport": "table-tennis",
+   "league": "Лига Про",
+   "teams": "Тадеас Зика - Ростислав Незгода",
+   "first_seen": "2026-12-31T10:15:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T10:15:29Z",
+     "score": "1:2",
+     "sets": [
+      "7:11",
+      "11:5",
+      "6:11",
+      "3:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_23xmvetl5n5lqg8",
+    "match_date": "2026-12-31T10:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_2y8m42to2ngql07",
+      "slug": "zika-tadeas",
+      "name": "Тадеас Зика",
+      "short_name": "Зика",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_23xmvet57e9qg8n",
+      "slug": "niezgoda-rostislav",
+      "name": "Ростислав Незгода",
+      "short_name": "Незгода",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "11:5"
+     },
+     {
+      "type": "3",
+      "value": "6:11"
+     },
+     {
+      "type": "4",
+      "value": "3:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:2"
+     }
+    ],
+    "slug": "31-12-2026-tadeas-zika-rostislav-niezgoda",
+    "sport_slug": "table-tennis",
+    "league_slug": "czech-liga-pro-1",
+    "unique_tournament_name": "Лига Про",
+    "unique_tournament": {
+     "name": "Лига Про",
+     "short_name": "Лига Про",
+     "slug": "czech-liga-pro-1",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l5erg0t719e5q8k": {
+   "sport": "table-tennis",
+   "league": "Кубок TT",
+   "teams": "Ондрей Фиклик - Давид Сохор",
+   "first_seen": "2026-12-31T10:15:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T10:15:29Z",
+     "score": "2:1",
+     "sets": [
+      "9:11",
+      "12:10",
+      "11:6",
+      "6:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l5erg0t719e5q8k",
+    "match_date": "2026-12-31T09:55:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_629518",
+      "slug": "ondrej-fiklik-2",
+      "name": "Ондрей Фиклик",
+      "short_name": "Фиклик",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_zp5rz4tjz7kyq82",
+      "slug": "david-sochor",
+      "name": "Давид Сохор",
+      "short_name": "Сохор",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "12:10"
+     },
+     {
+      "type": "3",
+      "value": "11:6"
+     },
+     {
+      "type": "4",
+      "value": "6:7"
+     },
+     {
+      "type": "FT",
+      "value": "2:1"
+     }
+    ],
+    "slug": "31-12-2026-ondrej-fiklik-miroslav-sochor",
+    "sport_slug": "table-tennis",
+    "league_slug": "international-tt-cup",
+    "unique_tournament_name": "Кубок TT",
+    "unique_tournament": {
+     "name": "Кубок TT",
+     "short_name": "TT Cup",
+     "slug": "international-tt-cup",
+     "sport_slug": "table-tennis",
+     "isActual": false,
+     "country": {
+      "slug": "czech-republic",
+      "name": "Чехия",
+      "iso": "CZE"
+     }
+    },
+    "country": {
+     "slug": "czech-republic",
+     "name": "Чехия",
+     "iso": "CZE",
+     "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13673759": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Олег Миклуха - Игорь Бурак",
+   "first_seen": "2026-12-31T10:15:29Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T10:15:29Z",
+     "score": "2:2",
+     "sets": [
+      "11:8",
+      "10:12",
+      "11:8",
+      "11:13",
+      "2:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13673759",
+    "match_date": "2026-12-31T09:50:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1095923",
+      "slug": "oleh-miklukha",
+      "name": "Олег Миклуха",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1232650",
+      "slug": "ihor-burak",
+      "name": "Игорь Бурак",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "10:12"
+     },
+     {
+      "type": "3",
+      "value": "11:8"
+     },
+     {
+      "type": "4",
+      "value": "11:13"
+     },
+     {
+      "type": "5",
+      "value": "2:2"
+     }
+    ],
+    "slug": "31-12-2026-oleh-miklukha-ihor-burak",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -364317,14 +365096,14 @@
  },
  "stats": {
   "alive": 22,
-  "dead": 3949,
+  "dead": 3950,
   "other": 119,
   "fulfilled": 68,
   "late": 609,
   "ghost": 206,
   "verify_ok": 0,
   "verify_fail": 124,
-  "cycles": 526,
+  "cycles": 527,
   "broken": 15,
   "tennis_dead": 0
  },
