@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798686973
+  "last": 1798690024
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -360650,6 +360650,738 @@
      "set1": []
     }
    }
+  },
+  "ts_jw2r02t6z0weqz8": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Голден Стэйт Уорриорз - Хьюстон Рокетс",
+   "first_seen": "2026-12-31T04:07:04Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T04:07:04Z",
+     "score": "57:54",
+     "sets": [
+      "30:30",
+      "27:24"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_jw2r02t6z0weqz8",
+    "match_date": "2026-12-31T03:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3428",
+      "slug": "golden-state-warriors",
+      "name": "Голден Стэйт Уорриорз",
+      "short_name": "Голден Стэйт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/202/75b/84d1cc2e5f28e50a66e57dfe2650f553c7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3412",
+      "slug": "houston-rockets",
+      "name": "Хьюстон Рокетс",
+      "short_name": "Хьюстон",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9c7/45a/03e1118c5e396bb6b17af4fc16e0f0c872.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "57:54",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "30:30"
+     },
+     {
+      "type": "2",
+      "value": "27:24"
+     },
+     {
+      "type": "FT",
+      "value": "57:54"
+     }
+    ],
+    "slug": "31-12-2026-golden-state-warriors-houston-rockets",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "12:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ba_13669722": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Эдуард Рубцов - Mykhailo Makienko",
+   "first_seen": "2026-12-31T04:07:04Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T04:07:04Z",
+     "score": "0:2",
+     "sets": [
+      "4:11",
+      "3:11",
+      "2:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13669722",
+    "match_date": "2026-12-31T03:55:00.000000Z",
+    "teams": [
+     {
+      "id": "688421",
+      "slug": "eduard-rubtsov",
+      "name": "Эдуард Рубцов",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1308907",
+      "slug": "mykhailo-makienko",
+      "name": "Mykhailo Makienko",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "4:11"
+     },
+     {
+      "type": "2",
+      "value": "3:11"
+     },
+     {
+      "type": "3",
+      "value": "2:8"
+     }
+    ],
+    "slug": "31-12-2026-eduard-rubtsov-mykhailo-makienko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4wyrn1toj7ypq86": {
+   "sport": "basketball",
+   "league": "Джи-Лига НБА",
+   "teams": "Саут-Бей Лейкерс - Мемфис Хастл",
+   "first_seen": "2026-12-31T04:07:04Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T04:07:04Z",
+     "score": "51:50",
+     "sets": [
+      "25:19",
+      "26:31",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn1toj7ypq86",
+    "match_date": "2026-12-31T03:00:00.000000Z",
+    "teams": [
+     {
+      "id": "131420",
+      "slug": "south-bay-lakers-56460",
+      "name": "Саут-Бей Лейкерс",
+      "short_name": "Саут-Бей",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/11b/002/09d7fbaa5dc60689afdd98abb01cf75651.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "389684",
+      "slug": "memphis-hustle-73379",
+      "name": "Мемфис Хастл",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f00/a50/495eb381c1888fd459a779363804729496.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "51:50",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "25:19"
+     },
+     {
+      "type": "2",
+      "value": "26:31"
+     },
+     {
+      "type": "3",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "51:50"
+     }
+    ],
+    "slug": "31-12-2026-south-bay-lakers-memphis-hustle",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba-development-league",
+    "unique_tournament_name": "Джи-Лига НБА",
+    "unique_tournament": {
+     "name": "Джи-Лига НБА",
+     "short_name": "Джи-Лига НБА",
+     "slug": "usa-nba-development-league",
+     "logo": "https://static.scores24.live/upload/tournament/origin/115/560/2e6fad9c24936407b9ae949c7ac4272851.png",
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "720",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 2
+      }
+     ]
+    }
+   }
+  },
+  "ts_ednm95bonjnnryo": {
+   "sport": "ice-hockey",
+   "league": "НХЛ",
+   "teams": "Лос-Анджелес Кингз - Торонто Мейпл Лифс ",
+   "first_seen": "2026-12-31T04:07:04Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T04:07:04Z",
+     "score": "0:2",
+     "sets": [
+      "0:2",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm95bonjnnryo",
+    "match_date": "2026-12-31T03:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3688",
+      "slug": "los-angeles-kings",
+      "name": "Лос-Анджелес Кингз",
+      "short_name": "Лос-Анджелес",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ea5/68a/a5d15cb84eb30d51e77208347c7f75bf54.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3693",
+      "slug": "toronto-maple-leafs",
+      "name": "Торонто Мейпл Лифс ",
+      "short_name": "Торонто",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/612/122/d5e17031b31bbbc46e0343e17e7b1d05eb.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:2"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "0:2"
+     }
+    ],
+    "slug": "30-12-2026-los-angeles-kings-toronto-maple-leafs",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-nhl",
+    "unique_tournament_name": "НХЛ",
+    "unique_tournament": {
+     "name": "НХЛ",
+     "short_name": "НХЛ",
+     "slug": "usa-nhl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/31f/e46/687aeaf91d3be4acbe7381d373f917e476.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 2,
+     "name": "2-ой период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "1148",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 6,
+       "teamB": 11
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 6,
+       "teamB": 11
+      }
+     ]
+    }
+   }
+  },
+  "ts_8yomodb8p053q0j": {
+   "sport": "ice-hockey",
+   "league": "АХЛ",
+   "teams": "Сан-Диего Гуллс - Сан-Хосе Барракуда",
+   "first_seen": "2026-12-31T04:07:04Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T04:07:04Z",
+     "score": "0:1",
+     "sets": [
+      "0:0",
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomodb8p053q0j",
+    "match_date": "2026-12-31T03:00:00.000000Z",
+    "teams": [
+     {
+      "id": "45169",
+      "slug": "san-diego-gulls-9845",
+      "name": "Сан-Диего Гуллс",
+      "short_name": "Сан-Диего",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/72f/d56/f7b62ddb471b98109059b322b6d17415ea.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "45180",
+      "slug": "san-jose-barracuda-20392",
+      "name": "Сан-Хосе Барракуда",
+      "short_name": "Сан-Хосе",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/dab/95d/11b0a81ede4e42361a7254795353c06b34.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:0"
+     },
+     {
+      "type": "2",
+      "value": "0:1"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "31-12-2026-san-diego-gulls-san-jose-barracuda",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-ahl",
+    "unique_tournament_name": "АХЛ",
+    "unique_tournament": {
+     "name": "АХЛ",
+     "short_name": "АХЛ",
+     "slug": "usa-ahl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/1ee/207/f3f39bbe522a8d2529029023f87597fa62.png",
+     "level": 2,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 2,
+     "name": "2-ой период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "960",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 4,
+       "teamB": 6
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 4,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "ts_k82re8t07lyjrep": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Мемфис Тайгерс - Ист Каролина Пайретс",
+   "first_seen": "2026-12-31T04:07:04Z",
+   "snapshots": [
+    {
+     "ts": "2026-12-31T04:07:04Z",
+     "score": "52:36",
+     "sets": [
+      "43:34",
+      "9:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_k82re8t07lyjrep",
+    "match_date": "2026-12-31T02:30:00.000000Z",
+    "teams": [
+     {
+      "id": "34602",
+      "slug": "memphis-tigers-1",
+      "name": "Мемфис Тайгерс",
+      "short_name": "Мемфис Тайгерс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6f5/01e/cbc2e2b5cc38aaf3a850d739a66cb5c5f2.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "87826",
+      "slug": "east-carolina-pirates-239",
+      "name": "Ист Каролина Пайретс",
+      "short_name": "Ист Каролина",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/fcc/9d9/60602fdcdca693ce784df31dd8a9b42060.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "52:36",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "43:34"
+     },
+     {
+      "type": "2",
+      "value": "9:2"
+     },
+     {
+      "type": "FT",
+      "value": "52:36"
+     }
+    ],
+    "slug": "31-12-2026-memphis-tigers-east-carolina-pirates",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "16:05",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 15,
+       "teamB": 15
+      }
+     ],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -360864,14 +361596,14 @@
  },
  "stats": {
   "alive": 22,
-  "dead": 3935,
+  "dead": 3940,
   "other": 119,
   "fulfilled": 68,
-  "late": 593,
+  "late": 600,
   "ghost": 206,
   "verify_ok": 0,
   "verify_fail": 124,
-  "cycles": 520,
+  "cycles": 521,
   "broken": 15,
   "tennis_dead": 0
  },
