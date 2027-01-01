@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798768192
+  "last": 1798771033
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -380300,6 +380300,14 @@
       "1:1"
      ],
      "live": true
+    },
+    {
+     "ts": "2027-01-01T02:37:13Z",
+     "score": "1:2",
+     "sets": [
+      "1:2"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -380341,15 +380349,15 @@
       "gender": "M"
      }
     ],
-    "result_score": "1:1",
+    "result_score": "1:2",
     "result_scores": [
      {
       "type": "1",
-      "value": "1:1"
+      "value": "1:2"
      },
      {
       "type": "FT",
-      "value": "1:1"
+      "value": "1:2"
      }
     ],
     "slug": "31-12-2026-usa-u20-sweden-u20",
@@ -380376,12 +380384,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
     },
     "status": {
-     "code": 1,
-     "name": "1-ый период"
+     "code": 30,
+     "name": "Перерыв"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "857",
+    "minute": null,
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": false,
@@ -380391,15 +380399,15 @@
      "total": [
       {
        "type": "shots_on_target",
-       "teamA": 1,
-       "teamB": 4
+       "teamA": 8,
+       "teamB": 19
       }
      ],
      "set1": [
       {
        "type": "shots_on_target",
-       "teamA": 1,
-       "teamB": 4
+       "teamA": 8,
+       "teamB": 19
       }
      ]
     }
@@ -380842,6 +380850,16 @@
       "0:1"
      ],
      "live": true
+    },
+    {
+     "ts": "2027-01-01T02:37:13Z",
+     "score": "3:3",
+     "sets": [
+      "3:1",
+      "0:2",
+      "0:0"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -380883,7 +380901,7 @@
       "gender": "M"
      }
     ],
-    "result_score": "3:2",
+    "result_score": "3:3",
     "result_scores": [
      {
       "type": "1",
@@ -380891,11 +380909,15 @@
      },
      {
       "type": "2",
-      "value": "0:1"
+      "value": "0:2"
+     },
+     {
+      "type": "3",
+      "value": "0:0"
      },
      {
       "type": "FT",
-      "value": "3:2"
+      "value": "3:3"
      }
     ],
     "slug": "01-01-2027-barrie-colts-owen-sound-attack",
@@ -380925,12 +380947,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
     },
     "status": {
-     "code": 2,
-     "name": "2-ой период"
+     "code": 3,
+     "name": "3-ий период"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "540",
+    "minute": "780",
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": true,
@@ -381183,6 +381205,922 @@
      ]
     }
    }
+  },
+  "ba_13674173": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Вадим Нечипорук - Денис Щербак",
+   "first_seen": "2027-01-01T02:37:13Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T02:37:13Z",
+     "score": "0:1",
+     "sets": [
+      "7:11",
+      "8:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13674173",
+    "match_date": "2027-01-01T02:30:00.000000Z",
+    "teams": [
+     {
+      "id": "688419",
+      "slug": "vadym-nechyporuk",
+      "name": "Вадим Нечипорук",
+      "short_name": "Нечипорук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "609560",
+      "slug": "denys-shcherbak",
+      "name": "Денис Щербак",
+      "short_name": "Щербак",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "8:3"
+     }
+    ],
+    "slug": "01-01-2027-vadym-nechyporuk-denys-shcherbak",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_8yomodb6z658q0j": {
+   "sport": "ice-hockey",
+   "league": "ПВХЛ, женщины",
+   "teams": "Миннесота Фрост (Ж) - Гамильтон Хэвок (Ж)",
+   "first_seen": "2027-01-01T02:37:13Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T02:37:13Z",
+     "score": "1:1",
+     "sets": [
+      "0:0",
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomodb6z658q0j",
+    "match_date": "2027-01-01T01:00:00.000000Z",
+    "teams": [
+     {
+      "id": "1089743",
+      "slug": "minnesota-pwhl",
+      "name": "Миннесота Фрост (Ж)",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/fe7/6b9/db5487c3df33d50d7f2aa6411cd25c7727.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ts_965mknb7non3m1g",
+      "slug": "pwhl-hamilton",
+      "name": "Гамильтон Хэвок (Ж)",
+      "short_name": "Гамильтон Хэвок (Ж)",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c69/779/cf5a8cdaebb6c84b203d89368ee702e8b9.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:0"
+     },
+     {
+      "type": "2",
+      "value": "1:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "01-01-2027-minnesota-frost-w-pwhl-hamilton",
+    "sport_slug": "ice-hockey",
+    "league_slug": "pwhl-women",
+    "unique_tournament_name": "ПВХЛ, женщины",
+    "unique_tournament": {
+     "name": "ПВХЛ, женщины",
+     "short_name": "",
+     "slug": "pwhl-women",
+     "logo": "https://static.scores24.live/static/bk/froala/3f7/25a/6bc0c7fa966f471ceedf2be515e01816b1.png",
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 22,
+       "teamB": 17
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 7,
+       "teamB": 5
+      }
+     ]
+    }
+   }
+  },
+  "78324940": {
+   "sport": "tennis",
+   "league": "Брисбен женщины",
+   "teams": "Полина Кудерметова - Ребекка Шрамкова",
+   "first_seen": "2027-01-01T02:37:13Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T02:37:13Z",
+     "score": "0:1",
+     "sets": [
+      "3:6",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78324940",
+    "match_date": "2027-01-01T01:50:00.000000Z",
+    "teams": [
+     {
+      "id": "467037",
+      "slug": "polina-kudermetova-1",
+      "name": "Полина Кудерметова",
+      "short_name": "Кудерметова",
+      "country": {
+       "slug": "uzbekistan",
+       "name": "Узбекистан",
+       "name_gen_ru": "Узбекистана",
+       "iso": "UZB",
+       "logo": "https://static.scores24.live/upload/country/origin/d34/975/ff421be2b33016cb041881c58b9ea2e43a.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/2e0/6e8/c92f1b07f72fda73c5b78b92080dc53238.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "71034",
+      "slug": "sramkova-rebecca",
+      "name": "Ребекка Шрамкова",
+      "short_name": "Шрамкова ",
+      "country": {
+       "slug": "slovakia",
+       "name": "Словакия",
+       "name_gen_ru": "Словакии",
+       "iso": "SVK",
+       "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/dbf/a73/4f422819d712f5ef36159c5f5a6ed48a0c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "3:6"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "01-01-2027-kudermetova-polina-sramkova-rebecca",
+    "sport_slug": "tennis",
+    "league_slug": "wta-wta-brisbane-australia-women-singles",
+    "unique_tournament_name": "Брисбен женщины",
+    "unique_tournament": {
+     "name": "Брисбен женщины",
+     "short_name": "Брисбен (ВТА)",
+     "slug": "wta-wta-brisbane-australia-women-singles",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "wta_singles",
+      "name": "WTA",
+      "iso": "T_WTAS"
+     }
+    },
+    "country": {
+     "slug": "wta_singles",
+     "name": "WTA",
+     "iso": "T_WTAS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "gs_5_2658223": {
+   "sport": "tennis",
+   "league": "ITF Индонезия M25 Бали ",
+   "teams": "Рюки Мацуда - Манас Дхамне",
+   "first_seen": "2027-01-01T02:37:13Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T02:37:13Z",
+     "score": "0:1",
+     "sets": [
+      "2:6",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "gs_5_2658223",
+    "match_date": "2027-01-01T01:50:00.000000Z",
+    "teams": [
+     {
+      "id": "412829",
+      "slug": "ryuki-matsuda",
+      "name": "Рюки Мацуда",
+      "short_name": "Мацуда",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/64b/b5b/29a36030113c80225c7e0acf079f108f90.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "906779",
+      "slug": "manas-dhamne",
+      "name": "Манас Дхамне",
+      "country": {
+       "slug": "india",
+       "name": "Индия",
+       "name_gen_ru": "Индии",
+       "iso": "IND",
+       "logo": "https://static.scores24.live/upload/country/origin/882/69b/1ab52fd616a4dac1cd65b7609eec6d4d8c.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/8ab/e78/231496cabdc35cd735ef156d9802f54468.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:6"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "01-01-2027-r-matsuda-m-dhamne",
+    "sport_slug": "tennis",
+    "league_slug": "itf-m25-bali-indonesia-men-singles",
+    "unique_tournament_name": "ITF Индонезия M25 Бали ",
+    "unique_tournament": {
+     "name": "ITF Индонезия M25 Бали ",
+     "short_name": "ITF Индонезия M25 Бали",
+     "slug": "itf-m25-bali-indonesia-men-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/060/e7d/a83c2a3eaa9a7d6172257b843ad291b9f7.png",
+     "surface": "hardcourt_outdoor",
+     "isActual": false,
+     "country": {
+      "slug": "itf-men-singles",
+      "name": "ITF мужчины",
+      "iso": "T_ITMS"
+     }
+    },
+    "country": {
+     "slug": "itf-men-singles",
+     "name": "ITF мужчины",
+     "iso": "T_ITMS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "gs_5_2658239": {
+   "sport": "tennis",
+   "league": "ITF Индонезия M25 Бали ",
+   "teams": "М Рифки Фитряди - Моез Эчаргуи",
+   "first_seen": "2027-01-01T02:37:13Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T02:37:13Z",
+     "score": "0:1",
+     "sets": [
+      "4:6",
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "gs_5_2658239",
+    "match_date": "2027-01-01T01:40:00.000000Z",
+    "teams": [
+     {
+      "id": "408897",
+      "slug": "m-rifki-fitriadi",
+      "name": "М Рифки Фитряди",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "153826",
+      "slug": "echargui-moez",
+      "name": "Моез Эчаргуи",
+      "short_name": "Эчаргуи",
+      "country": {
+       "slug": "tunisia",
+       "name": "Тунис",
+       "name_gen_ru": "Туниса",
+       "iso": "TUN",
+       "logo": "https://static.scores24.live/upload/country/origin/237/9fc/d081cb1f0f7cb37c1ca9e025f823e37ca5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c99/889/e196b84b3561a4ec70d6907a70a1be2bb0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "4:6"
+     },
+     {
+      "type": "2",
+      "value": "1:1"
+     }
+    ],
+    "slug": "01-01-2027-m-rifqi-fitriadi-m-echargui",
+    "sport_slug": "tennis",
+    "league_slug": "itf-m25-bali-indonesia-men-singles",
+    "unique_tournament_name": "ITF Индонезия M25 Бали ",
+    "unique_tournament": {
+     "name": "ITF Индонезия M25 Бали ",
+     "short_name": "ITF Индонезия M25 Бали",
+     "slug": "itf-m25-bali-indonesia-men-singles",
+     "logo": "https://static.scores24.live/static/bk/froala/060/e7d/a83c2a3eaa9a7d6172257b843ad291b9f7.png",
+     "surface": "hardcourt_outdoor",
+     "isActual": false,
+     "country": {
+      "slug": "itf-men-singles",
+      "name": "ITF мужчины",
+      "iso": "T_ITMS"
+     }
+    },
+    "country": {
+     "slug": "itf-men-singles",
+     "name": "ITF мужчины",
+     "iso": "T_ITMS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "40",
+     "away_score": "40"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_8yomovt3k03jq0j": {
+   "sport": "basketball",
+   "league": "NCAA Женщины, Регулярный Сезон",
+   "teams": "Оле Мисс (Ж) - Оклахома Сунерс (Ж)",
+   "first_seen": "2027-01-01T02:37:13Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T02:37:13Z",
+     "score": "43:49",
+     "sets": [
+      "23:21",
+      "13:15",
+      "7:13"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomovt3k03jq0j",
+    "match_date": "2027-01-01T01:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_k82re8tvw3xrepz",
+      "slug": "ole-miss-women-1",
+      "name": "Оле Мисс (Ж)",
+      "short_name": "Ole Miss (W)",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/fb028b4caa4b488abf575058786f9d73.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "248503",
+      "slug": "oklahoma-sooners-1968",
+      "name": "Оклахома Сунерс (Ж)",
+      "short_name": "",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/774/1e2/3b77a9f822a78b249ef565191fa3818b86.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "43:49",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "23:21"
+     },
+     {
+      "type": "2",
+      "value": "13:15"
+     },
+     {
+      "type": "3",
+      "value": "7:13"
+     },
+     {
+      "type": "FT",
+      "value": "43:49"
+     }
+    ],
+    "slug": "01-01-2027-ole-miss-women-oklahoma-women",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-women-1",
+    "unique_tournament_name": "NCAA Женщины, Регулярный Сезон",
+    "unique_tournament": {
+     "name": "NCAA Женщины, Регулярный Сезон",
+     "short_name": "NCAA Женщины, Регулярный Сезон",
+     "slug": "ncaa-women-1",
+     "logo": "https://static.scores24.live/upload/tournament/origin/28b/039/784c42dfa89e5361d154a26bf092c7f337.png",
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "04:11",
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78324944": {
+   "sport": "tennis",
+   "league": "Брисбен женщины",
+   "teams": "Александра Олейникова - Оливия Гадецки",
+   "first_seen": "2027-01-01T02:37:13Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T02:37:13Z",
+     "score": "0:1",
+     "sets": [
+      "2:6",
+      "0:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78324944",
+    "match_date": "2027-01-01T01:35:00.000000Z",
+    "teams": [
+     {
+      "id": "325729",
+      "slug": "oliynykova-oleksandra",
+      "name": "Александра Олейникова",
+      "short_name": "Олейникова",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c28/c78/62dc2ecfff7f46b32403ba3eebb0c109ef.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "286435",
+      "slug": "gadecki-olivia",
+      "name": "Оливия Гадецки",
+      "short_name": "Гадецки",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "name_gen_ru": "Австралии",
+       "iso": "AUS",
+       "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/126/0ad/5ac8d46379a6234d82546ceadfe6c097ab.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:6"
+     },
+     {
+      "type": "2",
+      "value": "0:5"
+     }
+    ],
+    "slug": "01-01-2027-oliynykova-oleksandra-gadecki-olivia",
+    "sport_slug": "tennis",
+    "league_slug": "wta-wta-brisbane-australia-women-singles",
+    "unique_tournament_name": "Брисбен женщины",
+    "unique_tournament": {
+     "name": "Брисбен женщины",
+     "short_name": "Брисбен (ВТА)",
+     "slug": "wta-wta-brisbane-australia-women-singles",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "wta_singles",
+      "name": "WTA",
+      "iso": "T_WTAS"
+     }
+    },
+    "country": {
+     "slug": "wta_singles",
+     "name": "WTA",
+     "iso": "T_WTAS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_vjxm8xt51wxxq6o": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Оклахома-Сити Тандер - Майами Хит",
+   "first_seen": "2027-01-01T02:37:13Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T02:37:13Z",
+     "score": "69:69",
+     "sets": [
+      "23:24",
+      "33:30",
+      "13:15"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm8xt51wxxq6o",
+    "match_date": "2027-01-01T01:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3418",
+      "slug": "oklahoma-city-thunder",
+      "name": "Оклахома-Сити Тандер",
+      "short_name": "Оклахома",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/431/0e0/984c3fcd80a2b345c2362f969e2f3d4ed8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3435",
+      "slug": "miami-heat",
+      "name": "Майами Хит",
+      "short_name": "Майами",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c83/f10/ece8c39ace5abb5c3ff0d43de03c898c8d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "69:69",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "23:24"
+     },
+     {
+      "type": "2",
+      "value": "33:30"
+     },
+     {
+      "type": "3",
+      "value": "13:15"
+     },
+     {
+      "type": "FT",
+      "value": "69:69"
+     }
+    ],
+    "slug": "01-01-2027-oklahoma-city-thunder-miami-heat",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "07:07",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 15
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 3
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -381430,14 +382368,14 @@
  },
  "stats": {
   "alive": 28,
-  "dead": 4078,
+  "dead": 4084,
   "other": 134,
   "fulfilled": 69,
-  "late": 654,
+  "late": 655,
   "ghost": 214,
   "verify_ok": 0,
   "verify_fail": 145,
-  "cycles": 549,
+  "cycles": 550,
   "broken": 15,
   "tennis_dead": 0
  },
