@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798788902
+  "last": 1798792145
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -383841,6 +383841,481 @@
      ]
     }
    }
+  },
+  "78274636": {
+   "sport": "tennis",
+   "league": "UTR PTT Saitama Men 01",
+   "teams": "Yamamoto, Shotaro - Suzuki, Eita",
+   "first_seen": "2027-01-01T08:29:05Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T08:29:05Z",
+     "score": "1:0",
+     "sets": [
+      "6:4",
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78274636",
+    "match_date": "2027-01-01T07:15:00.000000Z",
+    "teams": [
+     {
+      "id": "1333720",
+      "slug": "yamamoto-shotaro",
+      "name": "Yamamoto, Shotaro",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "iso": "JPN"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1330230",
+      "slug": "suzuki-eita",
+      "name": "Suzuki, Eita",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "iso": "JPN"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:4"
+     },
+     {
+      "type": "2",
+      "value": "1:0"
+     }
+    ],
+    "slug": "31-12-2026-yamamoto-shotaro-suzuki-eita",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-saitama-men-01-",
+    "unique_tournament_name": "UTR PTT Saitama Men 01",
+    "unique_tournament": {
+     "name": "UTR PTT Saitama Men 01",
+     "short_name": "",
+     "slug": "utr-ptt-saitama-men-01-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "15"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13677773": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Андрей Дрощинский - Александр Жирнов",
+   "first_seen": "2027-01-01T08:29:05Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T08:29:05Z",
+     "score": "2:2",
+     "sets": [
+      "10:12",
+      "11:9",
+      "10:12",
+      "11:5",
+      "5:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13677773",
+    "match_date": "2027-01-01T08:05:00.000000Z",
+    "teams": [
+     {
+      "id": "712451",
+      "slug": "andrii-droshchynskyi-1",
+      "name": "Андрей Дрощинский",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_326164",
+      "slug": "oleksandr-zhyrnov-3",
+      "name": "Александр Жирнов",
+      "short_name": "Жирнов",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "10:12"
+     },
+     {
+      "type": "2",
+      "value": "11:9"
+     },
+     {
+      "type": "3",
+      "value": "10:12"
+     },
+     {
+      "type": "4",
+      "value": "11:5"
+     },
+     {
+      "type": "5",
+      "value": "5:11"
+     }
+    ],
+    "slug": "01-01-2027-andrii-droshchynskyi-oleksandr-zhyrnov",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_4wyrn1to3642q86": {
+   "sport": "basketball",
+   "league": "КБЛ",
+   "teams": "Мобис Фобус - Сеул Найтс",
+   "first_seen": "2027-01-01T08:29:05Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T08:29:05Z",
+     "score": "64:41",
+     "sets": [
+      "23:19",
+      "28:16",
+      "13:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn1to3642q86",
+    "match_date": "2027-01-01T07:30:00.000000Z",
+    "teams": [
+     {
+      "id": "126280",
+      "slug": "mobis-phoebus",
+      "name": "Мобис Фобус",
+      "short_name": "Мобис",
+      "country": {
+       "slug": "south-korea",
+       "name": "Южная Корея",
+       "name_gen_ru": "Южной Кореи",
+       "iso": "KOR",
+       "logo": "https://static.scores24.live/upload/country/origin/4f8/5bf/11708087600d95f7c5ddaec09ddb5b37b8.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6d3/188/b4d113088730eea1eaf8586d9cf33297cc.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "126284",
+      "slug": "seoul-sk-knights",
+      "name": "Сеул Найтс",
+      "short_name": "Сеул",
+      "country": {
+       "slug": "south-korea",
+       "name": "Южная Корея",
+       "name_gen_ru": "Южной Кореи",
+       "iso": "KOR",
+       "logo": "https://static.scores24.live/upload/country/origin/4f8/5bf/11708087600d95f7c5ddaec09ddb5b37b8.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/c38/541/0bfa9aca69ae17559198d19f451f6d25a1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "64:41",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "23:19"
+     },
+     {
+      "type": "2",
+      "value": "28:16"
+     },
+     {
+      "type": "3",
+      "value": "13:6"
+     },
+     {
+      "type": "FT",
+      "value": "64:41"
+     }
+    ],
+    "slug": "01-01-2027-mobis-phoebus-seoul-sk-knights",
+    "sport_slug": "basketball",
+    "league_slug": "south-korea-kbl",
+    "unique_tournament_name": "КБЛ",
+    "unique_tournament": {
+     "name": "КБЛ",
+     "short_name": "КБЛ",
+     "slug": "south-korea-kbl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b9d/b80/274a6c22b9bece746367d52257869b7052.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "south-korea",
+      "name": "Южная Корея",
+      "name_gen_ru": "Южной Кореи",
+      "iso": "KOR",
+      "logo": "https://static.scores24.live/upload/country/origin/4f8/5bf/11708087600d95f7c5ddaec09ddb5b37b8.png"
+     }
+    },
+    "country": {
+     "slug": "south-korea",
+     "name": "Южная Корея",
+     "name_gen_ru": "Южной Кореи",
+     "iso": "KOR",
+     "logo": "https://static.scores24.live/upload/country/origin/4f8/5bf/11708087600d95f7c5ddaec09ddb5b37b8.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "06:17",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 2,
+       "teamB": 2
+      }
+     ]
+    }
+   }
+  },
+  "ts_vjxm8xt5zwy1q6o": {
+   "sport": "basketball",
+   "league": "КБЛ, Женщины",
+   "teams": "Вури Хансэ (Ж) - Чхонджу КБ Старс (Ж)",
+   "first_seen": "2027-01-01T08:29:05Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T08:29:05Z",
+     "score": "59:46",
+     "sets": [
+      "21:8",
+      "14:18",
+      "23:20",
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm8xt5zwy1q6o",
+    "match_date": "2027-01-01T07:00:00.000000Z",
+    "teams": [
+     {
+      "id": "233174",
+      "slug": "chuncheon-woori-bank-hansae",
+      "name": "Вури Хансэ (Ж)",
+      "country": {
+       "slug": "south-korea",
+       "name": "Южная Корея",
+       "name_gen_ru": "Южной Кореи",
+       "iso": "KOR",
+       "logo": "https://static.scores24.live/upload/country/origin/4f8/5bf/11708087600d95f7c5ddaec09ddb5b37b8.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ca3/736/45a9974f604ccd8e6b8b6d205a3a537b33.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "233172",
+      "slug": "cheongju-kb-stars",
+      "name": "Чхонджу КБ Старс (Ж)",
+      "country": {
+       "slug": "south-korea",
+       "name": "Южная Корея",
+       "name_gen_ru": "Южной Кореи",
+       "iso": "KOR",
+       "logo": "https://static.scores24.live/upload/country/origin/4f8/5bf/11708087600d95f7c5ddaec09ddb5b37b8.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/2b0/bf1/0a9879345f37ecceddafb635012aee2bef.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "59:46",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "21:8"
+     },
+     {
+      "type": "2",
+      "value": "14:18"
+     },
+     {
+      "type": "3",
+      "value": "23:20"
+     },
+     {
+      "type": "4",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "59:46"
+     }
+    ],
+    "slug": "01-01-2027-chuncheon-woori-bank-hansae-w-cheongju-kb-stars-w-",
+    "sport_slug": "basketball",
+    "league_slug": "south-korea-wkbl",
+    "unique_tournament_name": "КБЛ, Женщины",
+    "unique_tournament": {
+     "name": "КБЛ, Женщины",
+     "short_name": "КБЛ, Женщины",
+     "slug": "south-korea-wkbl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/888/588/4efa654b0122385ab5c38cd23a758e9102.png",
+     "country": {
+      "slug": "south-korea",
+      "name": "Южная Корея",
+      "iso": "KOR"
+     }
+    },
+    "country": {
+     "slug": "south-korea",
+     "name": "Южная Корея",
+     "iso": "KOR"
+    },
+    "status": {
+     "code": 16,
+     "name": "4-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "09:07",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -384088,14 +384563,14 @@
  },
  "stats": {
   "alive": 28,
-  "dead": 4092,
+  "dead": 4093,
   "other": 134,
   "fulfilled": 69,
-  "late": 680,
+  "late": 685,
   "ghost": 214,
   "verify_ok": 0,
   "verify_fail": 145,
-  "cycles": 555,
+  "cycles": 556,
   "broken": 15,
   "tennis_dead": 0
  },
