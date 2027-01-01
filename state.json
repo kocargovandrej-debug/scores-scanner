@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798795084
+  "last": 1798797913
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -384990,6 +384990,118 @@
      "set1": []
     }
    }
+  },
+  "ba_13677668": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Сергей Схабицкий - Алекс Леоненко",
+   "first_seen": "2027-01-01T10:05:13Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T10:05:13Z",
+     "score": "1:2",
+     "sets": [
+      "5:11",
+      "11:2",
+      "9:11",
+      "9:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13677668",
+    "match_date": "2027-01-01T09:50:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_328525",
+      "slug": "sergii-skhabitskiy",
+      "name": "Сергей Схабицкий",
+      "short_name": "Схабицкий",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_328434",
+      "slug": "oleksandr-leonenko",
+      "name": "Алекс Леоненко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "5:11"
+     },
+     {
+      "type": "2",
+      "value": "11:2"
+     },
+     {
+      "type": "3",
+      "value": "9:11"
+     },
+     {
+      "type": "4",
+      "value": "9:2"
+     }
+    ],
+    "slug": "01-01-2027-sergii-skhabitskiy-oleksandr-leonenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -385240,11 +385352,11 @@
   "dead": 4098,
   "other": 134,
   "fulfilled": 69,
-  "late": 695,
+  "late": 698,
   "ghost": 214,
   "verify_ok": 0,
   "verify_fail": 145,
-  "cycles": 557,
+  "cycles": 558,
   "broken": 15,
   "tennis_dead": 0
  },
