@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798808035
+  "last": 1798811110
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -386557,6 +386557,555 @@
      "set1": []
     }
    }
+  },
+  "ts_vjxm8xt5ndv6q6o": {
+   "sport": "basketball",
+   "league": "Премьер-лига Саудовской Аравии",
+   "teams": "Фарук - Аль-Ховайльдия",
+   "first_seen": "2027-01-01T13:45:10Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T13:45:10Z",
+     "score": "26:32",
+     "sets": [
+      "10:14",
+      "16:18"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm8xt5ndv6q6o",
+    "match_date": "2027-01-01T13:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_y0or5gte12wqwzv",
+      "slug": "farooq-9",
+      "name": "Фарук",
+      "short_name": "Фарук",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/53f53e320d43490385785c9e6dbc34ec.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "335229",
+      "slug": "al-khowaildiyah",
+      "name": "Аль-Ховайльдия",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/02d/d0a/2b7c1d83bc1de66799d8567c248dd0ea32.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "26:32",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "10:14"
+     },
+     {
+      "type": "2",
+      "value": "16:18"
+     },
+     {
+      "type": "FT",
+      "value": "26:32"
+     }
+    ],
+    "slug": "01-01-2027-farooq-al-khowaildiyah",
+    "sport_slug": "basketball",
+    "league_slug": "saudi-arabia-premier-league-74",
+    "unique_tournament_name": "Премьер-лига Саудовской Аравии",
+    "unique_tournament": {
+     "name": "Премьер-лига Саудовской Аравии",
+     "short_name": "Saudi Arabia SAPL",
+     "slug": "saudi-arabia-premier-league-74",
+     "logo": "https://static.scores24.live/static/bk/froala/bbb/38c/bc209b37056ae4ffc5752b8291ba5c8317.webp",
+     "isActual": false,
+     "country": {
+      "slug": "saudi-arabia",
+      "name": "Саудовская аравия",
+      "name_gen_ru": "Саудовской Аравии",
+      "iso": "SAU",
+      "logo": "https://static.scores24.live/upload/country/origin/4b9/8de/f2cb4fff739e3188aeba3716df33dd0861.png"
+     }
+    },
+    "country": {
+     "slug": "saudi-arabia",
+     "name": "Саудовская аравия",
+     "name_gen_ru": "Саудовской Аравии",
+     "iso": "SAU",
+     "logo": "https://static.scores24.live/upload/country/origin/4b9/8de/f2cb4fff739e3188aeba3716df33dd0861.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 7
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 1,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ba_13677931": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Иван Козачук - Денис Щербак",
+   "first_seen": "2027-01-01T13:45:10Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T13:45:10Z",
+     "score": "2:0",
+     "sets": [
+      "11:5",
+      "11:7",
+      "0:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13677931",
+    "match_date": "2027-01-01T13:35:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_327885",
+      "slug": "ivan-kozachuk-4",
+      "name": "Иван Козачук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "609560",
+      "slug": "denys-shcherbak",
+      "name": "Денис Щербак",
+      "short_name": "Щербак",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:5"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     },
+     {
+      "type": "3",
+      "value": "0:2"
+     }
+    ],
+    "slug": "01-01-2027-ivan-kozachuk-denys-shcherbak-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13677862": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Дмитро Деревинскии - Tymur Ponomarenko",
+   "first_seen": "2027-01-01T13:45:10Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T13:45:10Z",
+     "score": "1:1",
+     "sets": [
+      "9:11",
+      "11:2",
+      "3:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13677862",
+    "match_date": "2027-01-01T13:35:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_332697",
+      "slug": "dmytro-derevynskyi",
+      "name": "Дмитро Деревинскии",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_1247350",
+      "slug": "tymur-ponomarenko",
+      "name": "Tymur Ponomarenko",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "11:2"
+     },
+     {
+      "type": "3",
+      "value": "3:9"
+     }
+    ],
+    "slug": "01-01-2027-dmytro-derevynskyi-tymur-ponomarenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13677880": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Юрий Зволинский - Вэйлнтин Курлиук",
+   "first_seen": "2027-01-01T13:45:10Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T13:45:10Z",
+     "score": "2:1",
+     "sets": [
+      "6:11",
+      "11:7",
+      "13:11",
+      "2:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13677880",
+    "match_date": "2027-01-01T13:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1110599",
+      "slug": "yurii-zvolynskyi",
+      "name": "Юрий Зволинский",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_893168",
+      "slug": "valentyn-kurliuk",
+      "name": "Вэйлнтин Курлиук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:11"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     },
+     {
+      "type": "3",
+      "value": "13:11"
+     },
+     {
+      "type": "4",
+      "value": "2:1"
+     }
+    ],
+    "slug": "01-01-2027-yurii-zvolynskyi-valentyn-kurliuk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13677729": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Серхии Прус - Микола Слозка",
+   "first_seen": "2027-01-01T13:45:10Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T13:45:10Z",
+     "score": "2:0",
+     "sets": [
+      "11:9",
+      "11:6",
+      "11:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13677729",
+    "match_date": "2027-01-01T13:25:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_377084",
+      "slug": "serhii-prus",
+      "name": "Серхии Прус",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_655687",
+      "slug": "mykola-slozka",
+      "name": "Микола Слозка",
+      "short_name": "Слозка",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "11:6"
+     },
+     {
+      "type": "3",
+      "value": "11:9"
+     }
+    ],
+    "slug": "01-01-2027-serhii-prus-mykola-slozka",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -386804,14 +387353,14 @@
  },
  "stats": {
   "alive": 28,
-  "dead": 4114,
+  "dead": 4116,
   "other": 134,
   "fulfilled": 69,
-  "late": 703,
-  "ghost": 218,
+  "late": 709,
+  "ghost": 221,
   "verify_ok": 0,
   "verify_fail": 145,
-  "cycles": 562,
+  "cycles": 563,
   "broken": 15,
   "tennis_dead": 0
  },
