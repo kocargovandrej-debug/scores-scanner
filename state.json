@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798833372
+  "last": 1798835243
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -391957,6 +391957,15 @@
       "44:42"
      ],
      "live": true
+    },
+    {
+     "ts": "2027-01-01T20:27:23Z",
+     "score": "58:50",
+     "sets": [
+      "44:42",
+      "14:8"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -391998,15 +392007,19 @@
       "gender": "M"
      }
     ],
-    "result_score": "44:42",
+    "result_score": "58:50",
     "result_scores": [
      {
       "type": "1",
       "value": "44:42"
      },
      {
+      "type": "2",
+      "value": "14:8"
+     },
+     {
       "type": "FT",
-      "value": "44:42"
+      "value": "58:50"
      }
     ],
     "slug": "01-01-2027-winthrop-eagles-gardner-webb-runnin-bulldogs",
@@ -392036,12 +392049,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
     },
     "status": {
-     "code": 30,
-     "name": "Перерыв"
+     "code": 14,
+     "name": "2-ая четверть"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "0",
+    "minute": "11:51",
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": false,
@@ -392051,117 +392064,10 @@
      "total": [
       {
        "type": "fouls",
-       "teamA": 10,
-       "teamB": 9
+       "teamA": 16,
+       "teamB": 15
       }
      ],
-     "set1": []
-    }
-   }
-  },
-  "ba_13677942": {
-   "sport": "table-tennis",
-   "league": "Сетка Кап",
-   "teams": "Tomas Hybl - Давид Брихачек",
-   "first_seen": "2027-01-01T19:56:12Z",
-   "snapshots": [
-    {
-     "ts": "2027-01-01T19:56:12Z",
-     "score": "0:2",
-     "sets": [
-      "8:11",
-      "5:11",
-      "2:4"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ba_13677942",
-    "match_date": "2027-01-01T19:45:00.000000Z",
-    "teams": [
-     {
-      "id": "ba_1229561",
-      "slug": "tomas-hybl",
-      "name": "Tomas Hybl",
-      "country": {
-       "slug": "czech-republic",
-       "name": "Чехия",
-       "name_gen_ru": "Чехии",
-       "iso": "CZE",
-       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "ba_382781",
-      "slug": "david-brichacek-4",
-      "name": "Давид Брихачек",
-      "short_name": "Брихачек",
-      "country": {
-       "slug": "czech-republic",
-       "name": "Чехия",
-       "name_gen_ru": "Чехии",
-       "iso": "CZE",
-       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "0:2",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "8:11"
-     },
-     {
-      "type": "2",
-      "value": "5:11"
-     },
-     {
-      "type": "3",
-      "value": "2:4"
-     }
-    ],
-    "slug": "01-01-2027-tomas-hybl-david-brichacek",
-    "sport_slug": "table-tennis",
-    "league_slug": "setka-cup-0",
-    "unique_tournament_name": "Сетка Кап",
-    "unique_tournament": {
-     "name": "Сетка Кап",
-     "short_name": "",
-     "slug": "setka-cup-0",
-     "sport_slug": "table-tennis",
-     "country": {
-      "slug": "ukraine",
-      "name": "Украина",
-      "iso": "UKR"
-     }
-    },
-    "country": {
-     "slug": "ukraine",
-     "name": "Украина",
-     "iso": "UKR",
-     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-    },
-    "status": {
-     "code": 10,
-     "name": "3-ий сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
      "set1": []
     }
    }
@@ -392177,6 +392083,15 @@
      "score": "0:2",
      "sets": [
       "0:2"
+     ],
+     "live": true
+    },
+    {
+     "ts": "2027-01-01T20:27:23Z",
+     "score": "0:3",
+     "sets": [
+      "0:2",
+      "0:1"
      ],
      "live": true
     }
@@ -392220,15 +392135,19 @@
       "gender": "M"
      }
     ],
-    "result_score": "0:2",
+    "result_score": "0:3",
     "result_scores": [
      {
       "type": "1",
       "value": "0:2"
      },
      {
+      "type": "2",
+      "value": "0:1"
+     },
+     {
       "type": "FT",
-      "value": "0:2"
+      "value": "0:3"
      }
     ],
     "slug": "01-01-2027-toronto-marlies-charlotte-checkers",
@@ -392258,12 +392177,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
     },
     "status": {
-     "code": 30,
-     "name": "Перерыв"
+     "code": 2,
+     "name": "2-ой период"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": null,
+    "minute": "420",
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": true,
@@ -392273,8 +392192,8 @@
      "total": [
       {
        "type": "shots_on_target",
-       "teamA": 6,
-       "teamB": 12
+       "teamA": 13,
+       "teamB": 22
       }
      ],
      "set1": [
@@ -392298,6 +392217,15 @@
      "score": "41:28",
      "sets": [
       "41:28"
+     ],
+     "live": true
+    },
+    {
+     "ts": "2027-01-01T20:27:23Z",
+     "score": "67:47",
+     "sets": [
+      "41:28",
+      "26:19"
      ],
      "live": true
     }
@@ -392341,15 +392269,19 @@
       "gender": "M"
      }
     ],
-    "result_score": "41:28",
+    "result_score": "67:47",
     "result_scores": [
      {
       "type": "1",
       "value": "41:28"
      },
      {
+      "type": "2",
+      "value": "26:19"
+     },
+     {
       "type": "FT",
-      "value": "41:28"
+      "value": "67:47"
      }
     ],
     "slug": "01-01-2027-sacred-heart-pioneers-niagara-purple-eagles",
@@ -392379,12 +392311,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
     },
     "status": {
-     "code": 30,
-     "name": "Перерыв"
+     "code": 14,
+     "name": "2-ая четверть"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "0",
+    "minute": "10:25",
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": false,
@@ -392394,8 +392326,8 @@
      "total": [
       {
        "type": "fouls",
-       "teamA": 9,
-       "teamB": 9
+       "teamA": 14,
+       "teamB": 11
       }
      ],
      "set1": []
@@ -393087,6 +393019,225 @@
      "set1": []
     }
    }
+  },
+  "ba_13677960": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Властимил Хванманн - Tomas Hybl",
+   "first_seen": "2027-01-01T20:27:23Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T20:27:23Z",
+     "score": "0:2",
+     "sets": [
+      "3:11",
+      "9:11",
+      "6:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13677960",
+    "match_date": "2027-01-01T20:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_810276",
+      "slug": "vlastimil-honemann",
+      "name": "Властимил Хванманн",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1229561",
+      "slug": "tomas-hybl",
+      "name": "Tomas Hybl",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "3:11"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "6:6"
+     }
+    ],
+    "slug": "01-01-2027-vlastimil-honemann-tomas-hybl",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13677767": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Владимир Добровольский - Микола Слозка",
+   "first_seen": "2027-01-01T20:27:23Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T20:27:23Z",
+     "score": "1:2",
+     "sets": [
+      "6:11",
+      "9:11",
+      "11:9",
+      "7:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13677767",
+    "match_date": "2027-01-01T19:55:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1208755",
+      "slug": "volodymyr-dobrovolskyi",
+      "name": "Владимир Добровольский",
+      "short_name": "Добровольский",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_655687",
+      "slug": "mykola-slozka",
+      "name": "Микола Слозка",
+      "short_name": "Слозка",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:11"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "11:9"
+     },
+     {
+      "type": "4",
+      "value": "7:11"
+     }
+    ],
+    "slug": "01-01-2027-volodymyr-dobrovolskyi-mykola-slozka",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -393341,11 +393492,11 @@
   "dead": 4175,
   "other": 137,
   "fulfilled": 74,
-  "late": 737,
+  "late": 741,
   "ghost": 226,
   "verify_ok": 0,
   "verify_fail": 148,
-  "cycles": 572,
+  "cycles": 573,
   "broken": 16,
   "tennis_dead": 0
  },
