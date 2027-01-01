@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798800488
+  "last": 1798802929
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -385101,6 +385101,240 @@
      "set1": []
     }
    }
+  },
+  "ts_x7lm73t31927r2w": {
+   "sport": "basketball",
+   "league": "Национальная Лига",
+   "teams": "Элитзур Шомрон ХЛП - Хапоэль Хайфа",
+   "first_seen": "2027-01-01T11:28:49Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T11:28:49Z",
+     "score": "67:51",
+     "sets": [
+      "23:24",
+      "39:21",
+      "5:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_x7lm73t31927r2w",
+    "match_date": "2027-01-01T10:30:00.000000Z",
+    "teams": [
+     {
+      "id": "851651",
+      "slug": "elitzur-shomron-hlp",
+      "name": "Элитзур Шомрон ХЛП",
+      "country": {
+       "slug": "israel",
+       "name": "Израиль",
+       "name_gen_ru": "Израиля",
+       "iso": "ISR",
+       "logo": "https://static.scores24.live/upload/country/origin/20d/c81/04ff0e6bdbdec2b59d7c0ab332e0d5a532.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a95/b73/2586cec59f33d79d8bb12d0292239478f2.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "393776",
+      "slug": "hapoel-haifa-bc",
+      "name": "Хапоэль Хайфа",
+      "country": {
+       "slug": "israel",
+       "name": "Израиль",
+       "name_gen_ru": "Израиля",
+       "iso": "ISR",
+       "logo": "https://static.scores24.live/upload/country/origin/20d/c81/04ff0e6bdbdec2b59d7c0ab332e0d5a532.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/af8/3c0/90da8714570ae763a73a8caff2add96f94.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "67:51",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "23:24"
+     },
+     {
+      "type": "2",
+      "value": "39:21"
+     },
+     {
+      "type": "3",
+      "value": "5:6"
+     },
+     {
+      "type": "FT",
+      "value": "67:51"
+     }
+    ],
+    "slug": "29-12-2026-elitzur-shomron-hapoel-haifa",
+    "sport_slug": "basketball",
+    "league_slug": "national-league-5",
+    "unique_tournament_name": "Национальная Лига",
+    "unique_tournament": {
+     "name": "Национальная Лига",
+     "short_name": "Национальная Лига",
+     "slug": "national-league-5",
+     "logo": "https://static.scores24.live/upload/tournament/origin/e5e/5d9/c4501651928d3bdb84946a68f0eaa5f6c9.png",
+     "country": {
+      "slug": "israel",
+      "name": "Израиль",
+      "name_gen_ru": "Израиля",
+      "iso": "ISR",
+      "logo": "https://static.scores24.live/upload/country/origin/20d/c81/04ff0e6bdbdec2b59d7c0ab332e0d5a532.png"
+     }
+    },
+    "country": {
+     "slug": "israel",
+     "name": "Израиль",
+     "name_gen_ru": "Израиля",
+     "iso": "ISR",
+     "logo": "https://static.scores24.live/upload/country/origin/20d/c81/04ff0e6bdbdec2b59d7c0ab332e0d5a532.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "08:13",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 10
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "77333376": {
+   "sport": "tennis",
+   "league": "Юнайтед Кап",
+   "teams": "Майя Хвалинска - Белинда Бенчич",
+   "first_seen": "2027-01-01T11:28:49Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T11:28:49Z",
+     "score": "1:0",
+     "sets": [
+      "7:5",
+      "5:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77333376",
+    "match_date": "2027-01-01T09:00:00.000000Z",
+    "teams": [
+     {
+      "id": "235260",
+      "slug": "chwalinska-maja",
+      "name": "Майя Хвалинска",
+      "short_name": "Хвалинска",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/5cf/660/8d50db87a51e5e8c5bd1796a065b228278.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "63957",
+      "slug": "belinda-bencic",
+      "name": "Белинда Бенчич",
+      "short_name": "Бенчич",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/5a7/6c3/a216071bf6c73313334da579d8c2c05892.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:5"
+     },
+     {
+      "type": "2",
+      "value": "5:0"
+     }
+    ],
+    "slug": "01-01-2027-chwalinska-maja-bencic-belinda",
+    "sport_slug": "tennis",
+    "league_slug": "united-cup",
+    "unique_tournament_name": "Юнайтед Кап",
+    "unique_tournament": {
+     "name": "Юнайтед Кап",
+     "short_name": "United Cup",
+     "slug": "united-cup",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "mixed",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -385348,14 +385582,14 @@
  },
  "stats": {
   "alive": 28,
-  "dead": 4098,
+  "dead": 4103,
   "other": 134,
   "fulfilled": 69,
-  "late": 698,
+  "late": 702,
   "ghost": 214,
   "verify_ok": 0,
   "verify_fail": 145,
-  "cycles": 559,
+  "cycles": 560,
   "broken": 15,
   "tennis_dead": 0
  },
