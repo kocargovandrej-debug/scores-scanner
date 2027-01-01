@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798831019
+  "last": 1798833372
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -391943,6 +391943,1150 @@
      "set1": []
     }
    }
+  },
+  "ts_4wyrn1tojzv8q86": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Уинтроп Иглз - Гарднер-Уэбб Раннин Бульдогс",
+   "first_seen": "2027-01-01T19:56:12Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T19:56:12Z",
+     "score": "44:42",
+     "sets": [
+      "44:42"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn1tojzv8q86",
+    "match_date": "2027-01-01T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "41196",
+      "slug": "winthrop-98819",
+      "name": "Уинтроп Иглз",
+      "short_name": "Уинтроп",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ee0/b04/60d9bd8c96e2ac45b8e32769661dbda099.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "89136",
+      "slug": "gardner-webb-bulldogs-686",
+      "name": "Гарднер-Уэбб Раннин Бульдогс",
+      "short_name": "Гарднер-Уэбб",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b15/0f7/e90f60b60700af088b4bf6239ed40364a9.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "44:42",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "44:42"
+     },
+     {
+      "type": "FT",
+      "value": "44:42"
+     }
+    ],
+    "slug": "01-01-2027-winthrop-eagles-gardner-webb-runnin-bulldogs",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 9
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ba_13677942": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Tomas Hybl - Давид Брихачек",
+   "first_seen": "2027-01-01T19:56:12Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T19:56:12Z",
+     "score": "0:2",
+     "sets": [
+      "8:11",
+      "5:11",
+      "2:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13677942",
+    "match_date": "2027-01-01T19:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1229561",
+      "slug": "tomas-hybl",
+      "name": "Tomas Hybl",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_382781",
+      "slug": "david-brichacek-4",
+      "name": "Давид Брихачек",
+      "short_name": "Брихачек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "5:11"
+     },
+     {
+      "type": "3",
+      "value": "2:4"
+     }
+    ],
+    "slug": "01-01-2027-tomas-hybl-david-brichacek",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_pxwrx0bn4vlgryk": {
+   "sport": "ice-hockey",
+   "league": "АХЛ",
+   "teams": "Торонто Марлис - Шарлотт Чекерс",
+   "first_seen": "2027-01-01T19:56:12Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T19:56:12Z",
+     "score": "0:2",
+     "sets": [
+      "0:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrx0bn4vlgryk",
+    "match_date": "2027-01-01T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "45178",
+      "slug": "toronto-marlies-24874",
+      "name": "Торонто Марлис",
+      "short_name": "Торонто ",
+      "country": {
+       "slug": "canada",
+       "name": "Канада",
+       "name_gen_ru": "Канады",
+       "iso": "CAN",
+       "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e79/077/19b7cb28495500d6478d6e425c177015f7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "45181",
+      "slug": "charlotte-checkers",
+      "name": "Шарлотт Чекерс",
+      "short_name": "Шарлотт ",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/92d/a5c/97088a1fa2ef9582e76eb14d515f7a8826.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:2"
+     },
+     {
+      "type": "FT",
+      "value": "0:2"
+     }
+    ],
+    "slug": "01-01-2027-toronto-marlies-charlotte-checkers",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-ahl",
+    "unique_tournament_name": "АХЛ",
+    "unique_tournament": {
+     "name": "АХЛ",
+     "short_name": "АХЛ",
+     "slug": "usa-ahl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/1ee/207/f3f39bbe522a8d2529029023f87597fa62.png",
+     "level": 2,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 6,
+       "teamB": 12
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 6,
+       "teamB": 12
+      }
+     ]
+    }
+   }
+  },
+  "ts_dn1m17tpw6o6moe": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Сакред Харт Пайонирс - Ниагара Пёрпл Иглз",
+   "first_seen": "2027-01-01T19:56:12Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T19:56:12Z",
+     "score": "41:28",
+     "sets": [
+      "41:28"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dn1m17tpw6o6moe",
+    "match_date": "2027-01-01T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "196362",
+      "slug": "sacred-heart-pioneers-612",
+      "name": "Сакред Харт Пайонирс",
+      "short_name": "Сакред Харт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6a3/b09/f5555392e87656fe09f1a8c66be3898ce3.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "86854",
+      "slug": "niagara-purple-eagles-53945",
+      "name": "Ниагара Пёрпл Иглз",
+      "short_name": "Ниагара",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/390/903/0c7cf36094e9a8903a6c4c9b56e7ec1df7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "41:28",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "41:28"
+     },
+     {
+      "type": "FT",
+      "value": "41:28"
+     }
+    ],
+    "slug": "01-01-2027-sacred-heart-pioneers-niagara-purple-eagles",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 9
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ba_13678056": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Серхии Рак - Андрии Зениук",
+   "first_seen": "2027-01-01T19:56:12Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T19:56:12Z",
+     "score": "1:1",
+     "sets": [
+      "10:12",
+      "11:5",
+      "4:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13678056",
+    "match_date": "2027-01-01T19:35:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_376783",
+      "slug": "serhii-rak",
+      "name": "Серхии Рак",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_353392",
+      "slug": "andrii-zeniuk",
+      "name": "Андрии Зениук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "10:12"
+     },
+     {
+      "type": "2",
+      "value": "11:5"
+     },
+     {
+      "type": "3",
+      "value": "4:6"
+     }
+    ],
+    "slug": "01-01-2027-serhii-rak-andrii-zeniuk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_dj2ry0bpowz2q1z": {
+   "sport": "ice-hockey",
+   "league": "НХЛ",
+   "teams": "Нэшвилл Предаторз - Флорида Пантерз",
+   "first_seen": "2027-01-01T19:56:12Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T19:56:12Z",
+     "score": "3:2",
+     "sets": [
+      "3:2",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dj2ry0bpowz2q1z",
+    "match_date": "2027-01-01T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3705",
+      "slug": "nashville-predators",
+      "name": "Нэшвилл Предаторз",
+      "short_name": "Нэшвилл",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/8f3/c6d/94ca2f4201453305bfe3e098aaae09aa6d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3687",
+      "slug": "florida-panthers",
+      "name": "Флорида Пантерз",
+      "short_name": "Флорида",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/776/054/59fa9c8c6a39a9ad06a956e9d95c1f74a8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "3:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "3:2"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "3:2"
+     }
+    ],
+    "slug": "01-01-2027-nashville-predators-florida-panthers",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-nhl",
+    "unique_tournament_name": "НХЛ",
+    "unique_tournament": {
+     "name": "НХЛ",
+     "short_name": "НХЛ",
+     "slug": "usa-nhl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/31f/e46/687aeaf91d3be4acbe7381d373f917e476.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 10,
+       "teamB": 12
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 10,
+       "teamB": 12
+      }
+     ]
+    }
+   }
+  },
+  "ts_vjxm8xt5zz4oq6o": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Квиннипиак Бобкэтс - Сент-Питерс Пикокс",
+   "first_seen": "2027-01-01T19:56:12Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T19:56:12Z",
+     "score": "33:29",
+     "sets": [
+      "33:29"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm8xt5zz4oq6o",
+    "match_date": "2027-01-01T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "101915",
+      "slug": "quinnipiac-77240",
+      "name": "Квиннипиак Бобкэтс",
+      "short_name": "Квиннипиак",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/79e/413/23dbbd95f8bf5ec8c1786a9fa8be7190d8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "49867",
+      "slug": "saint-peters-peacocks-1379",
+      "name": "Сент-Питерс Пикокс",
+      "short_name": "Сент-Питерс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/8e4/b63/fa57d53d41e74bd6bbd61308514ced90b1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "33:29",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "33:29"
+     },
+     {
+      "type": "FT",
+      "value": "33:29"
+     }
+    ],
+    "slug": "01-01-2027-quinnipiac-bobcats-saint-peter-s-peacocks",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_ednm9kt23nloryo": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Марист Ред Фоксес - Канисиус Голден Гриффинс",
+   "first_seen": "2027-01-01T19:56:12Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T19:56:12Z",
+     "score": "33:28",
+     "sets": [
+      "33:28"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm9kt23nloryo",
+    "match_date": "2027-01-01T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "87186",
+      "slug": "marist-red-foxes-842",
+      "name": "Марист Ред Фоксес",
+      "short_name": "Марист",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/60c/0b1/3b76c125fa657a2fb8218c1bf9fb6b7320.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "86616",
+      "slug": "canisius-52764",
+      "name": "Канисиус Голден Гриффинс",
+      "short_name": "Канисиус",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e8d/855/a7ba95888d9631b3a2f98620a4915d4761.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "33:28",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "33:28"
+     },
+     {
+      "type": "FT",
+      "value": "33:28"
+     }
+    ],
+    "slug": "01-01-2027-marist-red-foxes-canisius-golden-griffins",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 6
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_dj2ry7tewvnnr1z": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Саут Каролина Апстэйт Спартанс - Эшвилл Бульдогс",
+   "first_seen": "2027-01-01T19:56:12Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T19:56:12Z",
+     "score": "39:31",
+     "sets": [
+      "39:31"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dj2ry7tewvnnr1z",
+    "match_date": "2027-01-01T19:00:00.000000Z",
+    "teams": [
+     {
+      "id": "101917",
+      "slug": "sc-upstate-spartans-2971",
+      "name": "Саут Каролина Апстэйт Спартанс",
+      "short_name": "Саут Каролина Апстэйт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/24a/831/0e37e76c8217b489ecb919980dc84f4a8e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "49849",
+      "slug": "north-carolina-asheville-bulldogs",
+      "name": "Эшвилл Бульдогс",
+      "short_name": "Эшвилл",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/15b/da0/b0a6f9c054300dc178cef00c1c45086ea8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "39:31",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "39:31"
+     },
+     {
+      "type": "FT",
+      "value": "39:31"
+     }
+    ],
+    "slug": "01-01-2027-upstate-spartans-unc-asheville-bulldogs",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 3
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_n54ql0bwdzz2qvy": {
+   "sport": "ice-hockey",
+   "league": "Лига Онтарио",
+   "teams": "Ошава Дженералз - Норт Бэй Батталион",
+   "first_seen": "2027-01-01T19:56:12Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T19:56:12Z",
+     "score": "0:0",
+     "sets": [
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54ql0bwdzz2qvy",
+    "match_date": "2027-01-01T19:05:00.000000Z",
+    "teams": [
+     {
+      "id": "119598",
+      "slug": "oshawa-generals-64860",
+      "name": "Ошава Дженералз",
+      "short_name": "Ошава",
+      "country": {
+       "slug": "canada",
+       "name": "Канада",
+       "name_gen_ru": "Канады",
+       "iso": "CAN",
+       "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/caa/a62/287de62eecf6973595caaa153dc9cecff8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "119596",
+      "slug": "north-bay-battalion-51063",
+      "name": "Норт Бэй Батталион",
+      "short_name": "\tНорт-Бэй",
+      "country": {
+       "slug": "canada",
+       "name": "Канада",
+       "name_gen_ru": "Канады",
+       "iso": "CAN",
+       "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/53c/c51/d659980100bb68a96c4bce4b1c2663f4ab.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "0:0"
+     }
+    ],
+    "slug": "01-01-2027-oshawa-generals-north-bay-battalion",
+    "sport_slug": "ice-hockey",
+    "league_slug": "canada-ohl",
+    "unique_tournament_name": "Лига Онтарио",
+    "unique_tournament": {
+     "name": "Лига Онтарио",
+     "short_name": "Лига Онтарио",
+     "slug": "canada-ohl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/454/691/0e39b6eb94d349c322942f9d72274499a0.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "canada",
+      "name": "Канада",
+      "name_gen_ru": "Канады",
+      "iso": "CAN",
+      "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+     }
+    },
+    "country": {
+     "slug": "canada",
+     "name": "Канада",
+     "name_gen_ru": "Канады",
+     "iso": "CAN",
+     "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -392022,7 +393166,8 @@
   "ts_318q6nt69zopmo9|314fa20b31638f923140da1d59bffa70": 1798761466,
   "ts_23xmv1tpnexwmg8|bf3b5be917d906bf6c4d918f2f5f950d": 1798761468,
   "ts_vjxm8xt5zy50q6o|15b60aa52f41430501352ee178229d8a": 1798761470,
-  "ts_l7oqd2b9edd9r51|a6336b3a298ed5aadc2c5231915c5d09": 1798768195
+  "ts_l7oqd2b9edd9r51|a6336b3a298ed5aadc2c5231915c5d09": 1798768195,
+  "ts_4wyrn1tojzv8q86|26a9a5ac8ba308506c4b77a91bd98530": 1798833374
  },
  "prev_odd": {
   "ts_23xmv1tpn749mg8|7b7fbc4060d11a2ddb1c0415e5b6eaf4": 1.64,
@@ -392186,18 +393331,21 @@
   "ts_23xmv1tpnexwmg8|ca2a688501551f8ad99b22783fc7b23d": 2,
   "ts_23xmv1tpnexwmg8|aef5b5e7f4d610fc5621076a513fcb83": 1.96,
   "ts_23xmv1tpnexwmg8|bf3b5be917d906bf6c4d918f2f5f950d": 1.66,
-  "ts_l7oqd2b9edd9r51|a6336b3a298ed5aadc2c5231915c5d09": 1.78
+  "ts_l7oqd2b9edd9r51|a6336b3a298ed5aadc2c5231915c5d09": 1.78,
+  "ts_4wyrn1tojzv8q86|26a9a5ac8ba308506c4b77a91bd98530": 1.85,
+  "ts_dj2ry7tewvnnr1z|e9516b1b683be7e1d5d65ed0f64f5add": 1.87,
+  "ts_dj2ry7tewvnnr1z|e82e5f679f357e83efd8d56755900fc5": 1.72
  },
  "stats": {
   "alive": 28,
-  "dead": 4167,
-  "other": 134,
+  "dead": 4175,
+  "other": 137,
   "fulfilled": 74,
   "late": 737,
   "ghost": 226,
   "verify_ok": 0,
-  "verify_fail": 145,
-  "cycles": 571,
+  "verify_fail": 148,
+  "cycles": 572,
   "broken": 16,
   "tennis_dead": 0
  },
@@ -392612,6 +393760,14 @@
   },
   "ts_l7oqd2b9edd9r51": {
    "ts": 1798768193,
+   "facts": null
+  },
+  "ts_4wyrn1tojzv8q86": {
+   "ts": 1798833372,
+   "facts": null
+  },
+  "ts_dj2ry7tewvnnr1z": {
+   "ts": 1798833372,
    "facts": null
   }
  }
