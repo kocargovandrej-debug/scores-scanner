@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798826141
+  "last": 1798827963
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -390428,6 +390428,650 @@
      "set1": []
     }
    }
+  },
+  "78342402": {
+   "sport": "tennis",
+   "league": "UTR PTT Уэйко женщины 01",
+   "teams": "Koneva, Polina - Еркежан Аристанбекова",
+   "first_seen": "2027-01-01T18:26:03Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T18:26:03Z",
+     "score": "1:0",
+     "sets": [
+      "6:3",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78342402",
+    "match_date": "2027-01-01T17:35:00.000000Z",
+    "teams": [
+     {
+      "id": "1346428",
+      "slug": "koneva-polina",
+      "name": "Koneva, Polina",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "773086",
+      "slug": "erkezhan-arystanbekova",
+      "name": "Еркежан Аристанбекова",
+      "country": {
+       "slug": "kazakhstan",
+       "name": "Казахстан",
+       "name_gen_ru": "Казахстана",
+       "iso": "KAZ",
+       "logo": "https://static.scores24.live/upload/country/origin/a0e/831/47ed3a24f010600f002ad00d84543cd6ee.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:3"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "01-01-2027-koneva-polina-arystanbekova-erkezhan",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-waco-women-01-",
+    "unique_tournament_name": "UTR PTT Уэйко женщины 01",
+    "unique_tournament": {
+     "name": "UTR PTT Уэйко женщины 01",
+     "short_name": "",
+     "slug": "utr-ptt-waco-women-01-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13677988": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Властимил Хванманн - Давид Брихачек",
+   "first_seen": "2027-01-01T18:26:03Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T18:26:03Z",
+     "score": "1:0",
+     "sets": [
+      "12:10",
+      "1:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13677988",
+    "match_date": "2027-01-01T18:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_810276",
+      "slug": "vlastimil-honemann",
+      "name": "Властимил Хванманн",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_382781",
+      "slug": "david-brichacek-4",
+      "name": "Давид Брихачек",
+      "short_name": "Брихачек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:10"
+     },
+     {
+      "type": "2",
+      "value": "1:11"
+     }
+    ],
+    "slug": "01-01-2027-vlastimil-honemann-david-brichacek",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13677724": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Дмитро Кунчуров - Станислав Кучера",
+   "first_seen": "2027-01-01T18:26:03Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T18:26:03Z",
+     "score": "1:1",
+     "sets": [
+      "13:15",
+      "11:5",
+      "6:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13677724",
+    "match_date": "2027-01-01T18:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_324012",
+      "slug": "dmytro-kunchurov",
+      "name": "Дмитро Кунчуров",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "277091",
+      "slug": "stanislav-kucera",
+      "name": "Станислав Кучера",
+      "short_name": "Кучера",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e90/06a/70730156aea6133233643a7331bc0d98e7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "13:15"
+     },
+     {
+      "type": "2",
+      "value": "11:5"
+     },
+     {
+      "type": "3",
+      "value": "6:6"
+     }
+    ],
+    "slug": "01-01-2027-dmytro-kunchurov-stanislav-kuzko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13681539": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Александр Колбасенко - Виталий Марущак",
+   "first_seen": "2027-01-01T18:26:03Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T18:26:03Z",
+     "score": "1:1",
+     "sets": [
+      "5:11",
+      "11:7",
+      "1:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13681539",
+    "match_date": "2027-01-01T18:08:47.000000Z",
+    "teams": [
+     {
+      "id": "ba_326175",
+      "slug": "oleksandr-kolbasenko",
+      "name": "Александр Колбасенко",
+      "short_name": "Колбасенко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1131605",
+      "slug": "vitalii-s-marushchak",
+      "name": "Виталий Марущак",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "5:11"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     },
+     {
+      "type": "3",
+      "value": "1:2"
+     }
+    ],
+    "slug": "01-01-2027-oleksandr-kolbasenko-vitalii-s-marushchak",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13681489": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Вэйлнтин Курлиук - Роман Свешников",
+   "first_seen": "2027-01-01T18:26:03Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T18:26:03Z",
+     "score": "2:2",
+     "sets": [
+      "8:11",
+      "6:11",
+      "11:8",
+      "11:7",
+      "11:12"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13681489",
+    "match_date": "2027-01-01T17:58:31.000000Z",
+    "teams": [
+     {
+      "id": "ba_893168",
+      "slug": "valentyn-kurliuk",
+      "name": "Вэйлнтин Курлиук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1226165",
+      "slug": "roman-sveshnykov",
+      "name": "Роман Свешников",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "6:11"
+     },
+     {
+      "type": "3",
+      "value": "11:8"
+     },
+     {
+      "type": "4",
+      "value": "11:7"
+     },
+     {
+      "type": "5",
+      "value": "11:12"
+     }
+    ],
+    "slug": "01-01-2027-valentyn-kurliuk-roman-sveshnykov",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78258392": {
+   "sport": "tennis",
+   "league": "UTR PTT Philadelphia Men+H 01",
+   "teams": "Махжуб, Цирус - Sandler, Aaron",
+   "first_seen": "2027-01-01T18:26:03Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T18:26:03Z",
+     "score": "0:1",
+     "sets": [
+      "1:6",
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78258392",
+    "match_date": "2027-01-01T17:20:00.000000Z",
+    "teams": [
+     {
+      "id": "1036721",
+      "slug": "mahjoob-cyrus",
+      "name": "Махжуб, Цирус",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1313904",
+      "slug": "sandler-aaron",
+      "name": "Sandler, Aaron",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "iso": "USA"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:6"
+     },
+     {
+      "type": "2",
+      "value": "1:1"
+     }
+    ],
+    "slug": "30-12-2026-mahjoob-cyrus-sandler-aaron",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-philadelphia-men-h-01-",
+    "unique_tournament_name": "UTR PTT Philadelphia Men+H 01",
+    "unique_tournament": {
+     "name": "UTR PTT Philadelphia Men+H 01",
+     "short_name": "",
+     "slug": "utr-ptt-philadelphia-men-h-01-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "40",
+     "away_score": "A"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -390675,14 +391319,14 @@
  },
  "stats": {
   "alive": 28,
-  "dead": 4159,
+  "dead": 4165,
   "other": 134,
   "fulfilled": 74,
-  "late": 733,
-  "ghost": 225,
+  "late": 735,
+  "ghost": 226,
   "verify_ok": 0,
   "verify_fail": 145,
-  "cycles": 569,
+  "cycles": 570,
   "broken": 16,
   "tennis_dead": 0
  },
