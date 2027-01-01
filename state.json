@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798797913
+  "last": 1798800488
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -384991,33 +384991,32 @@
     }
    }
   },
-  "ba_13677668": {
+  "ba_13677408": {
    "sport": "table-tennis",
    "league": "Сетка Кап",
-   "teams": "Сергей Схабицкий - Алекс Леоненко",
-   "first_seen": "2027-01-01T10:05:13Z",
+   "teams": "Андрей Котяш - Володимир Билобров",
+   "first_seen": "2027-01-01T10:48:08Z",
    "snapshots": [
     {
-     "ts": "2027-01-01T10:05:13Z",
-     "score": "1:2",
+     "ts": "2027-01-01T10:48:08Z",
+     "score": "2:1",
      "sets": [
-      "5:11",
-      "11:2",
-      "9:11",
-      "9:2"
+      "11:5",
+      "11:5",
+      "7:11",
+      "7:8"
      ],
      "live": true
     }
    ],
    "last": {
-    "id": "ba_13677668",
-    "match_date": "2027-01-01T09:50:00.000000Z",
+    "id": "ba_13677408",
+    "match_date": "2027-01-01T10:30:00.000000Z",
     "teams": [
      {
-      "id": "ba_328525",
-      "slug": "sergii-skhabitskiy",
-      "name": "Сергей Схабицкий",
-      "short_name": "Схабицкий",
+      "id": "ba_1109277",
+      "slug": "andrii-kotiash",
+      "name": "Андрей Котяш",
       "country": {
        "slug": "ukraine",
        "name": "Украина",
@@ -385030,9 +385029,9 @@
       "gender": "M"
      },
      {
-      "id": "ba_328434",
-      "slug": "oleksandr-leonenko",
-      "name": "Алекс Леоненко",
+      "id": "ba_326558",
+      "slug": "volodymyr-bilobrov-3",
+      "name": "Володимир Билобров",
       "country": {
        "slug": "ukraine",
        "name": "Украина",
@@ -385045,26 +385044,26 @@
       "gender": "M"
      }
     ],
-    "result_score": "1:2",
+    "result_score": "2:1",
     "result_scores": [
      {
       "type": "1",
-      "value": "5:11"
+      "value": "11:5"
      },
      {
       "type": "2",
-      "value": "11:2"
+      "value": "11:5"
      },
      {
       "type": "3",
-      "value": "9:11"
+      "value": "7:11"
      },
      {
       "type": "4",
-      "value": "9:2"
+      "value": "7:8"
      }
     ],
-    "slug": "01-01-2027-sergii-skhabitskiy-oleksandr-leonenko",
+    "slug": "01-01-2027-andrii-kotiash-volodymyr-bilobrov",
     "sport_slug": "table-tennis",
     "league_slug": "setka-cup-0",
     "unique_tournament_name": "Сетка Кап",
@@ -385092,7 +385091,7 @@
     "is_live": true,
     "is_finished": false,
     "minute": null,
-    "has_trends": true,
+    "has_trends": false,
     "has_prediction": false,
     "expected_prediction": false,
     "lang_slug": "ru",
@@ -385356,7 +385355,7 @@
   "ghost": 214,
   "verify_ok": 0,
   "verify_fail": 145,
-  "cycles": 558,
+  "cycles": 559,
   "broken": 15,
   "tennis_dead": 0
  },
