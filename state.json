@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798777559
+  "last": 1798781049
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -382567,114 +382567,6 @@
     }
    }
   },
-  "ba_13674233": {
-   "sport": "table-tennis",
-   "league": "Сетка Кап",
-   "teams": "Денис Кантаревич - Юрий Парахайло",
-   "first_seen": "2027-01-01T04:25:59Z",
-   "snapshots": [
-    {
-     "ts": "2027-01-01T04:25:59Z",
-     "score": "2:0",
-     "sets": [
-      "11:9",
-      "12:10",
-      "2:1"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ba_13674233",
-    "match_date": "2027-01-01T04:15:00.000000Z",
-    "teams": [
-     {
-      "id": "ba_1142035",
-      "slug": "denys-kantarevych",
-      "name": "Денис Кантаревич",
-      "short_name": "Кантаревич",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "ba_379535",
-      "slug": "yurii-parahailo-93",
-      "name": "Юрий Парахайло",
-      "short_name": "Парахайло",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "2:0",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "11:9"
-     },
-     {
-      "type": "2",
-      "value": "12:10"
-     },
-     {
-      "type": "3",
-      "value": "2:1"
-     }
-    ],
-    "slug": "01-01-2027-denys-kantarevych-yurii-parahailo",
-    "sport_slug": "table-tennis",
-    "league_slug": "setka-cup-0",
-    "unique_tournament_name": "Сетка Кап",
-    "unique_tournament": {
-     "name": "Сетка Кап",
-     "short_name": "",
-     "slug": "setka-cup-0",
-     "sport_slug": "table-tennis",
-     "country": {
-      "slug": "ukraine",
-      "name": "Украина",
-      "iso": "UKR"
-     }
-    },
-    "country": {
-     "slug": "ukraine",
-     "name": "Украина",
-     "iso": "UKR",
-     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-    },
-    "status": {
-     "code": 10,
-     "name": "3-ий сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
-     "set1": []
-    }
-   }
-  },
   "78326968": {
    "sport": "tennis",
    "league": "UTR PTT Melbourne Men 01",
@@ -382687,6 +382579,16 @@
      "sets": [
       "6:1",
       "0:1"
+     ],
+     "live": true
+    },
+    {
+     "ts": "2027-01-01T05:24:09Z",
+     "score": "1:1",
+     "sets": [
+      "6:1",
+      "4:6",
+      "0:2"
      ],
      "live": true
     }
@@ -382728,7 +382630,7 @@
       "gender": "M"
      }
     ],
-    "result_score": "1:0",
+    "result_score": "1:1",
     "result_scores": [
      {
       "type": "1",
@@ -382736,7 +382638,11 @@
      },
      {
       "type": "2",
-      "value": "0:1"
+      "value": "4:6"
+     },
+     {
+      "type": "3",
+      "value": "0:2"
      }
     ],
     "slug": "31-12-2026-evans-tom-adam-gedge-zachary",
@@ -382763,8 +382669,8 @@
      "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
     },
     "status": {
-     "code": 9,
-     "name": "2ой_сет"
+     "code": 10,
+     "name": "3ый_сет"
     },
     "is_live": true,
     "is_finished": false,
@@ -382772,12 +382678,12 @@
     "has_trends": true,
     "has_prediction": false,
     "expected_prediction": false,
-    "serving": "away",
+    "serving": "home",
     "lang_slug": "ru",
     "batting_team": null,
     "game_state": {
-     "home_score": "0",
-     "away_score": "15"
+     "home_score": "30",
+     "away_score": "0"
     },
     "type": "singles",
     "statistic": {
@@ -382786,143 +382692,46 @@
     }
    }
   },
-  "78324930": {
-   "sport": "tennis",
-   "league": "Брисбен женщины",
-   "teams": "Ай Вэнь Ван - Елизара Янева",
-   "first_seen": "2027-01-01T04:25:59Z",
-   "snapshots": [
-    {
-     "ts": "2027-01-01T04:25:59Z",
-     "score": "0:1",
-     "sets": [
-      "1:6",
-      "1:0"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "78324930",
-    "match_date": "2027-01-01T03:35:00.000000Z",
-    "teams": [
-     {
-      "id": "988849",
-      "slug": "wan-i-wen",
-      "name": "Ай Вэнь Ван",
-      "short_name": "Ай Вэнь Ван",
-      "country": {
-       "slug": "chinese-taipei-2",
-       "name": "Тайвань",
-       "name_gen_ru": "Тайваня",
-       "iso": "TPE",
-       "logo": "https://static.scores24.live/upload/country/origin/76b/5de/7f5f0124b8f46f79b1c63e7682f8bd3c6f.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "F"
-     },
-     {
-      "id": "942037",
-      "slug": "elizara-yaneva",
-      "name": "Елизара Янева",
-      "short_name": "Янева",
-      "country": {
-       "slug": "bulgaria",
-       "name": "Болгария",
-       "name_gen_ru": "Болгарии",
-       "iso": "BGR",
-       "logo": "https://static.scores24.live/upload/country/origin/d27/261/dce13b644755c03245348ad2318b301004.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/5b9/d29/aa72e601d95c13f4b44ad7be37efb632d8.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "F"
-     }
-    ],
-    "result_score": "0:1",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "1:6"
-     },
-     {
-      "type": "2",
-      "value": "1:0"
-     }
-    ],
-    "slug": "01-01-2027-wan-mia-yaneva-elizara",
-    "sport_slug": "tennis",
-    "league_slug": "wta-wta-brisbane-australia-women-singles",
-    "unique_tournament_name": "Брисбен женщины",
-    "unique_tournament": {
-     "name": "Брисбен женщины",
-     "short_name": "Брисбен (ВТА)",
-     "slug": "wta-wta-brisbane-australia-women-singles",
-     "sport_slug": "tennis",
-     "surface": "hardcourt_outdoor",
-     "isActual": true,
-     "country": {
-      "slug": "wta_singles",
-      "name": "WTA",
-      "iso": "T_WTAS"
-     }
-    },
-    "country": {
-     "slug": "wta_singles",
-     "name": "WTA",
-     "iso": "T_WTAS"
-    },
-    "status": {
-     "code": 9,
-     "name": "2ой_сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "serving": "away",
-    "lang_slug": "ru",
-    "batting_team": null,
-    "game_state": {
-     "home_score": "0",
-     "away_score": "40"
-    },
-    "type": "singles",
-    "statistic": {
-     "total": [],
-     "set1": []
-    }
-   }
-  },
-  "ba_13674255": {
+  "ba_13674352": {
    "sport": "table-tennis",
    "league": "Сетка Кап",
-   "teams": "Виктор Шарпей - Дмитрий Ким",
-   "first_seen": "2027-01-01T04:25:59Z",
+   "teams": "Никита Фиялко - Микола Полисинскии",
+   "first_seen": "2027-01-01T05:24:09Z",
    "snapshots": [
     {
-     "ts": "2027-01-01T04:25:59Z",
+     "ts": "2027-01-01T05:24:09Z",
      "score": "1:2",
      "sets": [
-      "10:12",
-      "11:13",
-      "11:8",
-      "0:2"
+      "8:11",
+      "4:11",
+      "12:10",
+      "8:11"
      ],
      "live": true
     }
    ],
    "last": {
-    "id": "ba_13674255",
-    "match_date": "2027-01-01T04:05:00.000000Z",
+    "id": "ba_13674352",
+    "match_date": "2027-01-01T05:05:00.000000Z",
     "teams": [
      {
-      "id": "749635",
-      "slug": "viktor-sharpay",
-      "name": "Виктор Шарпей",
+      "id": "726673",
+      "slug": "mykyta-fiialko",
+      "name": "Никита Фиялко",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_364348",
+      "slug": "mykola-polysynskyi-3",
+      "name": "Микола Полисинскии",
       "country": {
        "slug": "ukraine",
        "name": "Украина",
@@ -382933,43 +382742,28 @@
       "temporarily_qualified": false,
       "national_team": false,
       "gender": "M"
-     },
-     {
-      "id": "ba_342969",
-      "slug": "dmitriy-kim-3",
-      "name": "Дмитрий Ким",
-      "short_name": "Ким",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false
      }
     ],
     "result_score": "1:2",
     "result_scores": [
      {
       "type": "1",
-      "value": "10:12"
+      "value": "8:11"
      },
      {
       "type": "2",
-      "value": "11:13"
+      "value": "4:11"
      },
      {
       "type": "3",
-      "value": "11:8"
+      "value": "12:10"
      },
      {
       "type": "4",
-      "value": "0:2"
+      "value": "8:11"
      }
     ],
-    "slug": "01-01-2027-viktor-sharpai-dmitriy-kim",
+    "slug": "01-01-2027-mykyta-fomin-mykola-polysynskyi",
     "sport_slug": "table-tennis",
     "league_slug": "setka-cup-0",
     "unique_tournament_name": "Сетка Кап",
@@ -383008,108 +382802,97 @@
     }
    }
   },
-  "ba_13674258": {
-   "sport": "table-tennis",
-   "league": "Сетка Кап",
-   "teams": "Сергей Скаченко - Роман Гноевой",
-   "first_seen": "2027-01-01T04:25:59Z",
+  "78324946": {
+   "sport": "tennis",
+   "league": "Брисбен женщины",
+   "teams": "Жиль Тайхманн - Катажина Кава",
+   "first_seen": "2027-01-01T05:24:09Z",
    "snapshots": [
     {
-     "ts": "2027-01-01T04:25:59Z",
-     "score": "2:2",
+     "ts": "2027-01-01T05:24:09Z",
+     "score": "1:0",
      "sets": [
-      "4:11",
-      "11:8",
-      "11:8",
-      "8:11",
-      "15:13"
+      "6:4",
+      "1:1"
      ],
      "live": true
     }
    ],
    "last": {
-    "id": "ba_13674258",
-    "match_date": "2027-01-01T03:55:00.000000Z",
+    "id": "78324946",
+    "match_date": "2027-01-01T04:10:00.000000Z",
     "teams": [
      {
-      "id": "691445",
-      "slug": "serhii-skachenko",
-      "name": "Сергей Скаченко",
-      "short_name": "Скаченко",
+      "id": "90814",
+      "slug": "jil-belen-teichmann",
+      "name": "Жиль Тайхманн",
+      "short_name": "Тайхманн",
       "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
       },
+      "logo": "https://static.scores24.live/upload/team/origin/e27/796/9e723ce33605356dbf93cd26a59ee5764e.png",
       "temporarily_qualified": false,
       "national_team": false,
-      "gender": "M"
+      "gender": "F"
      },
      {
-      "id": "ba_336698",
-      "slug": "roman-gnoevoy",
-      "name": "Роман Гноевой",
-      "short_name": "Гноевой",
+      "id": "42492",
+      "slug": "kawa-katarzyna",
+      "name": "Катажина Кава",
+      "short_name": "Кава",
       "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
       },
+      "logo": "https://static.scores24.live/upload/team/origin/264/86a/3a287c1d6097d9ac22592643e7a6cf3434.png",
       "temporarily_qualified": false,
-      "national_team": false
+      "national_team": false,
+      "gender": "F"
      }
     ],
-    "result_score": "2:2",
+    "result_score": "1:0",
     "result_scores": [
      {
       "type": "1",
-      "value": "4:11"
+      "value": "6:4"
      },
      {
       "type": "2",
-      "value": "11:8"
-     },
-     {
-      "type": "3",
-      "value": "11:8"
-     },
-     {
-      "type": "4",
-      "value": "8:11"
-     },
-     {
-      "type": "5",
-      "value": "15:13"
+      "value": "1:1"
      }
     ],
-    "slug": "01-01-2027-serhii-skachenko-roman-gnoevoy",
-    "sport_slug": "table-tennis",
-    "league_slug": "setka-cup-0",
-    "unique_tournament_name": "Сетка Кап",
+    "slug": "01-01-2027-teichmann-jil-kawa-katarzyna",
+    "sport_slug": "tennis",
+    "league_slug": "wta-wta-brisbane-australia-women-singles",
+    "unique_tournament_name": "Брисбен женщины",
     "unique_tournament": {
-     "name": "Сетка Кап",
-     "short_name": "",
-     "slug": "setka-cup-0",
-     "sport_slug": "table-tennis",
+     "name": "Брисбен женщины",
+     "short_name": "Брисбен (ВТА)",
+     "slug": "wta-wta-brisbane-australia-women-singles",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
      "country": {
-      "slug": "ukraine",
-      "name": "Украина",
-      "iso": "UKR"
+      "slug": "wta_singles",
+      "name": "WTA",
+      "iso": "T_WTAS"
      }
     },
     "country": {
-     "slug": "ukraine",
-     "name": "Украина",
-     "iso": "UKR",
-     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+     "slug": "wta_singles",
+     "name": "WTA",
+     "iso": "T_WTAS"
     },
     "status": {
-     "code": 12,
-     "name": "5-ый сет"
+     "code": 9,
+     "name": "2ой_сет"
     },
     "is_live": true,
     "is_finished": false,
@@ -383117,8 +382900,14 @@
     "has_trends": true,
     "has_prediction": false,
     "expected_prediction": false,
+    "serving": "away",
     "lang_slug": "ru",
     "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
     "statistic": {
      "total": [],
      "set1": []
@@ -383374,11 +383163,11 @@
   "dead": 4092,
   "other": 134,
   "fulfilled": 69,
-  "late": 659,
+  "late": 663,
   "ghost": 214,
   "verify_ok": 0,
   "verify_fail": 145,
-  "cycles": 552,
+  "cycles": 553,
   "broken": 15,
   "tennis_dead": 0
  },
