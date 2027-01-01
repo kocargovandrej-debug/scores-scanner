@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798843448
+  "last": 1798845300
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -392966,135 +392966,6 @@
     }
    }
   },
-  "ts_318q6nt659zkmo9": {
-   "sport": "basketball",
-   "league": "НСАА (М)",
-   "teams": "Мюррей Стэйт Рейсерс - Дрэйк Бульдогс",
-   "first_seen": "2027-01-01T22:12:53Z",
-   "snapshots": [
-    {
-     "ts": "2027-01-01T22:12:53Z",
-     "score": "46:49",
-     "sets": [
-      "41:40",
-      "5:9"
-     ],
-     "live": true
-    },
-    {
-     "ts": "2027-01-01T22:44:08Z",
-     "score": "77:63",
-     "sets": [
-      "41:40",
-      "36:23"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ts_318q6nt659zkmo9",
-    "match_date": "2027-01-01T21:00:00.000000Z",
-    "teams": [
-     {
-      "id": "41201",
-      "slug": "murray-state-racers",
-      "name": "Мюррей Стэйт Рейсерс",
-      "short_name": "Мюррей Стэйт",
-      "country": {
-       "slug": "usa",
-       "name": "США",
-       "name_gen_ru": "США",
-       "iso": "USA",
-       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/46a/f4a/ef8d851341667b6548ba368f8fc6e25fc9.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "87348",
-      "slug": "drake-bulldogs-1",
-      "name": "Дрэйк Бульдогс",
-      "short_name": "Дрэйк",
-      "country": {
-       "slug": "usa",
-       "name": "США",
-       "name_gen_ru": "США",
-       "iso": "USA",
-       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/581/5f7/35a862fc2fb87a6151f70eeb505a572561.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "77:63",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "41:40"
-     },
-     {
-      "type": "2",
-      "value": "36:23"
-     },
-     {
-      "type": "FT",
-      "value": "77:63"
-     }
-    ],
-    "slug": "01-01-2027-murray-state-racers-drake-bulldogs",
-    "sport_slug": "basketball",
-    "league_slug": "ncaa-men",
-    "unique_tournament_name": "НСАА (М)",
-    "unique_tournament": {
-     "name": "НСАА (М)",
-     "short_name": "NCAA",
-     "slug": "ncaa-men",
-     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
-     "level": 2,
-     "isActual": false,
-     "country": {
-      "slug": "usa",
-      "name": "США",
-      "name_gen_ru": "США",
-      "iso": "USA",
-      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
-     }
-    },
-    "country": {
-     "slug": "usa",
-     "name": "США",
-     "name_gen_ru": "США",
-     "iso": "USA",
-     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
-    },
-    "status": {
-     "code": 14,
-     "name": "2-ая четверть"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": "04:27",
-    "has_trends": true,
-    "has_prediction": true,
-    "expected_prediction": true,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [
-      {
-       "type": "fouls",
-       "teamA": 17,
-       "teamB": 14
-      }
-     ],
-     "set1": []
-    }
-   }
-  },
   "ts_jw2r0ob3o4pzrz8": {
    "sport": "ice-hockey",
    "league": "НХЛ",
@@ -393354,6 +393225,15 @@
       "1:0"
      ],
      "live": true
+    },
+    {
+     "ts": "2027-01-01T23:15:00Z",
+     "score": "1:0",
+     "sets": [
+      "1:0",
+      "0:0"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -393401,6 +393281,10 @@
       "value": "1:0"
      },
      {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
       "type": "FT",
       "value": "1:0"
      }
@@ -393430,220 +393314,14 @@
      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
     },
     "status": {
-     "code": 30,
-     "name": "Перерыв"
+     "code": 2,
+     "name": "2-ой период"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": null,
+    "minute": "480",
     "has_trends": true,
     "has_prediction": true,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
-     "set1": []
-    }
-   }
-  },
-  "ba_13678102": {
-   "sport": "table-tennis",
-   "league": "Сетка Кап",
-   "teams": "Никита Фиялко - Дмитрий Ким",
-   "first_seen": "2027-01-01T22:44:08Z",
-   "snapshots": [
-    {
-     "ts": "2027-01-01T22:44:08Z",
-     "score": "1:0",
-     "sets": [
-      "11:8",
-      "10:10"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ba_13678102",
-    "match_date": "2027-01-01T22:35:00.000000Z",
-    "teams": [
-     {
-      "id": "726673",
-      "slug": "mykyta-fiialko",
-      "name": "Никита Фиялко",
-      "country": {
-       "slug": "world",
-       "name": "Мир",
-       "name_gen_ru": "Мира",
-       "iso": "WLD",
-       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false
-     },
-     {
-      "id": "ba_342969",
-      "slug": "dmitriy-kim-3",
-      "name": "Дмитрий Ким",
-      "short_name": "Ким",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false
-     }
-    ],
-    "result_score": "1:0",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "11:8"
-     },
-     {
-      "type": "2",
-      "value": "10:10"
-     }
-    ],
-    "slug": "01-01-2027-mykyta-fomin-dmitriy-kim",
-    "sport_slug": "table-tennis",
-    "league_slug": "setka-cup-0",
-    "unique_tournament_name": "Сетка Кап",
-    "unique_tournament": {
-     "name": "Сетка Кап",
-     "short_name": "",
-     "slug": "setka-cup-0",
-     "sport_slug": "table-tennis",
-     "country": {
-      "slug": "ukraine",
-      "name": "Украина",
-      "iso": "UKR"
-     }
-    },
-    "country": {
-     "slug": "ukraine",
-     "name": "Украина",
-     "iso": "UKR",
-     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-    },
-    "status": {
-     "code": 9,
-     "name": "2-ой сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
-     "set1": []
-    }
-   }
-  },
-  "ba_13678049": {
-   "sport": "table-tennis",
-   "league": "Сетка Кап",
-   "teams": "Орест Хура - Андрей Котик",
-   "first_seen": "2027-01-01T22:44:08Z",
-   "snapshots": [
-    {
-     "ts": "2027-01-01T22:44:08Z",
-     "score": "1:1",
-     "sets": [
-      "11:5",
-      "9:11",
-      "4:6"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ba_13678049",
-    "match_date": "2027-01-01T22:30:00.000000Z",
-    "teams": [
-     {
-      "id": "ba_807874",
-      "slug": "orest-hura",
-      "name": "Орест Хура",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "ba_1017800",
-      "slug": "andrii-kotyk",
-      "name": "Андрей Котик",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "1:1",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "11:5"
-     },
-     {
-      "type": "2",
-      "value": "9:11"
-     },
-     {
-      "type": "3",
-      "value": "4:6"
-     }
-    ],
-    "slug": "01-01-2027-orest-hura-andrii-kotyk",
-    "sport_slug": "table-tennis",
-    "league_slug": "setka-cup-0",
-    "unique_tournament_name": "Сетка Кап",
-    "unique_tournament": {
-     "name": "Сетка Кап",
-     "short_name": "",
-     "slug": "setka-cup-0",
-     "sport_slug": "table-tennis",
-     "country": {
-      "slug": "ukraine",
-      "name": "Украина",
-      "iso": "UKR"
-     }
-    },
-    "country": {
-     "slug": "ukraine",
-     "name": "Украина",
-     "iso": "UKR",
-     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-    },
-    "status": {
-     "code": 10,
-     "name": "3-ий сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": false,
     "expected_prediction": false,
     "lang_slug": "ru",
     "batting_team": null,
@@ -393760,6 +393438,917 @@
      "away_score": "0"
     },
     "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13678092": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Ярослав Степанчук - Иевхении Соколцов",
+   "first_seen": "2027-01-01T23:15:00Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T23:15:00Z",
+     "score": "0:1",
+     "sets": [
+      "9:11",
+      "11:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13678092",
+    "match_date": "2027-01-01T23:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_355060",
+      "slug": "yaroslav-stepanchuk-4",
+      "name": "Ярослав Степанчук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_331339",
+      "slug": "yevhenii-sokoltsov-4",
+      "name": "Иевхении Соколцов",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     }
+    ],
+    "slug": "01-01-2027-yaroslav-stepanchuk-yevhenii-sokoltsov",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13678036": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Руслан Хайсенюк - Назар Ковальчук",
+   "first_seen": "2027-01-01T23:15:00Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T23:15:00Z",
+     "score": "2:0",
+     "sets": [
+      "14:12",
+      "11:5",
+      "6:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13678036",
+    "match_date": "2027-01-01T23:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1026206",
+      "slug": "ruslan-haiseniuk",
+      "name": "Руслан Хайсенюк",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "690363",
+      "slug": "nazar-kovalchuk",
+      "name": "Назар Ковальчук",
+      "short_name": "Ковальчук",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "14:12"
+     },
+     {
+      "type": "2",
+      "value": "11:5"
+     },
+     {
+      "type": "3",
+      "value": "6:6"
+     }
+    ],
+    "slug": "01-01-2027-ruslan-haiseniuk-nazar-kovalchuk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y0or5gtzpo1jqwz": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Вашингтон Уизардс - Сан-Антонио Сперс",
+   "first_seen": "2027-01-01T23:15:00Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T23:15:00Z",
+     "score": "53:62",
+     "sets": [
+      "31:38",
+      "22:24"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or5gtzpo1jqwz",
+    "match_date": "2027-01-01T22:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3431",
+      "slug": "washington-wizards",
+      "name": "Вашингтон Уизардс",
+      "short_name": "Вашингтон",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/cb4/e63/9537c22dbbb6f95d046cdd391bb344ebdf.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3429",
+      "slug": "san-antonio-spurs",
+      "name": "Сан-Антонио Сперс",
+      "short_name": "Сан-Антонио",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/509/57b/6ce8fcef32f07c970a4b0e986a9cd82438.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "53:62",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "31:38"
+     },
+     {
+      "type": "2",
+      "value": "22:24"
+     },
+     {
+      "type": "FT",
+      "value": "53:62"
+     }
+    ],
+    "slug": "01-01-2027-washington-wizards-san-antonio-spurs",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "12:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 5
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 3,
+       "teamB": 3
+      }
+     ]
+    }
+   }
+  },
+  "78348618": {
+   "sport": "tennis",
+   "league": "Окленд женщины",
+   "teams": "Гуйомар Сулета Де Реалес - Елисе Це",
+   "first_seen": "2027-01-01T23:15:00Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T23:15:00Z",
+     "score": "1:0",
+     "sets": [
+      "6:3",
+      "4:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78348618",
+    "match_date": "2027-01-01T22:00:00.000000Z",
+    "teams": [
+     {
+      "id": "208017",
+      "slug": "maristany-zuleta-de-reales-guiomar",
+      "name": "Гуйомар Сулета Де Реалес",
+      "short_name": "Сулета Де Реалес",
+      "country": {
+       "slug": "spain",
+       "name": "Испания",
+       "name_gen_ru": "Испании",
+       "iso": "ESP",
+       "logo": "https://static.scores24.live/upload/country/origin/8c2/ccb/97d222132bbd6c7aad4c0d0eb47444346b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/88a/956/8d93525933af8b76599353e58536474402.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "679485",
+      "slug": "elyse-tse",
+      "name": "Елисе Це",
+      "short_name": "Тсе",
+      "country": {
+       "slug": "new-zealand",
+       "name": "Новая Зеландия",
+       "name_gen_ru": "Новой Зеландии",
+       "iso": "NZL",
+       "logo": "https://static.scores24.live/upload/country/origin/57f/512/f144f71ce0559b24beda9ebf5758d1c257.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:3"
+     },
+     {
+      "type": "2",
+      "value": "4:0"
+     }
+    ],
+    "slug": "01-01-2027-maristany-zuleta-de-reales-guiomar-tse-elyse",
+    "sport_slug": "tennis",
+    "league_slug": "wta-wta-auckland-new-zealand-women-singles",
+    "unique_tournament_name": "Окленд женщины",
+    "unique_tournament": {
+     "name": "Окленд женщины",
+     "short_name": "Новая Зеландия, Окленд",
+     "slug": "wta-wta-auckland-new-zealand-women-singles",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "wta_singles",
+      "name": "WTA",
+      "iso": "T_WTAS"
+     }
+    },
+    "country": {
+     "slug": "wta_singles",
+     "name": "WTA",
+     "iso": "T_WTAS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78348622": {
+   "sport": "tennis",
+   "league": "Окленд женщины",
+   "teams": "Мэри Стойяна - Екатерина Горгодзе",
+   "first_seen": "2027-01-01T23:15:00Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T23:15:00Z",
+     "score": "1:0",
+     "sets": [
+      "6:3",
+      "4:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78348622",
+    "match_date": "2027-01-01T22:00:00.000000Z",
+    "teams": [
+     {
+      "id": "679319",
+      "slug": "mary-stoiana",
+      "name": "Мэри Стойяна",
+      "short_name": "Стойяна",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/266/26b/7819934e1f26cb4ef2c718612cc1d20cf6.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "48486",
+      "slug": "gorgodze-ekaterine",
+      "name": "Екатерина Горгодзе",
+      "short_name": "Горгодзе",
+      "country": {
+       "slug": "georgia",
+       "name": "Грузия",
+       "name_gen_ru": "Грузии",
+       "iso": "GEO",
+       "logo": "https://static.scores24.live/upload/country/origin/908/17f/06ce21512af815c7759957b832b98a2e74.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b96/31b/77fc08d42c12ee0425e6322a476eeead9d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:3"
+     },
+     {
+      "type": "2",
+      "value": "4:0"
+     }
+    ],
+    "slug": "01-01-2027-stoiana-mary-gorgodze-ekaterine",
+    "sport_slug": "tennis",
+    "league_slug": "wta-wta-auckland-new-zealand-women-singles",
+    "unique_tournament_name": "Окленд женщины",
+    "unique_tournament": {
+     "name": "Окленд женщины",
+     "short_name": "Новая Зеландия, Окленд",
+     "slug": "wta-wta-auckland-new-zealand-women-singles",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "wta_singles",
+      "name": "WTA",
+      "iso": "T_WTAS"
+     }
+    },
+    "country": {
+     "slug": "wta_singles",
+     "name": "WTA",
+     "iso": "T_WTAS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "40",
+     "away_score": "40"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_965mk8t266oym1g": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Бельмонт Бруинс - Иллинойс-Чикаго Флеймс",
+   "first_seen": "2027-01-01T23:15:00Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T23:15:00Z",
+     "score": "40:37",
+     "sets": [
+      "31:32",
+      "9:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mk8t266oym1g",
+    "match_date": "2027-01-01T22:00:00.000000Z",
+    "teams": [
+     {
+      "id": "49858",
+      "slug": "belmont-bruins-754",
+      "name": "Бельмонт Бруинс",
+      "short_name": "Бельмонт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ca9/d1e/9f1a30229b5da131fbc5c8638d003ca671.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "86760",
+      "slug": "illinois-chicago-flames-2559",
+      "name": "Иллинойс-Чикаго Флеймс",
+      "short_name": "Иллинойс-Чикаго",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/7c9/64b/7cf17490c40fa156d141cf6048a6d67ac1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "40:37",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "31:32"
+     },
+     {
+      "type": "2",
+      "value": "9:5"
+     },
+     {
+      "type": "FT",
+      "value": "40:37"
+     }
+    ],
+    "slug": "01-01-2027-belmont-bruins-uic-flames",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "14:35",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 11,
+       "teamB": 9
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_k82re8t075oxrep": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Лонгвуд Лансерс - Чарлстон Саутерн Букканирс",
+   "first_seen": "2027-01-01T23:15:00Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T23:15:00Z",
+     "score": "42:37",
+     "sets": [
+      "37:35",
+      "5:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_k82re8t075oxrep",
+    "match_date": "2027-01-01T22:00:00.000000Z",
+    "teams": [
+     {
+      "id": "101905",
+      "slug": "longwood-lancers-2",
+      "name": "Лонгвуд Лансерс",
+      "short_name": "Лонгвуд",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/2dd/3c1/a2fecce3dce9838f29d8f16496cf98fa86.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "89134",
+      "slug": "charleston-s-buccaneers",
+      "name": "Чарлстон Саутерн Букканирс",
+      "short_name": "Чарлстон Саутерн",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/be0/e3f/4afb833d65d6e85c5733231160e2580382.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "42:37",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "37:35"
+     },
+     {
+      "type": "2",
+      "value": "5:2"
+     },
+     {
+      "type": "FT",
+      "value": "42:37"
+     }
+    ],
+    "slug": "01-01-2027-longwood-lancers-charleston-southern-buccaneers",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "17:02",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 9
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_23xmv0blx634rg8": {
+   "sport": "ice-hockey",
+   "league": "Западная хоккейная лига",
+   "teams": "Реджайна Пэтс - Принц Альберт Рейдерс",
+   "first_seen": "2027-01-01T23:15:00Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-01T23:15:00Z",
+     "score": "0:1",
+     "sets": [
+      "0:1",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_23xmv0blx634rg8",
+    "match_date": "2027-01-01T22:00:00.000000Z",
+    "teams": [
+     {
+      "id": "285963",
+      "slug": "regina-pats-49355",
+      "name": "Реджайна Пэтс",
+      "country": {
+       "slug": "canada",
+       "name": "Канада",
+       "name_gen_ru": "Канады",
+       "iso": "CAN",
+       "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6ba/a35/9645811ec96939ffc8c6eae4b3f0512ac4.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "285945",
+      "slug": "prince-albert-raiders-30327",
+      "name": "Принц Альберт Рейдерс",
+      "short_name": "Принц Альберт",
+      "country": {
+       "slug": "canada",
+       "name": "Канада",
+       "name_gen_ru": "Канады",
+       "iso": "CAN",
+       "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/003/810/1f3853915eaf7ef4d1b8b2345786b25102.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:1"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "0:1"
+     }
+    ],
+    "slug": "01-01-2027-regina-pats-prince-albert-raiders",
+    "sport_slug": "ice-hockey",
+    "league_slug": "canada-whl",
+    "unique_tournament_name": "Западная хоккейная лига",
+    "unique_tournament": {
+     "name": "Западная хоккейная лига",
+     "short_name": "Западная хоккейная лига",
+     "slug": "canada-whl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/85b/b35/7bb1bc77a5c4524203efd9da863e358c16.png",
+     "isActual": false,
+     "country": {
+      "slug": "canada",
+      "name": "Канада",
+      "name_gen_ru": "Канады",
+      "iso": "CAN",
+      "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+     }
+    },
+    "country": {
+     "slug": "canada",
+     "name": "Канада",
+     "name_gen_ru": "Канады",
+     "iso": "CAN",
+     "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+    },
+    "status": {
+     "code": 2,
+     "name": "2-ой период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "660",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
     "statistic": {
      "total": [],
      "set1": []
@@ -394016,14 +394605,14 @@
  },
  "stats": {
   "alive": 28,
-  "dead": 4195,
+  "dead": 4199,
   "other": 137,
   "fulfilled": 74,
-  "late": 757,
+  "late": 766,
   "ghost": 226,
   "verify_ok": 0,
   "verify_fail": 148,
-  "cycles": 577,
+  "cycles": 578,
   "broken": 16,
   "tennis_dead": 0
  },
