@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798912280
+  "last": 1798913842
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -408663,6 +408663,793 @@
      "set1": []
     }
    }
+  },
+  "ba_13681674": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Максим Тиутиунник - Евхении Хриценко",
+   "first_seen": "2027-01-02T18:17:22Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T18:17:22Z",
+     "score": "0:1",
+     "sets": [
+      "10:12",
+      "2:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13681674",
+    "match_date": "2027-01-02T18:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_887745",
+      "slug": "maksym-tiutiunnyk",
+      "name": "Максим Тиутиунник",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_911029",
+      "slug": "evhenii-hrytsenko",
+      "name": "Евхении Хриценко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "10:12"
+     },
+     {
+      "type": "2",
+      "value": "2:1"
+     }
+    ],
+    "slug": "02-01-2027-maksym-tiutiunnyk-evhenii-hrytsenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_318q6wb1e99zmo9": {
+   "sport": "ice-hockey",
+   "league": "НХЛ",
+   "teams": "Флорида Пантерз - Монреаль Канадиенс",
+   "first_seen": "2027-01-02T18:17:22Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T18:17:22Z",
+     "score": "2:0",
+     "sets": [
+      "2:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6wb1e99zmo9",
+    "match_date": "2027-01-02T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3687",
+      "slug": "florida-panthers",
+      "name": "Флорида Пантерз",
+      "short_name": "Флорида",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/776/054/59fa9c8c6a39a9ad06a956e9d95c1f74a8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3690",
+      "slug": "montreal-canadiens",
+      "name": "Монреаль Канадиенс",
+      "short_name": "Монреаль",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e6c/b20/0034cd5d75916a9c3c6ba1f10698b24c6c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:0"
+     },
+     {
+      "type": "FT",
+      "value": "2:0"
+     }
+    ],
+    "slug": "02-01-2027-florida-panthers-montreal-canadiens",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-nhl",
+    "unique_tournament_name": "НХЛ",
+    "unique_tournament": {
+     "name": "НХЛ",
+     "short_name": "НХЛ",
+     "slug": "usa-nhl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/31f/e46/687aeaf91d3be4acbe7381d373f917e476.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "1057",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 4,
+       "teamB": 0
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 4,
+       "teamB": 0
+      }
+     ]
+    }
+   }
+  },
+  "ts_y39mp4t0l82lmoj": {
+   "sport": "basketball",
+   "league": "Бундеслига",
+   "teams": "Оливер Вюрцбург - Трир",
+   "first_seen": "2027-01-02T18:17:22Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T18:17:22Z",
+     "score": "35:50",
+     "sets": [
+      "19:19",
+      "16:31"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mp4t0l82lmoj",
+    "match_date": "2027-01-02T17:30:00.000000Z",
+    "teams": [
+     {
+      "id": "3519",
+      "slug": "s-oliver-wurzburg",
+      "name": "Оливер Вюрцбург",
+      "short_name": "Вюрцбург",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ee1/e4c/806ab7edbbe7a6851dd89fc8c80d999f8c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3527",
+      "slug": "tbb-trier",
+      "name": "Трир",
+      "short_name": "Трир",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ff7/f1e/a41e3492922906526458501f0df77b0621.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "35:50",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "19:19"
+     },
+     {
+      "type": "2",
+      "value": "16:31"
+     },
+     {
+      "type": "FT",
+      "value": "35:50"
+     }
+    ],
+    "slug": "02-01-2027-s-oliver-wurzburg-trier",
+    "sport_slug": "basketball",
+    "league_slug": "germany-bbl",
+    "unique_tournament_name": "Бундеслига",
+    "unique_tournament": {
+     "name": "Бундеслига",
+     "short_name": "Бундеслига",
+     "slug": "germany-bbl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/af0/e0a/97a8d36c71a2a76878a7256ac917b6085d.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "germany",
+      "name": "Германия",
+      "name_gen_ru": "Германии",
+      "iso": "DEU",
+      "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+     }
+    },
+    "country": {
+     "slug": "germany",
+     "name": "Германия",
+     "name_gen_ru": "Германии",
+     "iso": "DEU",
+     "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 7
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_x7lm73tzo9xlr2w": {
+   "sport": "basketball",
+   "league": "Серия А2, Женщины",
+   "teams": "Тандер Мателика (Ж) - Рагуза (Ж)",
+   "first_seen": "2027-01-02T18:17:22Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T18:17:22Z",
+     "score": "29:29",
+     "sets": [
+      "12:12",
+      "17:17"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_x7lm73tzo9xlr2w",
+    "match_date": "2027-01-02T17:30:00.000000Z",
+    "teams": [
+     {
+      "id": "864495",
+      "slug": "thunder-basket-matelica",
+      "name": "Тандер Мателика (Ж)",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/0b5/a8c/1d6eb15b5872ffa24fa8f9e56b182fef17.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "119158",
+      "slug": "passalacqua-trasporti-ragusa",
+      "name": "Рагуза (Ж)",
+      "short_name": "Рагуса",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/4bf/f24/3adf54f2b0ce80e385c7283f07b80d3fff.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "29:29",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:12"
+     },
+     {
+      "type": "2",
+      "value": "17:17"
+     },
+     {
+      "type": "FT",
+      "value": "29:29"
+     }
+    ],
+    "slug": "02-01-2027-matelica-women-virtus-eiren-ragusa-women",
+    "sport_slug": "basketball",
+    "league_slug": "serie-a2-women-3",
+    "unique_tournament_name": "Серия А2, Женщины",
+    "unique_tournament": {
+     "name": "Серия А2, Женщины",
+     "short_name": "",
+     "slug": "serie-a2-women-3",
+     "logo": "https://static.scores24.live/static/bk/froala/d25/2b3/d444b41a65a77a211046f775cd79b43001.webp",
+     "isActual": true,
+     "country": {
+      "slug": "italy",
+      "name": "Италия",
+      "iso": "ITA"
+     }
+    },
+    "country": {
+     "slug": "italy",
+     "name": "Италия",
+     "iso": "ITA"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 3,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_vjxm8xtlgpkzq6o": {
+   "sport": "basketball",
+   "league": "Серия А2, Женщины",
+   "teams": "Санга Милан (Ж) - Usmate (W)",
+   "first_seen": "2027-01-02T18:17:22Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T18:17:22Z",
+     "score": "36:31",
+     "sets": [
+      "23:16",
+      "13:15"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm8xtlgpkzq6o",
+    "match_date": "2027-01-02T17:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_k82re8tyykwrepz",
+      "slug": "sanga-milano-women",
+      "name": "Санга Милан (Ж)",
+      "short_name": "",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/e1b33b9408d10e4687bee3b0da7c2289.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ts_965mk8t3n8ym1ge",
+      "slug": "usmate-w-",
+      "name": "Usmate (W)",
+      "short_name": "",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/90e2a3137060334694b4b80a04d40fa9.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "36:31",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "23:16"
+     },
+     {
+      "type": "2",
+      "value": "13:15"
+     },
+     {
+      "type": "FT",
+      "value": "36:31"
+     }
+    ],
+    "slug": "02-01-2027-sanga-milano-women-usmate-w-",
+    "sport_slug": "basketball",
+    "league_slug": "serie-a2-women-3",
+    "unique_tournament_name": "Серия А2, Женщины",
+    "unique_tournament": {
+     "name": "Серия А2, Женщины",
+     "short_name": "",
+     "slug": "serie-a2-women-3",
+     "logo": "https://static.scores24.live/static/bk/froala/d25/2b3/d444b41a65a77a211046f775cd79b43001.webp",
+     "isActual": true,
+     "country": {
+      "slug": "italy",
+      "name": "Италия",
+      "iso": "ITA"
+     }
+    },
+    "country": {
+     "slug": "italy",
+     "name": "Италия",
+     "iso": "ITA"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "ba_13681778": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Ярослав Крэйвц - Володимир Плишило",
+   "first_seen": "2027-01-02T18:17:22Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T18:17:22Z",
+     "score": "0:1",
+     "sets": [
+      "10:12",
+      "10:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13681778",
+    "match_date": "2027-01-02T18:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_343814",
+      "slug": "yaroslav-kravets-4",
+      "name": "Ярослав Крэйвц",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_329113",
+      "slug": "volodymyr-plishylo",
+      "name": "Володимир Плишило",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "10:12"
+     },
+     {
+      "type": "2",
+      "value": "10:7"
+     }
+    ],
+    "slug": "02-01-2027-yaroslav-kravets-volodymyr-plishylo",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13682184": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап, Женщины",
+   "teams": "Анастасииа Хординска-Шеико - Олена Бондэйрва",
+   "first_seen": "2027-01-02T18:17:22Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T18:17:22Z",
+     "score": "1:0",
+     "sets": [
+      "11:8",
+      "12:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13682184",
+    "match_date": "2027-01-02T18:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_736872",
+      "slug": "anastasiia-hordynska-sheiko",
+      "name": "Анастасииа Хординска-Шеико",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ba_341177",
+      "slug": "olena-bondareva",
+      "name": "Олена Бондэйрва",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "12:11"
+     }
+    ],
+    "slug": "02-01-2027-anastasiia-hordynska-sheiko-olena-bondareva",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-women-3",
+    "unique_tournament_name": "Сетка Кап, Женщины",
+    "unique_tournament": {
+     "name": "Сетка Кап, Женщины",
+     "short_name": "",
+     "slug": "setka-cup-women-3",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -408925,14 +409712,14 @@
  },
  "stats": {
   "alive": 30,
-  "dead": 4454,
+  "dead": 4467,
   "other": 142,
   "fulfilled": 81,
   "late": 871,
   "ghost": 237,
   "verify_ok": 0,
   "verify_fail": 155,
-  "cycles": 607,
+  "cycles": 608,
   "broken": 16,
   "tennis_dead": 0
  },
