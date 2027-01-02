@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798881051
+  "last": 1798883066
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -401020,6 +401020,682 @@
      ]
     }
    }
+  },
+  "ba_13681414": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Volodymyr Varchenko - Олег Пономаренко",
+   "first_seen": "2027-01-02T09:44:26Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T09:44:26Z",
+     "score": "0:1",
+     "sets": [
+      "7:11",
+      "8:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13681414",
+    "match_date": "2027-01-02T09:35:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_326143",
+      "slug": "volodymyr-varchenko",
+      "name": "Volodymyr Varchenko",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_326857",
+      "slug": "oleh-ponomarenko",
+      "name": "Олег Пономаренко",
+      "short_name": "Пономаренко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "8:4"
+     }
+    ],
+    "slug": "02-01-2027-volodymyr-varchenko-oleh-ponomarenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13681457": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Виталии Клименко - Денис Ковтанюк",
+   "first_seen": "2027-01-02T09:44:26Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T09:44:26Z",
+     "score": "0:2",
+     "sets": [
+      "8:11",
+      "7:11",
+      "6:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13681457",
+    "match_date": "2027-01-02T09:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_936379",
+      "slug": "vitalii-klymenko",
+      "name": "Виталии Клименко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "946035",
+      "slug": "denys-kovtanyuk",
+      "name": "Денис Ковтанюк",
+      "short_name": "Ковтанюк",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "7:11"
+     },
+     {
+      "type": "3",
+      "value": "6:11"
+     }
+    ],
+    "slug": "02-01-2027-vitalii-klymenko-denis-aldayev",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13681444": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Ярослав Ковшун - Андрей Троян",
+   "first_seen": "2027-01-02T09:44:26Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T09:44:26Z",
+     "score": "1:2",
+     "sets": [
+      "2:11",
+      "11:5",
+      "6:11",
+      "3:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13681444",
+    "match_date": "2027-01-02T09:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_573427",
+      "slug": "yaroslav-kovshun",
+      "name": "Ярослав Ковшун",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_326659",
+      "slug": "andrey-troyan",
+      "name": "Андрей Троян",
+      "short_name": "Троян",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:11"
+     },
+     {
+      "type": "2",
+      "value": "11:5"
+     },
+     {
+      "type": "3",
+      "value": "6:11"
+     },
+     {
+      "type": "4",
+      "value": "3:1"
+     }
+    ],
+    "slug": "02-01-2027-yaroslav-kovshun-andrey-troyan",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13681580": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Костиантин Цои - Дмитро Кунчуров",
+   "first_seen": "2027-01-02T09:44:26Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T09:44:26Z",
+     "score": "1:2",
+     "sets": [
+      "11:6",
+      "9:11",
+      "5:11",
+      "5:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13681580",
+    "match_date": "2027-01-02T09:20:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_605849",
+      "slug": "kostiantyn-tsoi",
+      "name": "Костиантин Цои",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_324012",
+      "slug": "dmytro-kunchurov",
+      "name": "Дмитро Кунчуров",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:6"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "5:11"
+     },
+     {
+      "type": "4",
+      "value": "5:11"
+     }
+    ],
+    "slug": "02-01-2027-kostiantyn-tsoi-dmytro-kunchurov",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13683681": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Михаил Таранко - Petr Hlina",
+   "first_seen": "2027-01-02T09:44:26Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T09:44:26Z",
+     "score": "2:2",
+     "sets": [
+      "8:11",
+      "11:6",
+      "11:7",
+      "1:11",
+      "11:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13683681",
+    "match_date": "2027-01-02T09:13:45.000000Z",
+    "teams": [
+     {
+      "id": "ba_660054",
+      "slug": "mikhail-taranko-3",
+      "name": "Михаил Таранко",
+      "short_name": "Таранко",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1023470",
+      "slug": "petr-hlina",
+      "name": "Petr Hlina",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "11:6"
+     },
+     {
+      "type": "3",
+      "value": "11:7"
+     },
+     {
+      "type": "4",
+      "value": "1:11"
+     },
+     {
+      "type": "5",
+      "value": "11:7"
+     }
+    ],
+    "slug": "02-01-2027-mikhail-taranko-petr-hlina",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_l7oqd4t8w7w9q51": {
+   "sport": "basketball",
+   "league": "НБЛ",
+   "teams": "Аделаида - Мельбурн Феникс",
+   "first_seen": "2027-01-02T09:44:26Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T09:44:26Z",
+     "score": "46:56",
+     "sets": [
+      "15:18",
+      "20:23",
+      "11:15"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l7oqd4t8w7w9q51",
+    "match_date": "2027-01-02T08:30:00.000000Z",
+    "teams": [
+     {
+      "id": "3612",
+      "slug": "adelaide-36ers",
+      "name": "Аделаида",
+      "short_name": "Аделаида",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "name_gen_ru": "Австралии",
+       "iso": "AUS",
+       "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/0e3/75e/177cd4cbb1ef6a8b2571226d11ae0c5bda.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "557438",
+      "slug": "south-east-melbourne-phoenix",
+      "name": "Мельбурн Феникс",
+      "short_name": "Мельбурн Феникс",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "name_gen_ru": "Австралии",
+       "iso": "AUS",
+       "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f5f/211/016f0e5553b3741fe6d9e4d25daa7acaeb.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "46:56",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "15:18"
+     },
+     {
+      "type": "2",
+      "value": "20:23"
+     },
+     {
+      "type": "3",
+      "value": "11:15"
+     },
+     {
+      "type": "FT",
+      "value": "46:56"
+     }
+    ],
+    "slug": "02-01-2027-adelaide-36ers-south-east-melbourne-phoenix",
+    "sport_slug": "basketball",
+    "league_slug": "australia-nbl",
+    "unique_tournament_name": "НБЛ",
+    "unique_tournament": {
+     "name": "НБЛ",
+     "short_name": "НБЛ",
+     "slug": "australia-nbl",
+     "logo": "https://static.scores24.live/static/bk/froala/2a8/93b/1bd06022a8fad7fb170778592ba7dabd5f.webp",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "australia",
+      "name": "Австралия",
+      "name_gen_ru": "Австралии",
+      "iso": "AUS",
+      "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+     }
+    },
+    "country": {
+     "slug": "australia",
+     "name": "Австралия",
+     "name_gen_ru": "Австралии",
+     "iso": "AUS",
+     "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "03:29",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 12
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 3,
+       "teamB": 2
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -401271,14 +401947,14 @@
  },
  "stats": {
   "alive": 28,
-  "dead": 4286,
+  "dead": 4295,
   "other": 137,
   "fulfilled": 75,
-  "late": 814,
+  "late": 822,
   "ghost": 228,
   "verify_ok": 0,
   "verify_fail": 148,
-  "cycles": 592,
+  "cycles": 593,
   "broken": 16,
   "tennis_dead": 0
  },
