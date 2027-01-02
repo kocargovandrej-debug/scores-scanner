@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798892234
+  "last": 1798895165
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -404556,6 +404556,687 @@
      "set1": []
     }
    }
+  },
+  "ba_13681703": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Яхим Цюппа - Леон Колман",
+   "first_seen": "2027-01-02T13:06:05Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T13:06:05Z",
+     "score": "1:0",
+     "sets": [
+      "13:11",
+      "3:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13681703",
+    "match_date": "2027-01-02T13:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_1098972",
+      "slug": "jachym-juppa",
+      "name": "Яхим Цюппа",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1115062",
+      "slug": "leon-kolman",
+      "name": "Леон Колман",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "13:11"
+     },
+     {
+      "type": "2",
+      "value": "3:3"
+     }
+    ],
+    "slug": "02-01-2027-jachym-juppa-leon-kolman",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13681669": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Миколей Трещетка - Олег Сапужак",
+   "first_seen": "2027-01-02T13:06:05Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T13:06:05Z",
+     "score": "2:0",
+     "sets": [
+      "11:6",
+      "11:8",
+      "2:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13681669",
+    "match_date": "2027-01-02T12:55:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_339750",
+      "slug": "mykolay-treschetka-3",
+      "name": "Миколей Трещетка",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "772768",
+      "slug": "oleg-sapuzhak-1",
+      "name": "Олег Сапужак",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:6"
+     },
+     {
+      "type": "2",
+      "value": "11:8"
+     },
+     {
+      "type": "3",
+      "value": "2:0"
+     }
+    ],
+    "slug": "02-01-2027-mykolay-treschetka-oleg-sapuzhak",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78338804": {
+   "sport": "tennis",
+   "league": "UTR PTT Arnhem Men 01",
+   "teams": "Лиам Гавриелидес - Брайан Боземой",
+   "first_seen": "2027-01-02T13:06:05Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T13:06:05Z",
+     "score": "1:0",
+     "sets": [
+      "6:1",
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78338804",
+    "match_date": "2027-01-02T12:15:00.000000Z",
+    "teams": [
+     {
+      "id": "681043",
+      "slug": "gavrielides-liam-1",
+      "name": "Лиам Гавриелидес",
+      "short_name": "Гавриелидес",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ed9/54a/af69ec161cc0ecb9f9bd64469c6e8d377b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "844726",
+      "slug": "brian-bozemoj",
+      "name": "Брайан Боземой",
+      "short_name": "Боземой",
+      "country": {
+       "slug": "netherlands",
+       "name": "Нидерланды",
+       "name_gen_ru": "Нидерландов",
+       "iso": "NLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b7c/60c/517a7b53ada43c487aa31fcc793f19cff1.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:1"
+     },
+     {
+      "type": "2",
+      "value": "0:1"
+     }
+    ],
+    "slug": "01-01-2027-gavrielides-liam-bozemoj-brian",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-arnhem-men-01-",
+    "unique_tournament_name": "UTR PTT Arnhem Men 01",
+    "unique_tournament": {
+     "name": "UTR PTT Arnhem Men 01",
+     "short_name": "",
+     "slug": "utr-ptt-arnhem-men-01-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "30",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_pxwrx5tx651yqyk": {
+   "sport": "basketball",
+   "league": "Китайская Национальная Баскетбольная Лига",
+   "teams": "Гонконг Буллс - Гуйчжоу Рэпторс",
+   "first_seen": "2027-01-02T13:06:05Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T13:06:05Z",
+     "score": "35:43",
+     "sets": [
+      "19:21",
+      "16:22",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrx5tx651yqyk",
+    "match_date": "2027-01-02T12:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_n54ql7teo1prvy9",
+      "slug": "hong-kong-bulls",
+      "name": "Гонконг Буллс",
+      "short_name": "Hong Kong Bulls",
+      "country": {
+       "slug": "china",
+       "name": "Китай",
+       "name_gen_ru": "Китая",
+       "iso": "CHN",
+       "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/c4b638973e757f61f418883b1466beaa.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_1l4rjztzxd2m7vx",
+      "slug": "guizhou-raptors",
+      "name": "Гуйчжоу Рэпторс",
+      "short_name": "Guizhou Raptors",
+      "country": {
+       "slug": "china",
+       "name": "Китай",
+       "name_gen_ru": "Китая",
+       "iso": "CHN",
+       "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/62ed9d90c3d030310c6316a001f302dd.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "35:43",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "19:21"
+     },
+     {
+      "type": "2",
+      "value": "16:22"
+     },
+     {
+      "type": "3",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "35:43"
+     }
+    ],
+    "slug": "02-01-2027-hong-kong-bulls-guizhou-raptors",
+    "sport_slug": "basketball",
+    "league_slug": "china-national-basketball-league",
+    "unique_tournament_name": "Китайская Национальная Баскетбольная Лига",
+    "unique_tournament": {
+     "name": "Китайская Национальная Баскетбольная Лига",
+     "short_name": "China NBL",
+     "slug": "china-national-basketball-league",
+     "logo": "https://static.scores24.live/static/bk/froala/aed/764/b472c21bad6babf1e8f023e5b49d0cdb90.png",
+     "isActual": false,
+     "country": {
+      "slug": "china",
+      "name": "Китай",
+      "name_gen_ru": "Китая",
+      "iso": "CHN",
+      "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+     }
+    },
+    "country": {
+     "slug": "china",
+     "name": "Китай",
+     "name_gen_ru": "Китая",
+     "iso": "CHN",
+     "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_3glrwyt3x714qdy": {
+   "sport": "basketball",
+   "league": "Китайская Национальная Баскетбольная Лига",
+   "teams": "Шаньдун Хани Бэджер - Ханчжоу Джингвей",
+   "first_seen": "2027-01-02T13:06:05Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T13:06:05Z",
+     "score": "62:44",
+     "sets": [
+      "25:17",
+      "37:27",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwyt3x714qdy",
+    "match_date": "2027-01-02T12:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_4jwq25tvx5pq0ve",
+      "slug": "shandong-honey-badger",
+      "name": "Шаньдун Хани Бэджер",
+      "short_name": "Шаньдун Хани",
+      "country": {
+       "slug": "china",
+       "name": "Китай",
+       "name_gen_ru": "Китая",
+       "iso": "CHN",
+       "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/8b40ca8271bd1a8f5236116a3b20b77e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_6ypq3ktzw8xmd7o",
+      "slug": "hangzhou-jingwei",
+      "name": "Ханчжоу Джингвей",
+      "short_name": "Hangzhou Jingwei",
+      "country": {
+       "slug": "china",
+       "name": "Китай",
+       "name_gen_ru": "Китая",
+       "iso": "CHN",
+       "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/01ee7c450943896f5c80b8a9c59ce436.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "62:44",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "25:17"
+     },
+     {
+      "type": "2",
+      "value": "37:27"
+     },
+     {
+      "type": "3",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "62:44"
+     }
+    ],
+    "slug": "02-01-2027-shandong-honey-badger-hangzhou-jingwei",
+    "sport_slug": "basketball",
+    "league_slug": "china-national-basketball-league",
+    "unique_tournament_name": "Китайская Национальная Баскетбольная Лига",
+    "unique_tournament": {
+     "name": "Китайская Национальная Баскетбольная Лига",
+     "short_name": "China NBL",
+     "slug": "china-national-basketball-league",
+     "logo": "https://static.scores24.live/static/bk/froala/aed/764/b472c21bad6babf1e8f023e5b49d0cdb90.png",
+     "isActual": false,
+     "country": {
+      "slug": "china",
+      "name": "Китай",
+      "name_gen_ru": "Китая",
+      "iso": "CHN",
+      "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+     }
+    },
+    "country": {
+     "slug": "china",
+     "name": "Китай",
+     "name_gen_ru": "Китая",
+     "iso": "CHN",
+     "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ba_13681749": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Максим Тиутиунник - Олег Варламов",
+   "first_seen": "2027-01-02T13:06:05Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T13:06:05Z",
+     "score": "2:2",
+     "sets": [
+      "11:6",
+      "11:4",
+      "3:11",
+      "4:11",
+      "10:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13681749",
+    "match_date": "2027-01-02T12:40:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_887745",
+      "slug": "maksym-tiutiunnyk",
+      "name": "Максим Тиутиунник",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "690319",
+      "slug": "oleg-varlamov",
+      "name": "Олег Варламов",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:6"
+     },
+     {
+      "type": "2",
+      "value": "11:4"
+     },
+     {
+      "type": "3",
+      "value": "3:11"
+     },
+     {
+      "type": "4",
+      "value": "4:11"
+     },
+     {
+      "type": "5",
+      "value": "10:5"
+     }
+    ],
+    "slug": "02-01-2027-maksym-tiutiunnyk-oleg-varlamov",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -404807,14 +405488,14 @@
  },
  "stats": {
   "alive": 28,
-  "dead": 4323,
+  "dead": 4336,
   "other": 137,
   "fulfilled": 75,
-  "late": 836,
-  "ghost": 229,
+  "late": 839,
+  "ghost": 230,
   "verify_ok": 0,
   "verify_fail": 148,
-  "cycles": 598,
+  "cycles": 599,
   "broken": 16,
   "tennis_dead": 0
  },
