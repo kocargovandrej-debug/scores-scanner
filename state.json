@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798913842
+  "last": 1798916480
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -409450,6 +409450,1168 @@
      "set1": []
     }
    }
+  },
+  "ts_4wyrn9b57zpym86": {
+   "sport": "ice-hockey",
+   "league": "Альпийская хоккейная лига",
+   "teams": "Зелл ам Си - КХЛ Сисак",
+   "first_seen": "2027-01-02T19:01:20Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T19:01:20Z",
+     "score": "1:0",
+     "sets": [
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn9b57zpym86",
+    "match_date": "2027-01-02T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "3916",
+      "slug": "ek-zeller-eisbaren",
+      "name": "Зелл ам Си",
+      "country": {
+       "slug": "austria",
+       "name": "Австрия",
+       "name_gen_ru": "Австрии",
+       "iso": "AUT",
+       "logo": "https://static.scores24.live/upload/country/origin/dec/1a0/21e64ae54e4ea29827ca052d097d75b036.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/fa8/f51/ef381c00e3a661dbd817db4e5132bea1ed.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "303466",
+      "slug": "khl-sisak",
+      "name": "КХЛ Сисак",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/7c0/c67/75a697c8107fc021f8767e9a4d438beca1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "02-01-2027-zeller-eisbaren-khl-sisak",
+    "sport_slug": "ice-hockey",
+    "league_slug": "international-alps-hockey-league",
+    "unique_tournament_name": "Альпийская хоккейная лига",
+    "unique_tournament": {
+     "name": "Альпийская хоккейная лига",
+     "short_name": "Альпийская хоккейная лига",
+     "slug": "international-alps-hockey-league",
+     "logo": "https://static.scores24.live/upload/tournament/origin/66a/f3b/8efee265eb3af8a8cacf8f2b427f1f9bbb.png",
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y0or5gtn4g97qwz": {
+   "sport": "basketball",
+   "league": "Серия А2, Женщины",
+   "teams": "Салерно (Ж) - Алгеро (Ж)",
+   "first_seen": "2027-01-02T19:01:20Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T19:01:20Z",
+     "score": "30:18",
+     "sets": [
+      "11:8",
+      "19:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or5gtn4g97qwz",
+    "match_date": "2027-01-02T18:30:00.000000Z",
+    "teams": [
+     {
+      "id": "1194815",
+      "slug": "salerno-basket-92-",
+      "name": "Салерно (Ж)",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "iso": "ITA"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/035/615/04d59087e07b9d702759c5832a1932d706.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ts_dj2ry7tkp5er1zp",
+      "slug": "alghero-women",
+      "name": "Алгеро (Ж)",
+      "short_name": "Алгеро (Ж)",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/f20/4de/bf6ec072ba5d366bdfa09b30bfd7b6d68b.jpeg",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "30:18",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "19:10"
+     },
+     {
+      "type": "FT",
+      "value": "30:18"
+     }
+    ],
+    "slug": "02-01-2027-salerno-w-alghero-women",
+    "sport_slug": "basketball",
+    "league_slug": "serie-a2-women-3",
+    "unique_tournament_name": "Серия А2, Женщины",
+    "unique_tournament": {
+     "name": "Серия А2, Женщины",
+     "short_name": "",
+     "slug": "serie-a2-women-3",
+     "logo": "https://static.scores24.live/static/bk/froala/d25/2b3/d444b41a65a77a211046f775cd79b43001.webp",
+     "isActual": true,
+     "country": {
+      "slug": "italy",
+      "name": "Италия",
+      "iso": "ITA"
+     }
+    },
+    "country": {
+     "slug": "italy",
+     "name": "Италия",
+     "iso": "ITA"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 5
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 2,
+       "teamB": 2
+      }
+     ]
+    }
+   }
+  },
+  "ba_13681952": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Олександр В Ковалчук - Олег Гаврилюк",
+   "first_seen": "2027-01-02T19:01:20Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T19:01:20Z",
+     "score": "1:0",
+     "sets": [
+      "11:8",
+      "3:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13681952",
+    "match_date": "2027-01-02T18:55:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_395325",
+      "slug": "oleksandr-v-kovalchuk",
+      "name": "Олександр В Ковалчук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "688677",
+      "slug": "oleg-gavrilyuk",
+      "name": "Олег Гаврилюк",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "3:5"
+     }
+    ],
+    "slug": "02-01-2027-oleksandr-v-kovalchuk-oleg-gavryshko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_3glrwyt3xl9yqdy": {
+   "sport": "basketball",
+   "league": "Джи-Лига НБА",
+   "teams": "Мэн Ред Клоус - Мотор Сити Круз",
+   "first_seen": "2027-01-02T19:01:20Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T19:01:20Z",
+     "score": "56:47",
+     "sets": [
+      "27:19",
+      "29:28"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwyt3xl9yqdy",
+    "match_date": "2027-01-02T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "131402",
+      "slug": "maine-red-claws-190879",
+      "name": "Мэн Ред Клоус",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/caf/a70/4c959405fdebc327d611fed97b8a5533c3.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "131416",
+      "slug": "northern-arizona-suns-106541",
+      "name": "Мотор Сити Круз",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/efa/2b5/4ddff50d5cebeeeee1f7315f0dc84043cd.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "56:47",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "27:19"
+     },
+     {
+      "type": "2",
+      "value": "29:28"
+     },
+     {
+      "type": "FT",
+      "value": "56:47"
+     }
+    ],
+    "slug": "02-01-2027-maine-celtics-motor-city-cruise",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba-development-league",
+    "unique_tournament_name": "Джи-Лига НБА",
+    "unique_tournament": {
+     "name": "Джи-Лига НБА",
+     "short_name": "Джи-Лига НБА",
+     "slug": "usa-nba-development-league",
+     "logo": "https://static.scores24.live/upload/tournament/origin/115/560/2e6fad9c24936407b9ae949c7ac4272851.png",
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ]
+    }
+   }
+  },
+  "ts_n54ql7tp0zd4rvy": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Шарлотт Хорнетс - Кливленд Кавальерс",
+   "first_seen": "2027-01-02T19:01:20Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T19:01:20Z",
+     "score": "49:57",
+     "sets": [
+      "24:23",
+      "25:34"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54ql7tp0zd4rvy",
+    "match_date": "2027-01-02T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "3430",
+      "slug": "charlotte-hornets",
+      "name": "Шарлотт Хорнетс",
+      "short_name": "Шарлотт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ac2/2e8/91dcfa3a20dacce96a118f3f9caed12385.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3432",
+      "slug": "cleveland-cavaliers",
+      "name": "Кливленд Кавальерс",
+      "short_name": "Кливленд",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/69a/b81/bc331964264ef33330bba5f699eda557d4.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "49:57",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "24:23"
+     },
+     {
+      "type": "2",
+      "value": "25:34"
+     },
+     {
+      "type": "FT",
+      "value": "49:57"
+     }
+    ],
+    "slug": "02-01-2027-charlotte-hornets-cleveland-cavaliers",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "12:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 3
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 1,
+       "teamB": 1
+      }
+     ]
+    }
+   }
+  },
+  "ts_8yomovtgdwzeq0j": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Оле Мисс Ребелс - Джорджия Бульдогс",
+   "first_seen": "2027-01-02T19:01:20Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T19:01:20Z",
+     "score": "48:36",
+     "sets": [
+      "48:36"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_8yomovtgdwzeq0j",
+    "match_date": "2027-01-02T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "86824",
+      "slug": "mississippi-rebels-1460",
+      "name": "Оле Мисс Ребелс",
+      "short_name": "Оле Мисс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/785/20c/7dec87122ce142474d30c28075183b9ba5.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "49869",
+      "slug": "georgia-bulldogs-4288",
+      "name": "Джорджия Бульдогс",
+      "short_name": "Джорджия Бульдогс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/851/192/8645b417d9eb0f524cc0f3c182da238772.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "48:36",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "48:36"
+     },
+     {
+      "type": "FT",
+      "value": "48:36"
+     }
+    ],
+    "slug": "02-01-2027-ole-miss-rebels-georgia-bulldogs",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 11
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_jw2r02t6ozw7qz8": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Джорджия Стэйт Пантерс - Луизиана Рэйджин Кейджанс",
+   "first_seen": "2027-01-02T19:01:20Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T19:01:20Z",
+     "score": "31:27",
+     "sets": [
+      "31:27"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_jw2r02t6ozw7qz8",
+    "match_date": "2027-01-02T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "86648",
+      "slug": "georgia-state-51721",
+      "name": "Джорджия Стэйт Пантерс",
+      "short_name": "Джорджия Стэйт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/155/23a/62f0302bdae1ef4a269e9a5102138f590f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "86626",
+      "slug": "louisiana-lafayette-r-c-",
+      "name": "Луизиана Рэйджин Кейджанс",
+      "short_name": "Луизиана",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/339/3b5/37ffad90efede3aca7f641c195536ad375.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "31:27",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "31:27"
+     },
+     {
+      "type": "FT",
+      "value": "31:27"
+     }
+    ],
+    "slug": "02-01-2027-georgia-state-panthers-louisiana-ragin-cajuns",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "0",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 11
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_4jwq25tz2v52q0v": {
+   "sport": "basketball",
+   "league": "БСЛ",
+   "teams": "Капфенберг Буллз - Оберварт Гуннерс",
+   "first_seen": "2027-01-02T19:01:20Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T19:01:20Z",
+     "score": "40:43",
+     "sets": [
+      "10:28",
+      "30:15"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4jwq25tz2v52q0v",
+    "match_date": "2027-01-02T18:00:00.000000Z",
+    "teams": [
+     {
+      "id": "5688",
+      "slug": "ece-bulls-kapfenberg",
+      "name": "Капфенберг Буллз",
+      "short_name": "Капфенберг Буллз",
+      "country": {
+       "slug": "austria",
+       "name": "Австрия",
+       "name_gen_ru": "Австрии",
+       "iso": "AUT",
+       "logo": "https://static.scores24.live/upload/country/origin/dec/1a0/21e64ae54e4ea29827ca052d097d75b036.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/1f4/77a/559d88c9238f647027711bdb0af29a1f8e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "5685",
+      "slug": "oberwart-gunners",
+      "name": "Оберварт Гуннерс",
+      "short_name": "Оберварт Гуннерс",
+      "country": {
+       "slug": "austria",
+       "name": "Австрия",
+       "name_gen_ru": "Австрии",
+       "iso": "AUT",
+       "logo": "https://static.scores24.live/upload/country/origin/dec/1a0/21e64ae54e4ea29827ca052d097d75b036.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/676/941/667e05d1bb83c762cf8c1f8b9acdfaca1d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "40:43",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "10:28"
+     },
+     {
+      "type": "2",
+      "value": "30:15"
+     },
+     {
+      "type": "FT",
+      "value": "40:43"
+     }
+    ],
+    "slug": "02-01-2027-kapfenberg-bulls-oberwart-gunners",
+    "sport_slug": "basketball",
+    "league_slug": "austria-abl",
+    "unique_tournament_name": "БСЛ",
+    "unique_tournament": {
+     "name": "БСЛ",
+     "short_name": "БСЛ",
+     "slug": "austria-abl",
+     "logo": "https://static.scores24.live/static/bk/froala/b95/1bf/151f2adeed6e52e74fbae21c67a765dede.webp",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "austria",
+      "name": "Австрия",
+      "iso": "AUT"
+     }
+    },
+    "country": {
+     "slug": "austria",
+     "name": "Австрия",
+     "iso": "AUT"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 17
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 7
+      }
+     ]
+    }
+   }
+  },
+  "ts_4wyrn9bw13e0m86": {
+   "sport": "ice-hockey",
+   "league": "Национальная лига",
+   "teams": "Клотен - Фрибург Готтерон",
+   "first_seen": "2027-01-02T19:01:20Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T19:01:20Z",
+     "score": "1:0",
+     "sets": [
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_4wyrn9bw13e0m86",
+    "match_date": "2027-01-02T18:45:00.000000Z",
+    "teams": [
+     {
+      "id": "3898",
+      "slug": "ehc-kloten",
+      "name": "Клотен",
+      "short_name": "Клотен",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/5c7/4df/77d8eca2e30437dc3d79de5f710fa2c3c6.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3894",
+      "slug": "fribourg-gotteron",
+      "name": "Фрибург Готтерон",
+      "short_name": "Фрибург",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/05f/223/5320bc41df4c34321a2fd4ffed00af8aa1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "02-01-2027-kloten-fribourg-gotteron",
+    "sport_slug": "ice-hockey",
+    "league_slug": "switzerland-national-league-a",
+    "unique_tournament_name": "Национальная лига",
+    "unique_tournament": {
+     "name": "Национальная лига",
+     "short_name": "Национальная лига",
+     "slug": "switzerland-national-league-a",
+     "logo": "https://static.scores24.live/upload/tournament/origin/990/3a6/dfe29c231760d589d056c0336d876ce0c6.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "switzerland",
+      "name": "Швейцария",
+      "name_gen_ru": "Швейцарии",
+      "iso": "CHE",
+      "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+     }
+    },
+    "country": {
+     "slug": "switzerland",
+     "name": "Швейцария",
+     "name_gen_ru": "Швейцарии",
+     "iso": "CHE",
+     "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "554",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 5,
+       "teamB": 2
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 5,
+       "teamB": 2
+      }
+     ]
+    }
+   }
+  },
+  "ts_318q6wb1de0kmo9": {
+   "sport": "ice-hockey",
+   "league": "Национальная лига",
+   "teams": "Рапперсвиль Йона - Лугано",
+   "first_seen": "2027-01-02T19:01:20Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T19:01:20Z",
+     "score": "1:0",
+     "sets": [
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6wb1de0kmo9",
+    "match_date": "2027-01-02T18:45:00.000000Z",
+    "teams": [
+     {
+      "id": "3897",
+      "slug": "rapperswil-jona-lakers",
+      "name": "Рапперсвиль Йона",
+      "short_name": "Рапперсвиль ",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/75e/6e0/d800670ad36ae1d1d19fa31a9d4a1c5502.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3891",
+      "slug": "hc-lugano",
+      "name": "Лугано",
+      "short_name": "\tЛугано",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9b1/991/85cd74f718643a4737f2baed35a8dba6e6.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "02-01-2027-rapperswil-jona-lakers-lugano",
+    "sport_slug": "ice-hockey",
+    "league_slug": "switzerland-national-league-a",
+    "unique_tournament_name": "Национальная лига",
+    "unique_tournament": {
+     "name": "Национальная лига",
+     "short_name": "Национальная лига",
+     "slug": "switzerland-national-league-a",
+     "logo": "https://static.scores24.live/upload/tournament/origin/990/3a6/dfe29c231760d589d056c0336d876ce0c6.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "switzerland",
+      "name": "Швейцария",
+      "name_gen_ru": "Швейцарии",
+      "iso": "CHE",
+      "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+     }
+    },
+    "country": {
+     "slug": "switzerland",
+     "name": "Швейцария",
+     "name_gen_ru": "Швейцарии",
+     "iso": "CHE",
+     "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "564",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 4,
+       "teamB": 2
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 4,
+       "teamB": 2
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -409534,7 +410696,8 @@
   "ts_ednm9whw4e7jryo|ff67f6fb7710b31f80a381d99da486ff": 1798906855,
   "ts_l5ergytl99e4r8k|85911a58f64870c6ecb88ebf1a096c83": 1798912282,
   "ts_dj2ry7tezzodr1z|6fd393dc4efdc7db36c1dbe6a99cd274": 1798912284,
-  "ts_l5ergytl99e4r8k|def0495a92f1da1522558f43d6437ec1": 1798912286
+  "ts_l5ergytl99e4r8k|def0495a92f1da1522558f43d6437ec1": 1798912286,
+  "ts_8yomovtgdwzeq0j|cf361e36dfcb068b038879a224372bc1": 1798916482
  },
  "prev_odd": {
   "ts_23xmv1tpn749mg8|7b7fbc4060d11a2ddb1c0415e5b6eaf4": 1.64,
@@ -409708,18 +410871,19 @@
   "ts_l5ergytl99e4r8k|85911a58f64870c6ecb88ebf1a096c83": 1.78,
   "ts_l5ergytl99e4r8k|a7dad98f4ddaedfe0fecc48efd7ed92c": 1.82,
   "ts_dj2ry7tezzodr1z|d5549447f92fa819fee8c1d6971fd6ba": 1.76,
-  "ts_dj2ry7tezzodr1z|6fd393dc4efdc7db36c1dbe6a99cd274": 1.8
+  "ts_dj2ry7tezzodr1z|6fd393dc4efdc7db36c1dbe6a99cd274": 1.8,
+  "ts_8yomovtgdwzeq0j|cf361e36dfcb068b038879a224372bc1": 1.87
  },
  "stats": {
   "alive": 30,
-  "dead": 4467,
-  "other": 142,
+  "dead": 4474,
+  "other": 143,
   "fulfilled": 81,
-  "late": 871,
+  "late": 873,
   "ghost": 237,
   "verify_ok": 0,
-  "verify_fail": 155,
-  "cycles": 608,
+  "verify_fail": 156,
+  "cycles": 609,
   "broken": 16,
   "tennis_dead": 0
  },
@@ -410154,6 +411318,10 @@
   },
   "ts_dj2ry7tezzodr1z": {
    "ts": 1798912280,
+   "facts": null
+  },
+  "ts_8yomovtgdwzeq0j": {
+   "ts": 1798916480,
    "facts": null
   }
  }
