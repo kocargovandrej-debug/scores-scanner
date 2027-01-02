@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798905202
+  "last": 1798906853
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -406383,6 +406383,16 @@
       "2:2"
      ],
      "live": true
+    },
+    {
+     "ts": "2027-01-02T16:20:53Z",
+     "score": "25:39",
+     "sets": [
+      "13:21",
+      "12:18",
+      "0:0"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -406423,7 +406433,7 @@
       "gender": "F"
      }
     ],
-    "result_score": "15:23",
+    "result_score": "25:39",
     "result_scores": [
      {
       "type": "1",
@@ -406431,11 +406441,15 @@
      },
      {
       "type": "2",
-      "value": "2:2"
+      "value": "12:18"
+     },
+     {
+      "type": "3",
+      "value": "0:0"
      },
      {
       "type": "FT",
-      "value": "15:23"
+      "value": "25:39"
      }
     ],
     "slug": "02-01-2027-triglav-women-athlete-celje-women-s",
@@ -406463,12 +406477,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/962/547/4448c669607cbe66b2224800061126503f.png"
     },
     "status": {
-     "code": 14,
-     "name": "2-ая четверть"
+     "code": 15,
+     "name": "3-я четверть"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "07:10",
+    "minute": "09:19",
     "has_trends": true,
     "has_prediction": false,
     "expected_prediction": false,
@@ -406478,10 +406492,338 @@
      "total": [
       {
        "type": "fouls",
-       "teamA": 0,
-       "teamB": 0
+       "teamA": 5,
+       "teamB": 3
       }
      ],
+     "set1": []
+    }
+   }
+  },
+  "ba_13681743": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Роман Помин - Максим Тиутиунник",
+   "first_seen": "2027-01-02T16:20:53Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T16:20:53Z",
+     "score": "1:0",
+     "sets": [
+      "11:7",
+      "11:12"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13681743",
+    "match_date": "2027-01-02T16:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_328315",
+      "slug": "roman-pomin-3",
+      "name": "Роман Помин",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_887745",
+      "slug": "maksym-tiutiunnyk",
+      "name": "Максим Тиутиунник",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "11:12"
+     }
+    ],
+    "slug": "02-01-2027-roman-pomin-maksym-tiutiunnyk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13681792": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Орест Хура - Володимир Плишило",
+   "first_seen": "2027-01-02T16:20:53Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T16:20:53Z",
+     "score": "2:1",
+     "sets": [
+      "11:5",
+      "11:2",
+      "4:11",
+      "2:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13681792",
+    "match_date": "2027-01-02T16:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_807874",
+      "slug": "orest-hura",
+      "name": "Орест Хура",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_329113",
+      "slug": "volodymyr-plishylo",
+      "name": "Володимир Плишило",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:5"
+     },
+     {
+      "type": "2",
+      "value": "11:2"
+     },
+     {
+      "type": "3",
+      "value": "4:11"
+     },
+     {
+      "type": "4",
+      "value": "2:4"
+     }
+    ],
+    "slug": "02-01-2027-orest-hura-volodymyr-plishylo-1",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13681699": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Анатолии Кузменко - Михаило Левицкии",
+   "first_seen": "2027-01-02T16:20:53Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T16:20:53Z",
+     "score": "2:2",
+     "sets": [
+      "8:11",
+      "12:10",
+      "11:1",
+      "8:11",
+      "5:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13681699",
+    "match_date": "2027-01-02T16:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_889088",
+      "slug": "anatolii-kuzmenko",
+      "name": "Анатолии Кузменко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_872846",
+      "slug": "myhailo-levytskii",
+      "name": "Михаило Левицкии",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "12:10"
+     },
+     {
+      "type": "3",
+      "value": "11:1"
+     },
+     {
+      "type": "4",
+      "value": "8:11"
+     },
+     {
+      "type": "5",
+      "value": "5:3"
+     }
+    ],
+    "slug": "02-01-2027-anatolii-kuzmenko-myhailo-levytskii",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
      "set1": []
     }
    }
@@ -406565,7 +406907,8 @@
   "ts_23xmv1tpnexwmg8|bf3b5be917d906bf6c4d918f2f5f950d": 1798761468,
   "ts_vjxm8xt5zy50q6o|15b60aa52f41430501352ee178229d8a": 1798761470,
   "ts_l7oqd2b9edd9r51|a6336b3a298ed5aadc2c5231915c5d09": 1798768195,
-  "ts_4wyrn1tojzv8q86|26a9a5ac8ba308506c4b77a91bd98530": 1798833374
+  "ts_4wyrn1tojzv8q86|26a9a5ac8ba308506c4b77a91bd98530": 1798833374,
+  "ts_ednm9whw4e7jryo|ff67f6fb7710b31f80a381d99da486ff": 1798906855
  },
  "prev_odd": {
   "ts_23xmv1tpn749mg8|7b7fbc4060d11a2ddb1c0415e5b6eaf4": 1.64,
@@ -406732,18 +407075,20 @@
   "ts_l7oqd2b9edd9r51|a6336b3a298ed5aadc2c5231915c5d09": 1.78,
   "ts_4wyrn1tojzv8q86|26a9a5ac8ba308506c4b77a91bd98530": 1.85,
   "ts_dj2ry7tewvnnr1z|e9516b1b683be7e1d5d65ed0f64f5add": 1.87,
-  "ts_dj2ry7tewvnnr1z|e82e5f679f357e83efd8d56755900fc5": 1.72
+  "ts_dj2ry7tewvnnr1z|e82e5f679f357e83efd8d56755900fc5": 1.72,
+  "ts_ednm9whw4e7jryo|ff67f6fb7710b31f80a381d99da486ff": 1.92,
+  "ts_ednm9whw4e7jryo|72b48dd8498c20a44ce0046b443ef5d5": 1.67
  },
  "stats": {
   "alive": 28,
-  "dead": 4391,
-  "other": 137,
-  "fulfilled": 79,
-  "late": 853,
+  "dead": 4393,
+  "other": 139,
+  "fulfilled": 80,
+  "late": 865,
   "ghost": 235,
   "verify_ok": 0,
-  "verify_fail": 148,
-  "cycles": 603,
+  "verify_fail": 150,
+  "cycles": 604,
   "broken": 16,
   "tennis_dead": 0
  },
@@ -407166,6 +407511,10 @@
   },
   "ts_dj2ry7tewvnnr1z": {
    "ts": 1798833372,
+   "facts": null
+  },
+  "ts_ednm9whw4e7jryo": {
+   "ts": 1798906853,
    "facts": null
   }
  }
