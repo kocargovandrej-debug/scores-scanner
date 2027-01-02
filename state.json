@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798908965
+  "last": 1798910508
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -406837,6 +406837,15 @@
       "0:0"
      ],
      "live": true
+    },
+    {
+     "ts": "2027-01-02T17:21:48Z",
+     "score": "50:25",
+     "sets": [
+      "32:16",
+      "18:9"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -406878,7 +406887,7 @@
       "gender": "M"
      }
     ],
-    "result_score": "32:16",
+    "result_score": "50:25",
     "result_scores": [
      {
       "type": "1",
@@ -406886,11 +406895,11 @@
      },
      {
       "type": "2",
-      "value": "0:0"
+      "value": "18:9"
      },
      {
       "type": "FT",
-      "value": "32:16"
+      "value": "50:25"
      }
     ],
     "slug": "02-01-2027-swans-gmunden-vienna",
@@ -406916,12 +406925,12 @@
      "iso": "AUT"
     },
     "status": {
-     "code": 14,
-     "name": "2-ая четверть"
+     "code": 30,
+     "name": "Перерыв"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "09:29",
+    "minute": "10:00",
     "has_trends": true,
     "has_prediction": false,
     "expected_prediction": false,
@@ -406931,8 +406940,8 @@
      "total": [
       {
        "type": "fouls",
-       "teamA": 3,
-       "teamB": 5
+       "teamA": 5,
+       "teamB": 10
       }
      ],
      "set1": [
@@ -407385,6 +407394,577 @@
      "set1": []
     }
    }
+  },
+  "ts_jw2r0obgp4d6rz8": {
+   "sport": "ice-hockey",
+   "league": "Альпийская хоккейная лига",
+   "teams": "Бронкос - Ред Булл Хоккей Юниорс",
+   "first_seen": "2027-01-02T17:21:48Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T17:21:48Z",
+     "score": "1:0",
+     "sets": [
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_jw2r0obgp4d6rz8",
+    "match_date": "2027-01-02T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "56123",
+      "slug": "wsv-broncos",
+      "name": "Бронкос",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/115/10b/a86ae1088ff13d8304a51d99fb4a3ee027.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "271055",
+      "slug": "red-bull-hockey-juniors-2",
+      "name": "Ред Булл Хоккей Юниорс",
+      "country": {
+       "slug": "austria",
+       "name": "Австрия",
+       "name_gen_ru": "Австрии",
+       "iso": "AUT",
+       "logo": "https://static.scores24.live/upload/country/origin/dec/1a0/21e64ae54e4ea29827ca052d097d75b036.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/328/ead/b28906ec44c88d0ffce25f6dbaad79c3cc.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "02-01-2027-wsv-broncos-red-bull-hockey-juniors",
+    "sport_slug": "ice-hockey",
+    "league_slug": "international-alps-hockey-league",
+    "unique_tournament_name": "Альпийская хоккейная лига",
+    "unique_tournament": {
+     "name": "Альпийская хоккейная лига",
+     "short_name": "Альпийская хоккейная лига",
+     "slug": "international-alps-hockey-league",
+     "logo": "https://static.scores24.live/upload/tournament/origin/66a/f3b/8efee265eb3af8a8cacf8f2b427f1f9bbb.png",
+     "country": {
+      "slug": "europe",
+      "name": "Европа",
+      "name_gen_ru": "Европы",
+      "iso": "EUR",
+      "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+     }
+    },
+    "country": {
+     "slug": "europe",
+     "name": "Европа",
+     "name_gen_ru": "Европы",
+     "iso": "EUR",
+     "logo": "https://static.scores24.live/upload/country/origin/a61/dff/076c0d2d53cfaf42bc2a99f8b7bf6d1529.png"
+    },
+    "status": {
+     "code": 1,
+     "name": "1-ый период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "540",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_2y8m4ptwk5zgml0": {
+   "sport": "basketball",
+   "league": "Чемпионат Словении",
+   "teams": "Илирия - Златорог Ласко",
+   "first_seen": "2027-01-02T17:21:48Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T17:21:48Z",
+     "score": "56:38",
+     "sets": [
+      "29:21",
+      "27:17"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m4ptwk5zgml0",
+    "match_date": "2027-01-02T16:30:00.000000Z",
+    "teams": [
+     {
+      "id": "286117",
+      "slug": "kd-ilirija",
+      "name": "Илирия",
+      "short_name": "Илирия",
+      "country": {
+       "slug": "slovenia",
+       "name": "Словения",
+       "name_gen_ru": "Словении",
+       "iso": "SVN",
+       "logo": "https://static.scores24.live/upload/country/origin/962/547/4448c669607cbe66b2224800061126503f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ed9/51e/358ae0720c503b4acbdbbd95ff50025644.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "34814",
+      "slug": "zlatorog-lasko",
+      "name": "Златорог Ласко",
+      "country": {
+       "slug": "slovenia",
+       "name": "Словения",
+       "name_gen_ru": "Словении",
+       "iso": "SVN",
+       "logo": "https://static.scores24.live/upload/country/origin/962/547/4448c669607cbe66b2224800061126503f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/74a/761/1a8651054b80122b9bc5a766fdc79bcd79.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "56:38",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "29:21"
+     },
+     {
+      "type": "2",
+      "value": "27:17"
+     },
+     {
+      "type": "FT",
+      "value": "56:38"
+     }
+    ],
+    "slug": "02-01-2027-kd-ilirija-zlatorog-lasko",
+    "sport_slug": "basketball",
+    "league_slug": "slovenia-1-a-skl",
+    "unique_tournament_name": "Чемпионат Словении",
+    "unique_tournament": {
+     "name": "Чемпионат Словении",
+     "short_name": "Чемпионат Словении",
+     "slug": "slovenia-1-a-skl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/f46/8be/9cb1a1390cd1bfc7fbe255b6bab840d8e5.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "slovenia",
+      "name": "Словения",
+      "iso": "SVN"
+     }
+    },
+    "country": {
+     "slug": "slovenia",
+     "name": "Словения",
+     "iso": "SVN"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 12
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_ednm9kt79g5gryo": {
+   "sport": "basketball",
+   "league": "Национальная Лига А",
+   "teams": "Стаде Набеулиен - ЮС Ансар",
+   "first_seen": "2027-01-02T17:21:48Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T17:21:48Z",
+     "score": "18:8",
+     "sets": [
+      "16:8",
+      "2:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm9kt79g5gryo",
+    "match_date": "2027-01-02T17:00:00.000000Z",
+    "teams": [
+     {
+      "id": "425599",
+      "slug": "stade-nabeulien",
+      "name": "Стаде Набеулиен",
+      "short_name": "",
+      "country": {
+       "slug": "tunisia",
+       "name": "Тунис",
+       "name_gen_ru": "Туниса",
+       "iso": "TUN",
+       "logo": "https://static.scores24.live/upload/country/origin/237/9fc/d081cb1f0f7cb37c1ca9e025f823e37ca5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/aa0/a59/9d4bf2ae3f38d3189da6008fc6db266854.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "309496",
+      "slug": "us-ansar",
+      "name": "ЮС Ансар",
+      "short_name": "ЮС Ансар",
+      "country": {
+       "slug": "tunisia",
+       "name": "Тунис",
+       "name_gen_ru": "Туниса",
+       "iso": "TUN",
+       "logo": "https://static.scores24.live/upload/country/origin/237/9fc/d081cb1f0f7cb37c1ca9e025f823e37ca5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/7e0/483/f53e127d1c6deba2508ad746756165cdea.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "18:8",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "16:8"
+     },
+     {
+      "type": "2",
+      "value": "2:0"
+     },
+     {
+      "type": "FT",
+      "value": "18:8"
+     }
+    ],
+    "slug": "02-01-2027-stade-nabeulien-us-ansar",
+    "sport_slug": "basketball",
+    "league_slug": "national-a-league-3",
+    "unique_tournament_name": "Национальная Лига А",
+    "unique_tournament": {
+     "name": "Национальная Лига А",
+     "short_name": "Национальная Лига А",
+     "slug": "national-a-league-3",
+     "logo": "https://static.scores24.live/upload/tournament/origin/e77/34b/957a621c5ae2526a965055fb4749ef15a3.png",
+     "isActual": false,
+     "country": {
+      "slug": "tunisia",
+      "name": "Тунис",
+      "name_gen_ru": "Туниса",
+      "iso": "TUN"
+     }
+    },
+    "country": {
+     "slug": "tunisia",
+     "name": "Тунис",
+     "name_gen_ru": "Туниса",
+     "iso": "TUN"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "08:33",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ba_13681663": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Даниил Хабрельян - Евхении Хриценко",
+   "first_seen": "2027-01-02T17:21:48Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T17:21:48Z",
+     "score": "2:0",
+     "sets": [
+      "11:8",
+      "11:5",
+      "4:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13681663",
+    "match_date": "2027-01-02T17:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_729918",
+      "slug": "daniil-habrelyan",
+      "name": "Даниил Хабрельян",
+      "short_name": "Хабрельян",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_911029",
+      "slug": "evhenii-hrytsenko",
+      "name": "Евхении Хриценко",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:8"
+     },
+     {
+      "type": "2",
+      "value": "11:5"
+     },
+     {
+      "type": "3",
+      "value": "4:5"
+     }
+    ],
+    "slug": "02-01-2027-daniil-habrelyan-evhenii-hrytsenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_318q6nt6e068mo9": {
+   "sport": "basketball",
+   "league": "БСЛ",
+   "teams": "Райффайзен Велс - Куфштайн",
+   "first_seen": "2027-01-02T17:21:48Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T17:21:48Z",
+     "score": "40:40",
+     "sets": [
+      "18:22",
+      "22:18"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6nt6e068mo9",
+    "match_date": "2027-01-02T16:30:00.000000Z",
+    "teams": [
+     {
+      "id": "5684",
+      "slug": "flyers-wels-1",
+      "name": "Райффайзен Велс",
+      "short_name": "Райффайзен Велс",
+      "country": {
+       "slug": "austria",
+       "name": "Австрия",
+       "name_gen_ru": "Австрии",
+       "iso": "AUT",
+       "logo": "https://static.scores24.live/upload/country/origin/dec/1a0/21e64ae54e4ea29827ca052d097d75b036.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a1c/61b/9be72bd277518f02e8eccf6436a32547b0.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "834242",
+      "slug": "pirlo-kufstein-towers",
+      "name": "Куфштайн",
+      "country": {
+       "slug": "austria",
+       "name": "Австрия",
+       "name_gen_ru": "Австрии",
+       "iso": "AUT",
+       "logo": "https://static.scores24.live/upload/country/origin/dec/1a0/21e64ae54e4ea29827ca052d097d75b036.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/160/ac9/52eac61658fa32ecb0ccf446c83315882f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "40:40",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "18:22"
+     },
+     {
+      "type": "2",
+      "value": "22:18"
+     },
+     {
+      "type": "FT",
+      "value": "40:40"
+     }
+    ],
+    "slug": "02-01-2027-flyers-wels-pirlo-kufstein-towers",
+    "sport_slug": "basketball",
+    "league_slug": "austria-abl",
+    "unique_tournament_name": "БСЛ",
+    "unique_tournament": {
+     "name": "БСЛ",
+     "short_name": "БСЛ",
+     "slug": "austria-abl",
+     "logo": "https://static.scores24.live/static/bk/froala/b95/1bf/151f2adeed6e52e74fbae21c67a765dede.webp",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "austria",
+      "name": "Австрия",
+      "iso": "AUT"
+     }
+    },
+    "country": {
+     "slug": "austria",
+     "name": "Австрия",
+     "iso": "AUT"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 12
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 7
+      }
+     ]
+    }
+   }
   }
  },
  "sent": {
@@ -407639,14 +408219,14 @@
  },
  "stats": {
   "alive": 28,
-  "dead": 4406,
+  "dead": 4429,
   "other": 139,
   "fulfilled": 80,
-  "late": 865,
+  "late": 869,
   "ghost": 236,
   "verify_ok": 0,
   "verify_fail": 150,
-  "cycles": 605,
+  "cycles": 606,
   "broken": 16,
   "tennis_dead": 0
  },
