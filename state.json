@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798870310
+  "last": 1798873278
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -398683,6 +398683,461 @@
      ]
     }
    }
+  },
+  "ba_13681526": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Михаил Таранко - Карел Фарский",
+   "first_seen": "2027-01-02T07:01:18Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T07:01:18Z",
+     "score": "1:0",
+     "sets": [
+      "11:5",
+      "11:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13681526",
+    "match_date": "2027-01-02T06:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_660054",
+      "slug": "mikhail-taranko-3",
+      "name": "Михаил Таранко",
+      "short_name": "Таранко",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1019624",
+      "slug": "karel-farsky",
+      "name": "Карел Фарский",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:5"
+     },
+     {
+      "type": "2",
+      "value": "11:7"
+     }
+    ],
+    "slug": "02-01-2027-mikhail-taranko-karel-farsky",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_3glrwyt38459qdy": {
+   "sport": "basketball",
+   "league": "Б-Лига",
+   "teams": "Йокогама Б-Корсарс - Алтири Чиба",
+   "first_seen": "2027-01-02T07:01:18Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T07:01:18Z",
+     "score": "36:43",
+     "sets": [
+      "21:25",
+      "15:18"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwyt38459qdy",
+    "match_date": "2027-01-02T06:05:00.000000Z",
+    "teams": [
+     {
+      "id": "124588",
+      "slug": "yokohama-b-corsairs",
+      "name": "Йокогама Б-Корсарс",
+      "short_name": "Йокогама",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b87/b9c/4cdfc092771cb425ddace7231f5d4a4316.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "845966",
+      "slug": "altiri-chiba",
+      "name": "Алтири Чиба",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/25a/3e6/b24792c1ee39be8868d372b5f3ab6bb0c2.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "36:43",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "21:25"
+     },
+     {
+      "type": "2",
+      "value": "15:18"
+     },
+     {
+      "type": "FT",
+      "value": "36:43"
+     }
+    ],
+    "slug": "02-01-2027-yokohama-b-corsairs-altiri-chiba",
+    "sport_slug": "basketball",
+    "league_slug": "japan-b-league-",
+    "unique_tournament_name": "Б-Лига",
+    "unique_tournament": {
+     "name": "Б-Лига",
+     "short_name": "Б-Лига",
+     "slug": "japan-b-league-",
+     "logo": "https://static.scores24.live/upload/tournament/origin/624/1f3/a205516f86feeaee7f83300c5843c9d07d.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "japan",
+      "name": "Япония",
+      "iso": "JPN"
+     }
+    },
+    "country": {
+     "slug": "japan",
+     "name": "Япония",
+     "iso": "JPN"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 10
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_zp5rzkt6k39lr82": {
+   "sport": "basketball",
+   "league": "Б-Лига",
+   "teams": "Шимане Сусаноо Мэджик - Ибараки Роботс",
+   "first_seen": "2027-01-02T07:01:18Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T07:01:18Z",
+     "score": "37:30",
+     "sets": [
+      "21:14",
+      "16:16"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_zp5rzkt6k39lr82",
+    "match_date": "2027-01-02T06:05:00.000000Z",
+    "teams": [
+     {
+      "id": "124600",
+      "slug": "shimane-susanoo-magic",
+      "name": "Шимане Сусаноо Мэджик",
+      "short_name": "Shimane",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9dd/e53/d1307d90abedce9f3fe9dc797107c34298.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "123574",
+      "slug": "ibaraki-robots",
+      "name": "Ибараки Роботс",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/eec/b95/7a1b46399492d70f5b5f56404b2a1a96eb.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "37:30",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "21:14"
+     },
+     {
+      "type": "2",
+      "value": "16:16"
+     },
+     {
+      "type": "FT",
+      "value": "37:30"
+     }
+    ],
+    "slug": "02-01-2027-shimane-susanoo-magic-ibaraki-robots",
+    "sport_slug": "basketball",
+    "league_slug": "japan-b-league-",
+    "unique_tournament_name": "Б-Лига",
+    "unique_tournament": {
+     "name": "Б-Лига",
+     "short_name": "Б-Лига",
+     "slug": "japan-b-league-",
+     "logo": "https://static.scores24.live/upload/tournament/origin/624/1f3/a205516f86feeaee7f83300c5843c9d07d.png",
+     "level": 1,
+     "isActual": false,
+     "country": {
+      "slug": "japan",
+      "name": "Япония",
+      "iso": "JPN"
+     }
+    },
+    "country": {
+     "slug": "japan",
+     "name": "Япония",
+     "iso": "JPN"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 6,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "ba_13681385": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Здробылко Богдан - Stepan Hryhorenko",
+   "first_seen": "2027-01-02T07:01:18Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T07:01:18Z",
+     "score": "1:2",
+     "sets": [
+      "9:11",
+      "10:12",
+      "11:6",
+      "7:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13681385",
+    "match_date": "2027-01-02T06:30:00.000000Z",
+    "teams": [
+     {
+      "id": "727491",
+      "slug": "zdrobylko-bohdan",
+      "name": "Здробылко Богдан",
+      "short_name": "Здробылко",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_1259206",
+      "slug": "stepan-hryhorenko",
+      "name": "Stepan Hryhorenko",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "10:12"
+     },
+     {
+      "type": "3",
+      "value": "11:6"
+     },
+     {
+      "type": "4",
+      "value": "7:11"
+     }
+    ],
+    "slug": "02-01-2027-bohdan-zaika-stepan-hryhorenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -398934,14 +399389,14 @@
  },
  "stats": {
   "alive": 28,
-  "dead": 4256,
+  "dead": 4264,
   "other": 137,
   "fulfilled": 74,
-  "late": 800,
+  "late": 803,
   "ghost": 228,
   "verify_ok": 0,
   "verify_fail": 148,
-  "cycles": 588,
+  "cycles": 589,
   "broken": 16,
   "tennis_dead": 0
  },
