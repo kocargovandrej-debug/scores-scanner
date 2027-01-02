@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798858045
+  "last": 1798860377
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -395950,6 +395950,16 @@
       "0:0"
      ],
      "live": true
+    },
+    {
+     "ts": "2027-01-02T03:26:17Z",
+     "score": "1:1",
+     "sets": [
+      "3:6",
+      "6:1",
+      "1:1"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -395991,7 +396001,7 @@
       "gender": "M"
      }
     ],
-    "result_score": "0:1",
+    "result_score": "1:1",
     "result_scores": [
      {
       "type": "1",
@@ -395999,7 +396009,11 @@
      },
      {
       "type": "2",
-      "value": "0:0"
+      "value": "6:1"
+     },
+     {
+      "type": "3",
+      "value": "1:1"
      }
     ],
     "slug": "02-01-2027-hewitt-cruz-bu-yunchaokete",
@@ -396026,8 +396040,8 @@
      "iso": "T_ATPS"
     },
     "status": {
-     "code": 9,
-     "name": "2ой_сет"
+     "code": 10,
+     "name": "3ый_сет"
     },
     "is_live": true,
     "is_finished": false,
@@ -396035,120 +396049,14 @@
     "has_trends": true,
     "has_prediction": false,
     "expected_prediction": false,
-    "serving": "home",
+    "serving": "away",
     "lang_slug": "ru",
     "batting_team": null,
     "game_state": {
-     "home_score": "0",
-     "away_score": "0"
+     "home_score": "15",
+     "away_score": "30"
     },
     "type": "singles",
-    "statistic": {
-     "total": [],
-     "set1": []
-    }
-   }
-  },
-  "ba_13678063": {
-   "sport": "table-tennis",
-   "league": "Сетка Кап",
-   "teams": "Андрии Перетиатко - Ярослав Степанчук",
-   "first_seen": "2027-01-02T02:47:25Z",
-   "snapshots": [
-    {
-     "ts": "2027-01-02T02:47:25Z",
-     "score": "2:0",
-     "sets": [
-      "11:6",
-      "11:3",
-      "1:1"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ba_13678063",
-    "match_date": "2027-01-02T02:35:00.000000Z",
-    "teams": [
-     {
-      "id": "ba_329042",
-      "slug": "andrii-peretiatko-4",
-      "name": "Андрии Перетиатко",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "ba_355060",
-      "slug": "yaroslav-stepanchuk-4",
-      "name": "Ярослав Степанчук",
-      "country": {
-       "slug": "ukraine",
-       "name": "Украина",
-       "name_gen_ru": "Украины",
-       "iso": "UKR",
-       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-      },
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "2:0",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "11:6"
-     },
-     {
-      "type": "2",
-      "value": "11:3"
-     },
-     {
-      "type": "3",
-      "value": "1:1"
-     }
-    ],
-    "slug": "02-01-2027-andrii-peretiatko-yaroslav-stepanchuk",
-    "sport_slug": "table-tennis",
-    "league_slug": "setka-cup-0",
-    "unique_tournament_name": "Сетка Кап",
-    "unique_tournament": {
-     "name": "Сетка Кап",
-     "short_name": "",
-     "slug": "setka-cup-0",
-     "sport_slug": "table-tennis",
-     "country": {
-      "slug": "ukraine",
-      "name": "Украина",
-      "iso": "UKR"
-     }
-    },
-    "country": {
-     "slug": "ukraine",
-     "name": "Украина",
-     "iso": "UKR",
-     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
-    },
-    "status": {
-     "code": 10,
-     "name": "3-ий сет"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": null,
-    "has_trends": true,
-    "has_prediction": false,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
     "statistic": {
      "total": [],
      "set1": []
@@ -396167,6 +396075,17 @@
      "sets": [
       "20:26",
       "27:38"
+     ],
+     "live": true
+    },
+    {
+     "ts": "2027-01-02T03:26:17Z",
+     "score": "78:92",
+     "sets": [
+      "20:26",
+      "27:38",
+      "31:26",
+      "0:2"
      ],
      "live": true
     }
@@ -396210,7 +396129,7 @@
       "gender": "M"
      }
     ],
-    "result_score": "47:64",
+    "result_score": "78:92",
     "result_scores": [
      {
       "type": "1",
@@ -396221,8 +396140,16 @@
       "value": "27:38"
      },
      {
+      "type": "3",
+      "value": "31:26"
+     },
+     {
+      "type": "4",
+      "value": "0:2"
+     },
+     {
       "type": "FT",
-      "value": "47:64"
+      "value": "78:92"
      }
     ],
     "slug": "02-01-2027-houston-rockets-dallas-mavericks",
@@ -396252,12 +396179,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
     },
     "status": {
-     "code": 30,
-     "name": "Перерыв"
+     "code": 16,
+     "name": "4-я четверть"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "12:00",
+    "minute": "11:03",
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": false,
@@ -396267,8 +396194,8 @@
      "total": [
       {
        "type": "fouls",
-       "teamA": 10,
-       "teamB": 9
+       "teamA": 16,
+       "teamB": 18
       }
      ],
      "set1": [
@@ -396748,6 +396675,668 @@
      ]
     }
    }
+  },
+  "ba_13678073": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Денис Малцев - Максим Хоменко",
+   "first_seen": "2027-01-02T03:26:17Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T03:26:17Z",
+     "score": "0:1",
+     "sets": [
+      "8:11",
+      "7:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13678073",
+    "match_date": "2027-01-02T03:15:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_661146",
+      "slug": "denys-maltsev",
+      "name": "Денис Малцев",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1048920",
+      "slug": "maksym-khomenko",
+      "name": "Максим Хоменко",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "7:11"
+     }
+    ],
+    "slug": "02-01-2027-denys-maltsev-maksym-khomenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "77331708": {
+   "sport": "tennis",
+   "league": "Юнайтед Кап",
+   "teams": "Элизабетта Коччаретто  - Клара Таусон",
+   "first_seen": "2027-01-02T03:26:17Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T03:26:17Z",
+     "score": "0:1",
+     "sets": [
+      "4:6",
+      "3:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "77331708",
+    "match_date": "2027-01-02T02:00:00.000000Z",
+    "teams": [
+     {
+      "id": "373354",
+      "slug": "cocciaretto-elisabetta",
+      "name": "Элизабетта Коччаретто ",
+      "short_name": "Коччаретто",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6af/6c1/d9f1024b7573c34def657e4ef730fc4b14.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "329535",
+      "slug": "clara-tauson",
+      "name": "Клара Таусон",
+      "short_name": "Таусон",
+      "country": {
+       "slug": "denmark",
+       "name": "Дания",
+       "name_gen_ru": "Дании",
+       "iso": "DNK",
+       "logo": "https://static.scores24.live/upload/country/origin/c57/d8b/61a46ea6c800bce5024db66758a5dea46b.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/04b/95e/743d28c11cc9d8a6c97b8e6a396ed1e064.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "4:6"
+     },
+     {
+      "type": "2",
+      "value": "3:0"
+     }
+    ],
+    "slug": "02-01-2027-cocciaretto-elisabetta-tauson-clara",
+    "sport_slug": "tennis",
+    "league_slug": "united-cup",
+    "unique_tournament_name": "Юнайтед Кап",
+    "unique_tournament": {
+     "name": "Юнайтед Кап",
+     "short_name": "United Cup",
+     "slug": "united-cup",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "mixed",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13678075": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Никита Фиялко - Иевхении Соколцов",
+   "first_seen": "2027-01-02T03:26:17Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T03:26:17Z",
+     "score": "2:2",
+     "sets": [
+      "11:6",
+      "10:12",
+      "8:11",
+      "12:10",
+      "8:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13678075",
+    "match_date": "2027-01-02T03:05:00.000000Z",
+    "teams": [
+     {
+      "id": "726673",
+      "slug": "mykyta-fiialko",
+      "name": "Никита Фиялко",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_331339",
+      "slug": "yevhenii-sokoltsov-4",
+      "name": "Иевхении Соколцов",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:6"
+     },
+     {
+      "type": "2",
+      "value": "10:12"
+     },
+     {
+      "type": "3",
+      "value": "8:11"
+     },
+     {
+      "type": "4",
+      "value": "12:10"
+     },
+     {
+      "type": "5",
+      "value": "8:11"
+     }
+    ],
+    "slug": "02-01-2027-mykyta-fomin-yevhenii-sokoltsov",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78351878": {
+   "sport": "tennis",
+   "league": "Брисбен женщины",
+   "teams": "Ребекка Шрамкова - Лючия Бронцетти",
+   "first_seen": "2027-01-02T03:26:17Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T03:26:17Z",
+     "score": "1:0",
+     "sets": [
+      "6:4",
+      "2:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78351878",
+    "match_date": "2027-01-02T02:15:00.000000Z",
+    "teams": [
+     {
+      "id": "71034",
+      "slug": "sramkova-rebecca",
+      "name": "Ребекка Шрамкова",
+      "short_name": "Шрамкова ",
+      "country": {
+       "slug": "slovakia",
+       "name": "Словакия",
+       "name_gen_ru": "Словакии",
+       "iso": "SVK",
+       "logo": "https://static.scores24.live/upload/country/origin/03d/de3/c6ed16eb6750038efd11ad7e473e1518b7.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/dbf/a73/4f422819d712f5ef36159c5f5a6ed48a0c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "110055",
+      "slug": "bronzetti-lucia",
+      "name": "Лючия Бронцетти",
+      "short_name": "Бронцетти",
+      "country": {
+       "slug": "italy",
+       "name": "Италия",
+       "name_gen_ru": "Италии",
+       "iso": "ITA",
+       "logo": "https://static.scores24.live/upload/country/origin/f69/c5a/9c5767aaf0d16b563c25ee8a72bb930a10.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/22e/14d/5b1c184bd4b4defa69e7ea29a67ad0b7b8.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:4"
+     },
+     {
+      "type": "2",
+      "value": "2:3"
+     }
+    ],
+    "slug": "02-01-2027-sramkova-rebecca-bronzetti-lucia",
+    "sport_slug": "tennis",
+    "league_slug": "wta-wta-brisbane-australia-women-singles",
+    "unique_tournament_name": "Брисбен женщины",
+    "unique_tournament": {
+     "name": "Брисбен женщины",
+     "short_name": "Брисбен (ВТА)",
+     "slug": "wta-wta-brisbane-australia-women-singles",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "wta_singles",
+      "name": "WTA",
+      "iso": "T_WTAS"
+     }
+    },
+    "country": {
+     "slug": "wta_singles",
+     "name": "WTA",
+     "iso": "T_WTAS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78369948": {
+   "sport": "tennis",
+   "league": "Окленд женщины",
+   "teams": "Айши Дас - Далила Якупович",
+   "first_seen": "2027-01-02T03:26:17Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T03:26:17Z",
+     "score": "0:0",
+     "sets": [
+      "5:4",
+      "1:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78369948",
+    "match_date": "2027-01-02T02:20:00.000000Z",
+    "teams": [
+     {
+      "id": "975183",
+      "slug": "das-aishi",
+      "name": "Айши Дас",
+      "short_name": "Дас",
+      "country": {
+       "slug": "new-zealand",
+       "name": "Новая Зеландия",
+       "name_gen_ru": "Новой Зеландии",
+       "iso": "NZL",
+       "logo": "https://static.scores24.live/upload/country/origin/57f/512/f144f71ce0559b24beda9ebf5758d1c257.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "52533",
+      "slug": "jakupovic-dalila",
+      "name": "Далила Якупович",
+      "short_name": "Якупович",
+      "country": {
+       "slug": "slovenia",
+       "name": "Словения",
+       "name_gen_ru": "Словении",
+       "iso": "SVN",
+       "logo": "https://static.scores24.live/upload/country/origin/962/547/4448c669607cbe66b2224800061126503f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a71/95f/ea5c30658b759d2c85b8b35f85463bc888.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "0:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "5:4"
+     },
+     {
+      "type": "2",
+      "value": "1:2"
+     }
+    ],
+    "slug": "02-01-2027-das-aishi-jakupovic-dalila",
+    "sport_slug": "tennis",
+    "league_slug": "wta-wta-auckland-new-zealand-women-singles",
+    "unique_tournament_name": "Окленд женщины",
+    "unique_tournament": {
+     "name": "Окленд женщины",
+     "short_name": "Новая Зеландия, Окленд",
+     "slug": "wta-wta-auckland-new-zealand-women-singles",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "wta_singles",
+      "name": "WTA",
+      "iso": "T_WTAS"
+     }
+    },
+    "country": {
+     "slug": "wta_singles",
+     "name": "WTA",
+     "iso": "T_WTAS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "15",
+     "away_score": "15"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78347712": {
+   "sport": "tennis",
+   "league": "Брисбен женщины",
+   "teams": "Ирина Камелия Бегу - Кайла Дэй",
+   "first_seen": "2027-01-02T03:26:17Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T03:26:17Z",
+     "score": "0:1",
+     "sets": [
+      "5:7",
+      "1:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78347712",
+    "match_date": "2027-01-02T01:40:00.000000Z",
+    "teams": [
+     {
+      "id": "35838",
+      "slug": "begu-irina-camelia",
+      "name": "Ирина Камелия Бегу",
+      "short_name": "Бегу",
+      "country": {
+       "slug": "romania",
+       "name": "Румыния",
+       "name_gen_ru": "Румынии",
+       "iso": "ROU",
+       "logo": "https://static.scores24.live/upload/country/origin/98d/199/8c52166f7c48812779a0bece12ba230289.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b70/e16/63ec24b19215d2bc1560299fe7b5c10eb7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "137962",
+      "slug": "day-kayla",
+      "name": "Кайла Дэй",
+      "short_name": "Дэй",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ef7/7c9/00b94c0181b6e5d82b95b0fc044006a289.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "5:7"
+     },
+     {
+      "type": "2",
+      "value": "1:2"
+     }
+    ],
+    "slug": "02-01-2027-begu-irina-camelia-day-kayla",
+    "sport_slug": "tennis",
+    "league_slug": "wta-wta-brisbane-australia-women-singles",
+    "unique_tournament_name": "Брисбен женщины",
+    "unique_tournament": {
+     "name": "Брисбен женщины",
+     "short_name": "Брисбен (ВТА)",
+     "slug": "wta-wta-brisbane-australia-women-singles",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "wta_singles",
+      "name": "WTA",
+      "iso": "T_WTAS"
+     }
+    },
+    "country": {
+     "slug": "wta_singles",
+     "name": "WTA",
+     "iso": "T_WTAS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "40",
+     "away_score": "15"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -396999,14 +397588,14 @@
  },
  "stats": {
   "alive": 28,
-  "dead": 4219,
+  "dead": 4220,
   "other": 137,
   "fulfilled": 74,
-  "late": 787,
+  "late": 789,
   "ghost": 228,
   "verify_ok": 0,
   "verify_fail": 148,
-  "cycles": 583,
+  "cycles": 584,
   "broken": 16,
   "tennis_dead": 0
  },
