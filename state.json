@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798901709
+  "last": 1798903325
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -406052,6 +406052,108 @@
      ]
     }
    }
+  },
+  "ba_13681679": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Максим Тиутиунник - Даниил Хабрельян",
+   "first_seen": "2027-01-02T15:22:05Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T15:22:05Z",
+     "score": "0:1",
+     "sets": [
+      "7:11",
+      "3:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13681679",
+    "match_date": "2027-01-02T15:10:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_887745",
+      "slug": "maksym-tiutiunnyk",
+      "name": "Максим Тиутиунник",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_729918",
+      "slug": "daniil-habrelyan",
+      "name": "Даниил Хабрельян",
+      "short_name": "Хабрельян",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:11"
+     },
+     {
+      "type": "2",
+      "value": "3:5"
+     }
+    ],
+    "slug": "02-01-2027-maksym-tiutiunnyk-daniil-habrelyan",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -406305,12 +406407,12 @@
   "alive": 28,
   "dead": 4383,
   "other": 137,
-  "fulfilled": 75,
+  "fulfilled": 79,
   "late": 844,
-  "ghost": 233,
+  "ghost": 235,
   "verify_ok": 0,
   "verify_fail": 148,
-  "cycles": 601,
+  "cycles": 602,
   "broken": 16,
   "tennis_dead": 0
  },
