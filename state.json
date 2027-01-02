@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798895165
+  "last": 1798897608
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -405237,6 +405237,354 @@
      "set1": []
     }
    }
+  },
+  "ts_6ypq3kt72pd2md7": {
+   "sport": "basketball",
+   "league": "Первая лига",
+   "teams": "Анкарагюджю - Харемспор",
+   "first_seen": "2027-01-02T13:46:48Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T13:46:48Z",
+     "score": "43:39",
+     "sets": [
+      "21:25",
+      "22:14"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_6ypq3kt72pd2md7",
+    "match_date": "2027-01-02T13:00:00.000000Z",
+    "teams": [
+     {
+      "id": "438464",
+      "slug": "mamak-belediyesi-yeni-mamak-spor",
+      "name": "Анкарагюджю",
+      "country": {
+       "slug": "turkey",
+       "name": "Турция",
+       "name_gen_ru": "Турции",
+       "iso": "TUR",
+       "logo": "https://static.scores24.live/upload/country/origin/124/31c/ad073acb732f71f8ec8c531dd3fd4e7e4e.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/866/6d3/c703cb81e88403d0b766318384f2bb61d2.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "833648",
+      "slug": "harem-spor",
+      "name": "Харемспор",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/777/645/852b3a0a2c48447433e2394863fd59993b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "43:39",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "21:25"
+     },
+     {
+      "type": "2",
+      "value": "22:14"
+     },
+     {
+      "type": "FT",
+      "value": "43:39"
+     }
+    ],
+    "slug": "02-01-2027-ankaragucu-mamak-belediyesi-harem-spor",
+    "sport_slug": "basketball",
+    "league_slug": "1-lig-4",
+    "unique_tournament_name": "Первая лига",
+    "unique_tournament": {
+     "name": "Первая лига",
+     "short_name": "",
+     "slug": "1-lig-4",
+     "logo": "https://static.scores24.live/static/bk/froala/a00/551/ee2592f5916387c08935e91ccc7261e1fb.png",
+     "country": {
+      "slug": "turkey",
+      "name": "Турция",
+      "name_gen_ru": "Турции",
+      "iso": "TUR",
+      "logo": "https://static.scores24.live/upload/country/origin/124/31c/ad073acb732f71f8ec8c531dd3fd4e7e4e.png"
+     }
+    },
+    "country": {
+     "slug": "turkey",
+     "name": "Турция",
+     "name_gen_ru": "Турции",
+     "iso": "TUR",
+     "logo": "https://static.scores24.live/upload/country/origin/124/31c/ad073acb732f71f8ec8c531dd3fd4e7e4e.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 12,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 3,
+       "teamB": 2
+      }
+     ]
+    }
+   }
+  },
+  "ts_318q6nt693epmo9": {
+   "sport": "basketball",
+   "league": "Первая лига",
+   "teams": "Орманспор - Бююкчекмедже",
+   "first_seen": "2027-01-02T13:46:48Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T13:46:48Z",
+     "score": "40:40",
+     "sets": [
+      "15:20",
+      "25:20"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6nt693epmo9",
+    "match_date": "2027-01-02T13:00:00.000000Z",
+    "teams": [
+     {
+      "id": "329245",
+      "slug": "orman-genclik",
+      "name": "Орманспор",
+      "short_name": "Орманспор",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/6ed/1a0/1b5376c18e98c4eaf41ded0f79e4496456.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "505458",
+      "slug": "iau-buyukcekmece-basketbol",
+      "name": "Бююкчекмедже",
+      "short_name": "Бююкчекмедже",
+      "country": {
+       "slug": "turkey",
+       "name": "Турция",
+       "name_gen_ru": "Турции",
+       "iso": "TUR",
+       "logo": "https://static.scores24.live/upload/country/origin/124/31c/ad073acb732f71f8ec8c531dd3fd4e7e4e.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/d98/a36/a2d9b0ae024a5c655fea4931331028e19d.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "40:40",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "15:20"
+     },
+     {
+      "type": "2",
+      "value": "25:20"
+     },
+     {
+      "type": "FT",
+      "value": "40:40"
+     }
+    ],
+    "slug": "02-01-2027-ormanspor-iau-buyukcekmece",
+    "sport_slug": "basketball",
+    "league_slug": "1-lig-4",
+    "unique_tournament_name": "Первая лига",
+    "unique_tournament": {
+     "name": "Первая лига",
+     "short_name": "",
+     "slug": "1-lig-4",
+     "logo": "https://static.scores24.live/static/bk/froala/a00/551/ee2592f5916387c08935e91ccc7261e1fb.png",
+     "country": {
+      "slug": "turkey",
+      "name": "Турция",
+      "name_gen_ru": "Турции",
+      "iso": "TUR",
+      "logo": "https://static.scores24.live/upload/country/origin/124/31c/ad073acb732f71f8ec8c531dd3fd4e7e4e.png"
+     }
+    },
+    "country": {
+     "slug": "turkey",
+     "name": "Турция",
+     "name_gen_ru": "Турции",
+     "iso": "TUR",
+     "logo": "https://static.scores24.live/upload/country/origin/124/31c/ad073acb732f71f8ec8c531dd3fd4e7e4e.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 1,
+       "teamB": 3
+      }
+     ]
+    }
+   }
+  },
+  "ba_13682172": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап, Женщины",
+   "teams": "Анастасииа Хординска-Шеико - Виктория Шевчук",
+   "first_seen": "2027-01-02T13:46:48Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T13:46:48Z",
+     "score": "0:2",
+     "sets": [
+      "5:11",
+      "9:11",
+      "3:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13682172",
+    "match_date": "2027-01-02T13:35:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_736872",
+      "slug": "anastasiia-hordynska-sheiko",
+      "name": "Анастасииа Хординска-Шеико",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ba_1244250",
+      "slug": "viktoria-shevchuk",
+      "name": "Виктория Шевчук",
+      "short_name": "Шевчук",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "0:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "5:11"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "3:11"
+     }
+    ],
+    "slug": "02-01-2027-anastasiia-hordynska-sheiko-viktoria-shevchuk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-women-3",
+    "unique_tournament_name": "Сетка Кап, Женщины",
+    "unique_tournament": {
+     "name": "Сетка Кап, Женщины",
+     "short_name": "",
+     "slug": "setka-cup-women-3",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -405488,14 +405836,14 @@
  },
  "stats": {
   "alive": 28,
-  "dead": 4336,
+  "dead": 4350,
   "other": 137,
   "fulfilled": 75,
   "late": 839,
-  "ghost": 230,
+  "ghost": 233,
   "verify_ok": 0,
   "verify_fail": 148,
-  "cycles": 599,
+  "cycles": 600,
   "broken": 16,
   "tennis_dead": 0
  },
