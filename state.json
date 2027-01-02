@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798865802
+  "last": 1798867955
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -397324,6 +397324,16 @@
       "20:18"
      ],
      "live": true
+    },
+    {
+     "ts": "2027-01-02T05:32:35Z",
+     "score": "71:63",
+     "sets": [
+      "25:19",
+      "20:18",
+      "26:26"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -397364,7 +397374,7 @@
       "gender": "F"
      }
     ],
-    "result_score": "45:37",
+    "result_score": "71:63",
     "result_scores": [
      {
       "type": "1",
@@ -397375,8 +397385,12 @@
       "value": "20:18"
      },
      {
+      "type": "3",
+      "value": "26:26"
+     },
+     {
       "type": "FT",
-      "value": "45:37"
+      "value": "71:63"
      }
     ],
     "slug": "02-01-2027-tasmania-jewels-w-perth-lynx-w-",
@@ -397401,12 +397415,12 @@
      "iso": "AUS"
     },
     "status": {
-     "code": 30,
-     "name": "Перерыв"
+     "code": 15,
+     "name": "3-я четверть"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "10:00",
+    "minute": "00:18",
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": false,
@@ -397416,8 +397430,8 @@
      "total": [
       {
        "type": "fouls",
-       "teamA": 8,
-       "teamB": 9
+       "teamA": 14,
+       "teamB": 18
       }
      ],
      "set1": [
@@ -397430,73 +397444,175 @@
     }
    }
   },
-  "78351880": {
-   "sport": "tennis",
-   "league": "Брисбен женщины",
-   "teams": "Чжан Шуай - Елизара Янева",
-   "first_seen": "2027-01-02T04:56:42Z",
+  "75310284": {
+   "sport": "volleyball",
+   "league": "Чемпионат Южной Кореи",
+   "teams": "Сувон Кепсо - КБ Старс",
+   "first_seen": "2027-01-02T05:32:35Z",
    "snapshots": [
     {
-     "ts": "2027-01-02T04:56:42Z",
+     "ts": "2027-01-02T05:32:35Z",
      "score": "1:0",
      "sets": [
-      "6:4",
-      "1:1"
+      "25:23"
      ],
      "live": true
     }
    ],
    "last": {
-    "id": "78351880",
-    "match_date": "2027-01-02T04:00:00.000000Z",
+    "id": "75310284",
+    "match_date": "2027-01-02T05:00:00.000000Z",
     "teams": [
      {
-      "id": "19607",
-      "slug": "zhang-shuai",
-      "name": "Чжан Шуай",
-      "short_name": "Шуай",
+      "id": "195562",
+      "slug": "suwon-kepco",
+      "name": "Сувон Кепсо",
       "country": {
-       "slug": "china",
-       "name": "Китай",
-       "name_gen_ru": "Китая",
-       "iso": "CHN",
-       "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+       "slug": "south-korea",
+       "name": "Южная Корея",
+       "name_gen_ru": "Южной Кореи",
+       "iso": "KOR",
+       "logo": "https://static.scores24.live/upload/country/origin/4f8/5bf/11708087600d95f7c5ddaec09ddb5b37b8.png"
       },
-      "logo": "https://static.scores24.live/upload/team/origin/671/351/b3bfb50166c53fb3acebbe44d4889822c1.png",
+      "logo": "https://static.scores24.live/upload/team/origin/279/31f/c940fb0a383883c569b6c4faa8d4e7bbe9.png",
       "temporarily_qualified": false,
       "national_team": false,
-      "gender": "F"
+      "gender": "M"
      },
      {
-      "id": "942037",
-      "slug": "elizara-yaneva",
-      "name": "Елизара Янева",
-      "short_name": "Янева",
+      "id": "229250",
+      "slug": "kb-star-insurance",
+      "name": "КБ Старс",
       "country": {
-       "slug": "bulgaria",
-       "name": "Болгария",
-       "name_gen_ru": "Болгарии",
-       "iso": "BGR",
-       "logo": "https://static.scores24.live/upload/country/origin/d27/261/dce13b644755c03245348ad2318b301004.png"
+       "slug": "south-korea",
+       "name": "Южная Корея",
+       "name_gen_ru": "Южной Кореи",
+       "iso": "KOR",
+       "logo": "https://static.scores24.live/upload/country/origin/4f8/5bf/11708087600d95f7c5ddaec09ddb5b37b8.png"
       },
-      "logo": "https://static.scores24.live/upload/team/origin/5b9/d29/aa72e601d95c13f4b44ad7be37efb632d8.png",
+      "logo": "https://static.scores24.live/upload/team/origin/468/ec1/c1f983e998e2fa754424fcee28ef9eda18.png",
       "temporarily_qualified": false,
       "national_team": false,
-      "gender": "F"
+      "gender": "M"
      }
     ],
     "result_score": "1:0",
     "result_scores": [
      {
       "type": "1",
-      "value": "6:4"
+      "value": "25:23"
+     }
+    ],
+    "slug": "02-01-2027-suwon-vixtorm-kb-stars",
+    "sport_slug": "volleyball",
+    "league_slug": "south-korea-v-league",
+    "unique_tournament_name": "Чемпионат Южной Кореи",
+    "unique_tournament": {
+     "name": "Чемпионат Южной Кореи",
+     "short_name": "Чемпионат Южной Кореи, мужчины",
+     "slug": "south-korea-v-league",
+     "sport_slug": "volleyball",
+     "isActual": false,
+     "country": {
+      "slug": "south-korea",
+      "name": "Южная Корея",
+      "iso": "KOR"
+     }
+    },
+    "country": {
+     "slug": "south-korea",
+     "name": "Южная Корея",
+     "iso": "KOR",
+     "logo": "https://static.scores24.live/upload/country/origin/4f8/5bf/11708087600d95f7c5ddaec09ddb5b37b8.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": [],
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78354174": {
+   "sport": "tennis",
+   "league": "Брисбен женщины",
+   "teams": "Мария Тимофеева - Жиль Тайхманн",
+   "first_seen": "2027-01-02T05:32:35Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T05:32:35Z",
+     "score": "0:1",
+     "sets": [
+      "6:7",
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78354174",
+    "match_date": "2027-01-02T04:00:00.000000Z",
+    "teams": [
+     {
+      "id": "467035",
+      "slug": "maria-timofeeva",
+      "name": "Мария Тимофеева",
+      "short_name": "Тимофеева",
+      "country": {
+       "slug": "uzbekistan",
+       "name": "Узбекистан",
+       "name_gen_ru": "Узбекистана",
+       "iso": "UZB",
+       "logo": "https://static.scores24.live/upload/country/origin/d34/975/ff421be2b33016cb041881c58b9ea2e43a.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/9a2/77c/4f04b8eb8e7b0061c10d1207b50d227c57.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "90814",
+      "slug": "jil-belen-teichmann",
+      "name": "Жиль Тайхманн",
+      "short_name": "Тайхманн",
+      "country": {
+       "slug": "switzerland",
+       "name": "Швейцария",
+       "name_gen_ru": "Швейцарии",
+       "iso": "CHE",
+       "logo": "https://static.scores24.live/upload/country/origin/ade/3c3/5ea092463f936c83afaee5372f8bada278.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/e27/796/9e723ce33605356dbf93cd26a59ee5764e.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:7",
+      "away_tiebreak_score": 7,
+      "home_tiebreak_score": 4
      },
      {
       "type": "2",
       "value": "1:1"
      }
     ],
-    "slug": "02-01-2027-zhang-shuai-yaneva-elizara",
+    "slug": "02-01-2027-timofeeva-maria-teichmann-jil",
     "sport_slug": "tennis",
     "league_slug": "wta-wta-brisbane-australia-women-singles",
     "unique_tournament_name": "Брисбен женщины",
@@ -397532,8 +397648,121 @@
     "lang_slug": "ru",
     "batting_team": null,
     "game_state": {
-     "home_score": "0",
-     "away_score": "0"
+     "home_score": "15",
+     "away_score": "30"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78348612": {
+   "sport": "tennis",
+   "league": "Окленд женщины",
+   "teams": "Юстина Микульските - Эмилиана Аранго",
+   "first_seen": "2027-01-02T05:32:35Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T05:32:35Z",
+     "score": "0:1",
+     "sets": [
+      "4:6",
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78348612",
+    "match_date": "2027-01-02T04:10:00.000000Z",
+    "teams": [
+     {
+      "id": "137932",
+      "slug": "justina-mikulskyte",
+      "name": "Юстина Микульските",
+      "short_name": "Микульските ",
+      "country": {
+       "slug": "lithuania",
+       "name": "Литва",
+       "name_gen_ru": "Литвы",
+       "iso": "LTU",
+       "logo": "https://static.scores24.live/upload/country/origin/1a6/f5e/c77995e712dad43b90e1be593641e9eb47.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ca4/02c/432ed6ba0b4229f4b0f62603423f5605fd.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "208105",
+      "slug": "arango-emiliana",
+      "name": "Эмилиана Аранго",
+      "short_name": "Аранго ",
+      "country": {
+       "slug": "colombia",
+       "name": "Колумбия",
+       "name_gen_ru": "Колумбии",
+       "iso": "COL",
+       "logo": "https://static.scores24.live/upload/country/origin/b37/b55/31c45af6a89dde1ae534b8ef6cbfb26505.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/4a8/ae9/7445395572748b64d0d66f83b478ee4c7b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "4:6"
+     },
+     {
+      "type": "2",
+      "value": "1:1"
+     }
+    ],
+    "slug": "02-01-2027-mikulskyte-justina-arango-emiliana",
+    "sport_slug": "tennis",
+    "league_slug": "wta-wta-auckland-new-zealand-women-singles",
+    "unique_tournament_name": "Окленд женщины",
+    "unique_tournament": {
+     "name": "Окленд женщины",
+     "short_name": "Новая Зеландия, Окленд",
+     "slug": "wta-wta-auckland-new-zealand-women-singles",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "wta_singles",
+      "name": "WTA",
+      "iso": "T_WTAS"
+     }
+    },
+    "country": {
+     "slug": "wta_singles",
+     "name": "WTA",
+     "iso": "T_WTAS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "40",
+     "away_score": "40"
     },
     "type": "singles",
     "statistic": {
@@ -397792,14 +398021,14 @@
  },
  "stats": {
   "alive": 28,
-  "dead": 4228,
+  "dead": 4231,
   "other": 137,
   "fulfilled": 74,
-  "late": 796,
+  "late": 800,
   "ghost": 228,
   "verify_ok": 0,
   "verify_fail": 148,
-  "cycles": 586,
+  "cycles": 587,
   "broken": 16,
   "tennis_dead": 0
  },
