@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798903325
+  "last": 1798905202
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -406154,6 +406154,337 @@
      "set1": []
     }
    }
+  },
+  "78365686": {
+   "sport": "tennis",
+   "league": "UTR PTT Уэйко мужчины 01",
+   "teams": "Майкл Бассем Собхи - Томас Йироусек",
+   "first_seen": "2027-01-02T15:53:22Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T15:53:22Z",
+     "score": "0:1",
+     "sets": [
+      "1:6",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78365686",
+    "match_date": "2027-01-02T15:00:00.000000Z",
+    "teams": [
+     {
+      "id": "525769",
+      "slug": "bassem-sobhy-michael-1",
+      "name": "Майкл Бассем Собхи",
+      "short_name": "Собхи",
+      "country": {
+       "slug": "egypt",
+       "name": "Египет",
+       "name_gen_ru": "Египта",
+       "iso": "EGY",
+       "logo": "https://static.scores24.live/upload/country/origin/1f0/d37/05a281bf272caeac7815444ecc3d841266.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "387324",
+      "slug": "tomas-jirousek-1",
+      "name": "Томас Йироусек",
+      "short_name": "Жираусек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:6"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "02-01-2027-bassem-sobhy-michael-jirousek-tomas",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-waco-men-01-",
+    "unique_tournament_name": "UTR PTT Уэйко мужчины 01",
+    "unique_tournament": {
+     "name": "UTR PTT Уэйко мужчины 01",
+     "short_name": "",
+     "slug": "utr-ptt-waco-men-01-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "40",
+     "away_score": "40"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13681879": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Якуб Немечек Старший - Филип Куджава",
+   "first_seen": "2027-01-02T15:53:22Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T15:53:22Z",
+     "score": "1:0",
+     "sets": [
+      "12:10",
+      "7:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13681879",
+    "match_date": "2027-01-02T15:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_819397",
+      "slug": "jakub-nemecek-snr-1",
+      "name": "Якуб Немечек Старший",
+      "short_name": "Немечек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_ednm97tk9kzlqyo",
+      "slug": "kujawa-filip",
+      "name": "Филип Куджава",
+      "short_name": "Kujawa, Filip",
+      "country": {
+       "slug": "poland",
+       "name": "Польша",
+       "name_gen_ru": "Польши",
+       "iso": "POL",
+       "logo": "https://static.scores24.live/upload/country/origin/e58/8ae/3ae8bd67b3a8f70a22d3dbbfb471438876.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "12:10"
+     },
+     {
+      "type": "2",
+      "value": "7:4"
+     }
+    ],
+    "slug": "02-01-2027-jakub-nemecek-snr-filip-kubos",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_dj2ry7t1yn7pr1z": {
+   "sport": "basketball",
+   "league": "Кубок Словении, Женщины",
+   "teams": "Триглав Крань (Ж) - Атлет Целе (Ж)",
+   "first_seen": "2027-01-02T15:53:22Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T15:53:22Z",
+     "score": "15:23",
+     "sets": [
+      "13:21",
+      "2:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_dj2ry7t1yn7pr1z",
+    "match_date": "2027-01-02T15:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_9dn1m17t5xpmoep",
+      "slug": "triglav-women-102",
+      "name": "Триглав Крань (Ж)",
+      "short_name": "Triglav (W)",
+      "country": {
+       "slug": "slovenia",
+       "name": "Словения",
+       "name_gen_ru": "Словении",
+       "iso": "SVN",
+       "logo": "https://static.scores24.live/upload/country/origin/962/547/4448c669607cbe66b2224800061126503f.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/5fbd0b9d40e04080976f944f9a6874d3.gif",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "ts_4zp5rzktnozr82w",
+      "slug": "athlete-celje-women-s-123",
+      "name": "Атлет Целе (Ж)",
+      "short_name": "Athlete Celje Women'(w)",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/91a/ebe/6a6c81c19d34893df7992683530baff06f.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "15:23",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "13:21"
+     },
+     {
+      "type": "2",
+      "value": "2:2"
+     },
+     {
+      "type": "FT",
+      "value": "15:23"
+     }
+    ],
+    "slug": "02-01-2027-triglav-women-athlete-celje-women-s",
+    "sport_slug": "basketball",
+    "league_slug": "slovenia-women-s-basketball-cup-39",
+    "unique_tournament_name": "Кубок Словении, Женщины",
+    "unique_tournament": {
+     "name": "Кубок Словении, Женщины",
+     "short_name": "Slovenia WSBC",
+     "slug": "slovenia-women-s-basketball-cup-39",
+     "isActual": false,
+     "country": {
+      "slug": "slovenia",
+      "name": "Словения",
+      "name_gen_ru": "Словении",
+      "iso": "SVN",
+      "logo": "https://static.scores24.live/upload/country/origin/962/547/4448c669607cbe66b2224800061126503f.png"
+     }
+    },
+    "country": {
+     "slug": "slovenia",
+     "name": "Словения",
+     "name_gen_ru": "Словении",
+     "iso": "SVN",
+     "logo": "https://static.scores24.live/upload/country/origin/962/547/4448c669607cbe66b2224800061126503f.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "07:10",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -406405,14 +406736,14 @@
  },
  "stats": {
   "alive": 28,
-  "dead": 4383,
+  "dead": 4391,
   "other": 137,
   "fulfilled": 79,
-  "late": 844,
+  "late": 853,
   "ghost": 235,
   "verify_ok": 0,
   "verify_fail": 148,
-  "cycles": 602,
+  "cycles": 603,
   "broken": 16,
   "tennis_dead": 0
  },
