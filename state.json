@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798876264
+  "last": 1798878543
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -399153,6 +399153,16 @@
       "0:0"
      ],
      "live": true
+    },
+    {
+     "ts": "2027-01-02T08:29:03Z",
+     "score": "1:1",
+     "sets": [
+      "6:3",
+      "2:6",
+      "0:0"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -399194,7 +399204,7 @@
       "gender": "F"
      }
     ],
-    "result_score": "1:0",
+    "result_score": "1:1",
     "result_scores": [
      {
       "type": "1",
@@ -399202,6 +399212,10 @@
      },
      {
       "type": "2",
+      "value": "2:6"
+     },
+     {
+      "type": "3",
       "value": "0:0"
      }
     ],
@@ -399228,8 +399242,8 @@
      "iso": "T_ITWS"
     },
     "status": {
-     "code": 9,
-     "name": "2-ой сет"
+     "code": 10,
+     "name": "3-ий сет"
     },
     "is_live": true,
     "is_finished": false,
@@ -399263,6 +399277,16 @@
      "sets": [
       "18:21",
       "15:20"
+     ],
+     "live": true
+    },
+    {
+     "ts": "2027-01-02T08:29:03Z",
+     "score": "58:56",
+     "sets": [
+      "18:21",
+      "15:20",
+      "25:15"
      ],
      "live": true
     }
@@ -399304,7 +399328,7 @@
       "gender": "F"
      }
     ],
-    "result_score": "33:41",
+    "result_score": "58:56",
     "result_scores": [
      {
       "type": "1",
@@ -399315,8 +399339,12 @@
       "value": "15:20"
      },
      {
+      "type": "3",
+      "value": "25:15"
+     },
+     {
       "type": "FT",
-      "value": "33:41"
+      "value": "58:56"
      }
     ],
     "slug": "02-01-2027-incheon-shinhan-bank-s-birds-w-bucheon-keb-hana-bank-w-",
@@ -399340,12 +399368,12 @@
      "iso": "KOR"
     },
     "status": {
-     "code": 30,
-     "name": "Перерыв"
+     "code": 15,
+     "name": "3-я четверть"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "10:00",
+    "minute": "00:45",
     "has_trends": true,
     "has_prediction": false,
     "expected_prediction": false,
@@ -400131,6 +400159,225 @@
      "set1": []
     }
    }
+  },
+  "78337986": {
+   "sport": "tennis",
+   "league": "UTR PTT Arnhem Men 01",
+   "teams": "Габриэль Жакмен - Коендерс, Реин",
+   "first_seen": "2027-01-02T08:29:03Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T08:29:03Z",
+     "score": "1:0",
+     "sets": [
+      "6:0",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78337986",
+    "match_date": "2027-01-02T08:00:00.000000Z",
+    "teams": [
+     {
+      "id": "1304528",
+      "slug": "jacquemin-gabriel",
+      "name": "Габриэль Жакмен",
+      "short_name": "Жакмен",
+      "country": {
+       "slug": "france",
+       "name": "Франция",
+       "iso": "FRA"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1049901",
+      "slug": "koenders-rein",
+      "name": "Коендерс, Реин",
+      "country": {
+       "slug": "netherlands",
+       "name": "Нидерланды",
+       "name_gen_ru": "Нидерландов",
+       "iso": "NLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b7c/60c/517a7b53ada43c487aa31fcc793f19cff1.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:0"
+     },
+     {
+      "type": "2",
+      "value": "0:0"
+     }
+    ],
+    "slug": "01-01-2027-jacquemin-gabriel-koenders-rein",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-arnhem-men-01-",
+    "unique_tournament_name": "UTR PTT Arnhem Men 01",
+    "unique_tournament": {
+     "name": "UTR PTT Arnhem Men 01",
+     "short_name": "",
+     "slug": "utr-ptt-arnhem-men-01-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "30",
+     "away_score": "15"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13681647": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Дмитро Кунчуров - Владимир Мырзак",
+   "first_seen": "2027-01-02T08:29:03Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T08:29:03Z",
+     "score": "2:1",
+     "sets": [
+      "2:11",
+      "12:10",
+      "11:6",
+      "11:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13681647",
+    "match_date": "2027-01-02T07:50:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_324012",
+      "slug": "dmytro-kunchurov",
+      "name": "Дмитро Кунчуров",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "718711",
+      "slug": "volodymyr-myrzak",
+      "name": "Владимир Мырзак",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:11"
+     },
+     {
+      "type": "2",
+      "value": "12:10"
+     },
+     {
+      "type": "3",
+      "value": "11:6"
+     },
+     {
+      "type": "4",
+      "value": "11:6"
+     }
+    ],
+    "slug": "02-01-2027-dmytro-kunchurov-volodymyr-mykhalchenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -400382,14 +400629,14 @@
  },
  "stats": {
   "alive": 28,
-  "dead": 4283,
+  "dead": 4284,
   "other": 137,
   "fulfilled": 74,
-  "late": 805,
+  "late": 814,
   "ghost": 228,
   "verify_ok": 0,
   "verify_fail": 148,
-  "cycles": 590,
+  "cycles": 591,
   "broken": 16,
   "tennis_dead": 0
  },
