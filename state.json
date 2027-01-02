@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798886955
+  "last": 1798888609
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -402794,6 +402794,16 @@
       "20:21"
      ],
      "live": true
+    },
+    {
+     "ts": "2027-01-02T11:16:49Z",
+     "score": "62:53",
+     "sets": [
+      "23:14",
+      "20:21",
+      "19:18"
+     ],
+     "live": true
     }
    ],
    "last": {
@@ -402833,7 +402843,7 @@
       "gender": "M"
      }
     ],
-    "result_score": "43:35",
+    "result_score": "62:53",
     "result_scores": [
      {
       "type": "1",
@@ -402844,8 +402854,12 @@
       "value": "20:21"
      },
      {
+      "type": "3",
+      "value": "19:18"
+     },
+     {
       "type": "FT",
-      "value": "43:35"
+      "value": "62:53"
      }
     ],
     "slug": "01-01-2027-esenler-erokspor-belediyesi-denizli",
@@ -402875,12 +402889,12 @@
      "logo": "https://static.scores24.live/upload/country/origin/124/31c/ad073acb732f71f8ec8c531dd3fd4e7e4e.png"
     },
     "status": {
-     "code": 30,
-     "name": "Перерыв"
+     "code": 15,
+     "name": "3-я четверть"
     },
     "is_live": true,
     "is_finished": false,
-    "minute": "10:00",
+    "minute": "01:13",
     "has_trends": true,
     "has_prediction": true,
     "expected_prediction": false,
@@ -402890,8 +402904,8 @@
      "total": [
       {
        "type": "fouls",
-       "teamA": 8,
-       "teamB": 9
+       "teamA": 14,
+       "teamB": 15
       }
      ],
      "set1": [
@@ -403354,6 +403368,437 @@
      "set1": []
     }
    }
+  },
+  "ba_13681443": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Олех Стопин - Игорь Бурак",
+   "first_seen": "2027-01-02T11:16:49Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T11:16:49Z",
+     "score": "2:0",
+     "sets": [
+      "11:6",
+      "11:1",
+      "6:5"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13681443",
+    "match_date": "2027-01-02T11:05:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_770065",
+      "slug": "oleh-stopin",
+      "name": "Олех Стопин",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1232650",
+      "slug": "ihor-burak",
+      "name": "Игорь Бурак",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:6"
+     },
+     {
+      "type": "2",
+      "value": "11:1"
+     },
+     {
+      "type": "3",
+      "value": "6:5"
+     }
+    ],
+    "slug": "02-01-2027-oleh-stopin-ihor-burak",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13684434": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Андрии Зениук - Иван Козачук",
+   "first_seen": "2027-01-02T11:16:49Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T11:16:49Z",
+     "score": "1:1",
+     "sets": [
+      "8:11",
+      "16:14",
+      "3:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13684434",
+    "match_date": "2027-01-02T11:03:36.000000Z",
+    "teams": [
+     {
+      "id": "ba_353392",
+      "slug": "andrii-zeniuk",
+      "name": "Андрии Зениук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_327885",
+      "slug": "ivan-kozachuk-4",
+      "name": "Иван Козачук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "8:11"
+     },
+     {
+      "type": "2",
+      "value": "16:14"
+     },
+     {
+      "type": "3",
+      "value": "3:4"
+     }
+    ],
+    "slug": "02-01-2027-andrii-zeniuk-ivan-kozachuk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": false,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13681434": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Андрей Мартынюк - Андрей Троян",
+   "first_seen": "2027-01-02T11:16:49Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T11:16:49Z",
+     "score": "1:1",
+     "sets": [
+      "11:9",
+      "9:11",
+      "8:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13681434",
+    "match_date": "2027-01-02T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_326442",
+      "slug": "andrii-martyniuk-2",
+      "name": "Андрей Мартынюк",
+      "short_name": "Мартынюк",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_326659",
+      "slug": "andrey-troyan",
+      "name": "Андрей Троян",
+      "short_name": "Троян",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:9"
+     },
+     {
+      "type": "2",
+      "value": "9:11"
+     },
+     {
+      "type": "3",
+      "value": "8:11"
+     }
+    ],
+    "slug": "02-01-2027-andrii-martyniuk-andrey-troyan",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13681677": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Мирослав Хайек - Яхим Цюппа",
+   "first_seen": "2027-01-02T11:16:49Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T11:16:49Z",
+     "score": "2:1",
+     "sets": [
+      "11:7",
+      "11:4",
+      "9:11",
+      "11:9"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13681677",
+    "match_date": "2027-01-02T11:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_671801",
+      "slug": "miroslav-hajek-3",
+      "name": "Мирослав Хайек",
+      "short_name": "Хайек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1098972",
+      "slug": "jachym-juppa",
+      "name": "Яхим Цюппа",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "11:4"
+     },
+     {
+      "type": "3",
+      "value": "9:11"
+     },
+     {
+      "type": "4",
+      "value": "11:9"
+     }
+    ],
+    "slug": "02-01-2027-miroslav-hajek-jachym-juppa",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -403608,11 +404053,11 @@
   "dead": 4310,
   "other": 137,
   "fulfilled": 75,
-  "late": 826,
-  "ghost": 228,
+  "late": 832,
+  "ghost": 229,
   "verify_ok": 0,
   "verify_fail": 148,
-  "cycles": 595,
+  "cycles": 596,
   "broken": 16,
   "tennis_dead": 0
  },
