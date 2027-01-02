@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798884985
+  "last": 1798886955
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -402779,6 +402779,581 @@
      "set1": []
     }
    }
+  },
+  "ts_l7oqd4t8p1jwq51": {
+   "sport": "basketball",
+   "league": "Суперлига",
+   "teams": "Эсенлер Эрокспор - Денизли",
+   "first_seen": "2027-01-02T10:49:15Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T10:49:15Z",
+     "score": "43:35",
+     "sets": [
+      "23:14",
+      "20:21"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_l7oqd4t8p1jwq51",
+    "match_date": "2027-01-02T10:00:00.000000Z",
+    "teams": [
+     {
+      "id": "937511",
+      "slug": "esenler-erokspor-2",
+      "name": "Эсенлер Эрокспор",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/33b/0b7/917562d96bc5e3dd5c8d67882914ec4c75.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "516824",
+      "slug": "merkezefendi-belediyesi-denizli-basket",
+      "name": "Денизли",
+      "short_name": "Денизли",
+      "country": {
+       "slug": "turkey",
+       "name": "Турция",
+       "name_gen_ru": "Турции",
+       "iso": "TUR",
+       "logo": "https://static.scores24.live/upload/country/origin/124/31c/ad073acb732f71f8ec8c531dd3fd4e7e4e.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/beb/ff4/ca0ef0d1ff68138f069457e2de658e18b1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "43:35",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "23:14"
+     },
+     {
+      "type": "2",
+      "value": "20:21"
+     },
+     {
+      "type": "FT",
+      "value": "43:35"
+     }
+    ],
+    "slug": "01-01-2027-esenler-erokspor-belediyesi-denizli",
+    "sport_slug": "basketball",
+    "league_slug": "turkey-tbsl",
+    "unique_tournament_name": "Суперлига",
+    "unique_tournament": {
+     "name": "Суперлига",
+     "short_name": "Суперлига",
+     "slug": "turkey-tbsl",
+     "logo": "https://static.scores24.live/static/bk/froala/361/4d8/8971ad3e9f1cdab38939db6f37b4d172e2.webp",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "turkey",
+      "name": "Турция",
+      "name_gen_ru": "Турции",
+      "iso": "TUR",
+      "logo": "https://static.scores24.live/upload/country/origin/124/31c/ad073acb732f71f8ec8c531dd3fd4e7e4e.png"
+     }
+    },
+    "country": {
+     "slug": "turkey",
+     "name": "Турция",
+     "name_gen_ru": "Турции",
+     "iso": "TUR",
+     "logo": "https://static.scores24.live/upload/country/origin/124/31c/ad073acb732f71f8ec8c531dd3fd4e7e4e.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 8,
+       "teamB": 9
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 5,
+       "teamB": 4
+      }
+     ]
+    }
+   }
+  },
+  "ts_y39mp4tz5yklmoj": {
+   "sport": "basketball",
+   "league": "Первый дивизион, Женщины",
+   "teams": "Салон Вильпас (Ж) - Финикс (Ж)",
+   "first_seen": "2027-01-02T10:49:15Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T10:49:15Z",
+     "score": "17:39",
+     "sets": [
+      "10:16",
+      "7:23",
+      "0:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y39mp4tz5yklmoj",
+    "match_date": "2027-01-02T10:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_y0or5gteepeqwzv",
+      "slug": "salon-vilpas-w",
+      "name": "Салон Вильпас (Ж)",
+      "short_name": "Salon Vilpas W",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/d15c16aef9039c3c23bd8c4f8214b9ef.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "1185725",
+      "slug": "feeniks-basket",
+      "name": "Финикс (Ж)",
+      "country": {
+       "slug": "finland",
+       "name": "Финляндия",
+       "iso": "FIN"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/ce1/fcb/220a87e119f8223c9016defa31c83f6d65.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "17:39",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "10:16"
+     },
+     {
+      "type": "2",
+      "value": "7:23"
+     },
+     {
+      "type": "3",
+      "value": "0:0"
+     },
+     {
+      "type": "FT",
+      "value": "17:39"
+     }
+    ],
+    "slug": "02-01-2027-salon-vilpas-w-feniks-women",
+    "sport_slug": "basketball",
+    "league_slug": "1-division-women-8",
+    "unique_tournament_name": "Первый дивизион, Женщины",
+    "unique_tournament": {
+     "name": "Первый дивизион, Женщины",
+     "short_name": "",
+     "slug": "1-division-women-8",
+     "logo": "https://static.scores24.live/static/bk/froala/d7c/8c3/377960c5820a27f4a972c4858244878fde.png",
+     "isActual": false,
+     "country": {
+      "slug": "finland",
+      "name": "Финляндия",
+      "iso": "FIN"
+     }
+    },
+    "country": {
+     "slug": "finland",
+     "name": "Финляндия",
+     "iso": "FIN"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_2y8m4pt6jzveml0": {
+   "sport": "basketball",
+   "league": "Главная баскетбольная лига",
+   "teams": "Селангор - Матрикс Дирс",
+   "first_seen": "2027-01-02T10:49:15Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T10:49:15Z",
+     "score": "29:45",
+     "sets": [
+      "16:24",
+      "13:21"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_2y8m4pt6jzveml0",
+    "match_date": "2027-01-02T10:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_x7lm73tk03xr2wd",
+      "slug": "selangor-2",
+      "name": "Селангор",
+      "short_name": "Selangor",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/b375229c7be4f300992b08fda044fef1.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_dn1m17t47y9moep",
+      "slug": "ns-matrix-deers-66",
+      "name": "Матрикс Дирс",
+      "short_name": "Матрикс Дирс",
+      "country": {
+       "slug": "malaysia",
+       "name": "Малайзия",
+       "name_gen_ru": "Малайзии",
+       "iso": "MYS",
+       "logo": "https://static.scores24.live/upload/country/origin/cac/d50/c5051bff049aa26049b81b8a4e8fdaa7e5.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/f9e6e52386cc4864c59eef677a10dcf4.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "29:45",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "16:24"
+     },
+     {
+      "type": "2",
+      "value": "13:21"
+     },
+     {
+      "type": "FT",
+      "value": "29:45"
+     }
+    ],
+    "slug": "02-01-2027-selangor-ns-matrix-deers",
+    "sport_slug": "basketball",
+    "league_slug": "malaysia-major-basketball-league-44",
+    "unique_tournament_name": "Главная баскетбольная лига",
+    "unique_tournament": {
+     "name": "Главная баскетбольная лига",
+     "short_name": "Главная баскетбольная лига",
+     "slug": "malaysia-major-basketball-league-44",
+     "logo": "https://static.scores24.live/static/bk/froala/820/506/02f1437783c31343fe9de2be4c329c9678.webp",
+     "isActual": false,
+     "country": {
+      "slug": "malaysia",
+      "name": "Малайзия",
+      "name_gen_ru": "Малайзии",
+      "iso": "MYS",
+      "logo": "https://static.scores24.live/upload/country/origin/cac/d50/c5051bff049aa26049b81b8a4e8fdaa7e5.png"
+     }
+    },
+    "country": {
+     "slug": "malaysia",
+     "name": "Малайзия",
+     "name_gen_ru": "Малайзии",
+     "iso": "MYS",
+     "logo": "https://static.scores24.live/upload/country/origin/cac/d50/c5051bff049aa26049b81b8a4e8fdaa7e5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "10:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 9,
+       "teamB": 8
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ba_13681382": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Ярослав Ковшун - Stepan Hryhorenko",
+   "first_seen": "2027-01-02T10:49:15Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T10:49:15Z",
+     "score": "2:0",
+     "sets": [
+      "11:7",
+      "16:14",
+      "11:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13681382",
+    "match_date": "2027-01-02T10:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_573427",
+      "slug": "yaroslav-kovshun",
+      "name": "Ярослав Ковшун",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1259206",
+      "slug": "stepan-hryhorenko",
+      "name": "Stepan Hryhorenko",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "16:14"
+     },
+     {
+      "type": "3",
+      "value": "11:7"
+     }
+    ],
+    "slug": "02-01-2027-yaroslav-kovshun-stepan-hryhorenko",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 10,
+     "name": "3-ий сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78339898": {
+   "sport": "tennis",
+   "league": "UTR PTT Arnhem Women 01",
+   "teams": "Карла Бартел - Сара ван Эмст",
+   "first_seen": "2027-01-02T10:49:15Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T10:49:15Z",
+     "score": "0:1",
+     "sets": [
+      "4:6",
+      "3:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78339898",
+    "match_date": "2027-01-02T09:40:00.000000Z",
+    "teams": [
+     {
+      "id": "1017881",
+      "slug": "bartel-karla",
+      "name": "Карла Бартел",
+      "short_name": "Бартел",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "936009",
+      "slug": "sarah-van-emst",
+      "name": "Сара ван Эмст",
+      "short_name": "ван Эмст",
+      "country": {
+       "slug": "netherlands",
+       "name": "Нидерланды",
+       "name_gen_ru": "Нидерландов",
+       "iso": "NLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b7c/60c/517a7b53ada43c487aa31fcc793f19cff1.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "4:6"
+     },
+     {
+      "type": "2",
+      "value": "3:0"
+     }
+    ],
+    "slug": "01-01-2027-bartel-karla-van-emst-sarah",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-arnhem-women-01-",
+    "unique_tournament_name": "UTR PTT Arnhem Women 01",
+    "unique_tournament": {
+     "name": "UTR PTT Arnhem Women 01",
+     "short_name": "",
+     "slug": "utr-ptt-arnhem-women-01-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "40",
+     "away_score": "40"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -403030,14 +403605,14 @@
  },
  "stats": {
   "alive": 28,
-  "dead": 4308,
+  "dead": 4310,
   "other": 137,
   "fulfilled": 75,
-  "late": 822,
+  "late": 826,
   "ghost": 228,
   "verify_ok": 0,
   "verify_fail": 148,
-  "cycles": 594,
+  "cycles": 595,
   "broken": 16,
   "tennis_dead": 0
  },
