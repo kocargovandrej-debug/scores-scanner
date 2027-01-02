@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798890425
+  "last": 1798892234
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -404003,6 +404003,559 @@
      "set1": []
     }
    }
+  },
+  "ba_13681705": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Андрей Дрощинский - Даниил Хабрельян",
+   "first_seen": "2027-01-02T12:17:14Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T12:17:14Z",
+     "score": "1:0",
+     "sets": [
+      "11:7",
+      "0:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13681705",
+    "match_date": "2027-01-02T12:10:00.000000Z",
+    "teams": [
+     {
+      "id": "712451",
+      "slug": "andrii-droshchynskyi-1",
+      "name": "Андрей Дрощинский",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_729918",
+      "slug": "daniil-habrelyan",
+      "name": "Даниил Хабрельян",
+      "short_name": "Хабрельян",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "0:3"
+     }
+    ],
+    "slug": "02-01-2027-andrii-droshchynskyi-daniil-habrelyan",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2-ой сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_vjxm8xt5nlg0q6o": {
+   "sport": "basketball",
+   "league": "Китайская Национальная Баскетбольная Лига",
+   "teams": "Хэфэй Куанфэн - Хубэй Вэньлв",
+   "first_seen": "2027-01-02T12:17:14Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T12:17:14Z",
+     "score": "51:40",
+     "sets": [
+      "26:23",
+      "25:17"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_vjxm8xt5nlg0q6o",
+    "match_date": "2027-01-02T11:30:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_23xmv1to37ymg8n",
+      "slug": "hefei-kuangfeng",
+      "name": "Хэфэй Куанфэн",
+      "short_name": "Hefei Kuangfeng",
+      "country": {
+       "slug": "china",
+       "name": "Китай",
+       "name_gen_ru": "Китая",
+       "iso": "CHN",
+       "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/7414cf3518e0d92239294d83fcd4fa4b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ts_pxwrx5t914wqyk0",
+      "slug": "hubei-wenlv",
+      "name": "Хубэй Вэньлв",
+      "short_name": "Хубэй",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/773/674/431901c50ba280fc33b57e22e5871aeb7b.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "51:40",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "26:23"
+     },
+     {
+      "type": "2",
+      "value": "25:17"
+     },
+     {
+      "type": "FT",
+      "value": "51:40"
+     }
+    ],
+    "slug": "02-01-2027-hefei-kuangfeng-hubei-wenlv",
+    "sport_slug": "basketball",
+    "league_slug": "china-national-basketball-league",
+    "unique_tournament_name": "Китайская Национальная Баскетбольная Лига",
+    "unique_tournament": {
+     "name": "Китайская Национальная Баскетбольная Лига",
+     "short_name": "China NBL",
+     "slug": "china-national-basketball-league",
+     "logo": "https://static.scores24.live/static/bk/froala/aed/764/b472c21bad6babf1e8f023e5b49d0cdb90.png",
+     "isActual": false,
+     "country": {
+      "slug": "china",
+      "name": "Китай",
+      "name_gen_ru": "Китая",
+      "iso": "CHN",
+      "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+     }
+    },
+    "country": {
+     "slug": "china",
+     "name": "Китай",
+     "name_gen_ru": "Китая",
+     "iso": "CHN",
+     "logo": "https://static.scores24.live/upload/country/origin/9f1/8ff/ff8a7390b83bcd2027b51bf8a33dc425f9.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "600",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "78340686": {
+   "sport": "tennis",
+   "league": "UTR PTT Arnhem Men 01",
+   "teams": "Жип Ван Ассенделфт - Марсель Зелински",
+   "first_seen": "2027-01-02T12:17:14Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T12:17:14Z",
+     "score": "1:0",
+     "sets": [
+      "6:4",
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78340686",
+    "match_date": "2027-01-02T11:20:00.000000Z",
+    "teams": [
+     {
+      "id": "772898",
+      "slug": "jip-van-assendelft",
+      "name": "Жип Ван Ассенделфт",
+      "country": {
+       "slug": "netherlands",
+       "name": "Нидерланды",
+       "name_gen_ru": "Нидерландов",
+       "iso": "NLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b7c/60c/517a7b53ada43c487aa31fcc793f19cff1.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "452897",
+      "slug": "marcel-zielinski",
+      "name": "Марсель Зелински",
+      "short_name": "Зелински",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:4"
+     },
+     {
+      "type": "2",
+      "value": "0:1"
+     }
+    ],
+    "slug": "01-01-2027-van-assendelft-jip-zielinski-marcel",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-arnhem-men-01-",
+    "unique_tournament_name": "UTR PTT Arnhem Men 01",
+    "unique_tournament": {
+     "name": "UTR PTT Arnhem Men 01",
+     "short_name": "",
+     "slug": "utr-ptt-arnhem-men-01-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_indoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "30",
+     "away_score": "30"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13681384": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Здробылко Богдан - Андрей Троян",
+   "first_seen": "2027-01-02T12:17:14Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T12:17:14Z",
+     "score": "1:2",
+     "sets": [
+      "5:11",
+      "3:11",
+      "11:4",
+      "0:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13681384",
+    "match_date": "2027-01-02T12:00:00.000000Z",
+    "teams": [
+     {
+      "id": "727491",
+      "slug": "zdrobylko-bohdan",
+      "name": "Здробылко Богдан",
+      "short_name": "Здробылко",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     },
+     {
+      "id": "ba_326659",
+      "slug": "andrey-troyan",
+      "name": "Андрей Троян",
+      "short_name": "Троян",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "5:11"
+     },
+     {
+      "type": "2",
+      "value": "3:11"
+     },
+     {
+      "type": "3",
+      "value": "11:4"
+     },
+     {
+      "type": "4",
+      "value": "0:3"
+     }
+    ],
+    "slug": "02-01-2027-bohdan-zaika-andrey-troyan",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13681661": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Мирослав Хайек - Леон Колман",
+   "first_seen": "2027-01-02T12:17:14Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T12:17:14Z",
+     "score": "1:2",
+     "sets": [
+      "4:11",
+      "11:3",
+      "8:11",
+      "5:11"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13681661",
+    "match_date": "2027-01-02T12:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_671801",
+      "slug": "miroslav-hajek-3",
+      "name": "Мирослав Хайек",
+      "short_name": "Хайек",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_1115062",
+      "slug": "leon-kolman",
+      "name": "Леон Колман",
+      "country": {
+       "slug": "czech-republic",
+       "name": "Чехия",
+       "name_gen_ru": "Чехии",
+       "iso": "CZE",
+       "logo": "https://static.scores24.live/upload/country/origin/fed/1ec/e3c8f012802b14b1390000ad2ab9f6e1f9.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "4:11"
+     },
+     {
+      "type": "2",
+      "value": "11:3"
+     },
+     {
+      "type": "3",
+      "value": "8:11"
+     },
+     {
+      "type": "4",
+      "value": "5:11"
+     }
+    ],
+    "slug": "02-01-2027-miroslav-hajek-leon-kolman",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -404254,14 +404807,14 @@
  },
  "stats": {
   "alive": 28,
-  "dead": 4315,
+  "dead": 4323,
   "other": 137,
   "fulfilled": 75,
-  "late": 833,
+  "late": 836,
   "ghost": 229,
   "verify_ok": 0,
   "verify_fail": 148,
-  "cycles": 597,
+  "cycles": 598,
   "broken": 16,
   "tennis_dead": 0
  },
