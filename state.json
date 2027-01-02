@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798848931
+  "last": 1798852514
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -393325,260 +393325,6 @@
     }
    }
   },
-  "ts_pxwrx0bn46k3ryk": {
-   "sport": "ice-hockey",
-   "league": "НХЛ",
-   "teams": "Питтсбург Пингвинз - Миннесота Уайлд",
-   "first_seen": "2027-01-01T23:45:19Z",
-   "snapshots": [
-    {
-     "ts": "2027-01-01T23:45:19Z",
-     "score": "2:1",
-     "sets": [
-      "2:1",
-      "0:0"
-     ],
-     "live": true
-    },
-    {
-     "ts": "2027-01-02T00:15:31Z",
-     "score": "2:1",
-     "sets": [
-      "2:1",
-      "0:0"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ts_pxwrx0bn46k3ryk",
-    "match_date": "2027-01-01T23:00:00.000000Z",
-    "teams": [
-     {
-      "id": "3697",
-      "slug": "pittsburgh-penguins",
-      "name": "Питтсбург Пингвинз",
-      "short_name": "Питтсбург",
-      "country": {
-       "slug": "usa",
-       "name": "США",
-       "name_gen_ru": "США",
-       "iso": "USA",
-       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/ff7/c66/2279ff373417a7823d8bc105af41cafd50.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "3689",
-      "slug": "minnesota-wild",
-      "name": "Миннесота Уайлд",
-      "short_name": "Миннесота",
-      "country": {
-       "slug": "usa",
-       "name": "США",
-       "name_gen_ru": "США",
-       "iso": "USA",
-       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/d20/381/cc588dd8e758ba853a94f9d205024196ce.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "2:1",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "2:1"
-     },
-     {
-      "type": "2",
-      "value": "0:0"
-     },
-     {
-      "type": "FT",
-      "value": "2:1"
-     }
-    ],
-    "slug": "01-01-2027-pittsburgh-penguins-minnesota-wild",
-    "sport_slug": "ice-hockey",
-    "league_slug": "usa-nhl",
-    "unique_tournament_name": "НХЛ",
-    "unique_tournament": {
-     "name": "НХЛ",
-     "short_name": "НХЛ",
-     "slug": "usa-nhl",
-     "logo": "https://static.scores24.live/upload/tournament/origin/31f/e46/687aeaf91d3be4acbe7381d373f917e476.png",
-     "level": 1,
-     "isActual": true,
-     "country": {
-      "slug": "usa",
-      "name": "США",
-      "name_gen_ru": "США",
-      "iso": "USA",
-      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
-     }
-    },
-    "country": {
-     "slug": "usa",
-     "name": "США",
-     "name_gen_ru": "США",
-     "iso": "USA",
-     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
-    },
-    "status": {
-     "code": 2,
-     "name": "2-ой период"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": "780",
-    "has_trends": true,
-    "has_prediction": true,
-    "expected_prediction": false,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [
-      {
-       "type": "shots_on_target",
-       "teamA": 16,
-       "teamB": 12
-      }
-     ],
-     "set1": [
-      {
-       "type": "shots_on_target",
-       "teamA": 9,
-       "teamB": 10
-      }
-     ]
-    }
-   }
-  },
-  "ts_4jwq2lb51n46r0v": {
-   "sport": "ice-hockey",
-   "league": "Западная хоккейная лига",
-   "teams": "Пентиктон Виз - Виктория Роялс",
-   "first_seen": "2027-01-01T23:45:19Z",
-   "snapshots": [
-    {
-     "ts": "2027-01-01T23:45:19Z",
-     "score": "2:4",
-     "sets": [
-      "2:4"
-     ],
-     "live": true
-    },
-    {
-     "ts": "2027-01-02T00:15:31Z",
-     "score": "2:6",
-     "sets": [
-      "2:4",
-      "0:2"
-     ],
-     "live": true
-    }
-   ],
-   "last": {
-    "id": "ts_4jwq2lb51n46r0v",
-    "match_date": "2027-01-01T23:00:00.000000Z",
-    "teams": [
-     {
-      "id": "ts_2y8m43b3gp24rl0",
-      "slug": "penticton-vees",
-      "name": "Пентиктон Виз",
-      "short_name": "Пентиктон",
-      "country": {
-       "slug": "world",
-       "name": "Мир",
-       "iso": "WLD",
-       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/ff1/752/ad0d41b60ad7ec1d014eac9d3260e7916e.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     },
-     {
-      "id": "285981",
-      "slug": "victoria-royals-30329",
-      "name": "Виктория Роялс",
-      "country": {
-       "slug": "canada",
-       "name": "Канада",
-       "name_gen_ru": "Канады",
-       "iso": "CAN",
-       "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
-      },
-      "logo": "https://static.scores24.live/upload/team/origin/c13/172/831ea0b08400af98e6ae8ed9a080d8c7c9.png",
-      "temporarily_qualified": false,
-      "national_team": false,
-      "gender": "M"
-     }
-    ],
-    "result_score": "2:6",
-    "result_scores": [
-     {
-      "type": "1",
-      "value": "2:4"
-     },
-     {
-      "type": "2",
-      "value": "0:2"
-     },
-     {
-      "type": "FT",
-      "value": "2:6"
-     }
-    ],
-    "slug": "01-01-2027-penticton-vees-victoria-royals",
-    "sport_slug": "ice-hockey",
-    "league_slug": "canada-whl",
-    "unique_tournament_name": "Западная хоккейная лига",
-    "unique_tournament": {
-     "name": "Западная хоккейная лига",
-     "short_name": "Западная хоккейная лига",
-     "slug": "canada-whl",
-     "logo": "https://static.scores24.live/upload/tournament/origin/85b/b35/7bb1bc77a5c4524203efd9da863e358c16.png",
-     "isActual": false,
-     "country": {
-      "slug": "canada",
-      "name": "Канада",
-      "name_gen_ru": "Канады",
-      "iso": "CAN",
-      "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
-     }
-    },
-    "country": {
-     "slug": "canada",
-     "name": "Канада",
-     "name_gen_ru": "Канады",
-     "iso": "CAN",
-     "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
-    },
-    "status": {
-     "code": 2,
-     "name": "2-ой период"
-    },
-    "is_live": true,
-    "is_finished": false,
-    "minute": "540",
-    "has_trends": true,
-    "has_prediction": true,
-    "expected_prediction": true,
-    "lang_slug": "ru",
-    "batting_team": null,
-    "statistic": {
-     "total": [],
-     "set1": []
-    }
-   }
-  },
   "ba_13678089": {
    "sport": "table-tennis",
    "league": "Сетка Кап",
@@ -394132,6 +393878,1148 @@
      "set1": []
     }
    }
+  },
+  "ts_jw2r0ob3d8d5rz8": {
+   "sport": "ice-hockey",
+   "league": "Хоккейная лига Восточного побережья",
+   "teams": "Толедо Уоллай - Каламазу Уингс",
+   "first_seen": "2027-01-02T01:15:14Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T01:15:14Z",
+     "score": "1:1",
+     "sets": [
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_jw2r0ob3d8d5rz8",
+    "match_date": "2027-01-02T00:15:00.000000Z",
+    "teams": [
+     {
+      "id": "383072",
+      "slug": "toledo-walleye-64949",
+      "name": "Толедо Уоллай",
+      "short_name": "Толедо",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/d5a/780/ad41254dd5ac65a1e9f87812abd445bad9.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "383056",
+      "slug": "kalamazoo-wings-30341",
+      "name": "Каламазу Уингс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/3e4/a04/233e1f97f85ac102141b887a4c51ae16a7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:1"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "02-01-2027-toledo-walleye-kalamazoo-wings",
+    "sport_slug": "ice-hockey",
+    "league_slug": "echl-1",
+    "unique_tournament_name": "Хоккейная лига Восточного побережья",
+    "unique_tournament": {
+     "name": "Хоккейная лига Восточного побережья",
+     "short_name": "ECHL",
+     "slug": "echl-1",
+     "logo": "https://static.scores24.live/static/bk/froala/6cd/50f/4bd2e3485340af5921a3885315cbb796f1.png",
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13678016": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Виталии Хамурда - Спартак Абалмаз",
+   "first_seen": "2027-01-02T01:15:14Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T01:15:14Z",
+     "score": "2:2",
+     "sets": [
+      "11:7",
+      "6:11",
+      "11:7",
+      "6:11",
+      "3:4"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13678016",
+    "match_date": "2027-01-02T00:55:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_774518",
+      "slug": "vitalii-khamurda",
+      "name": "Виталии Хамурда",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_344677",
+      "slug": "spartak-abalmaz",
+      "name": "Спартак Абалмаз",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "11:7"
+     },
+     {
+      "type": "2",
+      "value": "6:11"
+     },
+     {
+      "type": "3",
+      "value": "11:7"
+     },
+     {
+      "type": "4",
+      "value": "6:11"
+     },
+     {
+      "type": "5",
+      "value": "3:4"
+     }
+    ],
+    "slug": "02-01-2027-vitalii-khamurda-spartak-abalmaz",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 12,
+     "name": "5-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78351876": {
+   "sport": "tennis",
+   "league": "Брисбен женщины",
+   "teams": "Оливия Гадецки - Нома Ноха Акуге",
+   "first_seen": "2027-01-02T01:15:14Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T01:15:14Z",
+     "score": "0:1",
+     "sets": [
+      "5:7",
+      "1:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78351876",
+    "match_date": "2027-01-02T00:00:00.000000Z",
+    "teams": [
+     {
+      "id": "286435",
+      "slug": "gadecki-olivia",
+      "name": "Оливия Гадецки",
+      "short_name": "Гадецки",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "name_gen_ru": "Австралии",
+       "iso": "AUS",
+       "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/126/0ad/5ac8d46379a6234d82546ceadfe6c097ab.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "448081",
+      "slug": "noma-akugue-noha",
+      "name": "Нома Ноха Акуге",
+      "short_name": "Ноха Акуге",
+      "country": {
+       "slug": "germany",
+       "name": "Германия",
+       "name_gen_ru": "Германии",
+       "iso": "DEU",
+       "logo": "https://static.scores24.live/upload/country/origin/274/620/2bd1b4e0f16ceb8382c6f7bf13d384315d.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/1e9/80b/c377da9140aa1a159d5d7fea399159ea53.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "5:7"
+     },
+     {
+      "type": "2",
+      "value": "1:1"
+     }
+    ],
+    "slug": "02-01-2027-gadecki-olivia-noha-akugue-noma",
+    "sport_slug": "tennis",
+    "league_slug": "wta-wta-brisbane-australia-women-singles",
+    "unique_tournament_name": "Брисбен женщины",
+    "unique_tournament": {
+     "name": "Брисбен женщины",
+     "short_name": "Брисбен (ВТА)",
+     "slug": "wta-wta-brisbane-australia-women-singles",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "wta_singles",
+      "name": "WTA",
+      "iso": "T_WTAS"
+     }
+    },
+    "country": {
+     "slug": "wta_singles",
+     "name": "WTA",
+     "iso": "T_WTAS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "40",
+     "away_score": "A"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78347710": {
+   "sport": "tennis",
+   "league": "Брисбен женщины",
+   "teams": "Александра Саснович - Лизетт Кабрера",
+   "first_seen": "2027-01-02T01:15:14Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T01:15:14Z",
+     "score": "1:0",
+     "sets": [
+      "6:2",
+      "2:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78347710",
+    "match_date": "2027-01-02T00:00:00.000000Z",
+    "teams": [
+     {
+      "id": "45902",
+      "slug": "aliaksandra-sasnovich",
+      "name": "Александра Саснович",
+      "short_name": "Саснович",
+      "country": {
+       "slug": "belarus",
+       "name": "Беларусь",
+       "name_gen_ru": "Беларуси",
+       "iso": "BLR",
+       "logo": "https://static.scores24.live/upload/country/origin/f57/c7d/dfe258ea9d2321e9063793e4982ec22b6e.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/306/632/93ab941435e8cb76824d066ebce5e07af7.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "79443",
+      "slug": "lizette-cabrera",
+      "name": "Лизетт Кабрера",
+      "short_name": "Кабрера",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "name_gen_ru": "Австралии",
+       "iso": "AUS",
+       "logo": "https://static.scores24.live/upload/country/origin/051/9ea/513e70d64ec54d746558e746a3e48edbe0.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/545/811/6f75e962ce8e8b4c4553b5697d0f0a279c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:2"
+     },
+     {
+      "type": "2",
+      "value": "2:2"
+     }
+    ],
+    "slug": "02-01-2027-sasnovich-aliaksandra-cabrera-lizette",
+    "sport_slug": "tennis",
+    "league_slug": "wta-wta-brisbane-australia-women-singles",
+    "unique_tournament_name": "Брисбен женщины",
+    "unique_tournament": {
+     "name": "Брисбен женщины",
+     "short_name": "Брисбен (ВТА)",
+     "slug": "wta-wta-brisbane-australia-women-singles",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "wta_singles",
+      "name": "WTA",
+      "iso": "T_WTAS"
+     }
+    },
+    "country": {
+     "slug": "wta_singles",
+     "name": "WTA",
+     "iso": "T_WTAS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "30",
+     "away_score": "15"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y0or5gtz2vwwqwz": {
+   "sport": "basketball",
+   "league": "НСАА (М)",
+   "teams": "Райдер Бронкс - Фэйрфилд Стэгс",
+   "first_seen": "2027-01-02T01:15:14Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T01:15:14Z",
+     "score": "47:50",
+     "sets": [
+      "37:42",
+      "10:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or5gtz2vwwqwz",
+    "match_date": "2027-01-02T00:00:00.000000Z",
+    "teams": [
+     {
+      "id": "86830",
+      "slug": "rider-59555",
+      "name": "Райдер Бронкс",
+      "short_name": "Райдер",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/1c3/864/bca0b192f951003052975fa920ab93c811.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "86680",
+      "slug": "fairfield-stags-628",
+      "name": "Фэйрфилд Стэгс",
+      "short_name": "Фэйрфилд",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/da2/b37/05fb9e5fd58c10cb8f27035531bce0c973.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "47:50",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "37:42"
+     },
+     {
+      "type": "2",
+      "value": "10:8"
+     },
+     {
+      "type": "FT",
+      "value": "47:50"
+     }
+    ],
+    "slug": "02-01-2027-rider-broncs-fairfield-stags",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-men",
+    "unique_tournament_name": "НСАА (М)",
+    "unique_tournament": {
+     "name": "НСАА (М)",
+     "short_name": "NCAA",
+     "slug": "ncaa-men",
+     "logo": "https://static.scores24.live/upload/tournament/origin/8a0/af0/44fc0a6dcb23e5859fe6dfa519534a9c43.png",
+     "level": 2,
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 14,
+     "name": "2-ая четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "15:19",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 9
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_965mknbw9pdym1g": {
+   "sport": "ice-hockey",
+   "league": "Хоккейная лига Восточного побережья",
+   "teams": "Орландо Солар Бэрс - Саут Каролина Стингрейс",
+   "first_seen": "2027-01-02T01:15:14Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T01:15:14Z",
+     "score": "1:1",
+     "sets": [
+      "0:1",
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_965mknbw9pdym1g",
+    "match_date": "2027-01-02T00:00:00.000000Z",
+    "teams": [
+     {
+      "id": "383062",
+      "slug": "orlando-solar-bears-126731",
+      "name": "Орландо Солар Бэрс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/17c/c73/830a44998b181f640366d04328c191d7a9.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "383070",
+      "slug": "south-carolina-stingrays-111140",
+      "name": "Саут Каролина Стингрейс",
+      "short_name": "Саут Каролина",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/176/ce1/b2fb6af8147c0e4c49e0ff3474a11eac67.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:1"
+     },
+     {
+      "type": "2",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:1"
+     }
+    ],
+    "slug": "02-01-2027-orlando-solar-bears-south-carolina-stingrays",
+    "sport_slug": "ice-hockey",
+    "league_slug": "echl-1",
+    "unique_tournament_name": "Хоккейная лига Восточного побережья",
+    "unique_tournament": {
+     "name": "Хоккейная лига Восточного побережья",
+     "short_name": "ECHL",
+     "slug": "echl-1",
+     "logo": "https://static.scores24.live/static/bk/froala/6cd/50f/4bd2e3485340af5921a3885315cbb796f1.png",
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 2,
+     "name": "2-ой период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "840",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78326698": {
+   "sport": "tennis",
+   "league": "UTR PTT Melbourne Men 01",
+   "teams": "Nawarathna, Mineth - van der Merwe, Wihan",
+   "first_seen": "2027-01-02T01:15:14Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T01:15:14Z",
+     "score": "1:0",
+     "sets": [
+      "6:2",
+      "4:2"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78326698",
+    "match_date": "2027-01-02T00:00:00.000000Z",
+    "teams": [
+     {
+      "id": "1403146",
+      "slug": "nawarathna-mineth",
+      "name": "Nawarathna, Mineth",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "iso": "AUS"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1317544",
+      "slug": "van-der-merwe-wihan",
+      "name": "van der Merwe, Wihan",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "iso": "AUS"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:2"
+     },
+     {
+      "type": "2",
+      "value": "4:2"
+     }
+    ],
+    "slug": "31-12-2026-nawarathna-mineth-van-der-merwe-wihan",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-melbourne-men-01-",
+    "unique_tournament_name": "UTR PTT Melbourne Men 01",
+    "unique_tournament": {
+     "name": "UTR PTT Melbourne Men 01",
+     "short_name": "",
+     "slug": "utr-ptt-melbourne-men-01-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "30",
+     "away_score": "40"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_3glrwdb98o41qdy": {
+   "sport": "ice-hockey",
+   "league": "АХЛ",
+   "teams": "Уилкс-Барре/Скрентон Пенгвинс - Лихай Вэлли Фантомс",
+   "first_seen": "2027-01-02T01:15:14Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T01:15:14Z",
+     "score": "1:0",
+     "sets": [
+      "0:0",
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwdb98o41qdy",
+    "match_date": "2027-01-02T00:05:00.000000Z",
+    "teams": [
+     {
+      "id": "45179",
+      "slug": "wilkes-barre-scranton-penguins-4",
+      "name": "Уилкс-Барре/Скрентон Пенгвинс",
+      "short_name": "Уилкс-Барре",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/b66/5b0/6165faf432b4569370c60293052f27dd7c.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "45184",
+      "slug": "lehigh-valley-phantoms-45223",
+      "name": "Лихай Вэлли Фантомс",
+      "short_name": "Лихай Вэлли",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/2c1/56d/81ab3a4cecbaeba2cc37e50e0215a1fc34.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:0"
+     },
+     {
+      "type": "2",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "02-01-2027-wilkes-barre-scranton-penguins-lehigh-valley-phantoms",
+    "sport_slug": "ice-hockey",
+    "league_slug": "usa-ahl",
+    "unique_tournament_name": "АХЛ",
+    "unique_tournament": {
+     "name": "АХЛ",
+     "short_name": "АХЛ",
+     "slug": "usa-ahl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/1ee/207/f3f39bbe522a8d2529029023f87597fa62.png",
+     "level": 2,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 2,
+     "name": "2-ой период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "720",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "shots_on_target",
+       "teamA": 15,
+       "teamB": 13
+      }
+     ],
+     "set1": [
+      {
+       "type": "shots_on_target",
+       "teamA": 9,
+       "teamB": 13
+      }
+     ]
+    }
+   }
+  },
+  "ts_pxwrx5t51zy8qyk": {
+   "sport": "basketball",
+   "league": "NCAA Женщины, Регулярный Сезон",
+   "teams": "Валпараисо (Ж) - Бредли Брейвс (Ж)",
+   "first_seen": "2027-01-02T01:15:14Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T01:15:14Z",
+     "score": "44:30",
+     "sets": [
+      "15:12",
+      "20:10",
+      "9:8"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_pxwrx5t51zy8qyk",
+    "match_date": "2027-01-02T00:00:00.000000Z",
+    "teams": [
+     {
+      "id": "ts_23xmv1t3674mg8n",
+      "slug": "valparaiso-women",
+      "name": "Валпараисо (Ж)",
+      "short_name": "Валпараисо (Ж)",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://img.thesports.com/basketball/team/3ca40aa7f5394a7c95da96bdea69f478.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "347448",
+      "slug": "bradley-braves-239",
+      "name": "Бредли Брейвс (Ж)",
+      "short_name": "",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/19d/352/3faa08df631b1f49db1be875f638290889.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "44:30",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "15:12"
+     },
+     {
+      "type": "2",
+      "value": "20:10"
+     },
+     {
+      "type": "3",
+      "value": "9:8"
+     },
+     {
+      "type": "FT",
+      "value": "44:30"
+     }
+    ],
+    "slug": "02-01-2027-valparaiso-women-bradley-women",
+    "sport_slug": "basketball",
+    "league_slug": "ncaa-women-1",
+    "unique_tournament_name": "NCAA Женщины, Регулярный Сезон",
+    "unique_tournament": {
+     "name": "NCAA Женщины, Регулярный Сезон",
+     "short_name": "NCAA Женщины, Регулярный Сезон",
+     "slug": "ncaa-women-1",
+     "logo": "https://static.scores24.live/upload/tournament/origin/28b/039/784c42dfa89e5361d154a26bf092c7f337.png",
+     "isActual": false,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "04:00",
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 0,
+       "teamB": 0
+      }
+     ],
+     "set1": []
+    }
+   }
+  },
+  "ts_ednm95bpewkxryo": {
+   "sport": "ice-hockey",
+   "league": "Западная хоккейная лига",
+   "teams": "Брандон Уит Кингс - Мус Джо Уорриорз",
+   "first_seen": "2027-01-02T01:15:14Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T01:15:14Z",
+     "score": "2:2",
+     "sets": [
+      "1:2",
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_ednm95bpewkxryo",
+    "match_date": "2027-01-02T00:00:00.000000Z",
+    "teams": [
+     {
+      "id": "285943",
+      "slug": "brandon-wheat-kings",
+      "name": "Брандон Уит Кингс",
+      "country": {
+       "slug": "canada",
+       "name": "Канада",
+       "name_gen_ru": "Канады",
+       "iso": "CAN",
+       "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/65e/683/2bc1ad8b8d8df7518132f2bd9c3b0d1f47.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "285961",
+      "slug": "moose-jaw-warriors-53255",
+      "name": "Мус Джо Уорриорз",
+      "short_name": "Мус Джо Уорриорз",
+      "country": {
+       "slug": "canada",
+       "name": "Канада",
+       "name_gen_ru": "Канады",
+       "iso": "CAN",
+       "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/653/acc/ffa8b7999eadb6977f55df23119792e118.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "2:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:2"
+     },
+     {
+      "type": "2",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "2:2"
+     }
+    ],
+    "slug": "02-01-2027-brandon-wheat-kings-moose-jaw-warriors",
+    "sport_slug": "ice-hockey",
+    "league_slug": "canada-whl",
+    "unique_tournament_name": "Западная хоккейная лига",
+    "unique_tournament": {
+     "name": "Западная хоккейная лига",
+     "short_name": "Западная хоккейная лига",
+     "slug": "canada-whl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/85b/b35/7bb1bc77a5c4524203efd9da863e358c16.png",
+     "isActual": false,
+     "country": {
+      "slug": "canada",
+      "name": "Канада",
+      "name_gen_ru": "Канады",
+      "iso": "CAN",
+      "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+     }
+    },
+    "country": {
+     "slug": "canada",
+     "name": "Канада",
+     "name_gen_ru": "Канады",
+     "iso": "CAN",
+     "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+    },
+    "status": {
+     "code": 2,
+     "name": "2-ой период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "480",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": true,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -394383,14 +395271,14 @@
  },
  "stats": {
   "alive": 28,
-  "dead": 4205,
+  "dead": 4209,
   "other": 137,
   "fulfilled": 74,
-  "late": 775,
-  "ghost": 227,
+  "late": 783,
+  "ghost": 228,
   "verify_ok": 0,
   "verify_fail": 148,
-  "cycles": 580,
+  "cycles": 581,
   "broken": 16,
   "tennis_dead": 0
  },
