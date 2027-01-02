@@ -1,6 +1,6 @@
 {
  "pace_timer": {
-  "last": 1798852514
+  "last": 1798855476
  },
  "pace_matches": {
   "ts_ednm97tpyo2yqyo": {
@@ -395020,6 +395020,1034 @@
      "set1": []
     }
    }
+  },
+  "78348624": {
+   "sport": "tennis",
+   "league": "Окленд женщины",
+   "teams": "Кэролайн Долехайд - Айла Аксу ",
+   "first_seen": "2027-01-02T02:04:36Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T02:04:36Z",
+     "score": "1:0",
+     "sets": [
+      "7:5",
+      "0:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78348624",
+    "match_date": "2027-01-02T01:05:00.000000Z",
+    "teams": [
+     {
+      "id": "123824",
+      "slug": "dolehide-caroline",
+      "name": "Кэролайн Долехайд",
+      "short_name": "Долехайд",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/d91/75c/fda2cd7b83e6b4d9db6b86e437c82c0b80.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     },
+     {
+      "id": "102191",
+      "slug": "aksu-ayla",
+      "name": "Айла Аксу ",
+      "short_name": "Аксу ",
+      "country": {
+       "slug": "turkey",
+       "name": "Турция",
+       "name_gen_ru": "Турции",
+       "iso": "TUR",
+       "logo": "https://static.scores24.live/upload/country/origin/124/31c/ad073acb732f71f8ec8c531dd3fd4e7e4e.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/0d5/a44/604ddd28d7291bc63110c9b31409a2bbce.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "F"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "7:5"
+     },
+     {
+      "type": "2",
+      "value": "0:1"
+     }
+    ],
+    "slug": "02-01-2027-dolehide-caroline-aksu-ayla",
+    "sport_slug": "tennis",
+    "league_slug": "wta-wta-auckland-new-zealand-women-singles",
+    "unique_tournament_name": "Окленд женщины",
+    "unique_tournament": {
+     "name": "Окленд женщины",
+     "short_name": "Новая Зеландия, Окленд",
+     "slug": "wta-wta-auckland-new-zealand-women-singles",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "wta_singles",
+      "name": "WTA",
+      "iso": "T_WTAS"
+     }
+    },
+    "country": {
+     "slug": "wta_singles",
+     "name": "WTA",
+     "iso": "T_WTAS"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "A",
+     "away_score": "40"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78361840": {
+   "sport": "tennis",
+   "league": "UTR PTT Saitama Men 01",
+   "teams": "Нацуки Ямамото - Рюихиро Накано",
+   "first_seen": "2027-01-02T02:04:36Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T02:04:36Z",
+     "score": "0:1",
+     "sets": [
+      "2:6",
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78361840",
+    "match_date": "2027-01-02T01:00:00.000000Z",
+    "teams": [
+     {
+      "id": "1002297",
+      "slug": "yamamoto-natsuki",
+      "name": "Нацуки Ямамото",
+      "short_name": "Ямамото",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "999027",
+      "slug": "nakano-ryuichiro",
+      "name": "Рюихиро Накано",
+      "short_name": "Накано",
+      "country": {
+       "slug": "world",
+       "name": "Мир",
+       "name_gen_ru": "Мира",
+       "iso": "WLD",
+       "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "0:1",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "2:6"
+     },
+     {
+      "type": "2",
+      "value": "1:0"
+     }
+    ],
+    "slug": "02-01-2027-yamamoto-natsuki-nakano-ryuichiro",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-saitama-men-01-",
+    "unique_tournament_name": "UTR PTT Saitama Men 01",
+    "unique_tournament": {
+     "name": "UTR PTT Saitama Men 01",
+     "short_name": "",
+     "slug": "utr-ptt-saitama-men-01-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "40"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ba_13678080": {
+   "sport": "table-tennis",
+   "league": "Сетка Кап",
+   "teams": "Денис Малцев - Владислав Ковальчук",
+   "first_seen": "2027-01-02T02:04:36Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T02:04:36Z",
+     "score": "1:2",
+     "sets": [
+      "9:11",
+      "10:12",
+      "11:3",
+      "5:7"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ba_13678080",
+    "match_date": "2027-01-02T01:45:00.000000Z",
+    "teams": [
+     {
+      "id": "ba_661146",
+      "slug": "denys-maltsev",
+      "name": "Денис Малцев",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "ba_974511",
+      "slug": "vladyslav-kovalchuk",
+      "name": "Владислав Ковальчук",
+      "country": {
+       "slug": "ukraine",
+       "name": "Украина",
+       "name_gen_ru": "Украины",
+       "iso": "UKR",
+       "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:2",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "9:11"
+     },
+     {
+      "type": "2",
+      "value": "10:12"
+     },
+     {
+      "type": "3",
+      "value": "11:3"
+     },
+     {
+      "type": "4",
+      "value": "5:7"
+     }
+    ],
+    "slug": "02-01-2027-denys-maltsev-vladyslav-kovalchuk",
+    "sport_slug": "table-tennis",
+    "league_slug": "setka-cup-0",
+    "unique_tournament_name": "Сетка Кап",
+    "unique_tournament": {
+     "name": "Сетка Кап",
+     "short_name": "",
+     "slug": "setka-cup-0",
+     "sport_slug": "table-tennis",
+     "country": {
+      "slug": "ukraine",
+      "name": "Украина",
+      "iso": "UKR"
+     }
+    },
+    "country": {
+     "slug": "ukraine",
+     "name": "Украина",
+     "iso": "UKR",
+     "logo": "https://static.scores24.live/upload/country/origin/355/8d1/c3050e62b752b5aab13f19e19efcc33932.png"
+    },
+    "status": {
+     "code": 11,
+     "name": "4-ый сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_y0or5xb5kx9lmwz": {
+   "sport": "ice-hockey",
+   "league": "Хоккейная лига Восточного побережья",
+   "teams": "Аллен Американс - Саванна Гост Пайрэтс",
+   "first_seen": "2027-01-02T02:04:36Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T02:04:36Z",
+     "score": "1:0",
+     "sets": [
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_y0or5xb5kx9lmwz",
+    "match_date": "2027-01-02T01:10:00.000000Z",
+    "teams": [
+     {
+      "id": "383034",
+      "slug": "allen-americans-30343",
+      "name": "Аллен Американс",
+      "short_name": "Аллен Американс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/4fc/a4a/c65e6931459df821719488248d76befd71.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "918005",
+      "slug": "savannah-ghost-pirates-4",
+      "name": "Саванна Гост Пайрэтс",
+      "short_name": "Саванна Гост Пайрэтс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/544/218/8407ba588c546e0878e8cee758f292ed43.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "02-01-2027-allen-americans-savannah-ghost-pirates",
+    "sport_slug": "ice-hockey",
+    "league_slug": "echl-1",
+    "unique_tournament_name": "Хоккейная лига Восточного побережья",
+    "unique_tournament": {
+     "name": "Хоккейная лига Восточного побережья",
+     "short_name": "ECHL",
+     "slug": "echl-1",
+     "logo": "https://static.scores24.live/static/bk/froala/6cd/50f/4bd2e3485340af5921a3885315cbb796f1.png",
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 30,
+     "name": "Перерыв"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_n54ql7tp0zd1rvy": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Детройт Пистонс - Орландо Мэджик",
+   "first_seen": "2027-01-02T02:04:36Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T02:04:36Z",
+     "score": "78:60",
+     "sets": [
+      "34:23",
+      "31:31",
+      "13:6"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_n54ql7tp0zd1rvy",
+    "match_date": "2027-01-02T00:30:00.000000Z",
+    "teams": [
+     {
+      "id": "3424",
+      "slug": "detroit-pistons",
+      "name": "Детройт Пистонс",
+      "short_name": "Детройт",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/64e/192/85f0a15ae7f21caa1aeadeb942126db13a.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3437",
+      "slug": "orlando-magic",
+      "name": "Орландо Мэджик",
+      "short_name": "Орландо",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/7a5/53f/a348e5f3ceca8edc35084d6e0b3f32c798.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "78:60",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "34:23"
+     },
+     {
+      "type": "2",
+      "value": "31:31"
+     },
+     {
+      "type": "3",
+      "value": "13:6"
+     },
+     {
+      "type": "FT",
+      "value": "78:60"
+     }
+    ],
+    "slug": "02-01-2027-detroit-pistons-orlando-magic",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "08:48",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 8
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 4,
+       "teamB": 2
+      }
+     ]
+    }
+   }
+  },
+  "ts_318q6wb3kxoxmo9": {
+   "sport": "ice-hockey",
+   "league": "Западная хоккейная лига",
+   "teams": "Эверетт Сильвертипс - Сиэтл Тандербердс",
+   "first_seen": "2027-01-02T02:04:36Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T02:04:36Z",
+     "score": "1:0",
+     "sets": [
+      "0:0",
+      "1:0"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_318q6wb3kxoxmo9",
+    "match_date": "2027-01-02T01:05:00.000000Z",
+    "teams": [
+     {
+      "id": "285951",
+      "slug": "everett-silvertips-30329",
+      "name": "Эверетт Сильвертипс",
+      "short_name": "Эверетт",
+      "country": {
+       "slug": "canada",
+       "name": "Канада",
+       "name_gen_ru": "Канады",
+       "iso": "CAN",
+       "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/38b/6a2/b4f1351f2cd3f989ed67dcfe4578872714.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "285983",
+      "slug": "seattle-thunderbirds-30329",
+      "name": "Сиэтл Тандербердс",
+      "country": {
+       "slug": "canada",
+       "name": "Канада",
+       "name_gen_ru": "Канады",
+       "iso": "CAN",
+       "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/a88/e73/7954544a5994405a3724d9bb85f3c3ea96.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "0:0"
+     },
+     {
+      "type": "2",
+      "value": "1:0"
+     },
+     {
+      "type": "FT",
+      "value": "1:0"
+     }
+    ],
+    "slug": "02-01-2027-everett-silvertips-seattle-thunderbirds",
+    "sport_slug": "ice-hockey",
+    "league_slug": "canada-whl",
+    "unique_tournament_name": "Западная хоккейная лига",
+    "unique_tournament": {
+     "name": "Западная хоккейная лига",
+     "short_name": "Западная хоккейная лига",
+     "slug": "canada-whl",
+     "logo": "https://static.scores24.live/upload/tournament/origin/85b/b35/7bb1bc77a5c4524203efd9da863e358c16.png",
+     "isActual": false,
+     "country": {
+      "slug": "canada",
+      "name": "Канада",
+      "name_gen_ru": "Канады",
+      "iso": "CAN",
+      "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+     }
+    },
+    "country": {
+     "slug": "canada",
+     "name": "Канада",
+     "name_gen_ru": "Канады",
+     "iso": "CAN",
+     "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+    },
+    "status": {
+     "code": 2,
+     "name": "2-ой период"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "840",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "78361836": {
+   "sport": "tennis",
+   "league": "UTR PTT Saitama Men 01",
+   "teams": "Юга Таширо - Yamamoto, Shotaro",
+   "first_seen": "2027-01-02T02:04:36Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T02:04:36Z",
+     "score": "1:0",
+     "sets": [
+      "6:1",
+      "2:1"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78361836",
+    "match_date": "2027-01-02T01:00:00.000000Z",
+    "teams": [
+     {
+      "id": "241706",
+      "slug": "tashiro-yuga",
+      "name": "Юга Таширо",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "name_gen_ru": "Японии",
+       "iso": "JPN",
+       "logo": "https://static.scores24.live/upload/country/origin/a51/9f6/5b93944533f30c40862200e2186d7bae02.png"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1333720",
+      "slug": "yamamoto-shotaro",
+      "name": "Yamamoto, Shotaro",
+      "country": {
+       "slug": "japan",
+       "name": "Япония",
+       "iso": "JPN"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:1"
+     },
+     {
+      "type": "2",
+      "value": "2:1"
+     }
+    ],
+    "slug": "02-01-2027-tashiro-yuga-yamamoto-shotaro",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-saitama-men-01-",
+    "unique_tournament_name": "UTR PTT Saitama Men 01",
+    "unique_tournament": {
+     "name": "UTR PTT Saitama Men 01",
+     "short_name": "",
+     "slug": "utr-ptt-saitama-men-01-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "away",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "15"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
+  },
+  "ts_3glrwyt38popqdy": {
+   "sport": "basketball",
+   "league": "НБА",
+   "teams": "Торонто Рэпторс - Лос-Анджелес Клипперс",
+   "first_seen": "2027-01-02T02:04:36Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T02:04:36Z",
+     "score": "82:57",
+     "sets": [
+      "33:29",
+      "27:18",
+      "22:10"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "ts_3glrwyt38popqdy",
+    "match_date": "2027-01-02T00:30:00.000000Z",
+    "teams": [
+     {
+      "id": "3433",
+      "slug": "toronto-raptors",
+      "name": "Торонто Рэпторс",
+      "short_name": "Торонто",
+      "country": {
+       "slug": "canada",
+       "name": "Канада",
+       "name_gen_ru": "Канады",
+       "iso": "CAN",
+       "logo": "https://static.scores24.live/upload/country/origin/2d4/e2b/4f8d25fae51527a2a71d8253e6ccea1e4f.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/67b/a37/c46bd084fc63019b2402ded64d1ef2a397.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "3425",
+      "slug": "los-angeles-clippers",
+      "name": "Лос-Анджелес Клипперс",
+      "short_name": "Клипперс",
+      "country": {
+       "slug": "usa",
+       "name": "США",
+       "name_gen_ru": "США",
+       "iso": "USA",
+       "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+      },
+      "logo": "https://static.scores24.live/upload/team/origin/47c/29f/7e1fcce21bf182dbb0ae7a0c399be471df.png",
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "82:57",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "33:29"
+     },
+     {
+      "type": "2",
+      "value": "27:18"
+     },
+     {
+      "type": "3",
+      "value": "22:10"
+     },
+     {
+      "type": "FT",
+      "value": "82:57"
+     }
+    ],
+    "slug": "02-01-2027-toronto-raptors-los-angeles-clippers",
+    "sport_slug": "basketball",
+    "league_slug": "usa-nba",
+    "unique_tournament_name": "НБА",
+    "unique_tournament": {
+     "name": "НБА",
+     "short_name": "НБА",
+     "slug": "usa-nba",
+     "logo": "https://static.scores24.live/upload/tournament/origin/b3f/e60/3db5f0c93854b5fd7ee8028f7de316b4a8.png",
+     "level": 1,
+     "isActual": true,
+     "country": {
+      "slug": "usa",
+      "name": "США",
+      "name_gen_ru": "США",
+      "iso": "USA",
+      "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+     }
+    },
+    "country": {
+     "slug": "usa",
+     "name": "США",
+     "name_gen_ru": "США",
+     "iso": "USA",
+     "logo": "https://static.scores24.live/upload/country/origin/c0f/9e9/f41f40282df64a7744f17d2553da9ff9f5.png"
+    },
+    "status": {
+     "code": 15,
+     "name": "3-я четверть"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": "05:57",
+    "has_trends": true,
+    "has_prediction": true,
+    "expected_prediction": false,
+    "lang_slug": "ru",
+    "batting_team": null,
+    "statistic": {
+     "total": [
+      {
+       "type": "fouls",
+       "teamA": 10,
+       "teamB": 13
+      }
+     ],
+     "set1": [
+      {
+       "type": "fouls",
+       "teamA": 7,
+       "teamB": 6
+      }
+     ]
+    }
+   }
+  },
+  "78349182": {
+   "sport": "tennis",
+   "league": "UTR PTT Melbourne Men 01",
+   "teams": "Andrews, Oscar - Howard, Daniel",
+   "first_seen": "2027-01-02T02:04:36Z",
+   "snapshots": [
+    {
+     "ts": "2027-01-02T02:04:36Z",
+     "score": "1:0",
+     "sets": [
+      "6:2",
+      "4:3"
+     ],
+     "live": true
+    }
+   ],
+   "last": {
+    "id": "78349182",
+    "match_date": "2027-01-02T00:30:00.000000Z",
+    "teams": [
+     {
+      "id": "1109071",
+      "slug": "andrews-oscar",
+      "name": "Andrews, Oscar",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "iso": "AUS"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     },
+     {
+      "id": "1119843",
+      "slug": "howard-daniel",
+      "name": "Howard, Daniel",
+      "country": {
+       "slug": "australia",
+       "name": "Австралия",
+       "iso": "AUS"
+      },
+      "temporarily_qualified": false,
+      "national_team": false,
+      "gender": "M"
+     }
+    ],
+    "result_score": "1:0",
+    "result_scores": [
+     {
+      "type": "1",
+      "value": "6:2"
+     },
+     {
+      "type": "2",
+      "value": "4:3"
+     }
+    ],
+    "slug": "02-01-2027-andrews-oscar-howard-daniel",
+    "sport_slug": "tennis",
+    "league_slug": "utr-ptt-melbourne-men-01-",
+    "unique_tournament_name": "UTR PTT Melbourne Men 01",
+    "unique_tournament": {
+     "name": "UTR PTT Melbourne Men 01",
+     "short_name": "",
+     "slug": "utr-ptt-melbourne-men-01-",
+     "sport_slug": "tennis",
+     "surface": "hardcourt_outdoor",
+     "isActual": true,
+     "country": {
+      "slug": "world",
+      "name": "Мир",
+      "iso": "WLD"
+     }
+    },
+    "country": {
+     "slug": "world",
+     "name": "Мир",
+     "iso": "WLD",
+     "logo": "https://static.scores24.live/upload/country/origin/b4b/849/3dd19a0b3955090a1e4d1845e041635e73.png"
+    },
+    "status": {
+     "code": 9,
+     "name": "2ой_сет"
+    },
+    "is_live": true,
+    "is_finished": false,
+    "minute": null,
+    "has_trends": true,
+    "has_prediction": false,
+    "expected_prediction": false,
+    "serving": "home",
+    "lang_slug": "ru",
+    "batting_team": null,
+    "game_state": {
+     "home_score": "0",
+     "away_score": "0"
+    },
+    "type": "singles",
+    "statistic": {
+     "total": [],
+     "set1": []
+    }
+   }
   }
  },
  "sent": {
@@ -395271,14 +396299,14 @@
  },
  "stats": {
   "alive": 28,
-  "dead": 4209,
+  "dead": 4214,
   "other": 137,
   "fulfilled": 74,
-  "late": 783,
+  "late": 785,
   "ghost": 228,
   "verify_ok": 0,
   "verify_fail": 148,
-  "cycles": 581,
+  "cycles": 582,
   "broken": 16,
   "tennis_dead": 0
  },
